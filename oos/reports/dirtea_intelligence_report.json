@@ -1,17 +1,17 @@
 {
   "brand": "DIRTEA",
   "brand_slug": "dirtea",
-  "generated_at": "2026-11-26T00:25:14+00:00",
+  "generated_at": "2026-11-28T17:03:36+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 190,
-    "in_stock_skus_variants": 187,
-    "out_of_stock_skus_variants": 3,
-    "retail_out_of_stock_variants": 1,
+    "total_listed_skus_variants": 273,
+    "in_stock_skus_variants": 269,
+    "out_of_stock_skus_variants": 4,
+    "retail_out_of_stock_variants": 2,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 31
+    "silent_removed_skus": 28
   },
   "out_of_stock_alerts": [
     {
@@ -23,22 +23,22 @@
       "normalized_product_key": "tremella_mushroom_powder_refill",
       "product_url": "https://us.dirteaworld.com/products/tremella-mushroom-powder-60g-pouch",
       "sku_code": "PPTRV260GPUK",
-      "current_price": 49.82,
+      "current_price": 49.77,
       "compare_at_price": null,
       "last_in_stock_price": 50.08,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-11-26T00:24:16+00:00",
+      "last_seen_at": "2026-11-28T17:02:40+00:00",
       "first_seen_oos_at": "2026-11-20T07:19:28+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:05:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "5d 17h (since 2026-11-20 07:19 UTC)",
-      "days_oos": 5.7,
+      "duration_label": "8d 9h (since 2026-11-20 07:19 UTC)",
+      "days_oos": 8.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 49.82,
+      "dtc_rrp": 49.77,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -58,15 +58,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-11-26T00:24:16+00:00",
+      "last_seen_at": "2026-11-28T17:02:40+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "32d 9h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 32.4,
+      "duration_label": "35d 1h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 35.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 49.82,
+      "dtc_rrp": 49.77,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -79,20 +79,48 @@
       "normalized_product_key": "coffee_lion_s_mane_mushroom_super_blend_7x_sachets",
       "product_url": "https://www.hollandandbarrett.com/shop/product/coffee-blend-with-mushroom-extract-and-added-vitamins-6100010420",
       "sku_code": "coffee-blend-with-mushroom-extract-and-added-vitamins-6100010420",
-      "current_price": 7.79,
+      "current_price": 3.89,
       "compare_at_price": 12.99,
       "last_in_stock_price": 12.99,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:45+00:00",
-      "last_seen_at": "2026-11-26T00:24:55+00:00",
+      "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": "2026-11-20T07:20:09+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:06:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "5d 17h (since 2026-11-20 07:20 UTC)",
-      "days_oos": 5.7,
-      "price_note": "Discounted -40% (was £12.99)",
+      "duration_label": "8d 9h (since 2026-11-20 07:20 UTC)",
+      "days_oos": 8.4,
+      "price_note": "Discounted -70% (was £12.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::dirtea-mushroom-superblend-coffee-150g-6100013489",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "DIRTEA Dirtea Mushroom Superblend Coffee 150g",
+      "variant_title": "150g",
+      "normalized_product_key": "mushroom_superblend_coffee",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/dirtea-mushroom-superblend-coffee-150g-6100013489",
+      "sku_code": "dirtea-mushroom-superblend-coffee-150g-6100013489",
+      "current_price": 19.99,
+      "compare_at_price": 39.99,
+      "last_in_stock_price": 23.99,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T14:46:45+00:00",
+      "last_seen_at": "2026-11-28T17:03:19+00:00",
+      "first_seen_oos_at": "2026-11-28T17:03:19+00:00",
+      "last_seen_in_stock_at": "2026-11-26T00:24:55+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-11-28 17:03 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -50% (was £39.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -109,20 +137,48 @@
       "normalized_product_key": "coffee_lion_s_mane_mushroom_super_blend_7x_sachets",
       "product_url": "https://www.hollandandbarrett.com/shop/product/coffee-blend-with-mushroom-extract-and-added-vitamins-6100010420",
       "sku_code": "coffee-blend-with-mushroom-extract-and-added-vitamins-6100010420",
-      "current_price": 7.79,
+      "current_price": 3.89,
       "compare_at_price": 12.99,
       "last_in_stock_price": 12.99,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:45+00:00",
-      "last_seen_at": "2026-11-26T00:24:55+00:00",
+      "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": "2026-11-20T07:20:09+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:06:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "5d 17h (since 2026-11-20 07:20 UTC)",
-      "days_oos": 5.7,
-      "price_note": "Discounted -40% (was £12.99)",
+      "duration_label": "8d 9h (since 2026-11-20 07:20 UTC)",
+      "days_oos": 8.4,
+      "price_note": "Discounted -70% (was £12.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::dirtea-mushroom-superblend-coffee-150g-6100013489",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "DIRTEA Dirtea Mushroom Superblend Coffee 150g",
+      "variant_title": "150g",
+      "normalized_product_key": "mushroom_superblend_coffee",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/dirtea-mushroom-superblend-coffee-150g-6100013489",
+      "sku_code": "dirtea-mushroom-superblend-coffee-150g-6100013489",
+      "current_price": 19.99,
+      "compare_at_price": 39.99,
+      "last_in_stock_price": 23.99,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T14:46:45+00:00",
+      "last_seen_at": "2026-11-28T17:03:19+00:00",
+      "first_seen_oos_at": "2026-11-28T17:03:19+00:00",
+      "last_seen_in_stock_at": "2026-11-26T00:24:55+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-11-28 17:03 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -50% (was £39.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -139,22 +195,22 @@
       "normalized_product_key": "tremella_mushroom_powder_refill",
       "product_url": "https://us.dirteaworld.com/products/tremella-mushroom-powder-60g-pouch",
       "sku_code": "PPTRV260GPUK",
-      "current_price": 49.82,
+      "current_price": 49.77,
       "compare_at_price": null,
       "last_in_stock_price": 50.08,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-11-26T00:24:16+00:00",
+      "last_seen_at": "2026-11-28T17:02:40+00:00",
       "first_seen_oos_at": "2026-11-20T07:19:28+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:05:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "5d 17h (since 2026-11-20 07:19 UTC)",
-      "days_oos": 5.7,
+      "duration_label": "8d 9h (since 2026-11-20 07:19 UTC)",
+      "days_oos": 8.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 49.82,
+      "dtc_rrp": 49.77,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -174,15 +230,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-11-26T00:24:16+00:00",
+      "last_seen_at": "2026-11-28T17:02:40+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "32d 9h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 32.4,
+      "duration_label": "35d 1h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 35.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 49.82,
+      "dtc_rrp": 49.77,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     }
@@ -208,7 +264,7 @@
       "last_seen_at": "2026-11-05T01:03:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T01:03:53+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048327479677",
@@ -229,7 +285,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048327512445",
@@ -250,7 +306,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048985756029",
@@ -271,7 +327,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048327545213",
@@ -292,7 +348,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048327577981",
@@ -313,7 +369,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048985788797",
@@ -334,7 +390,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048327348605",
@@ -355,7 +411,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048327381373",
@@ -376,7 +432,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048985690493",
@@ -397,7 +453,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048327414141",
@@ -418,7 +474,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048327446909",
@@ -439,7 +495,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048985723261",
@@ -460,7 +516,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-11-26T00:24:16+00:00"
+      "silent_removed_at": "2026-11-28T17:02:40+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-protein-water-6100014447",
@@ -481,28 +537,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::dirtea::beautypro-photon-led-light-therapy-mask-6100011946",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "product_title": "4.24 BEAUTYPRO Beautypro Photon Led Light Therapy Mask 60% Off",
-      "variant_title": "Standard",
-      "normalized_product_key": "4_24_beautypro_beautypro_photon_led_light_therapy_mask_60_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-photon-led-light-therapy-mask-6100011946",
-      "sku_code": "beautypro-photon-led-light-therapy-mask-6100011946",
-      "current_price": 78.0,
-      "compare_at_price": 195.0,
-      "last_in_stock_price": 78.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-27T14:46:45+00:00",
-      "last_seen_at": "2026-11-22T16:26:32+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -523,7 +558,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::sea-magik-algimud-active-seaweed-face-mask-60087999",
@@ -544,7 +579,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-eye-therapy-under-eye-mask-3-pairs-6100011925",
@@ -565,7 +600,7 @@
       "last_seen_at": "2026-11-05T01:04:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T01:04:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-watermelon-protein-water-500ml-6100004106",
@@ -586,7 +621,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -607,49 +642,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::dirtea::sea-magik-black-clay-sos-60038004",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "product_title": "4.64 Sea Magik - Black Clay SOS Buy 1 Get 1 Free",
-      "variant_title": "Standard",
-      "normalized_product_key": "4_64_sea_magik_black_clay_sos_buy_1_get_1_free",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/sea-magik-black-clay-sos-60038004",
-      "sku_code": "sea-magik-black-clay-sos-60038004",
-      "current_price": 12.5,
-      "compare_at_price": null,
-      "last_in_stock_price": 12.5,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T20:09:16+00:00",
-      "last_seen_at": "2026-11-22T16:26:32+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::dirtea::vitaskin-vitamin-c-glow-gel-mask-60060432",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "product_title": "4.67 Vitaskin Vitamin C Glow Gel Mask 60ml 55% Off",
-      "variant_title": "60ml",
-      "normalized_product_key": "4_67_vitaskin_vitamin_c_glow_gel_mask_55_off_60ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/vitaskin-vitamin-c-glow-gel-mask-60060432",
-      "sku_code": "vitaskin-vitamin-c-glow-gel-mask-60060432",
-      "current_price": 7.19,
-      "compare_at_price": 15.99,
-      "last_in_stock_price": 7.19,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T20:09:16+00:00",
-      "last_seen_at": "2026-11-22T16:26:32+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::fiji-water-6100144724",
@@ -670,7 +663,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::actiph-alkaline-ionised-water-6100140314",
@@ -691,7 +684,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-warming-eye-mask-box-of-5-6100011926",
@@ -712,7 +705,7 @@
       "last_seen_at": "2026-10-31T20:09:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T20:09:16+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::head-to-toe-spa-set-1item-6100017962",
@@ -733,7 +726,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::glow-all-out-gift-set-1item-6100017960",
@@ -754,7 +747,7 @@
       "last_seen_at": "2026-11-09T06:41:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:54+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::pamper-hamper-1item-6100017958",
@@ -775,7 +768,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::aimx-sheet-mask-with-peptides-and-collagen-renew-me-5-sheets-25ml-6100010170",
@@ -796,7 +789,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::aimx-sheet-mask-with-vitamin-c-brighten-me-25ml-6100010174",
@@ -817,7 +810,7 @@
       "last_seen_at": "2026-11-09T06:41:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:54+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::minimalist-alpha-arbutin-02-face-serum-30ml-6100011485",
@@ -838,13 +831,143 @@
       "last_seen_at": "2026-11-17T03:06:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T03:06:26+00:00",
-      "silent_removed_at": "2026-11-26T00:24:55+00:00"
+      "silent_removed_at": "2026-11-28T17:03:19+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 29071,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33121,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-gummies-chaga-lemon-flavour-180g_15366750",
+      "product_title": "DIRTEA Gummies Chaga Lemon Flavour 180g",
+      "variant_title": "180g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 34.0,
+      "new_price": 23.8,
+      "details": "Price changed 34.0 -> 23.8"
+    },
+    {
+      "id": 33120,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-tremella-powder-the-beauty-mushroom-60g_15839764",
+      "product_title": "DIRTEA Tremella Powder - The Beauty Mushroom 60g",
+      "variant_title": "60g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 34.99,
+      "new_price": 24.49,
+      "details": "Price changed 34.99 -> 24.49"
+    },
+    {
+      "id": 33119,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-gummies-cordyceps-mixed-berries-flavour-180g_15366751",
+      "product_title": "DIRTEA Gummies Cordyceps Mixed Berries Flavour 180g",
+      "variant_title": "180g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 34.0,
+      "new_price": 23.8,
+      "details": "Price changed 34.0 -> 23.8"
+    },
+    {
+      "id": 33118,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-cordyceps-powder-the-performance-mushroom-60g_15839762",
+      "product_title": "DIRTEA Cordyceps Powder - The Performance Mushroom 60g",
+      "variant_title": "60g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 38.0,
+      "new_price": 26.6,
+      "details": "Price changed 38.0 -> 26.6"
+    },
+    {
+      "id": 33117,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-reishi-powder-the-calm-mushroom-60g_15839768",
+      "product_title": "DIRTEA Reishi Powder - The Calm Mushroom 60g",
+      "variant_title": "60g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 38.0,
+      "new_price": 26.6,
+      "details": "Price changed 38.0 -> 26.6"
+    },
+    {
+      "id": 33116,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-chaga-powder-the-energy-mushroom-60g_15839760",
+      "product_title": "DIRTEA Chaga Powder - The Energy Mushroom 60g",
+      "variant_title": "60g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 38.0,
+      "new_price": 26.6,
+      "details": "Price changed 38.0 -> 26.6"
+    },
+    {
+      "id": 33115,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-lion-s-mane-powder-the-focus-mushroom-60g_15839766",
+      "product_title": "DIRTEA Lion's Mane Powder - The Focus Mushroom 60g",
+      "variant_title": "60g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 38.0,
+      "new_price": 26.6,
+      "details": "Price changed 38.0 -> 26.6"
+    },
+    {
+      "id": 33114,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-gummies-tremella-peach-flavour-180g_15366749",
+      "product_title": "DIRTEA Gummies Tremella Peach Flavour 180g",
+      "variant_title": "180g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 30.6,
+      "new_price": 23.8,
+      "details": "Price changed 30.6 -> 23.8"
+    },
+    {
+      "id": 33113,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-matcha-super-blend-180g_15839765",
+      "product_title": "DIRTEA Matcha Super Blend 180g",
+      "variant_title": "180g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 48.0,
+      "new_price": 33.6,
+      "details": "Price changed 48.0 -> 33.6"
+    },
+    {
+      "id": 33112,
+      "occurred_at": "2026-11-28T17:03:35+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "DIRTEA",
+      "sku_key": "lookfantastic.com::dirtea::p_dirtea-cacao-super-blend-180g_15839763",
+      "product_title": "DIRTEA Cacao Super Blend 180g",
+      "variant_title": "180g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 43.0,
+      "new_price": 30.1,
+      "details": "Price changed 43.0 -> 30.1"
+    },
+    {
+      "id": 33111,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::head-to-toe-spa-set-1item-6100017962",
@@ -856,8 +979,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
     },
     {
-      "id": 29070,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33110,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::aimx-sheet-mask-with-peptides-and-collagen-renew-me-5-sheets-25ml-6100010170",
@@ -869,8 +992,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
     },
     {
-      "id": 29069,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33109,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::aimx-sheet-mask-with-vitamin-c-brighten-me-25ml-6100010174",
@@ -882,8 +1005,8 @@
       "details": "Vanished from storefront (last seen 2026-11-09T06:41:54+00:00)"
     },
     {
-      "id": 29068,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33108,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::pamper-hamper-1item-6100017958",
@@ -895,8 +1018,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
     },
     {
-      "id": 29067,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33107,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::minimalist-alpha-arbutin-02-face-serum-30ml-6100011485",
@@ -908,8 +1031,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T03:06:26+00:00)"
     },
     {
-      "id": 29066,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33106,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::glow-all-out-gift-set-1item-6100017960",
@@ -921,21 +1044,8 @@
       "details": "Vanished from storefront (last seen 2026-11-09T06:41:54+00:00)"
     },
     {
-      "id": 29065,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "sku_key": "hollandandbarrett.com::dirtea::vitaskin-vitamin-c-glow-gel-mask-60060432",
-      "product_title": "4.67 Vitaskin Vitamin C Glow Gel Mask 60ml 55% Off",
-      "variant_title": "60ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 7.19,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
-    },
-    {
-      "id": 29064,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33105,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::sea-magik-algimud-active-seaweed-face-mask-60087999",
@@ -947,21 +1057,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
     },
     {
-      "id": 29063,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "sku_key": "hollandandbarrett.com::dirtea::sea-magik-black-clay-sos-60038004",
-      "product_title": "4.64 Sea Magik - Black Clay SOS Buy 1 Get 1 Free",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 12.5,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
-    },
-    {
-      "id": 29062,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33104,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-eye-therapy-under-eye-mask-3-pairs-6100011925",
@@ -973,8 +1070,8 @@
       "details": "Vanished from storefront (last seen 2026-11-05T01:04:32+00:00)"
     },
     {
-      "id": 29061,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33103,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-warming-eye-mask-box-of-5-6100011926",
@@ -986,8 +1083,8 @@
       "details": "Vanished from storefront (last seen 2026-10-31T20:09:16+00:00)"
     },
     {
-      "id": 29060,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33102,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::fiji-water-6100144724",
@@ -999,21 +1096,8 @@
       "details": "Vanished from storefront (last seen 2026-10-27T14:46:45+00:00)"
     },
     {
-      "id": 29059,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "sku_key": "hollandandbarrett.com::dirtea::beautypro-photon-led-light-therapy-mask-6100011946",
-      "product_title": "4.24 BEAUTYPRO Beautypro Photon Led Light Therapy Mask 60% Off",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 78.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-22T16:26:32+00:00)"
-    },
-    {
-      "id": 29058,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33101,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::actiph-alkaline-ionised-water-6100140314",
@@ -1025,8 +1109,8 @@
       "details": "Vanished from storefront (last seen 2026-10-27T14:46:45+00:00)"
     },
     {
-      "id": 29057,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33100,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -1038,8 +1122,8 @@
       "details": "Vanished from storefront (last seen 2026-10-27T14:46:45+00:00)"
     },
     {
-      "id": 29056,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33099,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::vieve-protein-water-6100014447",
@@ -1051,8 +1135,8 @@
       "details": "Vanished from storefront (last seen 2026-10-27T14:46:45+00:00)"
     },
     {
-      "id": 29055,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33098,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -1064,8 +1148,8 @@
       "details": "Vanished from storefront (last seen 2026-10-27T14:46:45+00:00)"
     },
     {
-      "id": 29054,
-      "occurred_at": "2026-11-26T00:24:55+00:00",
+      "id": 33097,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::vieve-watermelon-protein-water-500ml-6100004106",
@@ -1077,420 +1161,329 @@
       "details": "Vanished from storefront (last seen 2026-10-27T14:46:45+00:00)"
     },
     {
-      "id": 29053,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
+      "id": 33096,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048985690493",
-      "product_title": "Matcha with Collagen - New Template Test",
-      "variant_title": "90-Day Supply",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 2.61,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29052,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048327381373",
-      "product_title": "Matcha with Collagen - New Template Test",
-      "variant_title": "Ritual Kit",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 73.59,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29051,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048327348605",
-      "product_title": "Matcha with Collagen - New Template Test",
-      "variant_title": "Pouches Only",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 73.59,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29050,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048985723261",
-      "product_title": "Matcha with Creatine - New Template Test",
-      "variant_title": "90-Day Supply",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 232.81,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29049,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048327446909",
-      "product_title": "Matcha with Creatine - New Template Test",
-      "variant_title": "Ritual Kit",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 66.9,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29048,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048327414141",
-      "product_title": "Matcha with Creatine - New Template Test",
-      "variant_title": "Pouches Only",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 66.9,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29047,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048985756029",
-      "product_title": "Coffee with Collagen - New Template Test",
-      "variant_title": "90-Day Supply",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 2.61,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29046,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048327512445",
-      "product_title": "Coffee with Collagen - New Template Test",
-      "variant_title": "Ritual Kit",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 73.59,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29045,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048327479677",
-      "product_title": "Coffee with Collagen - New Template Test",
-      "variant_title": "Pouches Only",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 73.59,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29044,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048985788797",
-      "product_title": "Coffee with Creatine - New Template Test",
-      "variant_title": "90-Day Supply",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 232.81,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29043,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048327577981",
-      "product_title": "Coffee with Creatine - New Template Test",
-      "variant_title": "Ritual Kit",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 66.9,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29042,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048327545213",
-      "product_title": "Coffee with Creatine - New Template Test",
-      "variant_title": "Pouches Only",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 66.9,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-09T06:41:14+00:00)"
-    },
-    {
-      "id": 29041,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::dirtea-coffee-copy::54836964557181",
-      "product_title": "5 x DIRTEA Coffee Travel Sachets",
+      "sku_key": "hollandandbarrett.com::dirtea::sea-magik-black-clay-sos-60038004",
+      "product_title": "4.64 Sea Magik - Black Clay SOS 50% Off",
       "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 13.48,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-05T01:03:53+00:00)"
+      "event_type": "PRICE_CHANGED",
+      "old_price": 12.5,
+      "new_price": 6.87,
+      "details": "Price changed 12.5 -> 6.87"
     },
     {
-      "id": 29040,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
+      "id": 33095,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::lions-mane-mushroom::55671325884797",
-      "product_title": "Lion's Mane Mushroom Powder",
+      "sku_key": "hollandandbarrett.com::dirtea::beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
+      "product_title": "4.81 BEAUTYPRO Beautypro Hyaluronic Acid Hydrating Sheet Mask 22ml 30% Off",
+      "variant_title": "22ml",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 4.2,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33094,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "product_title": "4.88 BEAUTYPRO Beautypro Retinol Anti-Ageing Sheet Mask 30% Off",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 4.2,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33093,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
+      "product_title": "Vitawell Vitawell Night Sweet Dreams Gummies 60s",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 4.8,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33092,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::relax-gummies-50s-6100009890",
+      "product_title": "Vitawell Vitawell Relax Gummies 50s",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 4.8,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33091,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
+      "product_title": "18+ Cannaray Cannaray Calm Wellness Powder Lemon 150g (30 Servings)",
+      "variant_title": "150g",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 14.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33090,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::adaptocalm-56-capsules-6102146179",
+      "product_title": "FutureYou Cambridge AdaptoCalm+ 56 Capsules 50% Off",
+      "variant_title": "56 Capsules",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 12.5,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33089,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
+      "product_title": "18+ Natural Vitality Calm Relaxing Drink Mix Raspberry Lemon Flavour (400 g)",
+      "variant_title": "400 g",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 14.99,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33088,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
+      "product_title": "Natural Vitality Calm Relaxing Drink Mix - Original Unflavoured 200g 50% Off",
+      "variant_title": "200g",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 9.99,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33087,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
+      "product_title": "18+ Natural Vitality Calm Relaxing Drink Mix - Raspberry Lemon Flavour 200g 50% Off",
+      "variant_title": "200g",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 9.99,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33086,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::calm-magnesium-glycinate-6100023424",
+      "product_title": "Natural Vitality Calm Magnesium Glycinate 50% Off",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 8.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33085,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::calm-magnesium-180mg-60-vegan-gummies-6100023549",
+      "product_title": "18+ Natural Vitality Calm Magnesium 180mg 60 Vegan Gummies 50% Off",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 8.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33084,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
+      "product_title": "careleaf Careleaf Magnesium Complex Powder Passionfruit Flavor 15 Satches 40% Off",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 7.79,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33083,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::sea-magik-salted-magnesium-spa-flakes-60033645",
+      "product_title": "Sea Magik Sea Magik Salted Magnesium Spa Flakes 5kg",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 12.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33082,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
+      "product_title": "Сareleaf careleaf Good Sleep Gummies Cherry Flavor 60 Gummies 40% Off",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 7.79,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33081,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-diffuser-oil-60049329",
+      "product_title": "Tisserand Tisserand Sleep Better Diffuser Oil 9ml",
+      "variant_title": "9ml",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 7.8,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33080,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::new-nordic-melissa-dream-tablets-60020977",
+      "product_title": "New Nordic New Nordic Melissa Dream 40 Tablets",
+      "variant_title": "40 Tablets",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 10.72,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33079,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::dr-organic-cinnamon-pure-oil-10ml-6100005935",
+      "product_title": "Dr Organic Dr Organic Cinnamon Pure Essential Oil 10ml",
+      "variant_title": "10ml",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 4.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33078,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::spacegoods-astro-dust-chai-240g-6100013497",
+      "product_title": "Spacegoods Spacegoods Astro Dust Chai Superfood Powder 240g",
       "variant_title": "240g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 185.75,
-      "new_price": 186.16,
-      "details": "Price changed 185.75 -> 186.16"
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 21.45,
+      "details": "Initial discovery"
     },
     {
-      "id": 29039,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
+      "id": 33077,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::lions-mane-mushroom::55671325852029",
-      "product_title": "Lion's Mane Mushroom Powder",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 49.71,
-      "new_price": 49.82,
-      "details": "Price changed 49.71 -> 49.82"
-    },
-    {
-      "id": 29038,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::dirtea-coffee-super-blend-12-month-subscription::43722555064575",
-      "product_title": "DIRTEA Coffee Super Blend - 12 Month Subscription",
+      "sku_key": "hollandandbarrett.com::dirtea::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
+      "product_title": "Natural Vitality Calm Kids Magnesium 90mg 60 Vegan Gummies",
       "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 3.84,
-      "new_price": 3.85,
-      "details": "Price changed 3.84 -> 3.85"
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 8.0,
+      "details": "Initial discovery"
     },
     {
-      "id": 29037,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
+      "id": 33076,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::the-dirtea-boxset-12-month-subscription::43722578854143",
-      "product_title": "The DIRTEA Boxset - 12 Month Subscription",
+      "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
+      "product_title": "Revive Collagen Revive Collagen Menopause Beauty Sleep Hydrolysed Marine Collagen 7,500mgs 14 days Supply",
       "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 16.48,
-      "new_price": 16.52,
-      "details": "Price changed 16.48 -> 16.52"
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 26.99,
+      "details": "Initial discovery"
     },
     {
-      "id": 29036,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
+      "id": 33075,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::dirtea-cacao-super-blend-12-month-subscription::43719267221759",
-      "product_title": "DIRTEA Cacao Super Blend - 12 Month Subscription",
+      "sku_key": "hollandandbarrett.com::dirtea::cetaphil-hydrating-night-cream-48g-6100007357",
+      "product_title": "Cetaphil Cetaphil Hydrating Night Cream 48G",
+      "variant_title": "48G",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 11.55,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33074,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
+      "product_title": "18+ Applied Nutrition Applied Nutrition Coleen Rooney Sleep Relax and Unwind Sticks Lemon & Honey 14 x 9g Sachets",
+      "variant_title": "9g",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 16.25,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 33073,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::tipson-organic-ashwagandha-ginger-and-peach-60061490",
+      "product_title": "Tipson Tipson Organic Ashwagandha Ginger & Peach (25 Enveloped Tea Bags)",
       "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 4.39,
-      "new_price": 4.4,
-      "details": "Price changed 4.39 -> 4.4"
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 3.38,
+      "details": "Initial discovery"
     },
     {
-      "id": 29035,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
+      "id": 33072,
+      "occurred_at": "2026-11-28T17:03:19+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::boxset-4-x-60g-pouches::43913048752383",
-      "product_title": "Boxset (4 x 60g pouches)",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 188.32,
-      "new_price": 188.73,
-      "details": "Price changed 188.32 -> 188.73"
-    },
-    {
-      "id": 29034,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::chaga-mushroom-powder-60g-pouch::43690787864831",
-      "product_title": "Chaga Mushroom Powder Pouch (60g)",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 32.7,
-      "new_price": 32.77,
-      "details": "Price changed 32.7 -> 32.77"
-    },
-    {
-      "id": 29033,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::lions-mane-mushroom-powder-60g-pouch::43690786947327",
-      "product_title": "Lion's Mane Mushroom Powder (60g Pouch)",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 49.71,
-      "new_price": 49.82,
-      "details": "Price changed 49.71 -> 49.82"
-    },
-    {
-      "id": 29032,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::tremella-mushroom-powder-60g-pouch::43690787406079",
-      "product_title": "Tremella Mushroom Powder (60g Pouch)",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 49.71,
-      "new_price": 49.82,
-      "details": "Price changed 49.71 -> 49.82"
-    },
-    {
-      "id": 29031,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::reishi-mushroom-powder-60g-pouch::43690795368703",
-      "product_title": "Reishi Mushroom Powder (60g Pouch)",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 32.7,
-      "new_price": 32.77,
-      "details": "Price changed 32.7 -> 32.77"
-    },
-    {
-      "id": 29030,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::mushroom-tee::44144790995199",
-      "product_title": "The Mushroom Tee",
-      "variant_title": "Extra Large",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 52.32,
-      "new_price": 52.44,
-      "details": "Price changed 52.32 -> 52.44"
-    },
-    {
-      "id": 29029,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::mushroom-tee::44144790962431",
-      "product_title": "The Mushroom Tee",
-      "variant_title": "Large",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 52.32,
-      "new_price": 52.44,
-      "details": "Price changed 52.32 -> 52.44"
-    },
-    {
-      "id": 29028,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::mushroom-tee::44144790929663",
-      "product_title": "The Mushroom Tee",
-      "variant_title": "Medium",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 52.32,
-      "new_price": 52.44,
-      "details": "Price changed 52.32 -> 52.44"
-    },
-    {
-      "id": 29027,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::mushroom-tee::44144790896895",
-      "product_title": "The Mushroom Tee",
-      "variant_title": "Small",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 52.32,
-      "new_price": 52.44,
-      "details": "Price changed 52.32 -> 52.44"
-    },
-    {
-      "id": 29026,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::turkey-tail-mushroom-powder-60g-pouch::43690788290815",
-      "product_title": "Turkey Tail Mushroom Powder (60g Pouch)",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 49.71,
-      "new_price": 49.82,
-      "details": "Price changed 49.71 -> 49.82"
-    },
-    {
-      "id": 29025,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::super-blend-set::44599278076159",
-      "product_title": "Super Blend Set",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 183.11,
-      "new_price": 183.51,
-      "details": "Price changed 183.11 -> 183.51"
-    },
-    {
-      "id": 29024,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::turkey-tail-mushroom-powder::55671813964157",
-      "product_title": "Turkey Tail Mushroom Powder",
-      "variant_title": "240g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 185.75,
-      "new_price": 186.16,
-      "details": "Price changed 185.75 -> 186.16"
-    },
-    {
-      "id": 29023,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::turkey-tail-mushroom-powder::55671813931389",
-      "product_title": "Turkey Tail Mushroom Powder",
-      "variant_title": "60g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 49.71,
-      "new_price": 49.82,
-      "details": "Price changed 49.71 -> 49.82"
-    },
-    {
-      "id": 29022,
-      "occurred_at": "2026-11-26T00:24:16+00:00",
-      "domain": "dirteaworld.com",
-      "brand": "DIRTEA",
-      "sku_key": "dirteaworld.com::dirtea::tremella-filled-tin::43848952807679",
-      "product_title": "Tremella (FILLED tin)",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 49.71,
-      "new_price": 49.82,
-      "details": "Price changed 49.71 -> 49.82"
+      "sku_key": "hollandandbarrett.com::dirtea::dr-organic-peppermint-pure-oil-10ml-6100006074",
+      "product_title": "Dr Organic Dr Organic Peppermint Pure Essential Oil 10ml",
+      "variant_title": "10ml",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 3.5,
+      "details": "Initial discovery"
     }
   ]
 }
