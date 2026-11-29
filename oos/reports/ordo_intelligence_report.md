@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: ORDO
 
-- **Generated:** 2026-11-26 14:02 UTC
+- **Generated:** 2026-11-29 13:27 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 831 (258 In Stock | **573 OOS**)
+- **Total Tracked Variants:** 865 (286 In Stock | **579 OOS**)
 - **Retailer Out-of-Stock Alerts:** **3** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **33**
+- **Removed / Delisted Variants:** **38**
 
 ---
 
@@ -12,14 +12,15 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `hollandandbarrett.com` | ORDO Sonic Brush Heads Pearl Violet x 2 | Standard | £5.99 (Discounted -40% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-11-26 14:01 UTC)** |
-| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 2 | Standard | £5.99 (Discounted -40% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **29d 8h (since 2026-10-28 05:47 UTC)** |
-| `hollandandbarrett.com` | ORDO Sonic Edge Paradise Pink | Standard | £9.99 (Discounted -33% (was £15.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-11-26 14:01 UTC)** |
+| `hollandandbarrett.com` | ORDO Sonic Brush Heads Pearl Violet x 2 | Standard | £5.99 (Discounted -40% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **2d 23h (since 2026-11-26 14:01 UTC)** |
+| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 2 | Standard | £5.99 (Discounted -40% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **32d 7h (since 2026-10-28 05:47 UTC)** |
+| `hollandandbarrett.com` | ORDO Sonic Edge Paradise Pink | Standard | £9.99 (Discounted -33% (was £15.00)) | - | **Retail Exclusive OOS** | _None_ | **2d 23h (since 2026-11-26 14:01 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
 | Official DTC Store | Product | Size / Variant | DTC RRP | First Seen OOS |
 |---|---|---|---|---|
+| `ordolife.com` | Brush + Floss Bundle: Sonic+ & Hydro Sonic Flosser, Free Heads for a Year | Pearl Violet | £90.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | Essential Refill Plan – White Silver | Standard | £10.00 | 2026-11-20T17:05:31+00:00 |
 | `ordolife.com` | ORDO Sonic Kids Sonic Battery Toothbrush & Travel Bag - Squishmallows Daxxon | Standard | £14.99 | 2026-11-23T14:41:51+00:00 |
 | `ordolife.com` | ORDO Travel Topper and Sonic Brush Head - Squishmallows Cam | Standard | £5.99 | 2026-11-15T06:35:23+00:00 |
@@ -29,13 +30,13 @@
 | `ordolife.com` | Ordo Sonic Brush Head Arctic Blue — Ocean 8x | Standard | £19.50 | 2026-11-12T16:57:02+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head White — Snow 1x | Standard | £5.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head White — Snow 1x | Standard | £5.00 | 2026-11-15T06:35:23+00:00 |
-| `ordolife.com` | Ordo Sonic Brush Head White — Snow 4x | Standard | £10.00 | 2026-11-17T23:34:59+00:00 |
+| `ordolife.com` | Ordo Sonic Brush Head White — Snow 2x | Standard | £5.99 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head White — Snow 4x | Standard | £10.00 | 2026-11-20T17:05:31+00:00 |
 | `ordolife.com` | Ordo Sonic Edge Rechargeable Toothbrush - Lime Sorbet | Standard | £9.99 | 2026-11-15T06:35:23+00:00 |
 | `ordolife.com` | Ordo Sonic Kids Rechargeable Toothbrush - Squishmallows Zozo | Standard | £25.00 | 2026-11-15T06:35:23+00:00 |
+| `ordolife.com` | Ordo Sonic Kids Rechargeable Toothbrush - Squishmallows Zumirez | Standard | £25.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | Ordo Sonic Lite Toothbrush & 2x Brush Head & Complete Care Toothpaste Bundle - Snow | Standard | £35.00 | 2026-11-20T17:05:31+00:00 |
 | `ordolife.com` | Ordo Sonic Recommended Refill | White/Silver | £15.00 | 2026-11-20T17:05:31+00:00 |
-| `ordolife.com` | Ordo Sonic+ Toothbrush & Hydro Sonic Water Flosser - Pearl Violet | Standard | £74.99 | 2026-11-26T14:01:13+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Apricot | Ball / Diamond / Small | £109.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Apricot | Ball / Diamond / Medium | £109.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Apricot | Ball / Diamond / Large | £109.99 | 2026-10-28T05:46:35+00:00 |
@@ -306,6 +307,7 @@
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Violet | Triangular / Vertical / Small | £109.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Violet | Triangular / Vertical / Medium | £109.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Violet | Triangular / Vertical / Large | £109.99 | 2026-10-28T05:46:35+00:00 |
+| `ordolife.com` | Ordo Sonic+ Toothbrush Pearl Violet | Standard | £37.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | Ordo Water Bottle | Purple | £9.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Water Bottle | Turquoise | £9.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Water Bottle | White | £9.99 | 2026-10-28T05:46:35+00:00 |
@@ -581,13 +583,17 @@
 | `ordolife.com` | Ordo {access}ories Handle - Violet | Triangular / Vertical / Small | £50.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo {access}ories Handle - Violet | Triangular / Vertical / Medium | £50.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo {access}ories Handle - Violet | Triangular / Vertical / Large | £50.00 | 2026-10-28T05:46:35+00:00 |
+| `ordolife.com` | Sonic+ & Flosser Duo | Pearl Violet | £70.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | White/Silver | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Charcoal Grey | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Rose Gold | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Mint Green | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Pearl Violet | £7.95 | 2026-10-28T05:46:35+00:00 |
+| `ordolife.com` | The Signature Bundle | Pearl Violet | £85.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | The Signature Bundle | White/Silver | £85.00 | 2026-11-20T17:05:31+00:00 |
+| `ordolife.com` | The Signature Bundle USA | Pearl Violet | £90.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | The Signature Bundle USA | Arctic Blue | £90.00 | 2026-11-12T16:57:02+00:00 |
+| `ordolife.com` | The Signature Bundle USA | Charcoal Grey | £90.00 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | The Signature Bundle USA | White/Silver | £90.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | The Sonic Kids Bundle | Standard | £62.99 | 2026-10-28T05:46:35+00:00 |
 
@@ -605,39 +611,44 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `hollandandbarrett.com` | 4 HESH Black Seed Oil, Natural Immune and Anti-Inflammatory Support, Cold Pressed, 2+% Thymoquinone 100ml | 100ml | £12.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.45 Dr Organic Royal Jelly Leg & Vein Cream 200ml 40% Off | 200ml | £7.19 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.5 Hydréa London Extra Tough Hand & Nail Brush with Cactus Bristle | Standard | £6.29 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.56 Noughty Get Set Grow Thickening Conditioner 250ml | 250ml | £8.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.56 Noughty Wave Hello Curl Scrunching Jelly 200ml 25% Off | 200ml | £6.74 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.62 The Humble Co Stainless Steel Tongue Scraper 30% Off | Standard | £3.49 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.64 Noughty Wave Hello Curl Defining Taming Cream 150ml | 150ml | £8.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.67 Noughty Detox Dynamo Clarifying Shampoo 250ml 25% Off | 250ml | £6.74 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.68 Fushi Organic Shea Butter Original 200g | 200g | £21.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.68 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off | 567g | £37.49 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.75 Nature Spell Rosemary Oil for Hair 150ml Buy 1 Get 1 Half Price | 150ml | £8.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.76 Dr Organic Manuka Honey Hand Cream 125ml 40% Off | 125ml | £4.49 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.78 Holland & Barrett Cold-Pressed Castor Oil 250ml Buy 1 Get 1 Free | 250ml | £8.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.79 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock | Standard | £60.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.81 Noughty Microfibre Hair Towel Wrap The Hot Pink One Buy 1 Get 1 Half Price | Standard | £13.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 4.85 Weleda Skin Food Lotion 250ml 35% Off | 250ml | £9.71 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 5 Margaret Dabbs London Crystal Nail File & Cover | Standard | £20.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 5 Margaret Dabbs London Nourishing Nail & Cuticle Serum Pen 15ml | 15ml | £15.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 5 New Leaf Products Iodine - Potassium Iodine 500mcg per serving 180 Tablets 14% Off | 180 Tablets | £10.36 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Caring Hand Cream 75ml | 75ml | £9.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Caring Skin Fix 50ml 30% Off | 50ml | £10.49 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 300ml | 300ml | £19.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | Lyfe Focus LyfeFocus Acupressure Mat & Pillow Black 20% Off | Standard | £27.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml | 45ml | £18.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | Nursem Caring Hand Wash 300ml | 300ml | £9.99 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | ORDO Mega Bundle White Silver | Standard | £149.98 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 4 | Standard | £15.00 | 2026-11-26T14:01:51+00:00 |
-| `hollandandbarrett.com` | ORDO Sonic Edge Lime Sorbet | Standard | £10.00 | 2026-11-26T14:01:51+00:00 |
-| `lookfantastic.com` | ORDO Sonic Brush Heads - White/Silver — Snow - 4 Pack | Standard | £18.00 | 2026-11-26T14:02:07+00:00 |
-| `lookfantastic.com` | ORDO Sonic+ Electric Toothbrush - White/Silver | Standard | £60.00 | 2026-11-26T14:02:07+00:00 |
-| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - Rose Gold | Standard | £60.00 | 2026-11-26T14:02:07+00:00 |
-| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - White/Silver | Standard | £62.00 | 2026-11-26T14:02:07+00:00 |
-| `ordolife.com` | Ordo Sonic Brush Head White — Snow 8x | Standard | £19.50 | 2026-11-26T14:01:13+00:00 |
+| `hollandandbarrett.com` | 4 HESH Black Seed Oil, Natural Immune and Anti-Inflammatory Support, Cold Pressed, 2+% Thymoquinone 100ml | 100ml | £12.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.31 Margaret Dabbs London PURE Nail Strengthening Treatment 9ml 35% Off | 9ml | £10.40 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.45 Nature Spell Pumpkin Hair Oil 150ml 30% Off | 150ml | £5.60 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.5 Hydréa London Extra Tough Hand & Nail Brush with Cactus Bristle | Standard | £6.29 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.54 Noughty Hello Curls Define and Reshape Curl Primer 200ml | 200ml | £9.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.56 Noughty Get Set Grow Thickening Conditioner 250ml | 250ml | £8.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.56 Noughty Wave Hello Curl Scrunching Jelly 200ml 25% Off | 200ml | £6.74 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.59 Noughty Get Set Grow Thickening Shampoo 250ml | 250ml | £8.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.62 The Humble Co Stainless Steel Tongue Scraper 30% Off | Standard | £3.49 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.64 Noughty Wave Hello Curl Defining Taming Cream 150ml | 150ml | £8.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.67 Noughty Detox Dynamo Clarifying Shampoo 250ml 25% Off | 250ml | £6.74 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.68 Fushi Organic Shea Butter Original 200g | 200g | £21.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.68 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off | 567g | £37.49 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.75 Nature Spell Rosemary Oil for Hair 150ml Buy 1 Get 1 Half Price | 150ml | £8.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.78 Holland & Barrett Cold-Pressed Castor Oil 250ml Buy 1 Get 1 Free | 250ml | £8.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.79 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock | Standard | £60.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.81 Noughty Microfibre Hair Towel Wrap The Hot Pink One Buy 1 Get 1 Half Price | Standard | £13.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 4.85 Noughty Microfibre Hair Towel Wrap The Purple One | Standard | £13.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London Crystal Nail File & Cover | Standard | £20.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London Luxury Hemp Socks 35% Off | Standard | £7.80 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London Nourishing Nail & Cuticle Serum Pen 15ml | 15ml | £15.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London PURE Repairing Hand Cream 75 ml 35% Off | 75 ml | £11.70 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 New Leaf Products Iodine - Potassium Iodine 500mcg per serving 180 Tablets 14% Off | 180 Tablets | £10.36 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Caring Hand Cream 75ml | 75ml | £9.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Caring Skin Fix 50ml 30% Off | 50ml | £10.49 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 300ml | 300ml | £19.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 75ml 30% Off | 75ml | £6.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | Lyfe Focus LyfeFocus Acupressure Mat & Pillow Black 20% Off | Standard | £27.99 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml | 45ml | £18.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | ORDO Mega Bundle White Silver | Standard | £149.98 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 4 | Standard | £15.00 | 2026-11-29T13:27:36+00:00 |
+| `hollandandbarrett.com` | ORDO Sonic Edge Lime Sorbet | Standard | £10.00 | 2026-11-29T13:27:36+00:00 |
+| `lookfantastic.com` | ORDO Sonic Brush Heads - White/Silver — Snow - 4 Pack | Standard | £18.00 | 2026-11-29T13:27:52+00:00 |
+| `lookfantastic.com` | ORDO Sonic+ Electric Toothbrush - White/Silver | Standard | £60.00 | 2026-11-29T13:27:52+00:00 |
+| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - Rose Gold | Standard | £60.00 | 2026-11-29T13:27:52+00:00 |
+| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - White/Silver | Standard | £62.00 | 2026-11-29T13:27:52+00:00 |
+| `ordolife.com` | Ordo Sonic Brush Head White — Snow 8x | Standard | £19.50 | 2026-11-29T13:26:53+00:00 |
+| `ordolife.com` | Sonic Kids + a Free Sonic Edge | Standard | £34.99 | 2026-11-29T13:26:53+00:00 |
 
 ---
 
@@ -646,6 +657,6 @@
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/ordo |
-| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 49 | 46 | **3** | https://www.hollandandbarrett.com/shop/brands/ordo/ |
+| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 84 | 81 | **3** | https://www.hollandandbarrett.com/shop/brands/ordo/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 9 | 9 | **0** | https://www.lookfantastic.com/c/brands/ordo/ |
-| `ordolife.com` | Official Brand DTC (Master Catalog) | Shopify | 773 | 203 | **570** | https://ordolife.com |
+| `ordolife.com` | Official Brand DTC (Master Catalog) | Shopify | 772 | 196 | **576** | https://ordolife.com |

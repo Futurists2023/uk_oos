@@ -1,8 +1,8 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Rodial
 
-- **Generated:** 2026-11-27 00:37 UTC
+- **Generated:** 2026-11-29 13:30 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 309 (280 In Stock | **29 OOS**)
+- **Total Tracked Variants:** 315 (286 In Stock | **29 OOS**)
 - **Retailer Out-of-Stock Alerts:** **9** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **21**
 
@@ -12,15 +12,15 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | At Home Facial Edit | Standard | £23.40 (Discounted -40% (was £39.00)) | £39.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **29d 18h (since 2026-10-28 05:50 UTC)** |
-| `spacenk.com` | Banana Makeup Kit | Standard | £31.50 (Discounted -30% (was £45.00)) | - | **Retail Exclusive OOS** | _None_ | **5d 23h (since 2026-11-21 01:34 UTC)** |
-| `spacenk.com` | Lip Oil Edit | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **29d 18h (since 2026-10-28 05:50 UTC)** |
-| `spacenk.com` | Pink Diamond Magic Gel Day | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **29d 18h (since 2026-10-28 05:50 UTC)** |
-| `spacenk.com` | Retinol Resurfacing Pads | Standard | £41.25 (Discounted -25% (was £55.00)) | - | **Retail Exclusive OOS** | _None_ | **3d 9h (since 2026-11-23 14:45 UTC)** |
-| `spacenk.com` | Salicylic Acid Cleanser | Standard | £30.75 (Discounted -25% (was £41.00)) | - | **Retail Exclusive OOS** | _None_ | **19d 0h (since 2026-11-07 23:42 UTC)** |
-| `spacenk.com` | The Banana Makeup Kit | Standard | £31.50 (Discounted -30% (was £45.00)) | - | **Retail Exclusive OOS** | _None_ | **29d 18h (since 2026-10-28 05:50 UTC)** |
-| `spacenk.com` | Ultimate Icons Collection | Standard | £66.75 (Discounted -25% (was £89.00)) | - | **Retail Exclusive OOS** | _None_ | **11d 17h (since 2026-11-15 06:39 UTC)** |
-| `spacenk.com` | Vit C Brightening Pads | Standard | £39.00 (Discounted -25% (was £52.00)) | - | **Retail Exclusive OOS** | _None_ | **29d 18h (since 2026-10-28 05:50 UTC)** |
+| `spacenk.com` | At Home Facial Edit | Standard | £23.40 (Discounted -40% (was £39.00)) | £39.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **32d 7h (since 2026-10-28 05:50 UTC)** |
+| `spacenk.com` | Banana Makeup Kit | Standard | £31.50 (Discounted -30% (was £45.00)) | - | **Retail Exclusive OOS** | _None_ | **8d 11h (since 2026-11-21 01:34 UTC)** |
+| `spacenk.com` | Lip Oil Edit | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **32d 7h (since 2026-10-28 05:50 UTC)** |
+| `spacenk.com` | Pink Diamond Magic Gel Day | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **32d 7h (since 2026-10-28 05:50 UTC)** |
+| `spacenk.com` | Retinol Resurfacing Pads | Standard | £41.25 (Discounted -25% (was £55.00)) | - | **Retail Exclusive OOS** | _None_ | **5d 22h (since 2026-11-23 14:45 UTC)** |
+| `spacenk.com` | Salicylic Acid Cleanser | Standard | £30.75 (Discounted -25% (was £41.00)) | - | **Retail Exclusive OOS** | _None_ | **21d 13h (since 2026-11-07 23:42 UTC)** |
+| `spacenk.com` | The Banana Makeup Kit | Standard | £31.50 (Discounted -30% (was £45.00)) | - | **Retail Exclusive OOS** | _None_ | **32d 7h (since 2026-10-28 05:50 UTC)** |
+| `spacenk.com` | Ultimate Icons Collection | Standard | £66.75 (Discounted -25% (was £89.00)) | - | **Retail Exclusive OOS** | _None_ | **14d 6h (since 2026-11-15 06:39 UTC)** |
+| `spacenk.com` | Vit C Brightening Pads | Standard | £39.00 (Discounted -25% (was £52.00)) | - | **Retail Exclusive OOS** | _None_ | **32d 7h (since 2026-10-28 05:50 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -61,7 +61,6 @@
 | **Dragon’s Blood Hyaluronic Mask** | ✅ £55.00 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | `lookfantastic.com` £38.50 (-30% vs RRP); `spacenk.com` £41.25 (-25% vs RRP) | `boots.com` |
 | **Dragon's Blood Sculpting Gel** | ✅ £105.00 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | `lookfantastic.com` £73.50 (-30% vs RRP); `spacenk.com` £78.75 (-25% vs RRP) | `boots.com` |
 | **Salmon DNA Water Oil** | ✅ £150.00 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | `lookfantastic.com` £90.00 (-40% vs RRP); `spacenk.com` £112.50 (-25% vs RRP) | `boots.com` |
-| **Rodial Soft Focus Glow Drops 30ml** | Retail Only | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **Rodial Vitamin C Face Souffle 50ml** | Retail Only | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 
 ---
@@ -70,27 +69,27 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Rodial Baby Teddy Brush | Standard | £40.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Bee Venom Cleansing Balm 100ml | 100ml | £50.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Dragon's Blood Hyaluronic Night Cream 50ml | 50ml | £90.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Dragon's Blood Jelly Eye Patches (Pack of 4) | Standard | £48.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Eye Icon Set Gift With Purchase | Standard | £100.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Glass Primer 30ml | 30ml | £15.60 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Retinol Resurfacing Pads (50 Pads) | Standard | £55.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial SPF50 Drops 31ml | 31ml | £75.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Salicylic Acid Cleanser 145ml | 145ml | £41.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Snake Serum O2 30ml | 30ml | £76.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial The Multi-Blend Brush | Standard | £45.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Vitamin C Brightening Pads (50 Pads) | Standard | £52.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Vitamin C Cellulose Sheet Mask (Single Pack) | Standard | £15.00 | 2026-11-27T00:37:06+00:00 |
-| `lookfantastic.com` | Rodial Vitamin C Deluxe Glow Tonic 100ml | 100ml | £30.00 | 2026-11-27T00:37:06+00:00 |
-| `rodial.com` | 12 Days Of Rodial Glow | Standard | £125.00 | 2026-11-27T00:36:21+00:00 |
-| `rodial.com` | Dragon’s Blood Hyaluronic Moisturiser SPF15 | Standard | £42.00 | 2026-11-27T00:36:21+00:00 |
-| `rodial.com` | Glass Paper Blotting Sheets | Standard | £15.00 | 2026-11-27T00:36:21+00:00 |
-| `rodial.com` | Retinol Drops Mini | Standard | £30.00 | 2026-11-27T00:36:21+00:00 |
-| `rodial.com` | Vit C Brightening Cleansing Pads | Standard | £24.50 | 2026-11-27T00:36:21+00:00 |
-| `rodial.com` | Winter Skin Ritual Gift | Standard | £209.00 | 2026-11-27T00:36:21+00:00 |
-| `spacenk.com` | Pink Diamond Masks | Standard | - | 2026-11-27T00:37:51+00:00 |
+| `lookfantastic.com` | Rodial Baby Teddy Brush | Standard | £40.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Bee Venom Cleansing Balm 100ml | 100ml | £50.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Blush Drops Frosted Pink 15ml | 15ml | £29.40 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Eye Icon Set Gift With Purchase | Standard | £100.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Glass Primer 30ml | 30ml | £15.60 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Retinol Resurfacing Pads (50 Pads) | Standard | £55.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial SPF50 Drops 31ml | 31ml | £75.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Salicylic Acid Cleanser 145ml | 145ml | £41.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Snake Serum O2 30ml | 30ml | £76.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Soft Focus Glow Drops 30ml | 30ml | £52.50 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial The Multi-Blend Brush | Standard | £45.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Vitamin C Brightening Pads (50 Pads) | Standard | £52.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Vitamin C Cellulose Sheet Mask (Single Pack) | Standard | £15.00 | 2026-11-29T13:30:15+00:00 |
+| `lookfantastic.com` | Rodial Vitamin C Deluxe Glow Tonic 100ml | 100ml | £30.00 | 2026-11-29T13:30:15+00:00 |
+| `rodial.com` | 12 Days Of Rodial Glow | Standard | £125.00 | 2026-11-29T13:29:33+00:00 |
+| `rodial.com` | Dragon’s Blood Hyaluronic Moisturiser SPF15 | Standard | £42.00 | 2026-11-29T13:29:33+00:00 |
+| `rodial.com` | Glass Paper Blotting Sheets | Standard | £15.00 | 2026-11-29T13:29:33+00:00 |
+| `rodial.com` | Retinol Drops Mini | Standard | £30.00 | 2026-11-29T13:29:33+00:00 |
+| `rodial.com` | Vit C Brightening Cleansing Pads | Standard | £24.50 | 2026-11-29T13:29:33+00:00 |
+| `rodial.com` | Winter Skin Ritual Gift | Standard | £209.00 | 2026-11-29T13:29:33+00:00 |
+| `spacenk.com` | Pink Diamond Masks | Standard | - | 2026-11-29T13:30:57+00:00 |
 
 ---
 
@@ -100,5 +99,5 @@
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/rodial |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 29 | 29 | **0** | https://www.lookfantastic.com/c/brands/rodial/ |
-| `rodial.com` | Official Brand DTC (Master Catalog) | Shopify | 212 | 192 | **20** | https://rodial.com |
+| `rodial.com` | Official Brand DTC (Master Catalog) | Shopify | 218 | 198 | **20** | https://rodial.com |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 68 | 59 | **9** | https://www.spacenk.com/uk/brands/r/rodial |
