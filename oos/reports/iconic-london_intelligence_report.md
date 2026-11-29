@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: ICONIC LONDON
 
-- **Generated:** 2026-11-26 00:29 UTC
+- **Generated:** 2026-11-29 01:18 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 147 (119 In Stock | **28 OOS**)
 - **Retailer Out-of-Stock Alerts:** **0** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -61,12 +61,12 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 | **ICONIC London Prep-Set-Glow Mini - Original 30ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London Rollaway Glow 8ml (Various Shades)** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London Smokey Eye Duo Kajal (Various Shades)** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
+| **ICONIC London Soft Touch Blush 24g (Various Shades)** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London The Espresso Eye Duo (Worth £52)** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London The Mini Glow Duo (Worth £29)** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London The GRWM Collection (Worth £127.00)** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Triple Threat Mascara** | ✅ £13.80 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Triple Threat Mascara** | ✅ £13.80 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
-| **ICONIC London Ultimate Brush Set** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London Underglow Blurring Primer 27ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London Mini Underglow Blurring Primer 10ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **ICONIC London Velvet Blur Translucent Setting Powder** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
@@ -79,24 +79,24 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | ICONIC London Get Cheeky Face Powder Palette | Standard | £35.00 | 2026-11-26T00:28:51+00:00 |
-| `cultbeauty.co.uk` | ICONIC London Kissed by the Sun Multi-Use Cheek Glow 5g (Various Shades) | 5g | £25.00 | 2026-11-26T00:28:51+00:00 |
-| `cultbeauty.co.uk` | ICONIC London Mini Filter Fix Setting Spray 30ml | 30ml | £14.00 | 2026-11-26T00:28:51+00:00 |
-| `cultbeauty.co.uk` | ICONIC London Multi-Use Cream Blush, Bronze and Highlight Palette | Standard | £40.00 | 2026-11-26T00:28:51+00:00 |
-| `lookfantastic.com` | ICONIC London Butter Glaze Lip Balm (Various Shades) | Standard | £19.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Concealer Duo Brush | Standard | £20.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Filter Fix Setting Spray 120ml | 120ml | £26.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London HD Blend Base Set | Standard | £45.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Lip Plumping Gloss 5ml (Various Shades) | 5ml | £22.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Mini Filter Fix Setting Spray 30ml | 30ml | £14.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Multi-Use Cream Blush, Bronze and Highlight Palette | Standard | £40.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Multi-Use Sculpting Contour Palette | Standard | £40.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Prep & Set Bundle | Standard | £52.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Prep Set Glow Home and Away Duo (Worth £40) | Standard | £29.60 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Sheer Blush 12.5ml (Various Shades) | 5ml | £17.25 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Soft Touch Blush 24g (Various Shades) | 24g | £24.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Soft Touch Blush Palette | Standard | £35.00 | 2026-11-26T00:29:11+00:00 |
-| `lookfantastic.com` | ICONIC London Soft Touch Bronzer (Various Shades) | Standard | £26.00 | 2026-11-26T00:29:11+00:00 |
+| `cultbeauty.co.uk` | ICONIC London Get Cheeky Face Powder Palette | Standard | £35.00 | 2026-11-29T01:18:30+00:00 |
+| `cultbeauty.co.uk` | ICONIC London Kissed by the Sun Multi-Use Cheek Glow 5g (Various Shades) | 5g | £25.00 | 2026-11-29T01:18:30+00:00 |
+| `cultbeauty.co.uk` | ICONIC London Mini Filter Fix Setting Spray 30ml | 30ml | £14.00 | 2026-11-29T01:18:30+00:00 |
+| `cultbeauty.co.uk` | ICONIC London Ultimate Brush Set | Standard | £56.25 | 2026-11-29T01:18:30+00:00 |
+| `lookfantastic.com` | ICONIC London Butter Glaze Lip Balm (Various Shades) | Standard | £19.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Concealer Duo Brush | Standard | £20.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Filter Fix Setting Spray 120ml | 120ml | £26.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London HD Blend Base Set | Standard | £45.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Lip Plumping Gloss 5ml (Various Shades) | 5ml | £22.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Mini Filter Fix Setting Spray 30ml | 30ml | £14.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Multi-Use Cream Blush, Bronze and Highlight Palette | Standard | £40.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Multi-Use Sculpting Contour Palette | Standard | £40.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Prep & Set Bundle | Standard | £52.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Prep Set Glow Home and Away Duo (Worth £40) | Standard | £29.60 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Sheer Blush 12.5ml (Various Shades) | 5ml | £17.25 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Soft Touch Blush Palette | Standard | £35.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Soft Touch Bronzer (Various Shades) | Standard | £26.00 | 2026-11-29T01:18:53+00:00 |
+| `lookfantastic.com` | ICONIC London Ultimate Brush Set | Standard | £52.50 | 2026-11-29T01:18:53+00:00 |
 
 ---
 

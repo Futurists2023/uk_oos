@@ -1,42 +1,136 @@
 {
   "brand": "Laboratory Perfumes",
   "brand_slug": "laboratory-perfumes",
-  "generated_at": "2026-11-26T00:32:18+00:00",
+  "generated_at": "2026-11-29T01:21:55+00:00",
   "summary": {
     "monitored_uk_stores": 3,
     "monitored_retail_stockists": 2,
-    "total_listed_skus_variants": 45,
-    "in_stock_skus_variants": 45,
-    "out_of_stock_skus_variants": 0,
-    "retail_out_of_stock_variants": 0,
-    "unforced_retail_outages": 0,
+    "total_listed_skus_variants": 44,
+    "in_stock_skus_variants": 42,
+    "out_of_stock_skus_variants": 2,
+    "retail_out_of_stock_variants": 2,
+    "unforced_retail_outages": 2,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 0
+    "silent_removed_skus": 1
   },
-  "out_of_stock_alerts": [],
-  "retail_out_of_stock_alerts": [],
-  "dtc_out_of_stock": [],
-  "hero_benchmarks": [
+  "out_of_stock_alerts": [
     {
-      "normalized_key": "amber_eau_de_toilette",
-      "product_family": "Amber Eau De Toilette (100ml)",
+      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Laboratory Perfumes",
+      "product_title": "Laboratory Perfumes Amber Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "normalized_product_key": "amber_eau_de_toilette",
+      "product_url": "https://www.cultbeauty.co.uk/p/laboratory-perfumes-amber-eau-de-toilette-100ml/12795614/",
+      "sku_code": "p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "current_price": 67.5,
+      "compare_at_price": 90.0,
+      "last_in_stock_price": 67.5,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T20:50:02+00:00",
+      "last_seen_at": "2026-11-29T01:21:35+00:00",
+      "first_seen_oos_at": "2026-11-29T01:21:35+00:00",
+      "last_seen_in_stock_at": "2026-11-26T00:31:54+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-11-29 01:21 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -25% (was £90.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 90.0,
-      "stores_carrying": 2,
-      "total_stores": 2,
-      "penetration_pct": 100,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com"
-      ],
-      "oos_in": [],
-      "missing_in": [],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)",
-        "`lookfantastic.com` £76.50 (-15% vs RRP)"
-      ]
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": []
     },
+    {
+      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-gorse-soap-150g_14199574",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Laboratory Perfumes",
+      "product_title": "Laboratory Perfumes Gorse Soap 150g",
+      "variant_title": "150g",
+      "normalized_product_key": "gorse_soap",
+      "product_url": "https://www.cultbeauty.co.uk/p/laboratory-perfumes-gorse-soap-150g/14199574/",
+      "sku_code": "p_laboratory-perfumes-gorse-soap-150g_14199574",
+      "current_price": 12.75,
+      "compare_at_price": 17.0,
+      "last_in_stock_price": 12.75,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T20:50:02+00:00",
+      "last_seen_at": "2026-11-29T01:21:35+00:00",
+      "first_seen_oos_at": "2026-11-29T01:21:35+00:00",
+      "last_seen_in_stock_at": "2026-11-26T00:31:54+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-11-29 01:21 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -25% (was £17.00)",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 16.5,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": []
+    }
+  ],
+  "retail_out_of_stock_alerts": [
+    {
+      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Laboratory Perfumes",
+      "product_title": "Laboratory Perfumes Amber Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "normalized_product_key": "amber_eau_de_toilette",
+      "product_url": "https://www.cultbeauty.co.uk/p/laboratory-perfumes-amber-eau-de-toilette-100ml/12795614/",
+      "sku_code": "p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "current_price": 67.5,
+      "compare_at_price": 90.0,
+      "last_in_stock_price": 67.5,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T20:50:02+00:00",
+      "last_seen_at": "2026-11-29T01:21:35+00:00",
+      "first_seen_oos_at": "2026-11-29T01:21:35+00:00",
+      "last_seen_in_stock_at": "2026-11-26T00:31:54+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-11-29 01:21 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -25% (was £90.00)",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 90.0,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-gorse-soap-150g_14199574",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Laboratory Perfumes",
+      "product_title": "Laboratory Perfumes Gorse Soap 150g",
+      "variant_title": "150g",
+      "normalized_product_key": "gorse_soap",
+      "product_url": "https://www.cultbeauty.co.uk/p/laboratory-perfumes-gorse-soap-150g/14199574/",
+      "sku_code": "p_laboratory-perfumes-gorse-soap-150g_14199574",
+      "current_price": 12.75,
+      "compare_at_price": 17.0,
+      "last_in_stock_price": 12.75,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T20:50:02+00:00",
+      "last_seen_at": "2026-11-29T01:21:35+00:00",
+      "first_seen_oos_at": "2026-11-29T01:21:35+00:00",
+      "last_seen_in_stock_at": "2026-11-26T00:31:54+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-11-29 01:21 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -25% (was £17.00)",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 16.5,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": []
+    }
+  ],
+  "dtc_out_of_stock": [],
+  "hero_benchmarks": [
     {
       "normalized_key": "gorse_cream",
       "product_family": "Gorse Cream (200ml)",
@@ -73,7 +167,8 @@
       "oos_in": [],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)"
+        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)",
+        "`lookfantastic.com` £63.00 (-30% vs RRP)"
       ]
     },
     {
@@ -93,7 +188,7 @@
       "missing_in": [],
       "undercut_alerts": [
         "`cultbeauty.co.uk` £67.50 (-25% vs RRP)",
-        "`lookfantastic.com` £67.50 (-25% vs RRP)"
+        "`lookfantastic.com` £63.00 (-30% vs RRP)"
       ]
     },
     {
@@ -112,7 +207,8 @@
       "oos_in": [],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)"
+        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)",
+        "`lookfantastic.com` £63.00 (-30% vs RRP)"
       ]
     },
     {
@@ -131,12 +227,126 @@
       "oos_in": [],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)"
+        "`cultbeauty.co.uk` £67.50 (-25% vs RRP)",
+        "`lookfantastic.com` £63.00 (-30% vs RRP)"
       ]
     }
   ],
-  "silent_removals": [],
+  "silent_removals": [
+    {
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "product_title": "Laboratory Perfumes Amber Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "normalized_product_key": "amber_eau_de_toilette",
+      "product_url": "https://www.lookfantastic.com/p/laboratory-perfumes-amber-eau-de-toilette-100ml/12795614/",
+      "sku_code": "p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "current_price": 76.5,
+      "compare_at_price": 90.0,
+      "last_in_stock_price": 76.5,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T20:50:21+00:00",
+      "last_seen_at": "2026-11-26T00:32:16+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-11-26T00:32:16+00:00",
+      "silent_removed_at": "2026-11-29T01:21:54+00:00"
+    }
+  ],
   "recent_events": [
+    {
+      "id": 33495,
+      "occurred_at": "2026-11-29T01:21:54+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "product_title": "Laboratory Perfumes Amber Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 76.5,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-26T00:32:16+00:00)"
+    },
+    {
+      "id": 33494,
+      "occurred_at": "2026-11-29T01:21:54+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-tonka-eau-de-toilette-100ml_12795617",
+      "product_title": "Laboratory Perfumes Tonka Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 90.0,
+      "new_price": 63.0,
+      "details": "Price changed 90.0 -> 63"
+    },
+    {
+      "id": 33493,
+      "occurred_at": "2026-11-29T01:21:54+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-samphire-eau-de-toilette-100ml_12795616",
+      "product_title": "Laboratory Perfumes Samphire Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 90.0,
+      "new_price": 63.0,
+      "details": "Price changed 90.0 -> 63"
+    },
+    {
+      "id": 33492,
+      "occurred_at": "2026-11-29T01:21:54+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-gorse-eau-de-toilette-100ml_12795615",
+      "product_title": "Laboratory Perfumes Gorse Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 90.0,
+      "new_price": 63.0,
+      "details": "Price changed 90.0 -> 63"
+    },
+    {
+      "id": 33491,
+      "occurred_at": "2026-11-29T01:21:54+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-helios-eau-de-toilette-100ml_15652837",
+      "product_title": "Laboratory Perfumes Helios Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 67.5,
+      "new_price": 63.0,
+      "details": "Price changed 67.5 -> 63"
+    },
+    {
+      "id": 33490,
+      "occurred_at": "2026-11-29T01:21:35+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-gorse-soap-150g_14199574",
+      "product_title": "Laboratory Perfumes Gorse Soap 150g",
+      "variant_title": "150g",
+      "event_type": "WENT_OOS",
+      "old_price": 12.75,
+      "new_price": 12.75,
+      "details": "Transitioned from In Stock to OOS"
+    },
+    {
+      "id": 33489,
+      "occurred_at": "2026-11-29T01:21:35+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-amber-eau-de-toilette-100ml_12795614",
+      "product_title": "Laboratory Perfumes Amber Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "WENT_OOS",
+      "old_price": 67.5,
+      "new_price": 67.5,
+      "details": "Transitioned from In Stock to OOS"
+    },
     {
       "id": 29472,
       "occurred_at": "2026-11-26T00:32:16+00:00",
@@ -694,97 +904,6 @@
       "event_type": "NEW_IN_STOCK",
       "old_price": null,
       "new_price": 90.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7124,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::discovery-set-5-x-5ml::47208258961654",
-      "product_title": "Discovery Set (5 x 5ml)",
-      "variant_title": "5ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 55.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7123,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::the-gorse-gifting-bundle::44628909195510",
-      "product_title": "The Gorse Gifting Bundle",
-      "variant_title": "Standard",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 190.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7122,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::bespoke-bundle-copy::55917729808764",
-      "product_title": "Bespoke Bundle",
-      "variant_title": "Standard",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 100.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7121,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::amber-eau-de-toilette-5ml::56005501747580",
-      "product_title": "Amber Eau de Toilette 5ml",
-      "variant_title": "5ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 12.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7120,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::helios-eau-de-toilette-5ml::55686313312636",
-      "product_title": "Helios Eau de Toilette 5ml",
-      "variant_title": "5ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 12.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7119,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::gorse-eau-de-toilette-5ml::56201887449468",
-      "product_title": "Gorse Eau de Toilette 5ml",
-      "variant_title": "5ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 12.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 7118,
-      "occurred_at": "2026-10-27T20:49:46+00:00",
-      "domain": "laboratoryperfumes.com",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "laboratoryperfumes.com::laboratory-perfumes::samphire-eau-de-toilette-5ml::56201910223228",
-      "product_title": "Samphire Eau de Toilette 5ml",
-      "variant_title": "5ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 12.0,
       "details": "Initial discovery"
     }
   ]
