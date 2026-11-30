@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Artah
 
-- **Generated:** 2026-11-27 14:05 UTC
+- **Generated:** 2026-11-30 08:32 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 218 (216 In Stock | **2 OOS**)
+- **Total Tracked Variants:** 215 (213 In Stock | **2 OOS**)
 - **Retailer Out-of-Stock Alerts:** **0** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **17**
+- **Removed / Delisted Variants:** **66**
 
 ---
 
@@ -29,7 +29,7 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 | **ARTAH Core Pregnancy+** | Retail Only | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | _All Stockists_ |
 | **ARTAH Core Prenatal+** | Retail Only | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | _All Stockists_ |
 | **ARTAH Deep Detox** | Retail Only | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | _All Stockists_ |
-| **Digest + Debloat** | ✅ £32.00 | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | `cultbeauty.co.uk` £22.40 (-30% vs RRP); `lookfantastic.com` £22.40 (-30% vs RRP) | _All Stockists_ |
+| **Digest + Debloat** | ✅ £32.00 | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | `cultbeauty.co.uk` £24.00 (-25% vs RRP); `lookfantastic.com` £22.40 (-30% vs RRP) | _All Stockists_ |
 | **ARTAH Essential Creatine 120g** | Retail Only | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | _All Stockists_ |
 | **ARTAH Essential D3/K2** | Retail Only | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | _All Stockists_ |
 | **ARTAH Essential Fibre+ 200g** | Retail Only | **3/3** (100%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | _All Stockists_ |
@@ -40,7 +40,7 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 | **ARTAH Enhanced NAD+ Complex** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `hollandandbarrett.com` |
 | **ARTAH Enhanced Synbiotic** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `hollandandbarrett.com` |
 | **ARTAH G.I. Fix** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `hollandandbarrett.com` |
-| **Sleep Tonic** | ✅ £32.00 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £22.40 (-30% vs RRP); `lookfantastic.com` £22.40 (-30% vs RRP) | `hollandandbarrett.com` |
+| **Sleep Tonic** | ✅ £32.00 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £24.00 (-25% vs RRP); `lookfantastic.com` £22.40 (-30% vs RRP) | `hollandandbarrett.com` |
 
 ---
 
@@ -48,23 +48,72 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `artah.co` | Metabolism Foundations | Bundle | £82.80 | 2026-11-27T14:04:34+00:00 |
-| `artah.co` | Metabolism Foundations | Quarterly Bundle | £248.40 | 2026-11-27T14:04:34+00:00 |
-| `hollandandbarrett.com` | 3.59 Philip Kingsley Density Scalp Drops 85ml | 85ml | £55.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4 Wild Nutrition Bone + Muscle Support 90 Capsules 3 for 2 Mix & Match | 90 Capsules | £36.50 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.44 Wild Nutrition Energy Support 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £31.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.45 Philip Kingsley Density Shampoo 200ml | 200ml | £32.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.7 Philip Kingsley Elasticizer Extreme 150ml | 150ml | £41.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.78 Philip Kingsley Elasticizer 150ml | 150ml | £41.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.8 Wild Nutrition Vitamin C Plus 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £26.50 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.81 Philip Kingsley Swimcap Water Resistant Mask 100ml | 100ml | £26.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.84 Philip Kingsley Finishing Touch Frizz Fighting Gloss 50ml | 50ml | £26.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.91 Philip Kingsley Moisture Extreme Shampoo 250ml 30% Off | 250ml | £20.30 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 4.92 Philip Kingsley Moisture Extreme Conditioner 200ml | 200ml | £29.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 5 Wild Nutrition Daily Multi Nutrient for Men 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £39.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | 5 Wild Nutrition Immune Support: 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £37.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | Philip Kingsley Elasticizer Effect Discovery Collection | Standard | £26.00 | 2026-11-27T14:05:12+00:00 |
-| `hollandandbarrett.com` | Wild Nutrition Food-Grown Biotic Gummies for Children Berry 60 Gummies 25% Off | Standard | £15.00 | 2026-11-27T14:05:12+00:00 |
+| `artah.co` | Metabolism Foundations | Bundle | £82.80 | 2026-11-30T08:31:52+00:00 |
+| `artah.co` | Metabolism Foundations | Quarterly Bundle | £248.40 | 2026-11-30T08:31:52+00:00 |
+| `hollandandbarrett.com` | 3.59 Philip Kingsley Density Scalp Drops 85ml | 85ml | £55.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4 Wild Nutrition Bone + Muscle Support 90 Capsules 3 for 2 Mix & Match | 90 Capsules | £36.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4 Wild Nutrition Food Grown Pregnancy & New Mother Multi for Women 90 Capsules 25% Off | 90 Capsules | £31.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.42 Wild Nutrition Food Grown Fertility Support for Women 60 Capsules 25% Off | 60 Capsules | £31.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.44 Wild Nutrition Energy Support 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £31.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.45 Philip Kingsley Density Shampoo 200ml | 200ml | £32.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.55 Wild Nutrition Food Grown Daily Multi Nutrient for Women 60 Capsules 25% Off | 60 Capsules | £29.62 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.6 Wild Nutrition Food Grown Daily Multi Nutrient 45+for Women 60 Capsules 25% Off | 60 Capsules | £29.25 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.6 Wild Nutrition Magnesium 60 Capsules 25% Off | 60 Capsules | £15.75 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.7 Philip Kingsley Elasticizer Extreme 150ml | 150ml | £41.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.74 Wild Nutrition KSM-66 Ashwagandha Plus 60 Capsules 25% Off | 60 Capsules | £19.87 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.78 Philip Kingsley Elasticizer 150ml | 150ml | £41.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.8 Wild Nutrition Vitamin C Plus 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £26.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.81 Philip Kingsley Swimcap Water Resistant Mask 100ml | 100ml | £26.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.84 Philip Kingsley Finishing Touch Frizz Fighting Gloss 50ml | 50ml | £26.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.91 Philip Kingsley Moisture Extreme Shampoo 250ml 30% Off | 250ml | £20.30 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 4.92 Philip Kingsley Moisture Extreme Conditioner 200ml | 200ml | £29.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 5 Wild Nutrition Daily Multi Nutrient for Men 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £39.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 5 Wild Nutrition Immune Support: 60 Capsules 3 for 2 Mix & Match | 60 Capsules | £37.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | 5 Wild Nutrition Zinc Plus Blended with Vitamins B1, B2 & B6 30 Capsules. 25% Off | 30 Capsules | £12.37 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Balmonds Balmonds Skin Salvation 120ml | 120ml | £13.20 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Daily Defence Cream SPF 50+ Mineral Sunscreen 50g | 50g | £11.55 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Gentle Clear Triple-Action Blemish Face Serum 30ml | 30ml | £11.20 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Gentle Exfoliating Salicylic Acid Cleanser, For Face & Body, 236ml | 236ml | £10.15 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Gentle Skin Cleanser Face & Body Wash Refill Pouch 710ml | 710ml | £15.40 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Healthy Radiance Brightening Day Protection Face Cream 50G | 50G | £14.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Healthy Radiance Brightness Refresh Facial Toner 150ml | 150ml | £11.20 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Hydrating Foaming Cream Cleanser Face Wash 473ml | 473ml | £14.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Moisturising Face & Body Lotion 1L | Standard | £19.25 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Pro Redness Prone Skin Tinted Moisturising Day Face Cream SPF 30 50ml | 50ml | £17.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil SPF 30 Daily Defence Face Moisturiser 50ml | 50ml | £11.55 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Boost Exfoliating Hydra-BHA Serum 30 ml | 30 ml | £6.75 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Boost Smoothing Phyto-retinol Serum 30 ml | 30 ml | £6.75 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Manuka Honey Face Scrub 125ml | 125ml | £4.67 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Rose Otto Day Cream 50ml | 50ml | £7.14 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Rose Otto Eye Serum 15ml | 15ml | £4.95 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Rose Otto Facial Serum 30ml | 30ml | £6.75 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Rose Otto Hand Cream 125ml | 125ml | £3.60 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Free Soul Free Soul Hair, Skin and Nails Gummies Blueberry 60 Gummies 30% Off | Standard | £10.49 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Hairburst Hairburst Conditioner For Curly, Wavy Hair 350ml | 350ml | £6.75 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Hairburst Hairburst Volume & Growth Elixir Spray 125ml | 125ml | £11.92 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Nature Spell Nature Spell Dandruff Complex Conditioner 300ml | 300ml | £5.20 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Nature Spell Nature Spell Dandruff Complex Hair Mask 400 ml | 400 ml | £5.20 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Noughty Noughty Back To Balance Oil Controlling Shampoo 250ml | 250ml | £4.05 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Noughty Noughty Let's Bond Shampoo 250ml | 250ml | £5.40 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Philip Kingsley Elasticizer Effect Discovery Collection | Standard | £26.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Solgar Solgar Biotin 5000µg 100 Vegi Capsules | Standard | £21.34 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Solgar Solgar Biotin 5000µg 50 Vegi Capsules | Standard | £13.49 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Solgar Solgar Skin, Nails and Hair Formula with Biotin 60 Tablets | 60 Tablets | £10.11 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Solgar Solgar Skin, Nails and Hair with Biotin 120 Tablets | 120 Tablets | £16.13 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Sukin Sukin Glowactive-C Vitamin C 2-In-1 Exfoliator 50ml | 50ml | £9.72 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Sukin Sukin Glowactive-C Vitamin C Boost Cream 50ml | 50ml | £9.72 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Sukin Sukin Glowactive-C Vitamin C Brightening Mist 125ml 35% Off | 125ml | £7.12 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Sukin Sukin Glowactive-C Vitamin C Dark Spot Corrector 15ml | 15ml | £9.72 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Trilogy Trilogy Ultra Hydrating Face Cream 75ml | 75ml | £17.16 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Vitawell Vitawell Hair Lush Locks Gummies 60s | Standard | £4.80 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Weleda Weleda Calendula Face Cream 50ml | 50ml | £7.66 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Weleda Weleda Skin Food Light 30ml | 30ml | £5.70 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Wild Nutrition Food-Grown Biotic Gummies for Children Berry 60 Gummies 25% Off | Standard | £15.00 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Wild Nutrition Food-Grown Iron Plus 30 Capsules 25% Off | 30 Capsules | £12.75 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Wild Nutrition Food-Grown Pure Strength Omega 3 120 Capsules 25% Off | 120 Capsules | £28.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Wild Nutrition Food-Grown Vitamin D 30 Capsules 25% Off | 30 Capsules | £13.50 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | careleaf careleaf Beauty Electrolyte Gummies Peach Flavor 60 Gummies 40% Off | Standard | £7.79 | 2026-11-30T08:32:28+00:00 |
+| `hollandandbarrett.com` | Сareleaf careleaf Sugar Free Women's Carepack 4 in 1 Mixed Flavors 4 Gummies × 15 Packs 40% Off | Standard | £9.59 | 2026-11-30T08:32:28+00:00 |
 
 ---
 
@@ -74,5 +123,5 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 |---|---|---|---|---|---|---|
 | `artah.co` | Official Brand DTC (Master Catalog) | Shopify | 115 | 113 | **2** | https://artah.co |
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 16 | 16 | **0** | https://www.cultbeauty.co.uk/c/brands/artah/ |
-| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 71 | 71 | **0** | https://www.hollandandbarrett.com/shop/brands/artah/ |
+| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 68 | 68 | **0** | https://www.hollandandbarrett.com/shop/brands/artah/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 16 | 16 | **0** | https://www.lookfantastic.com/c/brands/artah/ |
