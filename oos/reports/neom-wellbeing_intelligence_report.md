@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: NEOM Wellbeing
 
-- **Generated:** 2026-11-28 07:54 UTC
+- **Generated:** 2026-12-01 02:15 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
-- **Total Tracked Variants:** 239 (234 In Stock | **5 OOS**)
+- **Total Tracked Variants:** 231 (226 In Stock | **5 OOS**)
 - **Retailer Out-of-Stock Alerts:** **0** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **21**
+- **Removed / Delisted Variants:** **30**
 
 ---
 
@@ -16,11 +16,11 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 
 | Official DTC Store | Product | Size / Variant | DTC RRP | First Seen OOS |
 |---|---|---|---|---|
+| `neomwellbeing.com` | Cosy Nights Scented Candle (1 Wick) | Standard | £29.40 | 2026-12-01T02:14:24+00:00 |
 | `neomwellbeing.com` | Gift Tag | Standard | £0.40 | 2026-10-24T15:04:38+00:00 |
-| `neomwellbeing.com` | The Ultimate Wind Down Routine | Standard | £162.40 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Wind Down Reed Diffuser | Standard | £38.50 | 2026-11-28T07:53:00+00:00 |
+| `neomwellbeing.com` | The Four Ways to Wellbeing: Better Sleep, Less Stress, More Energy, Mood Boost | Standard | £11.89 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Wellbeing Pod Luxe UK Plug | Standard | £5.00 | 2026-12-01T02:14:24+00:00 |
 | `neomwellbeing.com` | Wellbeing Pod UK Plug - Version 2 | Standard | £5.00 | 2026-10-31T14:35:32+00:00 |
-| `neomwellbeing.com` | Wind Down Home Fragrance Duo | Standard | £67.90 | 2026-11-28T07:53:00+00:00 |
 
 ---
 
@@ -35,27 +35,36 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `neomwellbeing.com` | 24 Days Of Wellbeing Advent Calendar (Worth £399) | Standard | £199.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Car Scenting Set (Worth £29) | Standard | £20.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Grapefruit, Mandarin & Eucalyptus Essential Oil Blend 10ml | 10ml | £30.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Great Day Essential Oil Blend 10ml | 10ml | £25.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Happiness Reed Diffuser, Set of 10 | Standard | £5.50 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Happiness Scented 1 Wick Candle, Set of 10 | Standard | £4.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Happiness Scented 3 Wick Candle, Set of 10 | Standard | £5.50 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Limited-Edition Happiness Travel Candle | Standard | £14.70 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Perfect Night's Sleep Body Duo (Worth £22) | Standard | £11.90 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Perfect Night's Sleep Mist 100ml | 100ml | £49.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Real Luxury & Happiness Travel Candles Mixed Set of 10 | Standard | £200.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Real Luxury Reed Diffuser, Set of 10 | Standard | £5.50 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Real Luxury Scented 1 Wick Candle, Set of 10 | Standard | £4.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Real Luxury Scented 3 Wick Candle, Set of 10 | Standard | £5.50 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | Super Shower Power Body Polish 150ml | 150ml | £28.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Daily De-Stress Edit (Worth £180) | Standard | £99.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Morning Feel-Good Edit (Worth £80) | Standard | £40.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Scent To Sleep Edit (Worth £95) | Standard | £47.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Wellbeing Pod & Scent Discovery Starter Pack | Standard | £115.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Wellbeing Pod & Scent the Season Discovery Set | Standard | £115.00 | 2026-11-28T07:53:00+00:00 |
-| `neomwellbeing.com` | The Wellbeing Scent Edit (Worth £100) | Standard | £50.00 | 2026-11-28T07:53:00+00:00 |
+| `neomwellbeing.com` | 24 Days Of Wellbeing Advent Calendar (Worth £399) | Standard | £199.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Body Wash Discovery Set (Worth £40) | Standard | £21.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Car Scenting Set (Worth £29) | Standard | £20.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Christmas Exclusive Happiness Scented Candle (3 Wick) | Standard | £40.60 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Cosy Nights Scented Candle (3 Wick) | Standard | £40.60 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Grapefruit, Mandarin & Eucalyptus Essential Oil Blend 10ml | 10ml | £30.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Great Day Essential Oil Blend 10ml | 10ml | £25.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Happiness Reed Diffuser, Set of 10 | Standard | £5.50 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Happiness Scented 1 Wick Candle, Set of 10 | Standard | £4.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Happiness Scented 3 Wick Candle, Set of 10 | Standard | £5.50 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | It’s All Rosy Duo (Worth £31) | Standard | £19.60 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Limited-Edition Happiness Travel Candle | Standard | £14.70 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Perfect Night's Sleep Body Duo (Worth £22) | Standard | £11.90 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Perfect Night's Sleep Mist 100ml | 100ml | £49.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Real Luxury & Happiness Travel Candles Mixed Set of 10 | Standard | £200.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Real Luxury Reed Diffuser, Set of 10 | Standard | £5.50 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Real Luxury Scented 1 Wick Candle, Set of 10 | Standard | £4.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Real Luxury Scented 3 Wick Candle, Set of 10 | Standard | £5.50 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Squeeze The Day Scented Candle (1 Wick) | Standard | £29.40 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Super Shower Power Body Polish 150ml | 150ml | £28.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Daily De-Stress Edit (Worth £180) | Standard | £99.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Morning Feel-Good Edit (Worth £80) | Standard | £40.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Scent To Sleep Edit (Worth £95) | Standard | £47.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Ultimate Wind Down Routine | Standard | £162.40 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Wellbeing Pod & Scent Discovery Starter Pack | Standard | £115.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Wellbeing Pod & Scent the Season Discovery Set | Standard | £115.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Wellbeing Scent Edit (Worth £100) | Standard | £50.00 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | The Wind Down Reed Diffuser | Standard | £38.50 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Wind Down Home Fragrance Duo | Standard | £67.90 | 2026-12-01T02:14:24+00:00 |
+| `neomwellbeing.com` | Winter Wellbeing Candle Trio (Worth £63) | Standard | £33.60 | 2026-12-01T02:14:24+00:00 |
 
 ---
 
@@ -66,5 +75,5 @@ _All tracked variants across monitored UK retail stockists are currently In Stoc
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/neom-wellbeing |
 | `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 0 | 0 | **0** | https://www.hollandandbarrett.com/shop/brands/neom-wellbeing/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 0 | 0 | **0** | https://www.lookfantastic.com/c/brands/neom-wellbeing/ |
-| `neomwellbeing.com` | Official Brand DTC (Master Catalog) | Shopify | 239 | 234 | **5** | https://neomwellbeing.com |
+| `neomwellbeing.com` | Official Brand DTC (Master Catalog) | Shopify | 231 | 226 | **5** | https://neomwellbeing.com |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 0 | 0 | **0** | https://www.spacenk.com/uk/brands/n/neom-wellbeing |
