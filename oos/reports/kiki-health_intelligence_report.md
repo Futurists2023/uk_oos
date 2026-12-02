@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Kiki Health
 
-- **Generated:** 2026-11-29 01:21 UTC
+- **Generated:** 2026-12-02 21:47 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 40 (39 In Stock | **1 OOS**)
 - **Retailer Out-of-Stock Alerts:** **1** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,7 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `planetorganic.com` | KIKI Health Organic Castor Oil 250ml | 46224 | £7.46 (Discounted -25% (was £9.95)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-11-29 01:21 UTC)** |
+| `planetorganic.com` | KIKI Health Organic Castor Oil 250ml | 46224 | £9.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **3d 20h (since 2026-11-29 01:21 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 

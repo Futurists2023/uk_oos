@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Hairburst
 
-- **Generated:** 2026-11-28 17:06 UTC
+- **Generated:** 2026-12-02 21:44 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
-- **Total Tracked Variants:** 225 (222 In Stock | **3 OOS**)
-- **Retailer Out-of-Stock Alerts:** **1** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **17**
+- **Total Tracked Variants:** 173 (168 In Stock | **5 OOS**)
+- **Retailer Out-of-Stock Alerts:** **3** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Removed / Delisted Variants:** **72**
 
 ---
 
@@ -12,7 +12,9 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `hollandandbarrett.com` | Hairburst Shampoo For Oily Hair 350ml | 350ml | £7.20 (Discounted -52% (was £15.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-11-28 17:05 UTC)** |
+| `hollandandbarrett.com` | Hairburst Conditioner For Curly, Wavy Hair 350ml | 350ml | £10.05 (Discounted -33% (was £15.00)) | £15.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **0h (first detected 2026-12-02 21:43 UTC)** |
+| `hollandandbarrett.com` | Hairburst Scalp Massage Brush | Standard | £6.03 (Discounted -33% (was £9.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-02 21:43 UTC)** |
+| `hollandandbarrett.com` | Hairburst Shampoo For Oily Hair 350ml | 350ml | £10.05 (Discounted -33% (was £15.00)) | - | **Retail Exclusive OOS** | _None_ | **4d 4h (since 2026-11-28 17:05 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -27,15 +29,14 @@
 
 | Core Product Family | DTC Status & RRP | UK Stockists Carrying | Stockists In Stock | Stockists OOS | Price Undercutting / RRP Alerts | Missing From Stockists (Assortment Gap) |
 |---|---|---|---|---|---|---|
-| **Conditioner for Dry and Damaged Hair** | ✅ £15.99 | **3/4** (75%) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £7.20 (-55% vs RRP); `lookfantastic.com` £10.50 (-34% vs RRP) | `superdrug.com` |
+| **Conditioner for Dry and Damaged Hair** | ✅ £15.99 | **3/4** (75%) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £10.05 (-37% vs RRP) | `superdrug.com` |
 | **Hairburst Long and Healthy Hair Mask 220ml** | Retail Only | **3/4** (75%) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | `superdrug.com` |
 | **Hairburst Multi-Active Scalp Serum 60ml** | Retail Only | **3/4** (75%) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | `superdrug.com` |
-| **Shampoo for Dry & Damaged Hair** | ✅ £15.99 | **3/4** (75%) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £7.20 (-55% vs RRP); `lookfantastic.com` £10.50 (-34% vs RRP) | `superdrug.com` |
-| **Hairburst Mini Conditioner 60ml** | Retail Only | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | At RRP | `boots.com`, `superdrug.com` |
-| **Conditioner for Curly and Wavy Hair** | ✅ £15.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £7.20 (-55% vs RRP); `lookfantastic.com` £10.50 (-34% vs RRP) | `boots.com`, `superdrug.com` |
-| **Hydrating & Balancing Scalp Tonic** | ✅ £25.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £12.00 (-54% vs RRP); `lookfantastic.com` £10.00 (-62% vs RRP) | `boots.com`, `superdrug.com` |
-| **Hydrating Hair Smoothing Balm** | ✅ £25.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £12.72 (-51% vs RRP); `lookfantastic.com` £18.55 (-29% vs RRP) | `boots.com`, `superdrug.com` |
-| **Shampoo for Curly and Wavy Hair** | ✅ £15.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £7.20 (-55% vs RRP); `lookfantastic.com` £10.50 (-34% vs RRP) | `boots.com`, `superdrug.com` |
+| **Shampoo for Dry & Damaged Hair** | ✅ £15.99 | **3/4** (75%) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £10.05 (-37% vs RRP) | `superdrug.com` |
+| **Conditioner for Curly and Wavy Hair** | ✅ £15.99 | **2/4** (50%) | `lookfantastic.com` | **`hollandandbarrett.com`** | `hollandandbarrett.com` £10.05 (-37% vs RRP) | `boots.com`, `superdrug.com` |
+| **Hydrating & Balancing Scalp Tonic** | ✅ £25.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £16.75 (-36% vs RRP) | `boots.com`, `superdrug.com` |
+| **Hydrating Hair Smoothing Balm** | ✅ £25.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £17.75 (-32% vs RRP); `lookfantastic.com` £23.85 (-8% vs RRP) | `boots.com`, `superdrug.com` |
+| **Shampoo for Curly and Wavy Hair** | ✅ £15.99 | **2/4** (50%) | `hollandandbarrett.com`, `lookfantastic.com` | - | `hollandandbarrett.com` £10.05 (-37% vs RRP) | `boots.com`, `superdrug.com` |
 | **Hairburst Volume & Growth Elixir** | Retail Only | **2/4** (50%) | `boots.com`, `lookfantastic.com` | - | At RRP | `hollandandbarrett.com`, `superdrug.com` |
 
 ---
@@ -44,23 +45,78 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `hairburst.com` | Advanced+ Hair Growth Starter Kit | 1 Month Supply | £54.99 | 2026-11-28T17:05:10+00:00 |
-| `hairburst.com` | Volume & Refresh Dry Shampoo - Free Gift | 1x Dry Shampoo | £15.99 | 2026-11-28T17:05:10+00:00 |
-| `hollandandbarrett.com` | 4 DIRTEA Dirtea Matcha Mushroom Superblend 2500mg 180g 40% Off | 180g | £28.80 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.58 Fussy Natural Deodorant Refill Cloud Nine 40g | 40g | £6.00 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.62 The Humble Co Stainless Steel Tongue Scraper | Standard | £4.99 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.7 Oliva Pure Olive Oil Soap 125g Buy 1 Get 1 Half Price | 125g | £2.99 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.71 Heath & Heather Organic Nettle 20 Tea Bags 3 for 2 Mix & Match | Standard | £3.50 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.74 Holland & Barrett Turmeric, Ginger & Lemon Tea 15 Tea Bags 26% Off | Standard | £2.59 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.76 Fussy Natural Deodorant Refill Coconut Milk 40g | 40g | £6.00 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.78 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock | Standard | £60.00 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 4.8 Faith in Nature Faith In Nature Soap Bar Aloe Vera 100g 25% Off | 100g | £2.61 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 5 Fussy Natural Deodorant Refill Wilderness 40g | 40g | £6.00 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 5 Fussy Refillable Natural Body Wash Wide Eyed Starter Pack 320ml | 320ml | £15.00 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 5 Miniml Anti-Bac Hand Wash Uplifting Clementine 400ml 20% Off | 400ml | £2.79 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 5 Miniml Clarifying Shampoo for Oily Hair Refreshing Tea Tree & Mint 400ml | 400ml | £4.49 | 2026-11-28T17:05:49+00:00 |
-| `hollandandbarrett.com` | 5 Miniml Hand Wash Refreshing Lime & Basil 5L Refill 20% Off | Standard | £23.99 | 2026-11-28T17:05:49+00:00 |
-| `lookfantastic.com` | Hairburst His & Hers Hair Vitamin Bundle (Worth £49.98) | Standard | £35.99 | 2026-11-28T17:06:07+00:00 |
+| `hairburst.com` | Advanced+ Hair Growth Starter Kit | 1 Month Supply | £54.99 | 2026-12-02T21:43:03+00:00 |
+| `hairburst.com` | Volume & Refresh Dry Shampoo - Free Gift | 1x Dry Shampoo | £15.99 | 2026-12-02T21:43:03+00:00 |
+| `hollandandbarrett.com` | 18+ Applied Nutrition Applied Nutrition Coleen Rooney Sleep Relax and Unwind Sticks Lemon & Honey 14 x 9g Sachets | 9g | £16.25 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 18+ Cannaray Cannaray Calm Wellness Powder Lemon 150g (30 Servings) | 150g | £14.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 18+ Natural Vitality Calm Magnesium 180mg 60 Vegan Gummies 50% Off | Standard | £8.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 18+ Natural Vitality Calm Relaxing Drink Mix - Raspberry Lemon Flavour 200g 50% Off | 200g | £9.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 18+ Natural Vitality Calm Relaxing Drink Mix Raspberry Lemon Flavour (400 g) | 400 g | £14.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 18+ Revive Collagen Revive Collagen Sleep & Inner Calm Functional Mushroom & Adaptogen Blend with 6,000mg of Type 1 Hydrolysed Marine Collagen 14 x 22g Sachets. | 22g | £26.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 18+ TRIP Trip Mindful Blend Wild Strawberry Magnesium Drink 4x 250ml | 250ml | £4.55 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 3.79 Naturya USB Blender Spend | Standard | £44.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4 DIRTEA Dirtea Matcha Mushroom Superblend 2500mg 180g 40% Off | 180g | £28.80 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.14 DIRTEA Cacao Mushroom Super Blend 7x Sachets 68% Off | Standard | £5.19 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.24 BEAUTYPRO Beautypro Photon Led Light Therapy Mask 60% Off | Standard | £78.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.43 DIRTEA Matcha Mushroom Super Blend 7x Sachets 68% Off | Standard | £6.16 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.58 Fussy Natural Deodorant Refill Cloud Nine 40g | 40g | £6.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.62 The Humble Co Stainless Steel Tongue Scraper | Standard | £4.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.68 Panda Liquorice Raspberry Bar Pack 4x32g | 32g | £2.49 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.7 Oliva Pure Olive Oil Soap 125g Buy 1 Get 1 Half Price | 125g | £2.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.71 Heath & Heather Organic Nettle 20 Tea Bags 3 for 2 Mix & Match | Standard | £3.50 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.74 Holland & Barrett Turmeric, Ginger & Lemon Tea 15 Tea Bags 26% Off | Standard | £2.59 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.76 Fussy Natural Deodorant Refill Coconut Milk 40g | 40g | £6.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.78 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock | Standard | £60.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 4.8 Faith in Nature Faith In Nature Soap Bar Aloe Vera 100g 25% Off | 100g | £2.61 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 5 Fussy Natural Deodorant Refill Wilderness 40g | 40g | £6.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 5 Miniml Anti-Bac Hand Wash Uplifting Clementine 400ml 20% Off | 400ml | £2.79 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | 5 Miniml Hand Wash Refreshing Lime & Basil 5L Refill 20% Off | Standard | £23.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Healthy Radiance Brightening Comfort Night 50G | 50G | £14.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Hydrating Night Cream 48G | 48G | £11.55 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Cetaphil Cetaphil Pro Redness Prone Skin Moisturising Night Cream 50ml | 50ml | £11.20 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Bergamot Pure Essential Oil 10ml | 10ml | £6.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Cinnamon Pure Essential Oil 10ml | 10ml | £4.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Lavender Pure Essential Oil 10ml | 10ml | £3.75 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Dr Organic Dr Organic Peppermint Pure Essential Oil 10ml | 10ml | £3.50 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Magnesium Glycinate - High Strength 1364mg - 100% Clean - 90 capsules | 90 capsules | £9.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | FutureYou Cambridge AdaptoCalm+ 56 Capsules 50% Off | 56 Capsules | £12.50 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Camomile & Spearmint 20 Tea Bags | Standard | £2.28 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Camomile with Manuka Honey 20 Tea Bags | Standard | £2.28 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Night Time 20 Tea Bags | Standard | £2.28 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Natural Vitality Calm Kids Magnesium 90mg 60 Vegan Gummies | Standard | £8.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Natural Vitality Calm Magnesium Glycinate 50% Off | Standard | £8.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Natural Vitality Calm Relaxing Drink Mix - Original Unflavoured 200g 50% Off | 200g | £9.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | New Nordic New Nordic Melissa Dream 40 Tablets | 40 Tablets | £10.72 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Novomins Novomins Night-Time Raspberry Flavoured 60 Gummies | Standard | £13.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Pukka Pukka Organic Peace Tea 20 Tea Bags | Standard | £3.49 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Magnesium Body Butter 200 ml | 200 ml | £8.40 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Revive Collagen Revive Collagen Menopause Beauty Sleep Hydrolysed Marine Collagen 7,500mgs 14 days Supply | Standard | £26.99 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Revive Collagen Revive Collagen Menopause Beauty Sleep Hydrolysed Marine Collagen 7,500mgs 28 days Supply | Standard | £46.79 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Sea Magik Sea Magik Salted Magnesium Spa Flakes 1Kg | Standard | £2.92 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Sea Magik Sea Magik Salted Magnesium Spa Flakes 5kg | Standard | £12.00 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Solaray Solaray Magnesium Glycinate 350mg High Strength Magnesium Bisglycinate 120 Capsules | 120 Capsules | £15.11 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Spacegoods Spacegoods Astro Dust Chai Superfood Powder 240g | 240g | £21.45 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Spacegoods Spacegoods Astro Dust Chocolate Superfood Powder 240g | 240g | £21.45 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tipson Tipson Organic Ashwagandha Ginger & Peach (25 Enveloped Tea Bags) | Standard | £3.38 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tipson Tipson Organic Ashwagandha Mango (25 Enveloped Tea Bags) | Standard | £3.38 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Aroma Spa Diffuser | Standard | £27.95 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Aromatherapy Routine Kit Total De-Stress 35% Off | Standard | £7.80 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Lavender Organic Pure Essential Oil 9ml | 9ml | £7.48 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Little Box of De-Stress 3x10ml | 10ml | £11.70 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Sleep Better Bath Oil 200ml | 200ml | £11.70 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Sleep Better Body and Massage Oil 100ml | 100ml | £9.10 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Sleep Better Diffuser Oil 9ml | 9ml | £7.80 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Sleep Better Pillow Mist 100ml | 100ml | £8.45 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Tisserand Tisserand Sleep Better Roller Ball 10ml | 10ml | £6.18 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Vitawell Vitawell Night Sweet Dreams Gummies 60s | Standard | £4.80 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Vitawell Vitawell Relax Gummies 50s | Standard | £4.80 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Weleda Weleda Lavender Body Oil 100ml | 100ml | £13.96 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Westlab Westlab Sleep Bathing Salts 1kg | Standard | £3.38 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | careleaf Careleaf Magnesium Complex Powder Passionfruit Flavor 15 Satches 40% Off | Standard | £7.79 | 2026-12-02T21:43:41+00:00 |
+| `hollandandbarrett.com` | Сareleaf careleaf Good Sleep Gummies Cherry Flavor 60 Gummies 40% Off | Standard | £7.79 | 2026-12-02T21:43:41+00:00 |
+| `lookfantastic.com` | Hairburst 3-Piece Mini Care Bundle | Standard | £12.25 | 2026-12-02T21:44:02+00:00 |
+| `lookfantastic.com` | Hairburst Mini Conditioner 60ml | 60ml | £3.85 | 2026-12-02T21:44:02+00:00 |
+| `lookfantastic.com` | Hairburst Mini Hair Mask 30ml | 30ml | £4.55 | 2026-12-02T21:44:02+00:00 |
 
 ---
 
@@ -70,6 +126,6 @@
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 11 | 11 | **0** | https://www.boots.com/hairburst |
 | `hairburst.com` | Official Brand DTC (Master Catalog) | Shopify | 96 | 94 | **2** | https://hairburst.com |
-| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 86 | 85 | **1** | https://www.hollandandbarrett.com/shop/brands/hairburst/ |
-| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 32 | 32 | **0** | https://www.lookfantastic.com/c/brands/hairburst/ |
+| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 36 | 33 | **3** | https://www.hollandandbarrett.com/shop/brands/hairburst/ |
+| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 30 | 30 | **0** | https://www.lookfantastic.com/c/brands/hairburst/ |
 | `superdrug.com` | Tier 1 (Major UK Retailer) | Custom | 0 | 0 | **0** | https://www.superdrug.com/brand/hairburst |
