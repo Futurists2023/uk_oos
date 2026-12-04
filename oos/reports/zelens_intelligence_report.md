@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Zelens
 
-- **Generated:** 2026-11-29 22:44 UTC
+- **Generated:** 2026-12-04 14:01 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 82 (53 In Stock | **29 OOS**)
 - **Retailer Out-of-Stock Alerts:** **2** (**2 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,8 +12,8 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Zelens Emulsion D Fortifying Moisturiser 50ml | 50ml | £56.25 (Discounted -25% (was £75.00)) | £56.25 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **14d 7h (since 2026-11-15 15:43 UTC)** |
-| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £35.25 (Discounted -25% (was £47.00)) | £93.75 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **14d 7h (since 2026-11-15 15:43 UTC)** |
+| `lookfantastic.com` | Zelens Emulsion D Fortifying Moisturiser 50ml | 50ml | £75.00 (Full Price) | £75.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **18d 22h (since 2026-11-15 15:43 UTC)** |
+| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £47.00 (Below DTC RRP -62% (DTC £125.00)) | £125.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **18d 22h (since 2026-11-15 15:43 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -43,8 +43,8 @@
 | `zelens.com` | Tea Shot - Urban Defence Serum | 30ml | £108.00 | 2026-11-07T23:48:17+00:00 |
 | `zelens.com` | Tea Shot Travel - Urban Defence Serum | 10ml | £41.00 | 2026-11-07T23:48:17+00:00 |
 | `zelens.com` | The Age Defying Icons Set | Standard | £125.00 | 2026-10-28T15:09:35+00:00 |
-| `zelens.com` | Triple Action Eye Cream | 30ml | £80.00 | 2026-11-27T00:43:15+00:00 |
-| `zelens.com` | Z-22 - Ultimate Face Oil | Standard | £40.00 | 2026-11-07T23:48:17+00:00 |
+| `zelens.com` | Triple Action Eye Cream | 30ml | £160.00 | 2026-11-27T00:43:15+00:00 |
+| `zelens.com` | Z-22 - Ultimate Face Oil | Standard | £80.00 | 2026-11-07T23:48:17+00:00 |
 | `zelens.com` | Z-22 Travel - Ultimate Face Oil | 10ml | £28.00 | 2026-10-28T15:09:35+00:00 |
 
 ---
@@ -60,12 +60,12 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Zelens 3T Complex Anti-Ageing Cream 50ml | 50ml | £110.00 | 2026-11-29T22:44:30+00:00 |
-| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-11-29T22:44:30+00:00 |
-| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-11-29T22:44:30+00:00 |
-| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-11-29T22:43:55+00:00 |
-| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-11-29T22:43:55+00:00 |
-| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-11-29T22:43:55+00:00 |
+| `lookfantastic.com` | Zelens 3T Complex Anti-Ageing Cream 50ml | 50ml | £110.00 | 2026-12-04T14:01:34+00:00 |
+| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-12-04T14:01:34+00:00 |
+| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-12-04T14:01:34+00:00 |
+| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-12-04T14:01:01+00:00 |
+| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-12-04T14:01:01+00:00 |
+| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-12-04T14:01:01+00:00 |
 
 ---
 
