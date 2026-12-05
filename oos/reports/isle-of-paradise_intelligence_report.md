@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Isle of Paradise
 
-- **Generated:** 2026-12-01 02:08 UTC
+- **Generated:** 2026-12-05 07:57 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
 - **Total Tracked Variants:** 89 (78 In Stock | **11 OOS**)
 - **Retailer Out-of-Stock Alerts:** **4** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,10 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Moisturiser 280ml | 280ml | £11.90 (Discounted -30% (was £17.00)) | - | **Retail Exclusive OOS** | _None_ | **14d 19h (since 2026-11-16 06:38 UTC)** |
-| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Polish 230ml | 230ml | £12.60 (Discounted -30% (was £18.00)) | - | **Retail Exclusive OOS** | _None_ | **14d 19h (since 2026-11-16 06:38 UTC)** |
-| `lookfantastic.com` | Isle of Paradise Over it Magic Self-Tan Eraser 200ml | 200ml | £12.57 (Discounted -30% (was £17.95)) | - | **Retail Exclusive OOS** | _None_ | **14d 19h (since 2026-11-16 06:38 UTC)** |
-| `lookfantastic.com` | Isle of Paradise Pro Glow Spray Tan Mister | Standard | £7.67 (Discounted -30% (was £10.95)) | - | **Retail Exclusive OOS** | _None_ | **14d 19h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Moisturiser 280ml | 280ml | £17.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **19d 1h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Polish 230ml | 230ml | £18.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **19d 1h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Over it Magic Self-Tan Eraser 200ml | 200ml | £17.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **19d 1h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Pro Glow Spray Tan Mister | Standard | £10.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **19d 1h (since 2026-11-16 06:38 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -39,20 +39,20 @@
 | **Isle of Paradise Body Drops 75ml - Light** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Body Drops 75ml - Medium** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Express Mousse 200ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
-| **Glow Clear Self-Tanning Mousse** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £14.96 (-57% vs RRP); `lookfantastic.com` £13.97 (-60% vs RRP) | `boots.com`, `spacenk.com` |
+| **Glow Clear Self-Tanning Mousse** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £19.95 (-43% vs RRP); `lookfantastic.com` £19.95 (-43% vs RRP) | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Glow Clear Self-Tanning Mousse - Light 200ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
-| **Glow Clear Self-Tanning Mousse** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £14.97 (-57% vs RRP); `lookfantastic.com` £13.97 (-60% vs RRP) | `boots.com`, `spacenk.com` |
+| **Glow Clear Self-Tanning Mousse** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £19.96 (-43% vs RRP); `lookfantastic.com` £19.95 (-43% vs RRP) | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Gradual Daily Lotion - Light/Medium 250ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Gradual Daily Lotion - Medium/Dark 250ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Self Tanning Drops 2.0 Dark 30ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Self Tanning Drops 2.0 Light 30ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Self Tanning Drops 2.0 Medium 30ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
-| **Self-Tanning Mousse** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £16.46 (-53% vs RRP); `lookfantastic.com` £13.97 (-60% vs RRP) | `boots.com`, `spacenk.com` |
-| **Self-Tanning Mousse** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £16.46 (-53% vs RRP); `lookfantastic.com` £13.97 (-60% vs RRP) | `boots.com`, `spacenk.com` |
-| **Self-Tanning Mousse** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £16.46 (-53% vs RRP); `lookfantastic.com` £13.97 (-60% vs RRP) | `boots.com`, `spacenk.com` |
-| **Self-Tanning Water** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £16.46 (-53% vs RRP); `lookfantastic.com` £13.27 (-62% vs RRP) | `boots.com`, `spacenk.com` |
-| **Self-Tanning Water** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £16.46 (-53% vs RRP); `lookfantastic.com` £13.27 (-62% vs RRP) | `boots.com`, `spacenk.com` |
-| **Self-Tanning Water** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £16.46 (-53% vs RRP); `lookfantastic.com` £13.27 (-62% vs RRP) | `boots.com`, `spacenk.com` |
+| **Self-Tanning Mousse** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £21.95 (-37% vs RRP); `lookfantastic.com` £19.95 (-43% vs RRP) | `boots.com`, `spacenk.com` |
+| **Self-Tanning Mousse** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £21.95 (-37% vs RRP); `lookfantastic.com` £19.95 (-43% vs RRP) | `boots.com`, `spacenk.com` |
+| **Self-Tanning Mousse** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £21.95 (-37% vs RRP); `lookfantastic.com` £19.95 (-43% vs RRP) | `boots.com`, `spacenk.com` |
+| **Self-Tanning Water** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £21.95 (-37% vs RRP); `lookfantastic.com` £18.95 (-46% vs RRP) | `boots.com`, `spacenk.com` |
+| **Self-Tanning Water** | ✅ £35.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £21.95 (-37% vs RRP); `lookfantastic.com` £18.95 (-46% vs RRP) | `boots.com`, `spacenk.com` |
+| **Self-Tanning Water** | ⚠️ OOS (£35.00) | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £21.95 (-37% vs RRP); `lookfantastic.com` £18.95 (-46% vs RRP) | `boots.com`, `spacenk.com` |
 | **Isle of Paradise SPF 30 Body Mist 177ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise SPF 50 Face Fluid 50ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Isle of Paradise Sunny Serum 30ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
@@ -65,7 +65,7 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Isle of Paradise Double Sided Self Tan Mitt | Standard | £5.95 | 2026-12-01T02:08:24+00:00 |
+| `cultbeauty.co.uk` | Isle of Paradise Double Sided Self Tan Mitt | Standard | £5.95 | 2026-12-05T07:56:40+00:00 |
 
 ---
 

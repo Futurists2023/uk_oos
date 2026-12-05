@@ -1,8 +1,8 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: FACEGYM
 
-- **Generated:** 2026-11-30 08:35 UTC
+- **Generated:** 2026-12-05 07:50 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 73 (71 In Stock | **2 OOS**)
+- **Total Tracked Variants:** 75 (73 In Stock | **2 OOS**)
 - **Retailer Out-of-Stock Alerts:** **2** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **0**
 
@@ -12,8 +12,8 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | FaceGym Signature Skin Mini Kit (Worth £82.00) | Standard | £44.00 (Discounted -20% (was £55.00)) | - | **Retail Exclusive OOS** | _None_ | **36d 17h (since 2026-10-24 15:04 UTC)** |
-| `lookfantastic.com` | FaceGym Youth Reformer Firming Vitamin C and Nootropic Oil-in-Serum 30ml | 30ml | £64.40 (Discounted -30% (was £92.00)) | - | **Retail Exclusive OOS** | _None_ | **14d 11h (since 2026-11-15 21:16 UTC)** |
+| `cultbeauty.co.uk` | FaceGym Signature Skin Mini Kit (Worth £82.00) | Standard | £55.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **41d 16h (since 2026-10-24 15:04 UTC)** |
+| `lookfantastic.com` | FaceGym Youth Reformer Firming Vitamin C and Nootropic Oil-in-Serum 30ml | 30ml | £73.60 (Discounted -20% (was £92.00)) | - | **Retail Exclusive OOS** | _None_ | **19d 10h (since 2026-11-15 21:16 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -37,6 +37,7 @@ _100% of active products on the official Brand DTC storefront are currently In S
 | **ISAMAYA x FaceGym Sculpt 01** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **FaceGym Liftwear Lift and Brighten Vitamin C and Bioferment Gel-Cream 50ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **FaceGym LIGHTWEAR LED Face Mask** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
+| **FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **FaceGym Multi-Sculpt High Performance Contouring Tool** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **FaceGym Pro - Electrical Muscle Stimulation Device** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **FaceGym Skin Changer 2-in-1 Exfoliating Succinic Acid and Pumpkin Extract Essence Toner 100ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
@@ -56,7 +57,7 @@ _No removed variants detected yet._
 
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 22 | 21 | **1** | https://www.cultbeauty.co.uk/c/brands/facegym/ |
-| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 28 | 27 | **1** | https://www.lookfantastic.com/c/brands/facegym/ |
+| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 23 | 22 | **1** | https://www.cultbeauty.co.uk/c/brands/facegym/ |
+| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 29 | 28 | **1** | https://www.lookfantastic.com/c/brands/facegym/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 23 | 23 | **0** | https://www.spacenk.com/uk/brands/f/facegym |
 | `uk.facegym.com` | Official Brand DTC (Master Catalog) | Shopify | 0 | 0 | **0** | https://uk.facegym.com |
