@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: ORDO
 
-- **Generated:** 2026-12-04 01:13 UTC
+- **Generated:** 2026-12-06 22:50 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 827 (258 In Stock | **569 OOS**)
+- **Total Tracked Variants:** 826 (246 In Stock | **580 OOS**)
 - **Retailer Out-of-Stock Alerts:** **5** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **78**
+- **Removed / Delisted Variants:** **81**
 
 ---
 
@@ -12,27 +12,34 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `hollandandbarrett.com` | ORDO Hydro Sonic Water Flosser Charcoal Grey | Standard | £39.99 (Discounted -33% (was £59.99)) | £39.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **0h (first detected 2026-12-04 01:13 UTC)** |
-| `hollandandbarrett.com` | ORDO Sonic Brush Heads Pearl Violet x 2 | Standard | £7.99 (Discounted -20% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **7d 11h (since 2026-11-26 14:01 UTC)** |
-| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 2 | Standard | £7.99 (Discounted -20% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **36d 19h (since 2026-10-28 05:47 UTC)** |
-| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 4 | Standard | £15.00 (Discounted -25% (was £20.00)) | - | **Retail Exclusive OOS** | _None_ | **28d 3h (since 2026-11-05 22:02 UTC)** |
-| `lookfantastic.com` | ORDO Sonic+ Electric Toothbrush & Charging Travel Case - Pearl Violet | Standard | £65.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-04 01:13 UTC)** |
+| `hollandandbarrett.com` | ORDO Hydro Sonic Water Flosser Charcoal Grey | Standard | £39.99 (Discounted -33% (was £59.99)) | £39.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **2d 21h (since 2026-12-04 01:13 UTC)** |
+| `hollandandbarrett.com` | ORDO Sonic Brush Heads Pearl Violet x 2 | Standard | £7.99 (Discounted -20% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **10d 8h (since 2026-11-26 14:01 UTC)** |
+| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 2 | Standard | £7.99 (Discounted -20% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **39d 17h (since 2026-10-28 05:47 UTC)** |
+| `hollandandbarrett.com` | ORDO Sonic Brush Heads White Silver x 4 | Standard | £15.00 (Discounted -25% (was £20.00)) | - | **Retail Exclusive OOS** | _None_ | **31d 0h (since 2026-11-05 22:02 UTC)** |
+| `lookfantastic.com` | ORDO Sonic+ Electric Toothbrush & Charging Travel Case - Pearl Violet | Standard | £65.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **2d 21h (since 2026-12-04 01:13 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
 | Official DTC Store | Product | Size / Variant | DTC RRP | First Seen OOS |
 |---|---|---|---|---|
+| `ordolife.com` | Brush + Floss Bundle: Sonic+ & Hydro Sonic Flosser, Free Heads for a Year | Pearl Violet | £90.00 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | Mega Bundle - Pearl Violet | Standard | £79.99 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | ORDO Travel Topper and Sonic Brush Head - Squishmallows Cam | Standard | £6.99 | 2026-11-15T06:35:23+00:00 |
 | `ordolife.com` | ORDO Travel Topper and Sonic Brush Head - Squishmallows Patty | Standard | £6.99 | 2026-11-23T14:41:51+00:00 |
 | `ordolife.com` | ORDO USB Flash Drive - 32GB | Standard | £9.99 | 2026-10-28T05:46:35+00:00 |
+| `ordolife.com` | Ordo Hydro Sonic Water Flosser & 3x Floss Tips Dental Selection Bundle - Pearl Violet | Standard | £54.99 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | Ordo Hydro Sonic Water Flosser - Pearl Violet | Standard | £39.99 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | Ordo Hydro Sonic Water Flosser - Pearl Violet & Mouthwash Concentrate Bundle | Standard | £44.99 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head Arctic Blue — Ocean 4x | Standard | £9.99 | 2026-11-12T16:57:02+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head Arctic Blue — Ocean 8x | Standard | £19.50 | 2026-11-12T16:57:02+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head White — Snow 1x | Standard | £5.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic Brush Head White — Snow 1x | Standard | £5.00 | 2026-11-15T06:35:23+00:00 |
-| `ordolife.com` | Ordo Sonic Brush Head White — Snow 2x | Standard | £7.99 | 2026-11-29T13:26:53+00:00 |
 | `ordolife.com` | Ordo Sonic Edge Rechargeable Toothbrush - Lime Sorbet | Standard | £9.99 | 2026-11-15T06:35:23+00:00 |
 | `ordolife.com` | Ordo Sonic Edge Rechargeable Toothbrush - Paradise Pink | Standard | £9.99 | 2026-12-04T01:12:50+00:00 |
+| `ordolife.com` | Ordo Sonic Kids Battery Toothbrush - Squishmallows Apollo | Standard | £12.50 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | Ordo Sonic Kids Rechargeable Toothbrush - Squishmallows Zozo | Standard | £29.99 | 2026-11-15T06:35:23+00:00 |
+| `ordolife.com` | Ordo Sonic+ Toothbrush & Hydro Sonic Water Flosser - Pearl Violet | Standard | £79.99 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | Ordo Sonic+ Toothbrush & Hydro Sonic Water Flosser - Pearl Violet | Standard | £79.99 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Apricot | Ball / Diamond / Small | £109.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Apricot | Ball / Diamond / Medium | £109.99 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo Sonic+ Toothbrush & {access}ories Handle - Apricot | Ball / Diamond / Large | £109.99 | 2026-10-28T05:46:35+00:00 |
@@ -578,12 +585,16 @@
 | `ordolife.com` | Ordo {access}ories Handle - Violet | Triangular / Vertical / Small | £50.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo {access}ories Handle - Violet | Triangular / Vertical / Medium | £50.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Ordo {access}ories Handle - Violet | Triangular / Vertical / Large | £50.00 | 2026-10-28T05:46:35+00:00 |
+| `ordolife.com` | Sonic+ & Flosser Duo | Pearl Violet | £79.99 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | White/Silver | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Charcoal Grey | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Rose Gold | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Mint Green | £7.95 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | Sonic+ Charging Base | Pearl Violet | £7.95 | 2026-10-28T05:46:35+00:00 |
+| `ordolife.com` | The Signature Bundle | Pearl Violet | £84.99 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | The Signature Bundle USA | Pearl Violet | £90.00 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | The Signature Bundle USA | Arctic Blue | £90.00 | 2026-11-12T16:57:02+00:00 |
+| `ordolife.com` | The Signature Bundle USA | Charcoal Grey | £90.00 | 2026-12-06T22:49:46+00:00 |
 | `ordolife.com` | The Signature Bundle USA | White/Silver | £90.00 | 2026-10-28T05:46:35+00:00 |
 | `ordolife.com` | The Sonic Kids Bundle | Standard | £62.99 | 2026-10-28T05:46:35+00:00 |
 
@@ -601,84 +612,87 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `hollandandbarrett.com` | 18+ Dr Organic Dr Organic Pro Collagen Plus Bakuchiol Moisturiser | Standard | £11.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 18+ Vital Proteins Vital Proteins Collagen+Creatine Electrolytes Unflavoured 352g 45% Off | 352g | £21.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4 HESH Black Seed Oil, Natural Immune and Anti-Inflammatory Support, Cold Pressed, 2+% Thymoquinone 100ml | 100ml | £12.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.45 Dr Organic Royal Jelly Leg & Vein Cream 200ml 40% Off | 200ml | £7.19 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.45 Nature Spell Pumpkin Hair Oil 150ml 30% Off | 150ml | £5.60 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.5 Hydréa London Extra Tough Hand & Nail Brush with Cactus Bristle | Standard | £6.29 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.54 Noughty Hello Curls Define and Reshape Curl Primer 200ml | 200ml | £9.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.56 Noughty Get Set Grow Thickening Conditioner 250ml | 250ml | £8.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.56 Noughty Wave Hello Curl Scrunching Jelly 200ml 25% Off | 200ml | £6.74 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.62 The Humble Co Stainless Steel Tongue Scraper 30% Off | Standard | £3.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.64 Noughty Wave Hello Curl Defining Taming Cream 150ml | 150ml | £8.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.67 Noughty Detox Dynamo Clarifying Shampoo 250ml 25% Off | 250ml | £6.74 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.68 Fushi Organic Shea Butter Original 200g | 200g | £21.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.68 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off | 567g | £37.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.75 Nature Spell Rosemary Oil for Hair 150ml Buy 1 Get 1 Half Price | 150ml | £8.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.76 Dr Organic Manuka Honey Hand Cream 125ml 40% Off | 125ml | £4.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.78 Holland & Barrett Cold-Pressed Castor Oil 250ml Buy 1 Get 1 Free | 250ml | £8.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.79 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock | Standard | £60.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.85 Noughty Microfibre Hair Towel Wrap The Purple One | Standard | £13.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 4.85 Weleda Skin Food Lotion 250ml 25% Off | 250ml | £11.21 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Margaret Dabbs London Crystal Nail File & Cover | Standard | £20.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Margaret Dabbs London Luxury Hemp Socks 35% Off | Standard | £7.80 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Margaret Dabbs London Nourishing Nail & Cuticle Serum Pen 15ml | 15ml | £15.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Margaret Dabbs London PURE Repairing Hand Cream 75 ml 35% Off | 75 ml | £11.70 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 New Leaf Products Iodine - Potassium Iodine 500mcg per serving 180 Tablets 14% Off | 180 Tablets | £10.36 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Caring Hand Cream 75ml | 75ml | £9.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Caring Skin Fix 50ml 30% Off | 50ml | £10.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 300ml | 300ml | £19.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 75ml 30% Off | 75ml | £6.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Dose & Co Dose & Co Collagen Creamer Manuka Honey 340 g | 340 g | £18.19 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Dose & Co Dose & Co Marine Peptides 221g | 221g | £21.44 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | FYX FYX Collagen Water Berry 6x 400ml | 400ml | £10.50 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Freja Freja Collagen Protein Shake - Vanilla 300g | 300g | £17.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Bovine Collagen 3000mg 30 Tablets | 30 Tablets | £3.69 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml | 45ml | £18.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | New Nordic New Nordic Collagen Filler 60 Tablets | 60 Tablets | £18.89 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | New Nordic New Nordic Collagen Shot 15 Sachets | 15 Sachets | £17.04 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | New Nordic New Nordic Collagen Shot Plus Pigment Clear Blackcurrant 15 Sachets | 15 Sachets | £24.48 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Nursem Caring Hand Wash 300ml 30% Off | 300ml | £6.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | ORDO Mega Bundle White Silver | Standard | £149.98 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | ORDO Sonic Edge Lime Sorbet | Standard | £10.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | ORDO Sonic Edge Paradise Pink | Standard | £9.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Q+A Q+A Collagen Body Butter 200ml | 200ml | £8.40 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Q+A Q+A Collagen Body Oil 150ml | 150ml | £8.40 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Q+A Q+A Collagen Cleansing Balm 125ml | 125ml | £8.40 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Q+A Q+A Collagen Face Cream 50g | 50g | £8.75 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Q+A Q+A Collagen Facial Serum 30 ml | 30 ml | £8.75 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Q+A Q+A Collagen Lip Balm 10 ml | 10 ml | £4.55 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Sixways Sixways Wild Marine Collagen 196g | 196g | £32.24 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Swedish Collagen Swedish Collagen Deluxe Day Cream 50ml | 50ml | £17.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vital Proteins Vital Proteins Beauty Collagen Strawberry Lemon Flavour 271g | 271g | £24.74 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vital Proteins Vital Proteins Collagen Peptides Cocoa Flavour 297g | 297g | £18.14 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vital Proteins Vital Proteins Collagen Peptides Unflavoured 284g | 284g | £16.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vital Proteins Vital Proteins Collagen Peptides Unflavoured Powder 10 Sachets | 10 Sachets | £10.89 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vital Proteins Vital Proteins Marine Collagen Unflavoured Powder 221g | 221g | £24.63 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vitawell Vitawell Collagen & Vitamin C Gummies 50s | Standard | £4.80 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vow Nutrition Vow Nutrition Collagen Chews Cherry | Standard | £14.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Vow Nutrition Vow Nutrition Collagen Chews Tropical | Standard | £14.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Berry Flavour 14 Sachets | 14 Sachets | £16.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Berry Flavour 30 Sachets | 30 Sachets | £30.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Mango & Peach Flavour 30 Sachets | 30 Sachets | £30.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Variety Pack 14 Sachets | 14 Sachets | £16.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Variety Pack 30 Sachets | 30 Sachets | £30.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg, Mango Peach Flavour - 14x15ml Liquid Sachets | 15ml | £16.49 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Super Strength Marine Collagen 11,000mg 14 Sachets | 14 Sachets | £21.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Super Strength Marine Collagen 11,000mg Blackcurrant Flavour 14 Sachet | Standard | £20.00 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Super Strength Marine Collagen 11,000mg Variety Pack 30 Sachets | 30 Sachets | £39.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | Zooki Zooki Super Strength Zooki Marine Collagen 11,000mg, Sour Cherry Flavour - 14x18.5ml Liquid Sachets | 5ml | £21.99 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | ZÖHI ZÖHI Collagen Bar Milk Chocolate & Caramel 50g | 50g | £2.02 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | ZÖHI ZÖHI Collagen Bar Milk Chocolate & Raspberry 50g | 50g | £2.02 | 2026-12-04T01:13:26+00:00 |
-| `hollandandbarrett.com` | ZÖHI ZÖHI Collagen Bar Milk Chocolate & Vanilla 50g | 50g | £2.02 | 2026-12-04T01:13:26+00:00 |
-| `lookfantastic.com` | ORDO Sonic Brush Heads - White/Silver — Snow - 4 Pack | Standard | £18.00 | 2026-12-04T01:13:42+00:00 |
-| `lookfantastic.com` | ORDO Sonic+ Electric Toothbrush - White/Silver | Standard | £60.00 | 2026-12-04T01:13:42+00:00 |
-| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - Rose Gold | Standard | £60.00 | 2026-12-04T01:13:42+00:00 |
-| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - White/Silver | Standard | £62.00 | 2026-12-04T01:13:42+00:00 |
-| `ordolife.com` | Ordo Complete Care Toothpaste | Travel (25ml) | £2.50 | 2026-12-04T01:12:50+00:00 |
-| `ordolife.com` | Ordo Sonic Brush Head White — Snow 8x | Standard | £19.50 | 2026-12-04T01:12:50+00:00 |
-| `ordolife.com` | Sonic Kids + a Free Sonic Edge | Standard | £34.99 | 2026-12-04T01:12:50+00:00 |
+| `hollandandbarrett.com` | 18+ Dr Organic Dr Organic Pro Collagen Plus Bakuchiol Moisturiser | Standard | £11.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 18+ Vital Proteins Vital Proteins Collagen+Creatine Electrolytes Unflavoured 352g 45% Off | 352g | £21.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4 HESH Black Seed Oil, Natural Immune and Anti-Inflammatory Support, Cold Pressed, 2+% Thymoquinone 100ml | 100ml | £12.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.36 Margaret Dabbs London PURE Nail Strengthening Treatment 9ml 35% Off | 9ml | £10.40 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.45 Nature Spell Pumpkin Hair Oil 150ml 30% Off | 150ml | £5.60 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.5 Hydréa London Extra Tough Hand & Nail Brush with Cactus Bristle | Standard | £6.29 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.54 Noughty Hello Curls Define and Reshape Curl Primer 200ml | 200ml | £9.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.56 Noughty Get Set Grow Thickening Conditioner 250ml | 250ml | £8.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.56 Noughty Wave Hello Curl Scrunching Jelly 200ml 25% Off | 200ml | £6.74 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.59 Noughty Get Set Grow Thickening Shampoo 250ml Buy 1 Get 1 Free | 250ml | £8.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.62 The Humble Co Stainless Steel Tongue Scraper 30% Off | Standard | £3.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.64 Noughty Wave Hello Curl Defining Taming Cream 150ml | 150ml | £8.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.67 Noughty Detox Dynamo Clarifying Shampoo 250ml 25% Off | 250ml | £6.74 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.68 Fushi Organic Shea Butter Original 200g | 200g | £21.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.68 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off | 567g | £37.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.75 Nature Spell Rosemary Oil for Hair 150ml Buy 1 Get 1 Half Price | 150ml | £8.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.76 Dr Organic Manuka Honey Hand Cream 125ml 40% Off | 125ml | £4.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.78 Holland & Barrett Cold-Pressed Castor Oil 250ml Buy 1 Get 1 Free | 250ml | £8.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.79 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock | Standard | £60.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.81 Noughty Microfibre Hair Towel Wrap The Hot Pink One Buy 1 Get 1 Free | Standard | £13.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.85 Noughty Microfibre Hair Towel Wrap The Purple One | Standard | £13.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 4.85 Weleda Skin Food Lotion 250ml 25% Off | 250ml | £11.21 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London Crystal Nail File & Cover | Standard | £20.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London Luxury Hemp Socks 35% Off | Standard | £7.80 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London Nourishing Nail & Cuticle Serum Pen 15ml | 15ml | £15.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Margaret Dabbs London PURE Repairing Hand Cream 75 ml 35% Off | 75 ml | £11.70 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 New Leaf Products Iodine - Potassium Iodine 500mcg per serving 180 Tablets 14% Off | 180 Tablets | £10.36 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Caring Hand Cream 75ml | 75ml | £9.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Caring Skin Fix 50ml 30% Off | 50ml | £10.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 300ml | 300ml | £19.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | 5 Nursem Unfragranced Caring Hand Cream 75ml 30% Off | 75ml | £6.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Dose & Co Dose & Co Collagen Creamer Manuka Honey 340 g | 340 g | £18.19 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Dose & Co Dose & Co Marine Peptides 221g | 221g | £21.44 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | FYX FYX Collagen Water Berry 6x 400ml | 400ml | £10.50 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Freja Freja Collagen Protein Shake - Vanilla 300g | 300g | £17.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Bovine Collagen 3000mg 30 Tablets | 30 Tablets | £3.69 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Lyfe Focus LyfeFocus Acupressure Mat & Pillow Black 20% Off | Standard | £27.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml | 45ml | £18.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | New Nordic New Nordic Collagen Filler 60 Tablets | 60 Tablets | £18.89 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | New Nordic New Nordic Collagen Shot 15 Sachets | 15 Sachets | £17.04 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | New Nordic New Nordic Collagen Shot Plus Pigment Clear Blackcurrant 15 Sachets | 15 Sachets | £24.48 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Nursem Caring Hand Wash 300ml 30% Off | 300ml | £6.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | ORDO Mega Bundle White Silver | Standard | £149.98 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | ORDO Sonic Edge Lime Sorbet | Standard | £10.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | ORDO Sonic Edge Paradise Pink | Standard | £9.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Collagen Body Butter 200ml | 200ml | £8.40 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Collagen Body Oil 150ml | 150ml | £8.40 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Collagen Cleansing Balm 125ml | 125ml | £8.40 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Collagen Face Cream 50g | 50g | £8.75 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Collagen Facial Serum 30 ml | 30 ml | £8.75 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Q+A Q+A Collagen Lip Balm 10 ml | 10 ml | £4.55 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Sixways Sixways Wild Marine Collagen 196g | 196g | £32.24 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Swedish Collagen Swedish Collagen Deluxe Day Cream 50ml | 50ml | £17.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vital Proteins Vital Proteins Beauty Collagen Strawberry Lemon Flavour 271g | 271g | £24.74 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vital Proteins Vital Proteins Collagen Peptides Cocoa Flavour 297g | 297g | £18.14 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vital Proteins Vital Proteins Collagen Peptides Unflavoured 284g | 284g | £16.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vital Proteins Vital Proteins Collagen Peptides Unflavoured Powder 10 Sachets | 10 Sachets | £10.89 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vital Proteins Vital Proteins Marine Collagen Unflavoured Powder 221g | 221g | £24.63 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vitawell Vitawell Collagen & Vitamin C Gummies 50s | Standard | £4.80 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vow Nutrition Vow Nutrition Collagen Chews Cherry | Standard | £14.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Vow Nutrition Vow Nutrition Collagen Chews Tropical | Standard | £14.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Berry Flavour 14 Sachets | 14 Sachets | £16.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Berry Flavour 30 Sachets | 30 Sachets | £30.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Mango & Peach Flavour 30 Sachets | 30 Sachets | £30.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Variety Pack 14 Sachets | 14 Sachets | £16.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg Variety Pack 30 Sachets | 30 Sachets | £30.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Marine Collagen 5,000mg, Mango Peach Flavour - 14x15ml Liquid Sachets | 15ml | £16.49 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Super Strength Marine Collagen 11,000mg 14 Sachets | 14 Sachets | £21.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Super Strength Marine Collagen 11,000mg Blackcurrant Flavour 14 Sachet | Standard | £20.00 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Super Strength Marine Collagen 11,000mg Variety Pack 30 Sachets | 30 Sachets | £39.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | Zooki Zooki Super Strength Zooki Marine Collagen 11,000mg, Sour Cherry Flavour - 14x18.5ml Liquid Sachets | 5ml | £21.99 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | ZÖHI ZÖHI Collagen Bar Milk Chocolate & Caramel 50g | 50g | £2.02 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | ZÖHI ZÖHI Collagen Bar Milk Chocolate & Raspberry 50g | 50g | £2.02 | 2026-12-06T22:50:27+00:00 |
+| `hollandandbarrett.com` | ZÖHI ZÖHI Collagen Bar Milk Chocolate & Vanilla 50g | 50g | £2.02 | 2026-12-06T22:50:27+00:00 |
+| `lookfantastic.com` | ORDO Sonic Brush Heads - White/Silver — Snow - 4 Pack | Standard | £18.00 | 2026-12-06T22:50:45+00:00 |
+| `lookfantastic.com` | ORDO Sonic+ Electric Toothbrush - White/Silver | Standard | £60.00 | 2026-12-06T22:50:45+00:00 |
+| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - Rose Gold | Standard | £60.00 | 2026-12-06T22:50:45+00:00 |
+| `lookfantastic.com` | ORDO Sonic+ Toothbrush & Charging Travel Case - White/Silver | Standard | £62.00 | 2026-12-06T22:50:45+00:00 |
+| `ordolife.com` | Ordo Complete Care Toothpaste | Travel (25ml) | £2.50 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | Ordo Sonic Brush Head White — Snow 8x | Standard | £19.50 | 2026-12-06T22:49:46+00:00 |
+| `ordolife.com` | Sonic Kids + a Free Sonic Edge | Standard | £34.99 | 2026-12-06T22:49:46+00:00 |
 
 ---
 
@@ -687,6 +701,6 @@
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/ordo |
-| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 45 | 41 | **4** | https://www.hollandandbarrett.com/shop/brands/ordo/ |
+| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | HollandAndBarrett | 44 | 40 | **4** | https://www.hollandandbarrett.com/shop/brands/ordo/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 10 | 9 | **1** | https://www.lookfantastic.com/c/brands/ordo/ |
-| `ordolife.com` | Official Brand DTC (Master Catalog) | Shopify | 772 | 208 | **564** | https://ordolife.com |
+| `ordolife.com` | Official Brand DTC (Master Catalog) | Shopify | 772 | 197 | **575** | https://ordolife.com |
