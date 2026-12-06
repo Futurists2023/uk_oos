@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Laboratory Perfumes
 
-- **Generated:** 2026-12-02 21:48 UTC
+- **Generated:** 2026-12-06 13:35 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 41 (37 In Stock | **4 OOS**)
 - **Retailer Out-of-Stock Alerts:** **4** (**4 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,10 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Laboratory Perfumes Amber Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **3d 20h (since 2026-11-29 01:21 UTC)** |
-| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **0h (first detected 2026-12-02 21:48 UTC)** |
-| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Soap 150g | 150g | £17.00 (Full Price) | £16.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **3d 20h (since 2026-11-29 01:21 UTC)** |
-| `cultbeauty.co.uk` | Laboratory Perfumes Samphire Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **0h (first detected 2026-12-02 21:48 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Amber Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **7d 12h (since 2026-11-29 01:21 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **3d 15h (since 2026-12-02 21:48 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Soap 150g | 150g | £17.00 (Full Price) | £16.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **7d 12h (since 2026-11-29 01:21 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Samphire Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **3d 15h (since 2026-12-02 21:48 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -37,10 +37,10 @@ _100% of active products on the official Brand DTC storefront are currently In S
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Laboratory Perfumes Amber Soap 150g | 150g | £12.75 | 2026-12-02T21:48:14+00:00 |
-| `lookfantastic.com` | Laboratory Perfumes Amber Eau de Toilette 100ml | 100ml | £76.50 | 2026-12-02T21:48:35+00:00 |
-| `lookfantastic.com` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £63.00 | 2026-12-02T21:48:35+00:00 |
-| `lookfantastic.com` | Laboratory Perfumes Samphire Eau de Toilette 100ml | 100ml | £63.00 | 2026-12-02T21:48:35+00:00 |
+| `cultbeauty.co.uk` | Laboratory Perfumes Amber Soap 150g | 150g | £12.75 | 2026-12-06T13:35:31+00:00 |
+| `lookfantastic.com` | Laboratory Perfumes Amber Eau de Toilette 100ml | 100ml | £76.50 | 2026-12-06T13:35:51+00:00 |
+| `lookfantastic.com` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £63.00 | 2026-12-06T13:35:51+00:00 |
+| `lookfantastic.com` | Laboratory Perfumes Samphire Eau de Toilette 100ml | 100ml | £63.00 | 2026-12-06T13:35:51+00:00 |
 
 ---
 
