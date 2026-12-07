@@ -1,17 +1,17 @@
 {
   "brand": "Hair Gain",
   "brand_slug": "hair-gain",
-  "generated_at": "2026-12-05T07:52:08+00:00",
+  "generated_at": "2026-12-07T22:09:48+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 128,
-    "in_stock_skus_variants": 126,
+    "total_listed_skus_variants": 136,
+    "in_stock_skus_variants": 134,
     "out_of_stock_skus_variants": 2,
     "retail_out_of_stock_variants": 2,
     "unforced_retail_outages": 1,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 149
+    "silent_removed_skus": 144
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:09:39+00:00",
-      "last_seen_at": "2026-12-05T07:51:52+00:00",
+      "last_seen_at": "2026-12-07T22:09:30+00:00",
       "first_seen_oos_at": "2026-12-05T07:51:52+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 07:51 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 14h (since 2026-12-05 07:51 UTC)",
+      "days_oos": 2.6,
       "price_note": "Discounted -30% (was £14.50)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -61,12 +61,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:09:39+00:00",
-      "last_seen_at": "2026-12-05T07:51:52+00:00",
+      "last_seen_at": "2026-12-07T22:09:30+00:00",
       "first_seen_oos_at": "2026-12-05T07:51:52+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 07:51 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 14h (since 2026-12-05 07:51 UTC)",
+      "days_oos": 2.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -91,12 +91,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:09:39+00:00",
-      "last_seen_at": "2026-12-05T07:51:52+00:00",
+      "last_seen_at": "2026-12-07T22:09:30+00:00",
       "first_seen_oos_at": "2026-12-05T07:51:52+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 07:51 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 14h (since 2026-12-05 07:51 UTC)",
+      "days_oos": 2.6,
       "price_note": "Discounted -30% (was £14.50)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -122,12 +122,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:09:39+00:00",
-      "last_seen_at": "2026-12-05T07:51:52+00:00",
+      "last_seen_at": "2026-12-07T22:09:30+00:00",
       "first_seen_oos_at": "2026-12-05T07:51:52+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 07:51 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 14h (since 2026-12-05 07:51 UTC)",
+      "days_oos": 2.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -242,7 +242,7 @@
       "normalized_key": "comb",
       "product_family": "Hair Gain Comb",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 23.0,
+      "dtc_rrp": 11.95,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -256,10 +256,7 @@
         "boots.com",
         "hollandandbarrett.com"
       ],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £11.95 (-48% vs RRP)",
-        "`lookfantastic.com` £11.95 (-48% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "gummies_60_gummies",
@@ -445,7 +442,7 @@
       "normalized_key": "scalp_massager",
       "product_family": "Scalp Massager",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 22.0,
+      "dtc_rrp": 11.5,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -459,10 +456,7 @@
         "boots.com",
         "hollandandbarrett.com"
       ],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £11.50 (-48% vs RRP)",
-        "`lookfantastic.com` £11.50 (-48% vs RRP)"
-      ]
+      "undercut_alerts": []
     }
   ],
   "silent_removals": [
@@ -485,7 +479,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::superself-organic-matcha-green-tea-powder-ceremonial-grade-120g-6100022705",
@@ -506,7 +500,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -527,7 +521,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -548,7 +542,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -569,7 +563,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -590,7 +584,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -611,7 +605,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
@@ -632,7 +626,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -653,7 +647,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-complete-shake-strawberry-1-28-kg-6100025914",
@@ -674,7 +668,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -695,7 +689,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-fibre-complex-300-g-6100028186",
@@ -716,7 +710,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -737,7 +731,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -758,7 +752,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-shake-banana-7-x-57-g-6100020843",
@@ -779,7 +773,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -800,7 +794,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -821,7 +815,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -842,7 +836,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -863,7 +857,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -884,7 +878,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -905,7 +899,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -926,7 +920,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -947,7 +941,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::bloom-creatine-stick-10-sachets-6100029277",
@@ -968,7 +962,7 @@
       "last_seen_at": "2026-10-28T21:18:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T21:18:27+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-slim-tea-60014637",
@@ -989,7 +983,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -1010,7 +1004,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -1031,7 +1025,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::liquid-i-v-hydration-electrolyte-powder-mix-passion-fruit-3-sachets-6100013831",
@@ -1052,7 +1046,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::liquid-i-v-hydration-electrolyte-powder-mix-6100016855",
@@ -1073,7 +1067,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::miya-nutrition-purest-creatine-5000-mg-150-g-6102014521",
@@ -1094,7 +1088,7 @@
       "last_seen_at": "2026-11-24T15:05:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T15:05:13+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::neocell-advanced-hyaluronic-acid-400mg-90-capsules-6100025714",
@@ -1115,7 +1109,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::spacegoods-rainbow-dust-chocolate-240g-6100002032",
@@ -1136,7 +1130,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::spacegoods-rainbow-dust-coffee-caramel-240g-6100017168",
@@ -1157,7 +1151,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::the-herbtender-focus-clarity-with-lions-mane-and-holy-basil-60-vegan-capsules-6100003985",
@@ -1178,7 +1172,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-cbd-brains-oil-1000mg-60051847",
@@ -1199,7 +1193,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-cbd-brains-cbd-oil-500mg-60051846",
@@ -1220,7 +1214,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::yfood-classic-choco-drink-6100152408",
@@ -1241,7 +1235,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::yfood-cold-brew-coffee-drink-6100150009",
@@ -1262,7 +1256,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::yfood-fresh-berry-drink-6100152405",
@@ -1283,7 +1277,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::yfood-happy-banana-drink-6100150014",
@@ -1304,7 +1298,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::yfood-smooth-vanilla-drink-6100147989",
@@ -1325,7 +1319,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::zooki-creatine-for-men-powder-wild-berry-flavour-7-sachets-6100014345",
@@ -1346,7 +1340,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::philip-kingsley-density-scalp-drops-85ml-6100007106",
@@ -1367,7 +1361,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-digest-debloat-100ml-6102036561",
@@ -1388,7 +1382,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::philip-kingsley-swimcap-water-resistant-mask-100ml-6100007092",
@@ -1409,7 +1403,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::philip-kingsley-finishing-touch-frizz-fighting-gloss-50ml-6100007105",
@@ -1430,7 +1424,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::philip-kingsley-moisture-extreme-shampoo-250ml-6100007112",
@@ -1451,7 +1445,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::philip-kingsley-moisture-extreme-conditioner-200ml-6100007110",
@@ -1472,7 +1466,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-advanced-multi-nutrient-120-capsules-6102111115",
@@ -1493,7 +1487,7 @@
       "last_seen_at": "2026-11-01T20:43:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T20:43:10+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-biome-restore-30-capsules-6100029088",
@@ -1514,28 +1508,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hair-gain::artah-cellular-hydration-250g-6102036552",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hair Gain",
-      "product_title": "ARTAH Cellular Hydration 250g",
-      "variant_title": "250g",
-      "normalized_product_key": "artah_cellular_hydration",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/artah-cellular-hydration-250g-6102036552",
-      "sku_code": "artah-cellular-hydration-250g-6102036552",
-      "current_price": 32.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 32.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-26T21:09:39+00:00",
-      "last_seen_at": "2026-11-30T08:36:35+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-core-pregnancy-6102036600",
@@ -1556,7 +1529,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-core-prenatal-90-capsules-6100029089",
@@ -1577,28 +1550,7 @@
       "last_seen_at": "2026-11-01T20:43:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T20:43:10+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hair-gain::artah-essential-creatine-200g-6102036540",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hair Gain",
-      "product_title": "ARTAH Essential Creatine 200g",
-      "variant_title": "200g",
-      "normalized_product_key": "artah_essential_creatine",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/artah-essential-creatine-200g-6102036540",
-      "sku_code": "artah-essential-creatine-200g-6102036540",
-      "current_price": 28.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 28.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T21:18:27+00:00",
-      "last_seen_at": "2026-11-30T08:36:35+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-essential-d3-k2-30-capsules-6102036521",
@@ -1619,7 +1571,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::artah-essential-magnesium-60-capsules-6102036580",
@@ -1640,70 +1592,7 @@
       "last_seen_at": "2026-11-01T20:43:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T20:43:10+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hair-gain::artah-essential-omegas-60-capsules-6102036523",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hair Gain",
-      "product_title": "ARTAH Essential Omegas 60 Capsules",
-      "variant_title": "60 Capsules",
-      "normalized_product_key": "artah_essential_omegas",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/artah-essential-omegas-60-capsules-6102036523",
-      "sku_code": "artah-essential-omegas-60-capsules-6102036523",
-      "current_price": 32.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 32.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T21:18:27+00:00",
-      "last_seen_at": "2026-11-10T22:00:57+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-10T22:00:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hair-gain::artah-g-i-cleanse-60-capsules-6100029090",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hair Gain",
-      "product_title": "ARTAH G.I. Cleanse 60 Capsules 15% Off",
-      "variant_title": "60 Capsules",
-      "normalized_product_key": "artah_g_i_cleanse_15_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/artah-g-i-cleanse-60-capsules-6100029090",
-      "sku_code": "artah-g-i-cleanse-60-capsules-6100029090",
-      "current_price": 32.3,
-      "compare_at_price": 38.0,
-      "last_in_stock_price": 32.3,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T21:18:27+00:00",
-      "last_seen_at": "2026-11-30T08:36:35+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hair-gain::artah-skin-clinic-90-capsules-6102036548",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hair Gain",
-      "product_title": "ARTAH Skin Clinic 90 Capsules",
-      "variant_title": "90 Capsules",
-      "normalized_product_key": "artah_skin_clinic",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/artah-skin-clinic-90-capsules-6102036548",
-      "sku_code": "artah-skin-clinic-90-capsules-6102036548",
-      "current_price": 45.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 45.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T21:18:27+00:00",
-      "last_seen_at": "2026-11-30T08:36:35+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-complete-hydration-mango-ginger-14-x-3-g-6100028188",
@@ -1724,7 +1613,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -1745,7 +1634,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::applied-nutrition-berberine-1000mg-x-60-capsules-6100003119",
@@ -1766,7 +1655,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::applied-nutrition-x-coleen-rooney-immunity-support-blood-orange-grapefruit-flavour-14-x-5g-sachets-6100006187",
@@ -1787,7 +1676,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::applied-nutrition-joint-complex-support-powder-orange-burst-300g-6100012810",
@@ -1808,7 +1697,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::organic-moringa-capsules-120-s-organic-moringa-capsules-120-s-120capsules-6100018026",
@@ -1829,7 +1718,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::organic-turmeric-ginger-black-pepper-extract-capsules-120-s-organic-turmeric-ginger-black-pepper-extract-capsules-120-s-120capsules-6100018037",
@@ -1850,7 +1739,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::shilajit-extract-organic-ashwagandha-capsules-60-s-shilajit-extract-organic-ashwagandha-capsules-60-s-60capsules-6100018033",
@@ -1871,7 +1760,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::berocca-energy-effervescent-tablets-blackcurrant-15-tablets-6100007312",
@@ -1892,7 +1781,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::biogan-immune-recharge-food-supplement-30-supplements-30-s-6100006973",
@@ -1913,7 +1802,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::dr-vegan-brain-fuel-capsules-30-capsules-6100019365",
@@ -1934,7 +1823,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-250-60039665",
@@ -1955,7 +1844,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-100-60039662",
@@ -1976,7 +1865,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-100-6100139844",
@@ -1997,7 +1886,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-250-6100283727",
@@ -2018,7 +1907,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-40-60039658",
@@ -2039,7 +1928,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-40-6100139839",
@@ -2060,7 +1949,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-550-60063617",
@@ -2081,7 +1970,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-70-60039660",
@@ -2102,7 +1991,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-manuka-honey-mgo-70-6100141253",
@@ -2123,7 +2012,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-monofloral-manuka-honey-mgo-200-350g-6100006425",
@@ -2144,7 +2033,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::egmont-honey-monofloral-manuka-honey-mgo-400-250g-6100006421",
@@ -2165,7 +2054,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::3-in-1-gut-health-12-billion-probiotics-5-digestive-enzymes-6-botanicals-60-capsules-1-60-capsules-6100017390",
@@ -2186,7 +2075,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -2207,7 +2096,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -2228,7 +2117,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -2249,7 +2138,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -2270,7 +2159,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -2291,7 +2180,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -2312,7 +2201,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -2333,7 +2222,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -2354,7 +2243,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -2375,7 +2264,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::fushi-organic-flaxseed-oil-250ml-6102016955",
@@ -2396,7 +2285,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::green-origins-freeze-dried-blueberry-powder-100-g-6100025792",
@@ -2417,7 +2306,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -2438,7 +2327,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::haymax-pure-organic-drug-free-pollen-barrier-balm-60083758",
@@ -2459,7 +2348,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-super-seeds-tea-60013084",
@@ -2480,7 +2369,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-apple-cinnamon-tea-60014648",
@@ -2501,7 +2390,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-dandelion-burdock-hawthorn-tea-60014633",
@@ -2522,7 +2411,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-echinacea-cranberry-tea-60014636",
@@ -2543,7 +2432,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-morning-time-tea-60014638",
@@ -2564,7 +2453,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-oriental-chai-liquorice-tea-60014661",
@@ -2585,7 +2474,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-rosehip-tea-60014646",
@@ -2606,7 +2495,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::heath-heather-organic-root-remedy-tea-60013083",
@@ -2627,7 +2516,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::holland-barrett-cranberry-blueberry-mix-420g-6100001535",
@@ -2648,7 +2537,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::fibre-seed-mix-500g-6100016879",
@@ -2669,7 +2558,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::holland-barrett-nut-mix-850g-6100001564",
@@ -2690,7 +2579,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::holland-barrett-pecan-halves-400g-6100001413",
@@ -2711,7 +2600,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::holland-barrett-pumpkin-seeds-1kg-6100001500",
@@ -2732,7 +2621,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::holland-barrett-soft-lerida-figs-700g-6100001360",
@@ -2753,7 +2642,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::holland-barrett-whole-brazil-nuts-420g-6101945893",
@@ -2774,7 +2663,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2795,7 +2684,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2816,7 +2705,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::ideal-health-energitee-10s-60007621",
@@ -2837,7 +2726,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::innermost-the-define-booster-orange-120g-6100007323",
@@ -2858,7 +2747,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::linwoods-fibre-boost-200-g-6100025794",
@@ -2879,7 +2768,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::linwoods-milled-organic-flaxseed-60083440",
@@ -2900,7 +2789,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::linwoods-protein-boost-200-g-6100025791",
@@ -2921,7 +2810,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::linwoods-psyllium-husk-powder-100-g-6100025783",
@@ -2942,7 +2831,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::macushield-original-omega-3-30-capsules-6100012356",
@@ -2963,7 +2852,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::naturesplus-source-of-life-gold-multivitamin-90-tablets-6100009544",
@@ -2984,7 +2873,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::new-nordic-calcium-mega-30-tablets-6100014051",
@@ -3005,7 +2894,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
@@ -3026,7 +2915,7 @@
       "last_seen_at": "2026-10-26T21:09:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:09:39+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::fighting-fatigue-6100017039",
@@ -3047,7 +2936,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::liver-support-28dose-6100017864",
@@ -3068,7 +2957,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::revibed-superfoods-ube-purple-yam-powder-120g-6100028211",
@@ -3089,7 +2978,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -3110,7 +2999,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::rosten-keto-high-protein-seed-snack-rosemary-70g-6100028248",
@@ -3131,7 +3020,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -3152,7 +3041,7 @@
       "last_seen_at": "2026-11-28T00:07:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:07:57+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::superself-coq10-coenzyme-q10-200mg-60-capsules-6100025960",
@@ -3173,7 +3062,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::superself-omega-3-6-9-3000mg-90-softgels-with-premium-fish-oil-flaxseed-sunflower-oil-high-strength-6100025977",
@@ -3194,7 +3083,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::superself-organic-ashwagandha-1000mg-120-capsules-6100025961",
@@ -3215,7 +3104,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::organic-turmeric-black-pepper-extract-capsules-120-s-organic-turmeric-black-pepper-extract-capsules-120-s-120capsules-6100018024",
@@ -3236,7 +3125,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::the-herbtender-uplift-revitalise-with-nettle-seed-liquorice-60-vegan-capsules-6100007320",
@@ -3257,7 +3146,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::the-ten-percent-club-electrolytes-mixed-berry-28-sachet-6100025709",
@@ -3278,7 +3167,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::usn-liv-smart-apple-cider-vinegar-60-gummies-6100002173",
@@ -3299,7 +3188,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-jointace-magnet-action-60006374",
@@ -3320,7 +3209,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-osteocare-fizz-effervescent-tablets-60076076",
@@ -3341,7 +3230,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::3-in-1-formula-electrolyte-multivitamin-effervescent-cherry-6100026559",
@@ -3362,7 +3251,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::3-in-1-formula-electrolyte-multivitamin-effervescent-mango-6100026558",
@@ -3383,7 +3272,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::immunity-plus-3-in-1-formula-effervescent-orange-6100026560",
@@ -3404,7 +3293,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::vitawell-b-complex-90-tablets-6100013762",
@@ -3425,7 +3314,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::energy-gummies-60s-6100009926",
@@ -3446,7 +3335,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::focus-gummies-60s-6100009888",
@@ -3467,7 +3356,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::vitawell-gentle-iron-90-vegan-tablets-6100013770",
@@ -3488,7 +3377,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::lionsmane-gummies-60s-6100009924",
@@ -3509,7 +3398,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::perimenopause-capsules-90s-6100009799",
@@ -3530,7 +3419,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::turmeric-black-pepper-90s-90tablets-6100016502",
@@ -3551,7 +3440,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::water-junkie-lions-mane-wide-awake-tang-citrus-250ml-x-12-250ml-6100020716",
@@ -3572,7 +3461,7 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hair-gain::careleaf-sugar-free-collagen-gummies-peach-flavour-60-gummies-6100028706",
@@ -3593,234 +3482,65 @@
       "last_seen_at": "2026-11-30T08:36:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:36:35+00:00",
-      "silent_removed_at": "2026-12-05T07:51:52+00:00"
+      "silent_removed_at": "2026-12-07T22:09:30+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 42143,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-gummies-duo_14928272",
-      "product_title": "Hair Gain Gummies Duo",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 41.99,
-      "new_price": 59.98,
-      "details": "Price changed 41.99 -> 59.98"
-    },
-    {
-      "id": 42142,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hair-gummies-trio_17113428",
-      "product_title": "Hair Gain Hair Gummies Trio",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 62.3,
-      "new_price": 89.0,
-      "details": "Price changed 62.3 -> 89"
-    },
-    {
-      "id": 42141,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hydrating-shampoo-conditioner-starter-bundle_17727024",
-      "product_title": "Hair Gain Hydrating Shampoo & Conditioner Starter Bundle",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 32.2,
-      "new_price": 46.0,
-      "details": "Price changed 32.2 -> 46"
-    },
-    {
-      "id": 42140,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hair-capsules-trio_17113429",
-      "product_title": "Hair Gain Hair Capsules Trio",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 77.0,
-      "new_price": 110.0,
-      "details": "Price changed 77.0 -> 110"
-    },
-    {
-      "id": 42139,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-holiday-hair-kit_17780716",
-      "product_title": "Hair Gain Holiday Hair Kit",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 34.65,
-      "new_price": 49.5,
-      "details": "Price changed 34.65 -> 49.5"
-    },
-    {
-      "id": 42138,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-capsules-duo_14928273",
-      "product_title": "Hair Gain Capsules Duo",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 51.79,
-      "new_price": 73.98,
-      "details": "Price changed 51.79 -> 73.98"
-    },
-    {
-      "id": 42137,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-nourishing-hair-mask-various-sizes_13317680",
-      "product_title": "Hair Gain Nourishing Hair Mask (Various Sizes)",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 42136,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-scalp-foam-50ml_14235209",
-      "product_title": "Hair Gain Scalp Foam 50ml",
-      "variant_title": "50ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 25.6,
-      "details": "Price changed 22.4 -> 25.6"
-    },
-    {
-      "id": 42135,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-gummies-60-gummies_13310888",
-      "product_title": "Hair Gain Gummies - 60 Gummies",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 20.99,
-      "new_price": 29.99,
-      "details": "Price changed 20.99 -> 29.99"
-    },
-    {
-      "id": 42134,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
+      "id": 46807,
+      "occurred_at": "2026-12-07T22:09:46+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair Gain",
       "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hydrating-conditioner-250ml-refill_17355974",
       "product_title": "Hair Gain Hydrating Conditioner 250ml - Refill",
       "variant_title": "250ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 10.15,
-      "new_price": 11.6,
-      "details": "Price changed 10.15 -> 11.6"
+      "old_price": 11.6,
+      "new_price": 13.77,
+      "details": "Price changed 11.6 -> 13.77"
     },
     {
-      "id": 42133,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
+      "id": 46806,
+      "occurred_at": "2026-12-07T22:09:46+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair Gain",
       "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hydrating-shampoo-250ml-starter-kit_17355975",
       "product_title": "Hair Gain Hydrating Shampoo 250ml - Starter Kit",
       "variant_title": "250ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 13.65,
-      "new_price": 15.6,
-      "details": "Price changed 13.65 -> 15.6"
+      "old_price": 15.6,
+      "new_price": 17.55,
+      "details": "Price changed 15.6 -> 17.55"
     },
     {
-      "id": 42132,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
+      "id": 46805,
+      "occurred_at": "2026-12-07T22:09:46+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair Gain",
       "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hydrating-conditioner-250ml-starter-kit_17355972",
       "product_title": "Hair Gain Hydrating Conditioner 250ml - Starter Kit",
       "variant_title": "250ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 13.65,
-      "new_price": 15.6,
-      "details": "Price changed 13.65 -> 15.6"
+      "old_price": 15.6,
+      "new_price": 17.55,
+      "details": "Price changed 15.6 -> 17.55"
     },
     {
-      "id": 42131,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-capsules-60-capsules_15009224",
-      "product_title": "Hair Gain Capsules - 60 Capsules",
-      "variant_title": "60 Capsules",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 25.89,
-      "new_price": 36.99,
-      "details": "Price changed 25.89 -> 36.99"
-    },
-    {
-      "id": 42130,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
+      "id": 46804,
+      "occurred_at": "2026-12-07T22:09:46+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair Gain",
       "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-hydrating-shampoo-250ml-refill_17355977",
       "product_title": "Hair Gain Hydrating Shampoo 250ml - Refill",
       "variant_title": "250ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 10.15,
-      "new_price": 11.6,
-      "details": "Price changed 10.15 -> 11.6"
+      "old_price": 11.6,
+      "new_price": 13.77,
+      "details": "Price changed 11.6 -> 13.77"
     },
     {
-      "id": 42129,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-comb_14509961",
-      "product_title": "Hair Gain Comb",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 8.37,
-      "new_price": 11.95,
-      "details": "Price changed 8.37 -> 11.95"
-    },
-    {
-      "id": 42128,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-scalp-massager_15008630",
-      "product_title": "Hair Gain Scalp Massager",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 8.05,
-      "new_price": 11.5,
-      "details": "Price changed 8.05 -> 11.5"
-    },
-    {
-      "id": 42127,
-      "occurred_at": "2026-12-05T07:52:07+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair Gain",
-      "sku_key": "lookfantastic.com::hair-gain::p_hair-gain-peptide-puff-dry-shampoo-7ml_15008629",
-      "product_title": "Hair Gain Peptide Puff Dry Shampoo 7ml",
-      "variant_title": "7ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 10.5,
-      "new_price": 15.0,
-      "details": "Price changed 10.5 -> 15"
-    },
-    {
-      "id": 42126,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46803,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::artah-essential-d3-k2-30-capsules-6102036521",
@@ -3832,8 +3552,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42125,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46802,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::3-in-1-gut-health-12-billion-probiotics-5-digestive-enzymes-6-botanicals-60-capsules-1-60-capsules-6100017390",
@@ -3845,8 +3565,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42124,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46801,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::organic-turmeric-black-pepper-extract-capsules-120-s-organic-turmeric-black-pepper-extract-capsules-120-s-120capsules-6100018024",
@@ -3858,8 +3578,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42123,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46800,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::shilajit-extract-organic-ashwagandha-capsules-60-s-shilajit-extract-organic-ashwagandha-capsules-60-s-60capsules-6100018033",
@@ -3871,8 +3591,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42122,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46799,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::organic-moringa-capsules-120-s-organic-moringa-capsules-120-s-120capsules-6100018026",
@@ -3884,8 +3604,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42121,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46798,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::organic-turmeric-ginger-black-pepper-extract-capsules-120-s-organic-turmeric-ginger-black-pepper-extract-capsules-120-s-120capsules-6100018037",
@@ -3897,8 +3617,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42120,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46797,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::liver-support-28dose-6100017864",
@@ -3910,8 +3630,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42119,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46796,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::fighting-fatigue-6100017039",
@@ -3923,8 +3643,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42118,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46795,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::vitawell-gentle-iron-90-vegan-tablets-6100013770",
@@ -3936,8 +3656,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42117,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46794,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::vitawell-b-complex-90-tablets-6100013762",
@@ -3949,8 +3669,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42116,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46793,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::turmeric-black-pepper-90s-90tablets-6100016502",
@@ -3962,8 +3682,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42115,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46792,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::naturesplus-source-of-life-gold-multivitamin-90-tablets-6100009544",
@@ -3975,8 +3695,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42114,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46791,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::perimenopause-capsules-90s-6100009799",
@@ -3988,8 +3708,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42113,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46790,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::energy-gummies-60s-6100009926",
@@ -4001,8 +3721,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42112,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46789,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::focus-gummies-60s-6100009888",
@@ -4014,8 +3734,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42111,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46788,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::lionsmane-gummies-60s-6100009924",
@@ -4027,8 +3747,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42110,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46787,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::applied-nutrition-joint-complex-support-powder-orange-burst-300g-6100012810",
@@ -4040,8 +3760,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42109,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46786,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::dr-vegan-brain-fuel-capsules-30-capsules-6100019365",
@@ -4053,8 +3773,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42108,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46785,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::biogan-immune-recharge-food-supplement-30-supplements-30-s-6100006973",
@@ -4066,8 +3786,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42107,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46784,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::innermost-the-define-booster-orange-120g-6100007323",
@@ -4079,8 +3799,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42106,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46783,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::usn-liv-smart-apple-cider-vinegar-60-gummies-6100002173",
@@ -4092,8 +3812,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42105,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46782,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::zooki-creatine-for-men-powder-wild-berry-flavour-7-sachets-6100014345",
@@ -4105,8 +3825,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42104,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46781,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::liquid-i-v-hydration-electrolyte-powder-mix-6100016855",
@@ -4118,8 +3838,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42103,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46780,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-cbd-brains-oil-1000mg-60051847",
@@ -4131,8 +3851,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42102,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46779,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::immunity-plus-3-in-1-formula-effervescent-orange-6100026560",
@@ -4144,8 +3864,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42101,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46778,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::liquid-i-v-hydration-electrolyte-powder-mix-passion-fruit-3-sachets-6100013831",
@@ -4157,8 +3877,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42100,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46777,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::careleaf-sugar-free-collagen-gummies-peach-flavour-60-gummies-6100028706",
@@ -4170,8 +3890,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42099,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46776,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::berocca-energy-effervescent-tablets-blackcurrant-15-tablets-6100007312",
@@ -4183,8 +3903,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42098,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46775,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::applied-nutrition-x-coleen-rooney-immunity-support-blood-orange-grapefruit-flavour-14-x-5g-sachets-6100006187",
@@ -4196,8 +3916,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42097,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46774,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::fushi-organic-flaxseed-oil-250ml-6102016955",
@@ -4209,8 +3929,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42096,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46773,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-cbd-brains-cbd-oil-500mg-60051846",
@@ -4222,8 +3942,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42095,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46772,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::the-herbtender-uplift-revitalise-with-nettle-seed-liquorice-60-vegan-capsules-6100007320",
@@ -4235,8 +3955,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     },
     {
-      "id": 42094,
-      "occurred_at": "2026-12-05T07:51:52+00:00",
+      "id": 46771,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hair Gain",
       "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-jointace-magnet-action-60006374",
@@ -4244,6 +3964,175 @@
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 6.82,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46770,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::new-nordic-calcium-mega-30-tablets-6100014051",
+      "product_title": "New Nordic New Nordic Calcium Mega 30 Tablets",
+      "variant_title": "30 Tablets",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 8.77,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46769,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::vitabiotics-osteocare-fizz-effervescent-tablets-60076076",
+      "product_title": "Vitabiotics Vitabiotics Osteocare Fizz 20 Effervescent Tablets",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 3.35,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46768,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::the-herbtender-focus-clarity-with-lions-mane-and-holy-basil-60-vegan-capsules-6100003985",
+      "product_title": "18+ The Herbtender The Herbtender FOCUS & CLARITY with Lion’s Mane and Holy Basil 60 Vegan Capsules",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 17.88,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46767,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::water-junkie-lions-mane-wide-awake-tang-citrus-250ml-x-12-250ml-6100020716",
+      "product_title": "Water Junkie Water Junkie Lions Mane Wide Awake Tang/citrus 250ml x 12 Tangerine/Citrus 60% Off",
+      "variant_title": "250ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.6,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46766,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::3-in-1-formula-electrolyte-multivitamin-effervescent-cherry-6100026559",
+      "product_title": "Vitawell 3-IN-1 Formula Electrolyte & Multivitamin Effervescent Cherry",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 2.39,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46765,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::3-in-1-formula-electrolyte-multivitamin-effervescent-mango-6100026558",
+      "product_title": "Vitawell 3-In-1 Formula Electrolyte & Multivitamin Effervescent Mango 40% Off",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 2.39,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46764,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::macushield-original-omega-3-30-capsules-6100012356",
+      "product_title": "MacuShield Macushield Original+ Omega 3 30 Capsules",
+      "variant_title": "30 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 18.84,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46763,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::neocell-advanced-hyaluronic-acid-400mg-90-capsules-6100025714",
+      "product_title": "18+ Neocell Neocell Advanced Hyaluronic Acid 400mg 90 Capsules",
+      "variant_title": "90 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46762,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::fibre-glucomannan-weight-management-support-56-capsules-6100022424",
+      "product_title": "16+ GP Nutrition Fibre Glucomannan Weight Management Support 56 Capsules",
+      "variant_title": "56 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 10.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46761,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::haymax-pure-organic-drug-free-pollen-barrier-balm-60083758",
+      "product_title": "Haymax Ltd Haymax Pure Organic Drug Free Pollen Barrier Balm 5ml",
+      "variant_title": "5ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 5.52,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46760,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::superself-organic-ashwagandha-1000mg-120-capsules-6100025961",
+      "product_title": "SuperSelf SuperSelf Organic Ashwagandha 1000mg 120 Capsules",
+      "variant_title": "120 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.74,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46759,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::superself-omega-3-6-9-3000mg-90-softgels-with-premium-fish-oil-flaxseed-sunflower-oil-high-strength-6100025977",
+      "product_title": "SuperSelf SuperSelf Omega 3-6-9 3000mg 90 Softgels with Premium Fish Oil, Flaxseed & Sunflower Oil High Strength",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.74,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
+    },
+    {
+      "id": 46758,
+      "occurred_at": "2026-12-07T22:09:30+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hair Gain",
+      "sku_key": "hollandandbarrett.com::hair-gain::superself-coq10-coenzyme-q10-200mg-60-capsules-6100025960",
+      "product_title": "SuperSelf SuperSelf CoQ10 Coenzyme Q10 200mg 60 Capsules",
+      "variant_title": "60 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.74,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-30T08:36:35+00:00)"
     }

@@ -1,17 +1,17 @@
 {
   "brand": "Artah",
   "brand_slug": "artah",
-  "generated_at": "2026-12-04T23:29:07+00:00",
+  "generated_at": "2026-12-07T22:05:30+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 178,
-    "in_stock_skus_variants": 176,
+    "total_listed_skus_variants": 169,
+    "in_stock_skus_variants": 167,
     "out_of_stock_skus_variants": 2,
     "retail_out_of_stock_variants": 0,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 105
+    "silent_removed_skus": 114
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:53+00:00",
-      "last_seen_at": "2026-12-04T23:28:14+00:00",
+      "last_seen_at": "2026-12-07T22:04:37+00:00",
       "first_seen_oos_at": "2026-11-15T21:12:51+00:00",
       "last_seen_in_stock_at": "2026-11-13T19:56:52+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 2h (since 2026-11-15 21:12 UTC)",
-      "days_oos": 19.1,
+      "duration_label": "22d 0h (since 2026-11-15 21:12 UTC)",
+      "days_oos": 22.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 4.59,
@@ -58,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:53+00:00",
-      "last_seen_at": "2026-12-04T23:28:14+00:00",
+      "last_seen_at": "2026-12-07T22:04:37+00:00",
       "first_seen_oos_at": "2026-11-15T21:12:51+00:00",
       "last_seen_in_stock_at": "2026-11-13T19:56:52+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 2h (since 2026-11-15 21:12 UTC)",
-      "days_oos": 19.1,
+      "duration_label": "22d 0h (since 2026-11-15 21:12 UTC)",
+      "days_oos": 22.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 244.8,
@@ -89,12 +89,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:53+00:00",
-      "last_seen_at": "2026-12-04T23:28:14+00:00",
+      "last_seen_at": "2026-12-07T22:04:37+00:00",
       "first_seen_oos_at": "2026-11-15T21:12:51+00:00",
       "last_seen_in_stock_at": "2026-11-13T19:56:52+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 2h (since 2026-11-15 21:12 UTC)",
-      "days_oos": 19.1,
+      "duration_label": "22d 0h (since 2026-11-15 21:12 UTC)",
+      "days_oos": 22.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 4.59,
@@ -117,12 +117,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:53+00:00",
-      "last_seen_at": "2026-12-04T23:28:14+00:00",
+      "last_seen_at": "2026-12-07T22:04:37+00:00",
       "first_seen_oos_at": "2026-11-15T21:12:51+00:00",
       "last_seen_in_stock_at": "2026-11-13T19:56:52+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 2h (since 2026-11-15 21:12 UTC)",
-      "days_oos": 19.1,
+      "duration_label": "22d 0h (since 2026-11-15 21:12 UTC)",
+      "days_oos": 22.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 244.8,
@@ -442,7 +442,7 @@
       "last_seen_at": "2026-11-01T20:38:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T20:38:15+00:00",
-      "silent_removed_at": "2026-12-04T23:28:14+00:00"
+      "silent_removed_at": "2026-12-07T22:04:37+00:00"
     },
     {
       "sku_key": "artah.co::artah::metabolism-foundations::54927274049914",
@@ -463,7 +463,7 @@
       "last_seen_at": "2026-11-01T20:38:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T20:38:15+00:00",
-      "silent_removed_at": "2026-12-04T23:28:14+00:00"
+      "silent_removed_at": "2026-12-07T22:04:37+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::fibre-glucomannan-weight-management-support-56-capsules-6100022424",
@@ -484,7 +484,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::liquid-i-v-hydration-electrolyte-powder-mix-passion-fruit-3-sachets-6100013831",
@@ -505,7 +505,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::liquid-i-v-hydration-electrolyte-powder-mix-6100016855",
@@ -526,7 +526,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::neocell-advanced-hyaluronic-acid-400mg-90-capsules-6100025714",
@@ -547,7 +547,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::the-herbtender-focus-clarity-with-lions-mane-and-holy-basil-60-vegan-capsules-6100003985",
@@ -568,7 +568,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-cbd-brains-oil-1000mg-60051847",
@@ -589,7 +589,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-cbd-brains-cbd-oil-500mg-60051846",
@@ -610,7 +610,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::zooki-creatine-for-men-powder-wild-berry-flavour-7-sachets-6100014345",
@@ -631,7 +631,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-density-scalp-drops-85ml-6100007106",
@@ -652,7 +652,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-bone-muscle-support-90-capsules-6100005095",
@@ -673,7 +673,49 @@
       "last_seen_at": "2026-11-21T12:52:11+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:52:11+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-pregnancy-new-mother-multi-for-women-90-capsules-6100002053",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "4 Wild Nutrition Food Grown Pregnancy & New Mother Multi for Women 90 Capsules 25% Off",
+      "variant_title": "90 Capsules",
+      "normalized_product_key": "4_wild_nutrition_food_grown_pregnancy_mother_multi_women_25_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-pregnancy-new-mother-multi-for-women-90-capsules-6100002053",
+      "sku_code": "wild-nutrition-food-grown-pregnancy-new-mother-multi-for-women-90-capsules-6100002053",
+      "current_price": 31.5,
+      "compare_at_price": 42.0,
+      "last_in_stock_price": 31.5,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-30T21:00:49+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-fertility-support-for-women-60-capsules-6100002044",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "4.42 Wild Nutrition Food Grown Fertility Support for Women 60 Capsules 3 for 2 Mix & Match",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "4_42_wild_nutrition_food_grown_fertility_support_women_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-fertility-support-for-women-60-capsules-6100002044",
+      "sku_code": "wild-nutrition-food-grown-fertility-support-for-women-60-capsules-6100002044",
+      "current_price": 42.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 42.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-30T21:00:49+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-energy-support-60-capsules-6100006098",
@@ -694,7 +736,7 @@
       "last_seen_at": "2026-11-18T17:31:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:31:40+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-density-shampoo-200ml-6100007107",
@@ -715,7 +757,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-daily-multi-nutrient-for-women-60-capsules-6100002054",
@@ -736,7 +778,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-daily-multi-nutrient-45for-women-60-capsules-6100002058",
@@ -757,7 +799,28 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-magnesium-60-capsules-6100004875",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "4.6 Wild Nutrition Magnesium 60 Capsules 3 for 2 Mix & Match",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "4_6_wild_nutrition_magnesium_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-magnesium-60-capsules-6100004875",
+      "sku_code": "wild-nutrition-magnesium-60-capsules-6100004875",
+      "current_price": 21.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 21.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-30T21:00:49+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-elasticizer-extreme-150ml-6100007358",
@@ -778,7 +841,28 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-ksm-66-ashwagandha-plus-60-capsules-6100004514",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "4.74 Wild Nutrition KSM-66 Ashwagandha Plus 60 Capsules 25% Off",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "4_74_wild_nutrition_ksm_66_ashwagandha_25_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-ksm-66-ashwagandha-plus-60-capsules-6100004514",
+      "sku_code": "wild-nutrition-ksm-66-ashwagandha-plus-60-capsules-6100004514",
+      "current_price": 19.87,
+      "compare_at_price": 26.5,
+      "last_in_stock_price": 19.87,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-30T21:00:49+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-elasticizer-150ml-6100007087",
@@ -799,7 +883,28 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-daily-multi-nutrient-for-men-45-60-capsules-6100003787",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "4.8 Wild Nutrition Daily Multi Nutrient for Men 45+ 60 Capsules 3 for 2 Mix & Match",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "4_8_wild_nutrition_daily_multi_nutrient_men_45_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-daily-multi-nutrient-for-men-45-60-capsules-6100003787",
+      "sku_code": "wild-nutrition-daily-multi-nutrient-for-men-45-60-capsules-6100003787",
+      "current_price": 39.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 39.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-04T23:28:49+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-vitamin-c-plus-60-capsules-6100004874",
@@ -820,7 +925,7 @@
       "last_seen_at": "2026-11-18T17:31:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:31:40+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-swimcap-water-resistant-mask-100ml-6100007092",
@@ -841,7 +946,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-finishing-touch-frizz-fighting-gloss-50ml-6100007105",
@@ -862,7 +967,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-moisture-extreme-shampoo-250ml-6100007112",
@@ -883,7 +988,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-moisture-extreme-conditioner-200ml-6100007110",
@@ -904,7 +1009,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-daily-multi-nutrient-for-men-60-capsules-6100003776",
@@ -925,7 +1030,7 @@
       "last_seen_at": "2026-11-21T12:52:11+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:52:11+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-immune-support-food-supplement-with-vitamins-minerals-and-mushroom-powders-60-capsules-6100005408",
@@ -946,7 +1051,7 @@
       "last_seen_at": "2026-11-08T06:15:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:15:17+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-zinc-plus-blended-with-vitamins-b1-b2-b6-30-capsules-6100005097",
@@ -967,7 +1072,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::applied-nutrition-berberine-1000mg-x-60-capsules-6100003119",
@@ -988,7 +1093,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::applied-nutrition-x-coleen-rooney-immunity-support-blood-orange-grapefruit-flavour-14-x-5g-sachets-6100006187",
@@ -1009,7 +1114,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::applied-nutrition-joint-complex-support-powder-orange-burst-300g-6100012810",
@@ -1030,7 +1135,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::organic-moringa-capsules-120-s-organic-moringa-capsules-120-s-120capsules-6100018026",
@@ -1051,7 +1156,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::organic-turmeric-ginger-black-pepper-extract-capsules-120-s-organic-turmeric-ginger-black-pepper-extract-capsules-120-s-120capsules-6100018037",
@@ -1072,7 +1177,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::shilajit-extract-organic-ashwagandha-capsules-60-s-shilajit-extract-organic-ashwagandha-capsules-60-s-60capsules-6100018033",
@@ -1093,7 +1198,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::balmonds-skin-salvation-6100138428",
@@ -1114,7 +1219,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::berocca-energy-effervescent-tablets-blackcurrant-15-tablets-6100007312",
@@ -1135,7 +1240,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::biogan-immune-recharge-food-supplement-30-supplements-30-s-6100006973",
@@ -1156,7 +1261,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-daily-defence-cream-spf-50-50g-6100006479",
@@ -1177,7 +1282,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-gentle-clear-triple-action-blemish-face-serum-30ml-6100007342",
@@ -1198,7 +1303,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-gentle-exfoliating-sa-cleanser-236ml-6100006323",
@@ -1219,7 +1324,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-gentle-skin-cleanser-face-body-wash-refill-pouch-710ml-6100007336",
@@ -1240,7 +1345,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-healthy-radiance-brightening-day-protection-face-cream-50g-6100007370",
@@ -1261,7 +1366,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-healthy-radiance-brightness-refresh-facial-toner-150ml-6100007346",
@@ -1282,7 +1387,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-hydrating-foaming-cream-cleanser-face-wash-473ml-6100007337",
@@ -1303,7 +1408,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-moisturising-face-body-lotion-1l-6100007334",
@@ -1324,7 +1429,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-pro-redness-tinted-day-cream-spf-30-50ml-6100006486",
@@ -1345,7 +1450,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::cetaphil-daily-defence-cream-spf-30-50g-6100006480",
@@ -1366,7 +1471,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-vegan-brain-fuel-capsules-30-capsules-6100019365",
@@ -1387,7 +1492,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-boost-exfoliating-hydra-bha-serum-30-ml-6100024163",
@@ -1408,7 +1513,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-boost-smoothing-phyto-retinol-serum-30-ml-6100024191",
@@ -1429,7 +1534,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-manuka-honey-face-scrub-60092577",
@@ -1450,7 +1555,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-rose-otto-day-cream-60086399",
@@ -1471,7 +1576,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-rose-otto-eye-serum-60086404",
@@ -1492,7 +1597,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-rose-otto-facial-serum-60086409",
@@ -1513,7 +1618,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::dr-organic-rose-otto-hand-nail-cream-60086405",
@@ -1534,7 +1639,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::3-in-1-gut-health-12-billion-probiotics-5-digestive-enzymes-6-botanicals-60-capsules-1-60-capsules-6100017390",
@@ -1555,7 +1660,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::free-soul-hair-skin-and-nails-gummies-blueberry-60-gummies-6100023919",
@@ -1576,7 +1681,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::fushi-organic-flaxseed-oil-250ml-6102016955",
@@ -1597,7 +1702,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::hairburst-conditioner-for-curly-wavy-hair-350ml-6100009685",
@@ -1618,7 +1723,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::hairburst-volume-growth-elixir-spray-60049075",
@@ -1639,7 +1744,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::haymax-pure-organic-drug-free-pollen-barrier-balm-60083758",
@@ -1660,7 +1765,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::innermost-the-define-booster-orange-120g-6100007323",
@@ -1681,7 +1786,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::macushield-original-omega-3-30-capsules-6100012356",
@@ -1702,7 +1807,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::nature-spell-dandruff-complex-conditioner-300ml-6100021146",
@@ -1723,7 +1828,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::nature-spell-dandruff-complex-hair-mask-400-ml-6100021137",
@@ -1744,7 +1849,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::naturesplus-source-of-life-gold-multivitamin-90-tablets-6100009544",
@@ -1765,7 +1870,70 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-iron-plus-30-capsules-6102172385",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "New In Wild Nutrition Food-Grown Iron Plus 30 Capsules 3 for 2 Mix & Match",
+      "variant_title": "30 Capsules",
+      "normalized_product_key": "in_wild_nutrition_food_grown_iron_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-iron-plus-30-capsules-6102172385",
+      "sku_code": "wild-nutrition-food-grown-iron-plus-30-capsules-6102172385",
+      "current_price": 17.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 17.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-18T17:31:40+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "New In Wild Nutrition Food-Grown Pure Strength Omega 3 120 Capsules 3 for 2 Mix & Match",
+      "variant_title": "120 Capsules",
+      "normalized_product_key": "in_wild_nutrition_food_grown_pure_strength_omega_3_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "sku_code": "wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "current_price": 38.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 38.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-27T14:05:12+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-vitamin-d-gummies-for-all-berry-25-g-60-gummies-6102172438",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "New In Wild Nutrition Food-Grown Vitamin D Gummies For All Berry 25 µg 60 Gummies 3 for 2 Mix & Match",
+      "variant_title": "Standard",
+      "normalized_product_key": "in_wild_nutrition_food_grown_vitamin_d_gummies_all_berry_25_g_60_gummies_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-vitamin-d-gummies-for-all-berry-25-g-60-gummies-6102172438",
+      "sku_code": "wild-nutrition-food-grown-vitamin-d-gummies-for-all-berry-25-g-60-gummies-6102172438",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 20.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-04T23:28:49+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::new-nordic-calcium-mega-30-tablets-6100014051",
@@ -1786,7 +1954,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::noughty-back-to-balance-oil-controlling-shampoo-250ml-6100006359",
@@ -1807,7 +1975,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::noughty-let-s-bond-shampoo-250ml-6100006150",
@@ -1828,7 +1996,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
@@ -1849,7 +2017,7 @@
       "last_seen_at": "2026-10-26T21:05:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:05:32+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::fighting-fatigue-6100017039",
@@ -1870,7 +2038,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::liver-support-28dose-6100017864",
@@ -1891,7 +2059,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::solgar-biotin-5000g-vegi-capsules-6100126954",
@@ -1912,7 +2080,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::solgar-biotin-5000g-vegi-capsules-60001379",
@@ -1933,7 +2101,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::solgar-skin-nails-and-hair-formula-tablets-60001411",
@@ -1954,7 +2122,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::solgar-skin-nails-and-hair-with-biotin-tablets-6100155256",
@@ -1975,7 +2143,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::sukin-glowactive-c-vitamin-c-2-in-1-exfoliator-50ml-6100009734",
@@ -1996,7 +2164,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::sukin-glowactive-c-vitamin-c-boost-cream-50ml-6100009016",
@@ -2017,7 +2185,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::sukin-glowactive-c-vitamin-c-brightening-mist-125ml-6100009302",
@@ -2038,7 +2206,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::sukin-glowactive-c-vitamin-c-dark-spot-corrector-15ml-6100009036",
@@ -2059,7 +2227,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::superself-coq10-coenzyme-q10-200mg-60-capsules-6100025960",
@@ -2080,7 +2248,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::superself-omega-3-6-9-3000mg-90-softgels-with-premium-fish-oil-flaxseed-sunflower-oil-high-strength-6100025977",
@@ -2101,7 +2269,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::superself-organic-ashwagandha-1000mg-120-capsules-6100025961",
@@ -2122,7 +2290,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::organic-turmeric-black-pepper-extract-capsules-120-s-organic-turmeric-black-pepper-extract-capsules-120-s-120capsules-6100018024",
@@ -2143,7 +2311,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::the-herbtender-uplift-revitalise-with-nettle-seed-liquorice-60-vegan-capsules-6100007320",
@@ -2164,7 +2332,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::trilogy-ultra-hydrating-face-cream-60038110",
@@ -2185,7 +2353,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::usn-liv-smart-apple-cider-vinegar-60-gummies-6100002173",
@@ -2206,7 +2374,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-jointace-magnet-action-60006374",
@@ -2227,7 +2395,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-osteocare-fizz-effervescent-tablets-60076076",
@@ -2248,7 +2416,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::3-in-1-formula-electrolyte-multivitamin-effervescent-cherry-6100026559",
@@ -2269,7 +2437,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::3-in-1-formula-electrolyte-multivitamin-effervescent-mango-6100026558",
@@ -2290,7 +2458,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::immunity-plus-3-in-1-formula-effervescent-orange-6100026560",
@@ -2311,7 +2479,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::vitawell-b-complex-90-tablets-6100013762",
@@ -2332,7 +2500,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::energy-gummies-60s-6100009926",
@@ -2353,7 +2521,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::focus-gummies-60s-6100009888",
@@ -2374,7 +2542,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::vitawell-gentle-iron-90-vegan-tablets-6100013770",
@@ -2395,7 +2563,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::hair-lush-locks-gummies-60s-6100009895",
@@ -2416,7 +2584,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::lionsmane-gummies-60s-6100009924",
@@ -2437,7 +2605,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::perimenopause-capsules-90s-6100009799",
@@ -2458,7 +2626,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::turmeric-black-pepper-90s-90tablets-6100016502",
@@ -2479,7 +2647,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::water-junkie-lions-mane-wide-awake-tang-citrus-250ml-x-12-250ml-6100020716",
@@ -2500,7 +2668,7 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::weleda-calendula-face-cream-60098251",
@@ -2521,7 +2689,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::weleda-skin-food-light-60032997",
@@ -2542,7 +2710,28 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-biotic-gummies-for-children-berry-60-gummies-6102159302",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "product_title": "Wild Nutrition Food-Grown Biotic Gummies for Children Berry 60 Gummies 3 for 2 Mix & Match",
+      "variant_title": "Standard",
+      "normalized_product_key": "wild_nutrition_food_grown_biotic_gummies_children_berry_60_gummies_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-biotic-gummies-for-children-berry-60-gummies-6102159302",
+      "sku_code": "wild-nutrition-food-grown-biotic-gummies-for-children-berry-60-gummies-6102159302",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 20.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-04T00:50:35+00:00",
+      "last_seen_at": "2026-12-04T23:28:49+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-04T23:28:49+00:00",
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
@@ -2563,7 +2752,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::careleaf-beauty-electrolyte-gummies-peach-flavor-60-gummies-6102138283",
@@ -2584,7 +2773,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::careleaf-sugar-free-women-s-carepack-4-in-1-mixed-flavors-4-gummies-15-packs-6100028712",
@@ -2605,7 +2794,7 @@
       "last_seen_at": "2026-11-27T14:05:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:05:12+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::artah::careleaf-sugar-free-collagen-gummies-peach-flavour-60-gummies-6100028706",
@@ -2626,221 +2815,39 @@
       "last_seen_at": "2026-11-30T08:32:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:32:28+00:00",
-      "silent_removed_at": "2026-12-04T23:28:49+00:00"
+      "silent_removed_at": "2026-12-07T22:05:15+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 41669,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
+      "id": 46515,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
       "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-metabolic-fix_17831291",
-      "product_title": "ARTAH Metabolic Fix",
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-daily-multi-nutrient-for-men-45-60-capsules-6100003787",
+      "product_title": "4.8 Wild Nutrition Daily Multi Nutrient for Men 45+ 60 Capsules 3 for 2 Mix & Match",
+      "variant_title": "60 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 39.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-04T23:28:49+00:00)"
+    },
+    {
+      "id": 46514,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-vitamin-d-gummies-for-all-berry-25-g-60-gummies-6102172438",
+      "product_title": "New In Wild Nutrition Food-Grown Vitamin D Gummies For All Berry 25 µg 60 Gummies 3 for 2 Mix & Match",
       "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 27.3,
-      "new_price": 39.0,
-      "details": "Price changed 27.3 -> 39"
+      "event_type": "SILENT_REMOVED",
+      "old_price": 20.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-04T23:28:49+00:00)"
     },
     {
-      "id": 41668,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-essential-magnesium_17760669",
-      "product_title": "ARTAH Essential Magnesium",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 41667,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-skin-clinic_17760662",
-      "product_title": "ARTAH Skin Clinic",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 31.5,
-      "new_price": 45.0,
-      "details": "Price changed 31.5 -> 45"
-    },
-    {
-      "id": 41666,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-essential-fibre-200g_17831292",
-      "product_title": "ARTAH Essential Fibre+ 200g",
-      "variant_title": "200g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 31.5,
-      "new_price": 45.0,
-      "details": "Price changed 31.5 -> 45"
-    },
-    {
-      "id": 41665,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-deep-detox_17831290",
-      "product_title": "ARTAH Deep Detox",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 41664,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-enhanced-synbiotic_17831289",
-      "product_title": "ARTAH Enhanced Synbiotic",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 27.3,
-      "new_price": 39.0,
-      "details": "Price changed 27.3 -> 39"
-    },
-    {
-      "id": 41663,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-core-pregnancy_17760661",
-      "product_title": "ARTAH Core Pregnancy+",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 25.2,
-      "new_price": 36.0,
-      "details": "Price changed 25.2 -> 36"
-    },
-    {
-      "id": 41662,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-essential-d3-k2_17760664",
-      "product_title": "ARTAH Essential D3/K2",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 18.2,
-      "new_price": 26.0,
-      "details": "Price changed 18.2 -> 26"
-    },
-    {
-      "id": 41661,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-cellular-hydration-250g_17760670",
-      "product_title": "ARTAH Cellular Hydration 250g",
-      "variant_title": "250g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 41660,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-core-prenatal_17760667",
-      "product_title": "ARTAH Core Prenatal+",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 25.2,
-      "new_price": 36.0,
-      "details": "Price changed 25.2 -> 36"
-    },
-    {
-      "id": 41659,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-sleep-tonic-100ml_17760665",
-      "product_title": "ARTAH Sleep Tonic 100ml",
-      "variant_title": "100ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 41658,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-digest-debloat-100ml_17760668",
-      "product_title": "ARTAH Digest + Debloat 100ml",
-      "variant_title": "100ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 41657,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-enhanced-nad-complex_17760663",
-      "product_title": "ARTAH Enhanced NAD+ Complex",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 42.0,
-      "new_price": 60.0,
-      "details": "Price changed 42.0 -> 60"
-    },
-    {
-      "id": 41656,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-core-metabolic_18025647",
-      "product_title": "ARTAH Core Metabolic+",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.4,
-      "new_price": 32.0,
-      "details": "Price changed 22.4 -> 32"
-    },
-    {
-      "id": 41655,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-g.i.-fix_17760660",
-      "product_title": "ARTAH G.I. Fix",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 26.6,
-      "new_price": 38.0,
-      "details": "Price changed 26.6 -> 38"
-    },
-    {
-      "id": 41654,
-      "occurred_at": "2026-12-04T23:29:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Artah",
-      "sku_key": "lookfantastic.com::artah::p_artah-essential-creatine-120g_17760659",
-      "product_title": "ARTAH Essential Creatine 120g",
-      "variant_title": "120g",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 19.6,
-      "new_price": 28.0,
-      "details": "Price changed 19.6 -> 28"
-    },
-    {
-      "id": 41653,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46513,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::3-in-1-gut-health-12-billion-probiotics-5-digestive-enzymes-6-botanicals-60-capsules-1-60-capsules-6100017390",
@@ -2852,8 +2859,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41652,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46512,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::organic-turmeric-black-pepper-extract-capsules-120-s-organic-turmeric-black-pepper-extract-capsules-120-s-120capsules-6100018024",
@@ -2865,8 +2872,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41651,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46511,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::shilajit-extract-organic-ashwagandha-capsules-60-s-shilajit-extract-organic-ashwagandha-capsules-60-s-60capsules-6100018033",
@@ -2878,8 +2885,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41650,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46510,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::organic-moringa-capsules-120-s-organic-moringa-capsules-120-s-120capsules-6100018026",
@@ -2891,8 +2898,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41649,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46509,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::organic-turmeric-ginger-black-pepper-extract-capsules-120-s-organic-turmeric-ginger-black-pepper-extract-capsules-120-s-120capsules-6100018037",
@@ -2904,8 +2911,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41648,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46508,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::liver-support-28dose-6100017864",
@@ -2917,8 +2924,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41647,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46507,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::fighting-fatigue-6100017039",
@@ -2930,8 +2937,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41646,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46506,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::vitawell-gentle-iron-90-vegan-tablets-6100013770",
@@ -2943,8 +2950,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41645,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46505,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::vitawell-b-complex-90-tablets-6100013762",
@@ -2956,8 +2963,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41644,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46504,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::turmeric-black-pepper-90s-90tablets-6100016502",
@@ -2969,8 +2976,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41643,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46503,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::naturesplus-source-of-life-gold-multivitamin-90-tablets-6100009544",
@@ -2982,8 +2989,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41642,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46502,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::perimenopause-capsules-90s-6100009799",
@@ -2995,8 +3002,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41641,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46501,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::energy-gummies-60s-6100009926",
@@ -3008,8 +3015,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41640,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46500,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::focus-gummies-60s-6100009888",
@@ -3021,8 +3028,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41639,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46499,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::lionsmane-gummies-60s-6100009924",
@@ -3034,8 +3041,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41638,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46498,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::applied-nutrition-joint-complex-support-powder-orange-burst-300g-6100012810",
@@ -3047,8 +3054,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41637,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46497,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::dr-vegan-brain-fuel-capsules-30-capsules-6100019365",
@@ -3060,8 +3067,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41636,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46496,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::biogan-immune-recharge-food-supplement-30-supplements-30-s-6100006973",
@@ -3073,8 +3080,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41635,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46495,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::innermost-the-define-booster-orange-120g-6100007323",
@@ -3086,8 +3093,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41634,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46494,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::usn-liv-smart-apple-cider-vinegar-60-gummies-6100002173",
@@ -3099,8 +3106,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41633,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46493,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::zooki-creatine-for-men-powder-wild-berry-flavour-7-sachets-6100014345",
@@ -3112,8 +3119,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41632,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46492,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::liquid-i-v-hydration-electrolyte-powder-mix-6100016855",
@@ -3125,8 +3132,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41631,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46491,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-cbd-brains-oil-1000mg-60051847",
@@ -3138,8 +3145,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41630,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46490,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::immunity-plus-3-in-1-formula-effervescent-orange-6100026560",
@@ -3151,8 +3158,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41629,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46489,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::liquid-i-v-hydration-electrolyte-powder-mix-passion-fruit-3-sachets-6100013831",
@@ -3164,8 +3171,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41628,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46488,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::careleaf-sugar-free-collagen-gummies-peach-flavour-60-gummies-6100028706",
@@ -3177,8 +3184,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41627,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46487,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::berocca-energy-effervescent-tablets-blackcurrant-15-tablets-6100007312",
@@ -3190,8 +3197,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41626,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46486,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::applied-nutrition-x-coleen-rooney-immunity-support-blood-orange-grapefruit-flavour-14-x-5g-sachets-6100006187",
@@ -3203,8 +3210,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41625,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46485,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::fushi-organic-flaxseed-oil-250ml-6102016955",
@@ -3216,8 +3223,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41624,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46484,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-cbd-brains-cbd-oil-500mg-60051846",
@@ -3229,8 +3236,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41623,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46483,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::the-herbtender-uplift-revitalise-with-nettle-seed-liquorice-60-vegan-capsules-6100007320",
@@ -3242,8 +3249,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41622,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46482,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-jointace-magnet-action-60006374",
@@ -3255,8 +3262,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41621,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46481,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::new-nordic-calcium-mega-30-tablets-6100014051",
@@ -3268,8 +3275,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
     },
     {
-      "id": 41620,
-      "occurred_at": "2026-12-04T23:28:49+00:00",
+      "id": 46480,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Artah",
       "sku_key": "hollandandbarrett.com::artah::vitabiotics-osteocare-fizz-effervescent-tablets-60076076",
@@ -3279,6 +3286,188 @@
       "old_price": 3.35,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46479,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::the-herbtender-focus-clarity-with-lions-mane-and-holy-basil-60-vegan-capsules-6100003985",
+      "product_title": "18+ The Herbtender The Herbtender FOCUS & CLARITY with Lion’s Mane and Holy Basil 60 Vegan Capsules",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 17.88,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46478,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::water-junkie-lions-mane-wide-awake-tang-citrus-250ml-x-12-250ml-6100020716",
+      "product_title": "Water Junkie Water Junkie Lions Mane Wide Awake Tang/citrus 250ml x 12 Tangerine/Citrus 60% Off",
+      "variant_title": "250ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.6,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46477,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::3-in-1-formula-electrolyte-multivitamin-effervescent-cherry-6100026559",
+      "product_title": "Vitawell 3-IN-1 Formula Electrolyte & Multivitamin Effervescent Cherry",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 2.39,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46476,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::3-in-1-formula-electrolyte-multivitamin-effervescent-mango-6100026558",
+      "product_title": "Vitawell 3-In-1 Formula Electrolyte & Multivitamin Effervescent Mango 40% Off",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 2.39,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46475,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::macushield-original-omega-3-30-capsules-6100012356",
+      "product_title": "MacuShield Macushield Original+ Omega 3 30 Capsules",
+      "variant_title": "30 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 18.84,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46474,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::neocell-advanced-hyaluronic-acid-400mg-90-capsules-6100025714",
+      "product_title": "18+ Neocell Neocell Advanced Hyaluronic Acid 400mg 90 Capsules",
+      "variant_title": "90 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46473,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::fibre-glucomannan-weight-management-support-56-capsules-6100022424",
+      "product_title": "16+ GP Nutrition Fibre Glucomannan Weight Management Support 56 Capsules",
+      "variant_title": "56 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 10.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46472,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::haymax-pure-organic-drug-free-pollen-barrier-balm-60083758",
+      "product_title": "Haymax Ltd Haymax Pure Organic Drug Free Pollen Barrier Balm 5ml",
+      "variant_title": "5ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 5.52,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46471,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::superself-organic-ashwagandha-1000mg-120-capsules-6100025961",
+      "product_title": "SuperSelf SuperSelf Organic Ashwagandha 1000mg 120 Capsules",
+      "variant_title": "120 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.74,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46470,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::superself-omega-3-6-9-3000mg-90-softgels-with-premium-fish-oil-flaxseed-sunflower-oil-high-strength-6100025977",
+      "product_title": "SuperSelf SuperSelf Omega 3-6-9 3000mg 90 Softgels with Premium Fish Oil, Flaxseed & Sunflower Oil High Strength",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.74,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46469,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::superself-coq10-coenzyme-q10-200mg-60-capsules-6100025960",
+      "product_title": "SuperSelf SuperSelf CoQ10 Coenzyme Q10 200mg 60 Capsules",
+      "variant_title": "60 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.74,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46468,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::applied-nutrition-berberine-1000mg-x-60-capsules-6100003119",
+      "product_title": "Applied Nutrition Applied Nutrition Berberine 1000mg x 60 Capsules",
+      "variant_title": "60 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 12.35,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-30T08:32:28+00:00)"
+    },
+    {
+      "id": 46467,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "product_title": "New In Wild Nutrition Food-Grown Pure Strength Omega 3 120 Capsules 3 for 2 Mix & Match",
+      "variant_title": "120 Capsules",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 38.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-04T23:28:49+00:00)"
+    },
+    {
+      "id": 46466,
+      "occurred_at": "2026-12-07T22:05:15+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Artah",
+      "sku_key": "hollandandbarrett.com::artah::hair-lush-locks-gummies-60s-6100009895",
+      "product_title": "Vitawell Vitawell Hair Lush Locks Gummies 60s",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 4.8,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-27T14:05:12+00:00)"
     }
   ]
 }
