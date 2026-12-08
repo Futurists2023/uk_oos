@@ -1,17 +1,17 @@
 {
   "brand": "Aromatherapy Associates",
   "brand_slug": "aromatherapy-associates",
-  "generated_at": "2026-12-06T01:44:19+00:00",
+  "generated_at": "2026-12-08T23:45:46+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 188,
+    "total_listed_skus_variants": 187,
     "in_stock_skus_variants": 161,
-    "out_of_stock_skus_variants": 27,
-    "retail_out_of_stock_variants": 9,
-    "unforced_retail_outages": 7,
+    "out_of_stock_skus_variants": 26,
+    "retail_out_of_stock_variants": 11,
+    "unforced_retail_outages": 9,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 38
+    "silent_removed_skus": 41
   },
   "out_of_stock_alerts": [
     {
@@ -23,22 +23,22 @@
       "normalized_product_key": "de_stress_mind_body_wash",
       "product_url": "https://www.aromatherapyassociates.com/products/de-stress-mind-body-wash-250ml",
       "sku_code": "R1003031250",
-      "current_price": 27.3,
-      "compare_at_price": 39.0,
+      "current_price": 39.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
-      "price_note": "Discounted -30% (was £39.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 27.3,
+      "dtc_rrp": 39.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -60,12 +60,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £27.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 13.5,
@@ -88,47 +88,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £27.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 13.5,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::sleep-mist-deep-relax-50ml::44676389929202",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "Deep Relax Sleep Mist",
-      "variant_title": "50ml",
-      "normalized_product_key": "deep_relax_sleep_mist",
-      "product_url": "https://www.aromatherapyassociates.com/products/sleep-mist-deep-relax-50ml",
-      "sku_code": "RN200050N",
-      "current_price": 37.8,
-      "compare_at_price": 54.0,
-      "last_in_stock_price": 37.8,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
-      "first_seen_oos_at": "2026-11-28T16:54:46+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:34:03+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-11-28 16:54 UTC)",
-      "days_oos": 7.4,
-      "price_note": "Discounted -30% (was £54.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 37.8,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "spacenk.com"
-      ]
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::deep-relax-nourishing-body-treatment-200ml::45016138121458",
@@ -139,22 +109,22 @@
       "normalized_product_key": "deep_relax_sleep_well_nourishing_body_treatment",
       "product_url": "https://www.aromatherapyassociates.com/products/deep-relax-nourishing-body-treatment-200ml",
       "sku_code": "RN400200",
-      "current_price": 56.7,
-      "compare_at_price": 81.0,
+      "current_price": 81.0,
+      "compare_at_price": null,
       "last_in_stock_price": 81.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-17T02:57:36+00:00",
       "last_seen_in_stock_at": "2026-11-14T11:42:12+00:00",
       "silent_removed_at": null,
-      "duration_label": "18d 22h (since 2026-11-17 02:57 UTC)",
-      "days_oos": 18.9,
-      "price_note": "Discounted -30% (was £81.00)",
+      "duration_label": "21d 20h (since 2026-11-17 02:57 UTC)",
+      "days_oos": 21.9,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 56.7,
+      "dtc_rrp": 81.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -167,54 +137,26 @@
       "normalized_product_key": "essential_bath_shower_oils",
       "product_url": "https://www.aromatherapyassociates.com/products/essential-bath-shower-oil-trio",
       "sku_code": "RN180003",
-      "current_price": 43.4,
-      "compare_at_price": 62.0,
+      "current_price": 62.0,
+      "compare_at_price": null,
       "last_in_stock_price": 43.4,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:45+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Discounted -30% (was £62.00)",
+      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 43.4,
+      "dtc_rrp": 62.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
-    },
-    {
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::hydra-plump-gel-cream-50ml::44480324042994",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "Hydra Plump Gel Cream",
-      "variant_title": "50ml",
-      "normalized_product_key": "hydra_plump_gel_cream",
-      "product_url": "https://www.aromatherapyassociates.com/products/hydra-plump-gel-cream-50ml",
-      "sku_code": "RN232050",
-      "current_price": 48.6,
-      "compare_at_price": 81.0,
-      "last_in_stock_price": 48.6,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
-      "first_seen_oos_at": "2026-11-17T02:57:36+00:00",
-      "last_seen_in_stock_at": "2026-11-14T11:42:12+00:00",
-      "silent_removed_at": null,
-      "duration_label": "18d 22h (since 2026-11-17 02:57 UTC)",
-      "days_oos": 18.9,
-      "price_note": "Discounted -40% (was £81.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 48.6,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::oil-to-foam-cleanser-140ml::44480324337906",
@@ -225,22 +167,22 @@
       "normalized_product_key": "oil_to_foam_cleanser",
       "product_url": "https://www.aromatherapyassociates.com/products/oil-to-foam-cleanser-140ml",
       "sku_code": "RN230140",
-      "current_price": 50.4,
-      "compare_at_price": 72.0,
+      "current_price": 72.0,
+      "compare_at_price": null,
       "last_in_stock_price": 72.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-05T00:55:23+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:34:23+00:00",
       "silent_removed_at": null,
-      "duration_label": "31d 0h (since 2026-11-05 00:55 UTC)",
-      "days_oos": 31.0,
-      "price_note": "Discounted -30% (was £72.00)",
+      "duration_label": "33d 22h (since 2026-11-05 00:55 UTC)",
+      "days_oos": 34.0,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 50.4,
+      "dtc_rrp": 72.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -253,22 +195,22 @@
       "normalized_product_key": "perfect_partners_bath_shower_oils",
       "product_url": "https://www.aromatherapyassociates.com/products/perfect-partners-bath-shower-oil-duo",
       "sku_code": "RN190002",
-      "current_price": 28.0,
-      "compare_at_price": 40.0,
+      "current_price": 40.0,
+      "compare_at_price": null,
       "last_in_stock_price": 28.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:45+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Discounted -30% (was £40.00)",
+      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 28.0,
+      "dtc_rrp": 40.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -281,22 +223,22 @@
       "normalized_product_key": "revive_morning_body_lotion",
       "product_url": "https://www.aromatherapyassociates.com/products/revive-morning-body-lotion-250ml",
       "sku_code": "R1008021250",
-      "current_price": 38.5,
-      "compare_at_price": 55.0,
+      "current_price": 55.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
-      "price_note": "Discounted -30% (was £55.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 38.5,
+      "dtc_rrp": 55.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -311,22 +253,22 @@
       "normalized_product_key": "revive_morning_body_wash",
       "product_url": "https://www.aromatherapyassociates.com/products/revive-morning-body-wash-250ml",
       "sku_code": "R1003021250",
-      "current_price": 27.3,
-      "compare_at_price": 39.0,
+      "current_price": 39.0,
+      "compare_at_price": null,
       "last_in_stock_price": 39.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-07T06:09:17+00:00",
       "last_seen_in_stock_at": "2026-11-05T00:55:23+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 19h (since 2026-11-07 06:09 UTC)",
-      "days_oos": 28.8,
-      "price_note": "Discounted -30% (was £39.00)",
+      "duration_label": "31d 17h (since 2026-11-07 06:09 UTC)",
+      "days_oos": 31.7,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 27.3,
+      "dtc_rrp": 39.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -341,22 +283,22 @@
       "normalized_product_key": "revive_morning_mood_mist",
       "product_url": "https://www.aromatherapyassociates.com/products/revive-morning-mood-mist-100ml",
       "sku_code": "R1307021100",
-      "current_price": 37.8,
-      "compare_at_price": 54.0,
+      "current_price": 54.0,
+      "compare_at_price": null,
       "last_in_stock_price": 37.8,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-06T01:42:29+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:50:45+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 01:42 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -30% (was £54.00)",
+      "duration_label": "2d 22h (since 2026-12-06 01:42 UTC)",
+      "days_oos": 2.9,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 37.8,
+      "dtc_rrp": 54.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -371,50 +313,22 @@
       "normalized_product_key": "rose_candle",
       "product_url": "https://www.aromatherapyassociates.com/products/rose-candle-200g",
       "sku_code": "RN141200",
-      "current_price": 53.2,
-      "compare_at_price": 76.0,
+      "current_price": 76.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
-      "price_note": "Discounted -30% (was £76.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 53.2,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::the-ultimate-selfcare-heroes::56888960909693",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "The Ultimate Selfcare Heroes",
-      "variant_title": "Standard",
-      "normalized_product_key": "the_ultimate_selfcare_heroes",
-      "product_url": "https://www.aromatherapyassociates.com/products/the-ultimate-selfcare-heroes",
-      "sku_code": "RN925005",
-      "current_price": 105.0,
-      "compare_at_price": 150.0,
-      "last_in_stock_price": 105.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
-      "first_seen_oos_at": "2026-12-06T01:42:29+00:00",
-      "last_seen_in_stock_at": "2026-12-01T22:50:45+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 01:42 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -30% (was £150.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 105.0,
+      "dtc_rrp": 76.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -434,12 +348,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:45+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 4.1,
+      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 7.0,
       "price_note": "Discounted -50% (was £21.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.5,
@@ -462,12 +376,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-05T00:55:23+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:34:23+00:00",
       "silent_removed_at": null,
-      "duration_label": "31d 0h (since 2026-11-05 00:55 UTC)",
-      "days_oos": 31.0,
+      "duration_label": "33d 22h (since 2026-11-05 00:55 UTC)",
+      "days_oos": 34.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 18.0,
@@ -490,12 +404,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 20.0,
@@ -518,12 +432,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-19T23:08:21+00:00",
       "last_seen_in_stock_at": "2026-11-17T02:57:36+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 2h (since 2026-11-19 23:08 UTC)",
-      "days_oos": 16.1,
+      "duration_label": "19d 0h (since 2026-11-19 23:08 UTC)",
+      "days_oos": 19.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 20.0,
@@ -546,12 +460,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-25T14:35:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T16:20:08+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 11h (since 2026-11-25 14:35 UTC)",
-      "days_oos": 10.5,
+      "duration_label": "13d 9h (since 2026-11-25 14:35 UTC)",
+      "days_oos": 13.4,
       "price_note": "Below DTC RRP -34% (DTC £68.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 68.0,
@@ -574,12 +488,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-28T16:56:33+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:35:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-11-28 16:56 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 6h (since 2026-11-28 16:56 UTC)",
+      "days_oos": 10.3,
       "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 92.0,
@@ -604,16 +518,46 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-28T16:56:33+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:35:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-11-28 16:56 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 6h (since 2026-11-28 16:56 UTC)",
+      "days_oos": 10.3,
       "price_note": "Below DTC RRP -33% (DTC £150.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 150.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": [
+        "lookfantastic.com"
+      ]
+    },
+    {
+      "sku_key": "spacenk.com::aromatherapy-associates::UK200031542",
+      "domain": "spacenk.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "Aromatherapy Associates Muscle Shower Oil 50ml",
+      "variant_title": "50ML",
+      "normalized_product_key": "muscle_shower_oil",
+      "product_url": "https://www.spacenk.com/uk/bath-body/aromatherapy/aromatherapy-treatments/muscle-shower-oil-UK200031542.html",
+      "sku_code": "UK200031542",
+      "current_price": 12.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T14:39:48+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
+      "first_seen_oos_at": "2026-12-08T23:45:45+00:00",
+      "last_seen_in_stock_at": "2026-12-06T01:44:18+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 23:45 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
       ]
@@ -634,17 +578,47 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-25T14:35:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T16:20:08+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 11h (since 2026-11-25 14:35 UTC)",
-      "days_oos": 10.5,
+      "duration_label": "13d 9h (since 2026-11-25 14:35 UTC)",
+      "days_oos": 13.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::aromatherapy-associates::de-stress-mind-bath-and-shower-oil-MUK137363912",
+      "domain": "spacenk.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "De-Stress Mind Bath and Shower Oil",
+      "variant_title": "Standard",
+      "normalized_product_key": "de_stress_mind_bath_shower_oil",
+      "product_url": "https://www.spacenk.com/uk/bath-body/body-cleanser/bath-oils/de-stress-mind-bath-and-shower-oil-MUK137363912.html",
+      "sku_code": "de-stress-mind-bath-and-shower-oil-MUK137363912",
+      "current_price": 65.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 65.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T14:39:48+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
+      "first_seen_oos_at": "2026-12-08T23:45:45+00:00",
+      "last_seen_in_stock_at": "2026-12-06T01:44:18+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 23:45 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 92.0,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": [
+        "lookfantastic.com"
+      ]
     },
     {
       "sku_key": "spacenk.com::aromatherapy-associates::de-stress-muscle-bath-and-shower-oil-MUK137373912",
@@ -662,15 +636,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-01T22:52:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:56:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:52 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Full Price",
+      "duration_label": "7d 0h (since 2026-12-01 22:52 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -692,15 +666,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-06T01:44:18+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:52:27+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 01:44 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Full Price",
+      "duration_label": "2d 22h (since 2026-12-06 01:44 UTC)",
+      "days_oos": 2.9,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -722,15 +696,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-01T22:52:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:56:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:52 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Full Price",
+      "duration_label": "7d 0h (since 2026-12-01 22:52 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -752,12 +726,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -780,15 +754,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-01T22:52:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:56:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:52 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Full Price",
+      "duration_label": "7d 0h (since 2026-12-01 22:52 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -812,12 +786,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-25T14:35:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T16:20:08+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 11h (since 2026-11-25 14:35 UTC)",
-      "days_oos": 10.5,
+      "duration_label": "13d 9h (since 2026-11-25 14:35 UTC)",
+      "days_oos": 13.4,
       "price_note": "Below DTC RRP -34% (DTC £68.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 68.0,
@@ -840,12 +814,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-28T16:56:33+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:35:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-11-28 16:56 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 6h (since 2026-11-28 16:56 UTC)",
+      "days_oos": 10.3,
       "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 92.0,
@@ -870,16 +844,46 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-28T16:56:33+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:35:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-11-28 16:56 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 6h (since 2026-11-28 16:56 UTC)",
+      "days_oos": 10.3,
       "price_note": "Below DTC RRP -33% (DTC £150.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 150.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": [
+        "lookfantastic.com"
+      ]
+    },
+    {
+      "sku_key": "spacenk.com::aromatherapy-associates::UK200031542",
+      "domain": "spacenk.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "Aromatherapy Associates Muscle Shower Oil 50ml",
+      "variant_title": "50ML",
+      "normalized_product_key": "muscle_shower_oil",
+      "product_url": "https://www.spacenk.com/uk/bath-body/aromatherapy/aromatherapy-treatments/muscle-shower-oil-UK200031542.html",
+      "sku_code": "UK200031542",
+      "current_price": 12.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T14:39:48+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
+      "first_seen_oos_at": "2026-12-08T23:45:45+00:00",
+      "last_seen_in_stock_at": "2026-12-06T01:44:18+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 23:45 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
       ]
@@ -900,17 +904,47 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-11-25T14:35:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T16:20:08+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 11h (since 2026-11-25 14:35 UTC)",
-      "days_oos": 10.5,
+      "duration_label": "13d 9h (since 2026-11-25 14:35 UTC)",
+      "days_oos": 13.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::aromatherapy-associates::de-stress-mind-bath-and-shower-oil-MUK137363912",
+      "domain": "spacenk.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "De-Stress Mind Bath and Shower Oil",
+      "variant_title": "Standard",
+      "normalized_product_key": "de_stress_mind_bath_shower_oil",
+      "product_url": "https://www.spacenk.com/uk/bath-body/body-cleanser/bath-oils/de-stress-mind-bath-and-shower-oil-MUK137363912.html",
+      "sku_code": "de-stress-mind-bath-and-shower-oil-MUK137363912",
+      "current_price": 65.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 65.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T14:39:48+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
+      "first_seen_oos_at": "2026-12-08T23:45:45+00:00",
+      "last_seen_in_stock_at": "2026-12-06T01:44:18+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 23:45 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 92.0,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": [
+        "lookfantastic.com"
+      ]
     },
     {
       "sku_key": "spacenk.com::aromatherapy-associates::de-stress-muscle-bath-and-shower-oil-MUK137373912",
@@ -928,15 +962,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-01T22:52:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:56:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:52 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Full Price",
+      "duration_label": "7d 0h (since 2026-12-01 22:52 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -958,15 +992,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-06T01:44:18+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:52:27+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 01:44 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Full Price",
+      "duration_label": "2d 22h (since 2026-12-06 01:44 UTC)",
+      "days_oos": 2.9,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -988,15 +1022,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-01T22:52:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:56:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:52 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Full Price",
+      "duration_label": "7d 0h (since 2026-12-01 22:52 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -1018,12 +1052,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1046,15 +1080,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:39:48+00:00",
-      "last_seen_at": "2026-12-06T01:44:18+00:00",
+      "last_seen_at": "2026-12-08T23:45:45+00:00",
       "first_seen_oos_at": "2026-12-01T22:52:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:56:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:52 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Full Price",
+      "duration_label": "7d 0h (since 2026-12-01 22:52 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Below DTC RRP -29% (DTC £92.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "lookfantastic.com"
@@ -1071,22 +1105,22 @@
       "normalized_product_key": "de_stress_mind_body_wash",
       "product_url": "https://www.aromatherapyassociates.com/products/de-stress-mind-body-wash-250ml",
       "sku_code": "R1003031250",
-      "current_price": 27.3,
-      "compare_at_price": 39.0,
+      "current_price": 39.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
-      "price_note": "Discounted -30% (was £39.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 27.3,
+      "dtc_rrp": 39.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -1108,12 +1142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £27.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 13.5,
@@ -1136,47 +1170,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £27.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 13.5,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::sleep-mist-deep-relax-50ml::44676389929202",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "Deep Relax Sleep Mist",
-      "variant_title": "50ml",
-      "normalized_product_key": "deep_relax_sleep_mist",
-      "product_url": "https://www.aromatherapyassociates.com/products/sleep-mist-deep-relax-50ml",
-      "sku_code": "RN200050N",
-      "current_price": 37.8,
-      "compare_at_price": 54.0,
-      "last_in_stock_price": 37.8,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
-      "first_seen_oos_at": "2026-11-28T16:54:46+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:34:03+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-11-28 16:54 UTC)",
-      "days_oos": 7.4,
-      "price_note": "Discounted -30% (was £54.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 37.8,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "spacenk.com"
-      ]
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::deep-relax-nourishing-body-treatment-200ml::45016138121458",
@@ -1187,22 +1191,22 @@
       "normalized_product_key": "deep_relax_sleep_well_nourishing_body_treatment",
       "product_url": "https://www.aromatherapyassociates.com/products/deep-relax-nourishing-body-treatment-200ml",
       "sku_code": "RN400200",
-      "current_price": 56.7,
-      "compare_at_price": 81.0,
+      "current_price": 81.0,
+      "compare_at_price": null,
       "last_in_stock_price": 81.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-17T02:57:36+00:00",
       "last_seen_in_stock_at": "2026-11-14T11:42:12+00:00",
       "silent_removed_at": null,
-      "duration_label": "18d 22h (since 2026-11-17 02:57 UTC)",
-      "days_oos": 18.9,
-      "price_note": "Discounted -30% (was £81.00)",
+      "duration_label": "21d 20h (since 2026-11-17 02:57 UTC)",
+      "days_oos": 21.9,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 56.7,
+      "dtc_rrp": 81.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1215,54 +1219,26 @@
       "normalized_product_key": "essential_bath_shower_oils",
       "product_url": "https://www.aromatherapyassociates.com/products/essential-bath-shower-oil-trio",
       "sku_code": "RN180003",
-      "current_price": 43.4,
-      "compare_at_price": 62.0,
+      "current_price": 62.0,
+      "compare_at_price": null,
       "last_in_stock_price": 43.4,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:45+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Discounted -30% (was £62.00)",
+      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 43.4,
+      "dtc_rrp": 62.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
-    },
-    {
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::hydra-plump-gel-cream-50ml::44480324042994",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "Hydra Plump Gel Cream",
-      "variant_title": "50ml",
-      "normalized_product_key": "hydra_plump_gel_cream",
-      "product_url": "https://www.aromatherapyassociates.com/products/hydra-plump-gel-cream-50ml",
-      "sku_code": "RN232050",
-      "current_price": 48.6,
-      "compare_at_price": 81.0,
-      "last_in_stock_price": 48.6,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
-      "first_seen_oos_at": "2026-11-17T02:57:36+00:00",
-      "last_seen_in_stock_at": "2026-11-14T11:42:12+00:00",
-      "silent_removed_at": null,
-      "duration_label": "18d 22h (since 2026-11-17 02:57 UTC)",
-      "days_oos": 18.9,
-      "price_note": "Discounted -40% (was £81.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 48.6,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::oil-to-foam-cleanser-140ml::44480324337906",
@@ -1273,22 +1249,22 @@
       "normalized_product_key": "oil_to_foam_cleanser",
       "product_url": "https://www.aromatherapyassociates.com/products/oil-to-foam-cleanser-140ml",
       "sku_code": "RN230140",
-      "current_price": 50.4,
-      "compare_at_price": 72.0,
+      "current_price": 72.0,
+      "compare_at_price": null,
       "last_in_stock_price": 72.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-05T00:55:23+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:34:23+00:00",
       "silent_removed_at": null,
-      "duration_label": "31d 0h (since 2026-11-05 00:55 UTC)",
-      "days_oos": 31.0,
-      "price_note": "Discounted -30% (was £72.00)",
+      "duration_label": "33d 22h (since 2026-11-05 00:55 UTC)",
+      "days_oos": 34.0,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 50.4,
+      "dtc_rrp": 72.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1301,22 +1277,22 @@
       "normalized_product_key": "perfect_partners_bath_shower_oils",
       "product_url": "https://www.aromatherapyassociates.com/products/perfect-partners-bath-shower-oil-duo",
       "sku_code": "RN190002",
-      "current_price": 28.0,
-      "compare_at_price": 40.0,
+      "current_price": 40.0,
+      "compare_at_price": null,
       "last_in_stock_price": 28.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:45+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 4.1,
-      "price_note": "Discounted -30% (was £40.00)",
+      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 28.0,
+      "dtc_rrp": 40.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1329,22 +1305,22 @@
       "normalized_product_key": "revive_morning_body_lotion",
       "product_url": "https://www.aromatherapyassociates.com/products/revive-morning-body-lotion-250ml",
       "sku_code": "R1008021250",
-      "current_price": 38.5,
-      "compare_at_price": 55.0,
+      "current_price": 55.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
-      "price_note": "Discounted -30% (was £55.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 38.5,
+      "dtc_rrp": 55.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -1359,22 +1335,22 @@
       "normalized_product_key": "revive_morning_body_wash",
       "product_url": "https://www.aromatherapyassociates.com/products/revive-morning-body-wash-250ml",
       "sku_code": "R1003021250",
-      "current_price": 27.3,
-      "compare_at_price": 39.0,
+      "current_price": 39.0,
+      "compare_at_price": null,
       "last_in_stock_price": 39.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-07T06:09:17+00:00",
       "last_seen_in_stock_at": "2026-11-05T00:55:23+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 19h (since 2026-11-07 06:09 UTC)",
-      "days_oos": 28.8,
-      "price_note": "Discounted -30% (was £39.00)",
+      "duration_label": "31d 17h (since 2026-11-07 06:09 UTC)",
+      "days_oos": 31.7,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 27.3,
+      "dtc_rrp": 39.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -1389,22 +1365,22 @@
       "normalized_product_key": "revive_morning_mood_mist",
       "product_url": "https://www.aromatherapyassociates.com/products/revive-morning-mood-mist-100ml",
       "sku_code": "R1307021100",
-      "current_price": 37.8,
-      "compare_at_price": 54.0,
+      "current_price": 54.0,
+      "compare_at_price": null,
       "last_in_stock_price": 37.8,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-06T01:42:29+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:50:45+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 01:42 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -30% (was £54.00)",
+      "duration_label": "2d 22h (since 2026-12-06 01:42 UTC)",
+      "days_oos": 2.9,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 37.8,
+      "dtc_rrp": 54.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": [
         "spacenk.com"
@@ -1419,50 +1395,22 @@
       "normalized_product_key": "rose_candle",
       "product_url": "https://www.aromatherapyassociates.com/products/rose-candle-200g",
       "sku_code": "RN141200",
-      "current_price": 53.2,
-      "compare_at_price": 76.0,
+      "current_price": 76.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
-      "price_note": "Discounted -30% (was £76.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 53.2,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::the-ultimate-selfcare-heroes::56888960909693",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "The Ultimate Selfcare Heroes",
-      "variant_title": "Standard",
-      "normalized_product_key": "the_ultimate_selfcare_heroes",
-      "product_url": "https://www.aromatherapyassociates.com/products/the-ultimate-selfcare-heroes",
-      "sku_code": "RN925005",
-      "current_price": 105.0,
-      "compare_at_price": 150.0,
-      "last_in_stock_price": 105.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
-      "first_seen_oos_at": "2026-12-06T01:42:29+00:00",
-      "last_seen_in_stock_at": "2026-12-01T22:50:45+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 01:42 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -30% (was £150.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 105.0,
+      "dtc_rrp": 76.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1482,12 +1430,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:45+00:00",
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 2h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 4.1,
+      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 7.0,
       "price_note": "Discounted -50% (was £21.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.5,
@@ -1510,12 +1458,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-05T00:55:23+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:34:23+00:00",
       "silent_removed_at": null,
-      "duration_label": "31d 0h (since 2026-11-05 00:55 UTC)",
-      "days_oos": 31.0,
+      "duration_label": "33d 22h (since 2026-11-05 00:55 UTC)",
+      "days_oos": 34.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 18.0,
@@ -1538,12 +1486,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 20.0,
@@ -1566,12 +1514,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:38:10+00:00",
-      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_at": "2026-12-08T23:44:03+00:00",
       "first_seen_oos_at": "2026-11-19T23:08:21+00:00",
       "last_seen_in_stock_at": "2026-11-17T02:57:36+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 2h (since 2026-11-19 23:08 UTC)",
-      "days_oos": 16.1,
+      "duration_label": "19d 0h (since 2026-11-19 23:08 UTC)",
+      "days_oos": 19.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 20.0,
@@ -1599,7 +1547,7 @@
         "cultbeauty.co.uk"
       ],
       "undercut_alerts": [
-        "`lookfantastic.com` £15.00 (-29% vs RRP)",
+        "`lookfantastic.com` £12.00 (-43% vs RRP)",
         "`spacenk.com` £15.00 (-29% vs RRP)"
       ]
     },
@@ -1623,7 +1571,7 @@
         "cultbeauty.co.uk"
       ],
       "undercut_alerts": [
-        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`lookfantastic.com` £52.00 (-43% vs RRP)",
         "`spacenk.com` £65.00 (-29% vs RRP)"
       ]
     },
@@ -1647,7 +1595,7 @@
         "cultbeauty.co.uk"
       ],
       "undercut_alerts": [
-        "`lookfantastic.com` £100.00 (-33% vs RRP)",
+        "`lookfantastic.com` £80.00 (-47% vs RRP)",
         "`spacenk.com` £100.00 (-33% vs RRP)"
       ]
     },
@@ -1655,7 +1603,7 @@
       "normalized_key": "calm_confidence_bath_shower_oil",
       "product_family": "Calm Confidence Bath & Shower Oil",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1669,13 +1617,63 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
+    },
+    {
+      "normalized_key": "de_stress_mind_bath_shower_oil",
+      "product_family": "De-Stress Mind Bath & Shower Oil",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 92.0,
+      "stores_carrying": 2,
+      "total_stores": 4,
+      "penetration_pct": 50,
+      "is_hero": true,
+      "in_stock_in": [
+        "lookfantastic.com"
+      ],
+      "oos_in": [
+        "spacenk.com"
+      ],
+      "missing_in": [
+        "boots.com",
+        "cultbeauty.co.uk"
+      ],
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
+    },
+    {
+      "normalized_key": "de_stress_mind_body_lotion",
+      "product_family": "De-Stress Mind Body Lotion",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 55.0,
+      "stores_carrying": 2,
+      "total_stores": 4,
+      "penetration_pct": 50,
+      "is_hero": true,
+      "in_stock_in": [
+        "lookfantastic.com",
+        "spacenk.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "cultbeauty.co.uk"
+      ],
+      "undercut_alerts": [
+        "`lookfantastic.com` £38.00 (-31% vs RRP)",
+        "`spacenk.com` £38.00 (-31% vs RRP)"
+      ]
     },
     {
       "normalized_key": "de_stress_mind_mood_mist",
       "product_family": "De-Stress Mind Mood Mist 100ml",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 37.8,
+      "dtc_rrp": 54.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1689,13 +1687,16 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £38.00 (-30% vs RRP)",
+        "`spacenk.com` £38.00 (-30% vs RRP)"
+      ]
     },
     {
       "normalized_key": "de_stress_muscle_bath_shower_oil",
       "product_family": "De-Stress Muscle Bath & Shower Oil",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1710,13 +1711,16 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "deep_relax_bath_shower_oil",
       "product_family": "Deep Relax Bath & Shower Oil",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1731,13 +1735,15 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "deep_relax_pure_essential_oil_blend",
       "product_family": "Deep Relax Pure Essential Oil Blend 10ml",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 31.5,
+      "dtc_rrp": 45.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1751,13 +1757,16 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £32.00 (-29% vs RRP)",
+        "`spacenk.com` £32.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "desert_therapy_bath_shower_oil",
       "product_family": "Desert Therapy Bath & Shower Oil 55ml",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1772,7 +1781,10 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "desert_therapy_pure_essential_oil",
@@ -1798,7 +1810,7 @@
       "normalized_key": "forest_therapy_bath_shower_oil",
       "product_family": "Forest Therapy Bath & Shower Oil",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1812,13 +1824,16 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "inner_strength_bath_shower_oil",
       "product_family": "Inner Strength Bath & Shower Oil",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1832,7 +1847,10 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "muscle_shower_oil",
@@ -1858,7 +1876,7 @@
       "normalized_key": "revive_morning_bath_shower_oil",
       "product_family": "Revive Morning Bath & Shower Oil",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 64.4,
+      "dtc_rrp": 92.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1873,13 +1891,16 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £65.00 (-29% vs RRP)",
+        "`spacenk.com` £65.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "revive_pure_essential_oil_blend",
       "product_family": "Revive Pure Essential Oil Blend",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 31.5,
+      "dtc_rrp": 45.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1893,7 +1914,10 @@
         "boots.com",
         "cultbeauty.co.uk"
       ],
-      "undercut_alerts": []
+      "undercut_alerts": [
+        "`lookfantastic.com` £32.00 (-29% vs RRP)",
+        "`spacenk.com` £32.00 (-29% vs RRP)"
+      ]
     },
     {
       "normalized_key": "support_breathe_shower_mist",
@@ -1936,7 +1960,7 @@
       "last_seen_at": "2026-10-27T14:38:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::desert-therapy-pure-essential-oil-blend-10ml-copy::58551479468413",
@@ -1957,7 +1981,7 @@
       "last_seen_at": "2026-11-17T02:57:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T02:57:36+00:00",
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::desert-therapy-body-oil-100ml::58241546551677",
@@ -1978,7 +2002,7 @@
       "last_seen_at": "2026-10-27T14:38:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:38:10+00:00",
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::home-diffuser::45016043880690",
@@ -1999,7 +2023,7 @@
       "last_seen_at": "2026-11-25T14:34:03+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::home-fragrancer-u-s::45016048730354",
@@ -2020,7 +2044,28 @@
       "last_seen_at": "2026-11-22T16:18:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
+    },
+    {
+      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::hydra-plump-gel-cream-50ml::44480324042994",
+      "domain": "aromatherapyassociates.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "Hydra Plump Gel Cream",
+      "variant_title": "50ml",
+      "normalized_product_key": "hydra_plump_gel_cream",
+      "product_url": "https://www.aromatherapyassociates.com/products/hydra-plump-gel-cream-50ml",
+      "sku_code": "RN232050",
+      "current_price": 48.6,
+      "compare_at_price": 81.0,
+      "last_in_stock_price": 48.6,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:38:10+00:00",
+      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "first_seen_oos_at": "2026-11-17T02:57:36+00:00",
+      "last_seen_in_stock_at": "2026-11-14T11:42:12+00:00",
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::hydration-super-boost-facial-duo::44515944071410",
@@ -2041,7 +2086,7 @@
       "last_seen_at": "2026-11-22T16:18:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::liberty-clear-mind-roller-ball::43712993132786",
@@ -2062,7 +2107,7 @@
       "last_seen_at": "2026-11-22T16:18:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::light-relax-bath-shower-oil-55ml::43712980779250",
@@ -2083,7 +2128,7 @@
       "last_seen_at": "2026-11-22T16:18:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::mystery-roller-ball::45016099913970",
@@ -2104,7 +2149,7 @@
       "last_seen_at": "2026-11-28T16:54:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:54:46+00:00",
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::pro-calm-face-oil-15ml::44480324305138",
@@ -2125,7 +2170,7 @@
       "last_seen_at": "2026-10-31T20:00:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T20:00:14+00:00",
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::relax-restore-selfcare-gift-set::56303131918717",
@@ -2146,7 +2191,7 @@
       "last_seen_at": "2026-11-22T16:18:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::revive-candle-200g::45016132878578",
@@ -2167,7 +2212,28 @@
       "last_seen_at": "2026-11-22T16:18:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
+    },
+    {
+      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::the-ultimate-selfcare-heroes::56888960909693",
+      "domain": "aromatherapyassociates.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "The Ultimate Selfcare Heroes",
+      "variant_title": "Standard",
+      "normalized_product_key": "the_ultimate_selfcare_heroes",
+      "product_url": "https://www.aromatherapyassociates.com/products/the-ultimate-selfcare-heroes",
+      "sku_code": "RN925005",
+      "current_price": 105.0,
+      "compare_at_price": 150.0,
+      "last_in_stock_price": 105.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:38:10+00:00",
+      "last_seen_at": "2026-12-06T01:42:29+00:00",
+      "first_seen_oos_at": "2026-12-06T01:42:29+00:00",
+      "last_seen_in_stock_at": "2026-12-01T22:50:45+00:00",
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::travel-de-stress-mind-mood-mist-10ml::57300861780349",
@@ -2188,7 +2254,7 @@
       "last_seen_at": "2026-10-27T14:38:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-06T01:42:29+00:00"
+      "silent_removed_at": "2026-12-08T23:44:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-festive-26-a-gift-of-recovery_17923587",
@@ -2209,7 +2275,7 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-am-pm-shower-oil-duo_13481750",
@@ -2230,7 +2296,7 @@
       "last_seen_at": "2026-11-11T22:54:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T22:54:14+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-candle-200g_12911575",
@@ -2251,28 +2317,7 @@
       "last_seen_at": "2026-11-11T22:54:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T22:54:14+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-mind-bath-shower-oil-55ml_10360232",
-      "domain": "lookfantastic.com",
-      "brand": "Aromatherapy Associates",
-      "product_title": "Aromatherapy Associates De-Stress Mind Bath & Shower Oil (55ml)",
-      "variant_title": "55ml",
-      "normalized_product_key": "de_stress_mind_bath_shower_oil",
-      "product_url": "https://www.lookfantastic.com/p/aromatherapy-associates-de-stress-mind-bath-shower-oil-55ml/10360232/",
-      "sku_code": "p_aromatherapy-associates-de-stress-mind-bath-shower-oil-55ml_10360232",
-      "current_price": 65.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 65.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-14T11:43:14+00:00",
-      "last_seen_at": "2026-11-19T23:09:17+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-19T23:09:17+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-shower-oil-250ml_12613204",
@@ -2293,7 +2338,7 @@
       "last_seen_at": "2026-12-01T22:51:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:51:43+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-deep-relax-sleep-mist-10ml_14967447",
@@ -2314,7 +2359,7 @@
       "last_seen_at": "2026-11-25T14:35:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:35:00+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-deep-relax-sleep-mist-50ml_14967448",
@@ -2335,7 +2380,7 @@
       "last_seen_at": "2026-12-01T22:51:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:51:43+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-desert-therapy-body-oil-100ml_17874521",
@@ -2356,7 +2401,7 @@
       "last_seen_at": "2026-11-11T22:54:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T22:54:14+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-discovery-wellbeing-bath-and-shower-oil-collection_10898670",
@@ -2377,7 +2422,7 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-essential-bath-and-shower-oils_10304535",
@@ -2398,7 +2443,7 @@
       "last_seen_at": "2026-11-25T14:35:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:35:00+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-muscle-shower-oil-250ml_12613205",
@@ -2419,7 +2464,7 @@
       "last_seen_at": "2026-11-25T14:35:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:35:00+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-perfect-partners-2-products_10302803",
@@ -2440,7 +2485,7 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-polishing-body-brush_11395436",
@@ -2461,7 +2506,7 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-recover-and-energise-edit_17796707",
@@ -2482,7 +2527,7 @@
       "last_seen_at": "2026-11-22T16:19:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:19:21+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-relax-deep-relax-bath-shower-oil-55ml_10358940",
@@ -2503,7 +2548,7 @@
       "last_seen_at": "2026-12-01T22:51:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:51:43+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-replenishing-hand-and-body-lotion-300ml_14244591",
@@ -2524,7 +2569,7 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-am-ritual_17796708",
@@ -2545,7 +2590,28 @@
       "last_seen_at": "2026-11-02T18:35:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-02T18:35:21+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-candle-200g_12911576",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "Aromatherapy Associates Revive Candle 200g",
+      "variant_title": "200g",
+      "normalized_product_key": "revive_candle",
+      "product_url": "https://www.lookfantastic.com/p/aromatherapy-associates-revive-candle-200g/12911576/",
+      "sku_code": "p_aromatherapy-associates-revive-candle-200g_12911576",
+      "current_price": 52.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 52.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-22T16:19:21+00:00",
+      "last_seen_at": "2026-12-06T01:43:29+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:43:29+00:00",
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-energising-exfoliator-200ml_12095798",
@@ -2566,7 +2632,7 @@
       "last_seen_at": "2026-11-25T14:35:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:35:00+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-morning-body-wash-250ml_17681127",
@@ -2587,7 +2653,7 @@
       "last_seen_at": "2026-11-07T06:10:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-07T06:10:17+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-morning-mood-mist-100ml_17769114",
@@ -2608,7 +2674,7 @@
       "last_seen_at": "2026-11-22T16:19:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:19:21+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-shower-oil-250ml_12613203",
@@ -2629,7 +2695,7 @@
       "last_seen_at": "2026-11-22T16:19:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:19:21+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-body-cream-50ml_13011704",
@@ -2650,7 +2716,7 @@
       "last_seen_at": "2026-11-11T22:54:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T22:54:14+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-essential-oil_13506915",
@@ -2671,7 +2737,7 @@
       "last_seen_at": "2026-11-22T16:19:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:19:21+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-shower-oil-250ml_12613206",
@@ -2692,7 +2758,28 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-shower-oil-50ml_13011707",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "product_title": "Aromatherapy Associates Rose Shower Oil 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "rose_shower_oil",
+      "product_url": "https://www.lookfantastic.com/p/aromatherapy-associates-rose-shower-oil-50ml/13011707/",
+      "sku_code": "p_aromatherapy-associates-rose-shower-oil-50ml_13011707",
+      "current_price": 12.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:39:03+00:00",
+      "last_seen_at": "2026-12-06T01:43:29+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:43:29+00:00",
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     },
     {
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-triple-exfoliator-50ml_13011705",
@@ -2713,17 +2800,17 @@
       "last_seen_at": "2026-11-28T16:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:55:47+00:00",
-      "silent_removed_at": "2026-12-06T01:43:29+00:00"
+      "silent_removed_at": "2026-12-08T23:45:03+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 44079,
-      "occurred_at": "2026-12-06T01:44:18+00:00",
+      "id": 47893,
+      "occurred_at": "2026-12-08T23:45:45+00:00",
       "domain": "spacenk.com",
       "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::deep-relax-bath-and-shower-oil-MUK137321578",
-      "product_title": "Deep Relax Bath and Shower Oil",
+      "sku_key": "spacenk.com::aromatherapy-associates::de-stress-mind-bath-and-shower-oil-MUK137363912",
+      "product_title": "De-Stress Mind Bath and Shower Oil",
       "variant_title": "Standard",
       "event_type": "WENT_OOS",
       "old_price": 65.0,
@@ -2731,8 +2818,34 @@
       "details": "Transitioned from In Stock to OOS"
     },
     {
-      "id": 44078,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47892,
+      "occurred_at": "2026-12-08T23:45:45+00:00",
+      "domain": "spacenk.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "spacenk.com::aromatherapy-associates::de-stress-shower-oil-MUK200031540",
+      "product_title": "De-Stress Shower Oil",
+      "variant_title": "Standard",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 10.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 47891,
+      "occurred_at": "2026-12-08T23:45:45+00:00",
+      "domain": "spacenk.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "spacenk.com::aromatherapy-associates::UK200031542",
+      "product_title": "Aromatherapy Associates Muscle Shower Oil 50ml",
+      "variant_title": "50ML",
+      "event_type": "WENT_OOS",
+      "old_price": 12.0,
+      "new_price": 12.0,
+      "details": "Transitioned from In Stock to OOS"
+    },
+    {
+      "id": 47890,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-essential-oil_13506915",
@@ -2744,8 +2857,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:19:21+00:00)"
     },
     {
-      "id": 44077,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47889,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-morning-mood-mist-100ml_17769114",
@@ -2757,8 +2870,21 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:19:21+00:00)"
     },
     {
-      "id": 44076,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47888,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-candle-200g_12911576",
+      "product_title": "Aromatherapy Associates Revive Candle 200g",
+      "variant_title": "200g",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 52.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-06T01:43:29+00:00)"
+    },
+    {
+      "id": 47887,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-energising-exfoliator-200ml_12095798",
@@ -2770,21 +2896,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T14:35:00+00:00)"
     },
     {
-      "id": 44075,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-mind-bath-shower-oil-55ml_10360232",
-      "product_title": "Aromatherapy Associates De-Stress Mind Bath & Shower Oil (55ml)",
-      "variant_title": "55ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 65.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-19T23:09:17+00:00)"
-    },
-    {
-      "id": 44074,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47886,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-replenishing-hand-and-body-lotion-300ml_14244591",
@@ -2796,8 +2909,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44073,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47885,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-festive-26-a-gift-of-recovery_17923587",
@@ -2809,8 +2922,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44072,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47884,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-body-cream-50ml_13011704",
@@ -2822,8 +2935,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T22:54:14+00:00)"
     },
     {
-      "id": 44071,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47883,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-morning-body-wash-250ml_17681127",
@@ -2835,8 +2948,8 @@
       "details": "Vanished from storefront (last seen 2026-11-07T06:10:17+00:00)"
     },
     {
-      "id": 44070,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47882,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-am-ritual_17796708",
@@ -2848,8 +2961,8 @@
       "details": "Vanished from storefront (last seen 2026-11-02T18:35:21+00:00)"
     },
     {
-      "id": 44069,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47881,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-recover-and-energise-edit_17796707",
@@ -2861,8 +2974,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:19:21+00:00)"
     },
     {
-      "id": 44068,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47880,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-polishing-body-brush_11395436",
@@ -2874,8 +2987,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44067,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47879,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-relax-deep-relax-bath-shower-oil-55ml_10358940",
@@ -2887,8 +3000,8 @@
       "details": "Vanished from storefront (last seen 2026-12-01T22:51:43+00:00)"
     },
     {
-      "id": 44066,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47878,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-candle-200g_12911575",
@@ -2900,8 +3013,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T22:54:14+00:00)"
     },
     {
-      "id": 44065,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47877,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-shower-oil-250ml_12613206",
@@ -2913,8 +3026,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44064,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47876,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-muscle-shower-oil-250ml_12613205",
@@ -2926,8 +3039,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T14:35:00+00:00)"
     },
     {
-      "id": 44063,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47875,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-shower-oil-250ml_12613203",
@@ -2939,8 +3052,21 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:19:21+00:00)"
     },
     {
-      "id": 44062,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47874,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-shower-oil-50ml_13011707",
+      "product_title": "Aromatherapy Associates Rose Shower Oil 50ml",
+      "variant_title": "50ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 12.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-06T01:43:29+00:00)"
+    },
+    {
+      "id": 47873,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-deep-relax-sleep-mist-10ml_14967447",
@@ -2952,8 +3078,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T14:35:00+00:00)"
     },
     {
-      "id": 44061,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47872,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-shower-oil-250ml_12613204",
@@ -2965,8 +3091,8 @@
       "details": "Vanished from storefront (last seen 2026-12-01T22:51:43+00:00)"
     },
     {
-      "id": 44060,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47871,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-essential-bath-and-shower-oils_10304535",
@@ -2978,8 +3104,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T14:35:00+00:00)"
     },
     {
-      "id": 44059,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47870,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-deep-relax-sleep-mist-50ml_14967448",
@@ -2991,8 +3117,8 @@
       "details": "Vanished from storefront (last seen 2026-12-01T22:51:43+00:00)"
     },
     {
-      "id": 44058,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47869,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-rose-triple-exfoliator-50ml_13011705",
@@ -3004,8 +3130,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44057,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47868,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-perfect-partners-2-products_10302803",
@@ -3017,8 +3143,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44056,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47867,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-am-pm-shower-oil-duo_13481750",
@@ -3030,8 +3156,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T22:54:14+00:00)"
     },
     {
-      "id": 44055,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47866,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-discovery-wellbeing-bath-and-shower-oil-collection_10898670",
@@ -3043,8 +3169,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:55:47+00:00)"
     },
     {
-      "id": 44054,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47865,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-desert-therapy-body-oil-100ml_17874521",
@@ -3056,21 +3182,125 @@
       "details": "Vanished from storefront (last seen 2026-11-11T22:54:14+00:00)"
     },
     {
-      "id": 44053,
-      "occurred_at": "2026-12-06T01:43:29+00:00",
+      "id": 47864,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
       "domain": "lookfantastic.com",
       "brand": "Aromatherapy Associates",
-      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-pure-essential-oil-blend-10ml_12911581",
-      "product_title": "Aromatherapy Associates Revive Pure Essential Oil Blend 10ml",
-      "variant_title": "10ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 24.0,
-      "new_price": 32.0,
-      "details": "Price changed 24.0 -> 32"
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-de-stress-mind-body-lotion-250ml_17681128",
+      "product_title": "Aromatherapy Associates De-Stress Mind Body Lotion 250ml",
+      "variant_title": "250ml",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 38.0,
+      "details": "Initial discovery"
     },
     {
-      "id": 44052,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47863,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-festive-26-a-gift-of-sleep_17923589",
+      "product_title": "Aromatherapy Associates A Gift of Sleep (Worth £98)",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 65.0,
+      "new_price": 52.0,
+      "details": "Price changed 65.0 -> 52"
+    },
+    {
+      "id": 47862,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-essential-oil-collection_13875053",
+      "product_title": "Aromatherapy Associates Essential Oil Collection (Worth £75.00)",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 68.0,
+      "new_price": 54.4,
+      "details": "Price changed 68.0 -> 54.4"
+    },
+    {
+      "id": 47861,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-revive-morning-massage-body-oil_10640384",
+      "product_title": "Aromatherapy Associates Revive Morning Massage & Body Oil",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 62.0,
+      "new_price": 49.6,
+      "details": "Price changed 62.0 -> 49.6"
+    },
+    {
+      "id": 47860,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-festive-26-a-gift-of-relaxation_17923590",
+      "product_title": "Aromatherapy Associates A Gift of Relaxation",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 15.0,
+      "new_price": 12.0,
+      "details": "Price changed 15.0 -> 12"
+    },
+    {
+      "id": 47859,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-festive-26-a-gift-of-energy_17923586",
+      "product_title": "Aromatherapy Associates A Gift of Energy",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 15.0,
+      "new_price": 12.0,
+      "details": "Price changed 15.0 -> 12"
+    },
+    {
+      "id": 47858,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-the-atomiser-essential-oil-diffuser_12911573",
+      "product_title": "Aromatherapy Associates The Atomiser Essential Oil Diffuser",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 130.0,
+      "new_price": 104.0,
+      "details": "Price changed 130.0 -> 104"
+    },
+    {
+      "id": 47857,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-ultimate-bath-and-shower-oil-collection_12218881",
+      "product_title": "Aromatherapy Associates Ultimate Bath and Shower Oil Collection (Worth £110.00)",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 85.0,
+      "new_price": 68.0,
+      "details": "Price changed 85.0 -> 68"
+    },
+    {
+      "id": 47856,
+      "occurred_at": "2026-12-08T23:45:03+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "lookfantastic.com::aromatherapy-associates::p_aromatherapy-associates-festive-26-a-gift-of-wellbeing_17923588",
+      "product_title": "Aromatherapy Associates A Gift of Wellbeing (Worth £180)",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 100.0,
+      "new_price": 80.0,
+      "details": "Price changed 100.0 -> 80"
+    },
+    {
+      "id": 47855,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::mystery-roller-ball::45016099913970",
@@ -3082,8 +3312,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:54:46+00:00)"
     },
     {
-      "id": 44051,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47854,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::light-relax-bath-shower-oil-55ml::43712980779250",
@@ -3095,8 +3325,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:18:23+00:00)"
     },
     {
-      "id": 44050,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47853,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::liberty-clear-mind-roller-ball::43712993132786",
@@ -3108,8 +3338,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:18:23+00:00)"
     },
     {
-      "id": 44049,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47852,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::home-diffuser::45016043880690",
@@ -3121,8 +3351,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T14:34:03+00:00)"
     },
     {
-      "id": 44048,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47851,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::pro-calm-face-oil-15ml::44480324305138",
@@ -3134,8 +3364,8 @@
       "details": "Vanished from storefront (last seen 2026-10-31T20:00:14+00:00)"
     },
     {
-      "id": 44047,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47850,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::hydration-super-boost-facial-duo::44515944071410",
@@ -3147,8 +3377,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:18:23+00:00)"
     },
     {
-      "id": 44046,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47849,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::home-fragrancer-u-s::45016048730354",
@@ -3160,8 +3390,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:18:23+00:00)"
     },
     {
-      "id": 44045,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47848,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::relax-restore-selfcare-gift-set::56303131918717",
@@ -3173,8 +3403,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:18:23+00:00)"
     },
     {
-      "id": 44044,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47847,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::revive-candle-200g::45016132878578",
@@ -3186,8 +3416,34 @@
       "details": "Vanished from storefront (last seen 2026-11-22T16:18:23+00:00)"
     },
     {
-      "id": 44043,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
+      "id": 47846,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
+      "domain": "aromatherapyassociates.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::hydra-plump-gel-cream-50ml::44480324042994",
+      "product_title": "Hydra Plump Gel Cream",
+      "variant_title": "50ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 48.6,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-06T01:42:29+00:00)"
+    },
+    {
+      "id": 47845,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
+      "domain": "aromatherapyassociates.com",
+      "brand": "Aromatherapy Associates",
+      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::the-ultimate-selfcare-heroes::56888960909693",
+      "product_title": "The Ultimate Selfcare Heroes",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 105.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-06T01:42:29+00:00)"
+    },
+    {
+      "id": 47844,
+      "occurred_at": "2026-12-08T23:44:03+00:00",
       "domain": "aromatherapyassociates.com",
       "brand": "Aromatherapy Associates",
       "sku_key": "aromatherapyassociates.com::aromatherapy-associates::travel-de-stress-mind-mood-mist-10ml::57300861780349",
@@ -3197,175 +3453,6 @@
       "old_price": 21.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-10-27T14:38:10+00:00)"
-    },
-    {
-      "id": 44042,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::desert-therapy-body-oil-100ml::58241546551677",
-      "product_title": "Desert Therapy Body Oil 100ml",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 91.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-10-27T14:38:10+00:00)"
-    },
-    {
-      "id": 44041,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::desert-therapy-pure-essential-oil-blend-10ml-copy::58551479468413",
-      "product_title": "Deep Relax Pure Essential Oil Blend 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 45.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-17T02:57:36+00:00)"
-    },
-    {
-      "id": 44040,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::festive-26-a-gift-of-energy::58567163281789",
-      "product_title": "A Gift of Energy",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 21.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-10-27T14:38:10+00:00)"
-    },
-    {
-      "id": 44039,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::revive-morning-mood-mist-100ml::57300861714813",
-      "product_title": "Revive Morning Mood Mist 100ml",
-      "variant_title": "100ml",
-      "event_type": "WENT_OOS",
-      "old_price": 37.8,
-      "new_price": 37.8,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 44038,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::the-ultimate-selfcare-heroes::56888960909693",
-      "product_title": "The Ultimate Selfcare Heroes",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 105.0,
-      "new_price": 105.0,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 44037,
-      "occurred_at": "2026-12-06T01:42:29+00:00",
-      "domain": "aromatherapyassociates.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "aromatherapyassociates.com::aromatherapy-associates::restore-uplift-duo::59119506162045",
-      "product_title": "Restore & Uplift Duo",
-      "variant_title": "Standard",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 69.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 36861,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::energise-renew-collection-gift-set-MUK200056533",
-      "product_title": "Energise & Renew Collection Gift Set",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 43.5,
-      "new_price": 58.0,
-      "details": "Price changed 43.5 -> 58"
-    },
-    {
-      "id": 36860,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::revive-morning-bath-and-shower-oil-MUK200007279",
-      "product_title": "Revive Morning Bath and Shower Oil",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 48.75,
-      "new_price": 65.0,
-      "details": "Price changed 48.75 -> 65"
-    },
-    {
-      "id": 36859,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::revive-morning-bath-and-shower-oil-MUK200007279",
-      "product_title": "Revive Morning Bath and Shower Oil",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 48.75,
-      "new_price": 65.0,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 36858,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::de--stress-muscle-duo-MUK200058622",
-      "product_title": "De- Stress Muscle Duo",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 58.5,
-      "new_price": 78.0,
-      "details": "Price changed 58.5 -> 78"
-    },
-    {
-      "id": 36857,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::de-stress-muscle-bath-and-shower-oil-MUK137373912",
-      "product_title": "De-stress Muscle Bath and Shower Oil",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 48.75,
-      "new_price": 65.0,
-      "details": "Price changed 48.75 -> 65"
-    },
-    {
-      "id": 36856,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::de-stress-muscle-bath-and-shower-oil-MUK137373912",
-      "product_title": "De-stress Muscle Bath and Shower Oil",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 48.75,
-      "new_price": 65.0,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 36855,
-      "occurred_at": "2026-12-01T22:52:27+00:00",
-      "domain": "spacenk.com",
-      "brand": "Aromatherapy Associates",
-      "sku_key": "spacenk.com::aromatherapy-associates::desert-therapy-bath-shower-oil-MUK200064984",
-      "product_title": "Desert Therapy Bath & Shower Oil",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 48.75,
-      "new_price": 65.0,
-      "details": "Price changed 48.75 -> 65"
     }
   ]
 }

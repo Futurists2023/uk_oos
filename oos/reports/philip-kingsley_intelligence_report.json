@@ -1,19 +1,47 @@
 {
   "brand": "Philip Kingsley",
   "brand_slug": "philip-kingsley",
-  "generated_at": "2026-12-05T17:23:54+00:00",
+  "generated_at": "2026-12-08T23:38:57+00:00",
   "summary": {
     "monitored_uk_stores": 10,
     "monitored_retail_stockists": 9,
-    "total_listed_skus_variants": 522,
-    "in_stock_skus_variants": 466,
-    "out_of_stock_skus_variants": 56,
-    "retail_out_of_stock_variants": 56,
+    "total_listed_skus_variants": 525,
+    "in_stock_skus_variants": 468,
+    "out_of_stock_skus_variants": 57,
+    "retail_out_of_stock_variants": 57,
     "unforced_retail_outages": 36,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 135
+    "silent_removed_skus": 138
   },
   "out_of_stock_alerts": [
+    {
+      "sku_key": "escentual.com::philip-kingsley::philip-kingsley-body-building-maximizer-root-boosting-spray::49265915691332",
+      "domain": "escentual.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Body Building Maximizer Root Boosting Spray",
+      "variant_title": "125ml",
+      "normalized_product_key": "body_building_maximizer_root_boosting_spray",
+      "product_url": "https://escentual.com/products/philip-kingsley-body-building-maximizer-root-boosting-spray",
+      "sku_code": "philipkingsley006",
+      "current_price": 20.5,
+      "compare_at_price": 20.5,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-08T23:36:57+00:00",
+      "last_seen_at": "2026-12-08T23:36:57+00:00",
+      "first_seen_oos_at": "2026-12-08T23:36:57+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 23:36 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "facethefuture.co.uk::philip-kingsley::philip-kingsley-body-building-conditioner::43637708980386",
       "domain": "facethefuture.co.uk",
@@ -30,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 13.5,
@@ -61,12 +89,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 29.0,
@@ -96,12 +124,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 12.5,
@@ -128,12 +156,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -141,8 +169,7 @@
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
         "escentual.com",
-        "fenwick.co.uk",
-        "selfridges.com"
+        "fenwick.co.uk"
       ]
     },
     {
@@ -154,20 +181,20 @@
       "normalized_product_key": "daily_damage_defence_spray_60ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-daily-damage-defence",
       "sku_code": "PCOD92157A",
-      "current_price": 14.0,
-      "compare_at_price": 16.0,
+      "current_price": 16.0,
+      "compare_at_price": null,
       "last_in_stock_price": 16.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-14T11:35:05+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:46:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "21d 5h (since 2026-11-14 11:35 UTC)",
-      "days_oos": 21.2,
-      "price_note": "Discounted -12% (was £16.00)",
+      "duration_label": "24d 12h (since 2026-11-14 11:35 UTC)",
+      "days_oos": 24.5,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -189,12 +216,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-04T19:54:19+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:19+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 102.0,
@@ -212,20 +239,20 @@
       "normalized_product_key": "elasticizer_extreme_treatment_500ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-elasticizer-extreme-rich-deep-conditioning-treatment-500ml",
       "sku_code": "PCOD92152C",
-      "current_price": 96.0,
-      "compare_at_price": 106.0,
+      "current_price": 107.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
-      "price_note": "Discounted -9% (was £106.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 80.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
@@ -251,12 +278,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-05T17:22:15+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:43:38+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 17:22 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 6h (since 2026-12-05 17:22 UTC)",
+      "days_oos": 3.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 15.5,
@@ -282,12 +309,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 84.0,
@@ -303,20 +330,20 @@
       "normalized_product_key": "flaky_itchy_scalp_curl_anti_dandruff_shampoo_75ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-flaky-itchy-scalp-hydrating-curl-anti-dandruff-shampoo-75ml",
       "sku_code": "PCOD95081",
-      "current_price": 18.0,
-      "compare_at_price": 20.0,
+      "current_price": 20.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
-      "price_note": "Discounted -10% (was £20.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.5,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
@@ -338,12 +365,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -25% (was £40.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -366,12 +393,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-01T22:43:38+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:58:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:43 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:43 UTC)",
+      "days_oos": 7.0,
       "price_note": "Discounted -46% (was £50.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -394,12 +421,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-05T17:22:15+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:43:38+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 17:22 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 6h (since 2026-12-05 17:22 UTC)",
+      "days_oos": 3.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 21.0,
@@ -418,19 +445,19 @@
       "normalized_product_key": "moisture_balancing_conditioner_500ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-moisture-balancing-conditioner-500ml",
       "sku_code": "PCOD92186C",
-      "current_price": 69.0,
+      "current_price": 70.0,
       "compare_at_price": null,
       "last_in_stock_price": 63.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-01T22:43:38+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:58:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:43 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:43 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 52.0,
@@ -449,19 +476,19 @@
       "normalized_product_key": "pure_blonde_silver_shampoo_conditioner_duo_pure_blonde_silver_duo",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-pure-blonde-silver-shampoo-250ml-conditioner-200ml-duo",
       "sku_code": "PCOD92215",
-      "current_price": 69.0,
+      "current_price": 70.0,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -477,19 +504,19 @@
       "normalized_product_key": "swimcap_mask",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-swimcap-water-resistant-mask-200ml",
       "sku_code": "PCOD92728",
-      "current_price": 53.0,
+      "current_price": 54.0,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 40.0,
@@ -519,12 +546,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:33+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:27:03+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 29.0,
@@ -554,12 +581,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Below DTC RRP -24% (DTC £12.50)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 12.5,
@@ -586,12 +613,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:21+00:00",
       "last_seen_in_stock_at": "2026-11-04T19:54:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -614,12 +641,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-31T14:41:28+00:00",
       "last_seen_in_stock_at": "2026-10-29T15:18:01+00:00",
       "silent_removed_at": null,
-      "duration_label": "35d 2h (since 2026-10-31 14:41 UTC)",
-      "days_oos": 35.1,
+      "duration_label": "38d 8h (since 2026-10-31 14:41 UTC)",
+      "days_oos": 38.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -642,12 +669,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:33+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:27:03+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -655,8 +682,7 @@
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
         "escentual.com",
-        "facethefuture.co.uk",
-        "selfridges.com"
+        "facethefuture.co.uk"
       ]
     },
     {
@@ -675,12 +701,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £30.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -705,12 +731,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-19T13:19:26+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:41:15+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 4h (since 2026-11-19 13:19 UTC)",
-      "days_oos": 16.2,
+      "duration_label": "19d 10h (since 2026-11-19 13:19 UTC)",
+      "days_oos": 19.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -739,12 +765,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-14T11:35:19+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:46:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "21d 5h (since 2026-11-14 11:35 UTC)",
-      "days_oos": 21.2,
+      "duration_label": "24d 12h (since 2026-11-14 11:35 UTC)",
+      "days_oos": 24.5,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -773,12 +799,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £23.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -801,12 +827,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £30.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -834,12 +860,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-08T20:38:07+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:02:21+00:00",
       "silent_removed_at": null,
-      "duration_label": "26d 20h (since 2026-11-08 20:38 UTC)",
-      "days_oos": 26.9,
+      "duration_label": "30d 3h (since 2026-11-08 20:38 UTC)",
+      "days_oos": 30.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 43.0,
@@ -870,12 +896,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:21+00:00",
       "last_seen_in_stock_at": "2026-11-04T19:54:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 22.0,
@@ -904,12 +930,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-02T18:27:03+00:00",
       "last_seen_in_stock_at": "2026-10-31T14:41:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "32d 22h (since 2026-11-02 18:27 UTC)",
-      "days_oos": 33.0,
+      "duration_label": "36d 5h (since 2026-11-02 18:27 UTC)",
+      "days_oos": 36.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 41.0,
@@ -940,12 +966,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -968,12 +994,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-25T14:27:03+00:00",
       "last_seen_in_stock_at": "2026-11-22T06:57:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 2h (since 2026-11-25 14:27 UTC)",
-      "days_oos": 10.1,
+      "duration_label": "13d 9h (since 2026-11-25 14:27 UTC)",
+      "days_oos": 13.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1001,12 +1027,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:21+00:00",
       "last_seen_in_stock_at": "2026-11-04T19:54:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1031,12 +1057,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1062,12 +1088,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:33+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:27:03+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -1094,12 +1120,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Below DTC RRP -21% (DTC £14.50)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.5,
@@ -1125,12 +1151,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £31.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1153,12 +1179,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £25.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1181,12 +1207,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1209,12 +1235,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -62% (was £21.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 21.0,
@@ -1240,12 +1266,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £76.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 29.0,
@@ -1270,12 +1296,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-12-01T22:43:50+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:58:30+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:43 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:43 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 12.5,
@@ -1301,12 +1327,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -59% (was £29.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1329,12 +1355,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1357,12 +1383,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1387,12 +1413,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £74.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1415,12 +1441,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £31.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1443,12 +1469,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £31.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1471,12 +1497,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Below DTC RRP -22% (DTC £13.50)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 13.5,
@@ -1501,12 +1527,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -25% (was £12.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1529,47 +1555,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -30% (was £39.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
-      "domain": "lookfantastic.com",
-      "brand": "Philip Kingsley",
-      "product_title": "Philip Kingsley Bond Builder Restructuring Treatment 40ml",
-      "variant_title": "40ml",
-      "normalized_product_key": "bond_builder_restructuring_treatment_40ml",
-      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-bond-builder-restructuring-treatment-40ml/14188072/",
-      "sku_code": "p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
-      "current_price": 9.24,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
-      "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "facethefuture.co.uk"
-      ]
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-daily-damage-defence-leave-in-conditioner-250ml_10620690",
@@ -1587,12 +1583,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
       "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -1601,8 +1597,7 @@
         "cultbeauty.co.uk",
         "escentual.com",
         "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "selfridges.com"
+        "fenwick.co.uk"
       ]
     },
     {
@@ -1621,12 +1616,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
       "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1634,6 +1629,34 @@
       "in_stock_elsewhere": [
         "fenwick.co.uk"
       ]
+    },
+    {
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
+      "domain": "lookfantastic.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Pure Blonde/Silver Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
+      "variant_title": "250ml",
+      "normalized_product_key": "pure_blonde_silver_shampoo_conditioner_duo",
+      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo/15630729/",
+      "sku_code": "p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
+      "current_price": 52.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 36.4,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:03:51+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
+      "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
+      "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
+      "silent_removed_at": null,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Full Price",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 51.04,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-non-wash-day-hair-saviours_15949094",
@@ -1651,12 +1674,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
       "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1679,12 +1702,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:36+00:00",
-      "last_seen_at": "2026-12-05T17:23:54+00:00",
+      "last_seen_at": "2026-12-08T23:38:56+00:00",
       "first_seen_oos_at": "2026-10-29T15:19:35+00:00",
       "last_seen_in_stock_at": "2026-10-26T21:04:36+00:00",
       "silent_removed_at": null,
-      "duration_label": "37d 2h (since 2026-10-29 15:19 UTC)",
-      "days_oos": 37.1,
+      "duration_label": "40d 8h (since 2026-10-29 15:19 UTC)",
+      "days_oos": 40.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -1693,8 +1716,7 @@
         "cultbeauty.co.uk",
         "escentual.com",
         "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "selfridges.com"
+        "fenwick.co.uk"
       ]
     },
     {
@@ -1713,12 +1735,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:36+00:00",
-      "last_seen_at": "2026-12-05T17:23:54+00:00",
+      "last_seen_at": "2026-12-08T23:38:56+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1728,6 +1750,34 @@
   ],
   "retail_out_of_stock_alerts": [
     {
+      "sku_key": "escentual.com::philip-kingsley::philip-kingsley-body-building-maximizer-root-boosting-spray::49265915691332",
+      "domain": "escentual.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Body Building Maximizer Root Boosting Spray",
+      "variant_title": "125ml",
+      "normalized_product_key": "body_building_maximizer_root_boosting_spray",
+      "product_url": "https://escentual.com/products/philip-kingsley-body-building-maximizer-root-boosting-spray",
+      "sku_code": "philipkingsley006",
+      "current_price": 20.5,
+      "compare_at_price": 20.5,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-08T23:36:57+00:00",
+      "last_seen_at": "2026-12-08T23:36:57+00:00",
+      "first_seen_oos_at": "2026-12-08T23:36:57+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 23:36 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
       "sku_key": "facethefuture.co.uk::philip-kingsley::philip-kingsley-body-building-conditioner::43637708980386",
       "domain": "facethefuture.co.uk",
       "brand": "Philip Kingsley",
@@ -1743,12 +1793,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 13.5,
@@ -1774,12 +1824,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 29.0,
@@ -1809,12 +1859,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 12.5,
@@ -1841,12 +1891,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -1854,8 +1904,7 @@
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
         "escentual.com",
-        "fenwick.co.uk",
-        "selfridges.com"
+        "fenwick.co.uk"
       ]
     },
     {
@@ -1867,20 +1916,20 @@
       "normalized_product_key": "daily_damage_defence_spray_60ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-daily-damage-defence",
       "sku_code": "PCOD92157A",
-      "current_price": 14.0,
-      "compare_at_price": 16.0,
+      "current_price": 16.0,
+      "compare_at_price": null,
       "last_in_stock_price": 16.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-14T11:35:05+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:46:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "21d 5h (since 2026-11-14 11:35 UTC)",
-      "days_oos": 21.2,
-      "price_note": "Discounted -12% (was £16.00)",
+      "duration_label": "24d 12h (since 2026-11-14 11:35 UTC)",
+      "days_oos": 24.5,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -1902,12 +1951,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-04T19:54:19+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:19+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 102.0,
@@ -1925,20 +1974,20 @@
       "normalized_product_key": "elasticizer_extreme_treatment_500ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-elasticizer-extreme-rich-deep-conditioning-treatment-500ml",
       "sku_code": "PCOD92152C",
-      "current_price": 96.0,
-      "compare_at_price": 106.0,
+      "current_price": 107.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
-      "price_note": "Discounted -9% (was £106.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 80.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
@@ -1964,12 +2013,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-05T17:22:15+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:43:38+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 17:22 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 6h (since 2026-12-05 17:22 UTC)",
+      "days_oos": 3.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 15.5,
@@ -1995,12 +2044,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 84.0,
@@ -2016,20 +2065,20 @@
       "normalized_product_key": "flaky_itchy_scalp_curl_anti_dandruff_shampoo_75ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-flaky-itchy-scalp-hydrating-curl-anti-dandruff-shampoo-75ml",
       "sku_code": "PCOD95081",
-      "current_price": 18.0,
-      "compare_at_price": 20.0,
+      "current_price": 20.0,
+      "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
-      "price_note": "Discounted -10% (was £20.00)",
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
+      "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.5,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
@@ -2051,12 +2100,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -25% (was £40.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2079,12 +2128,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-01T22:43:38+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:58:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:43 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:43 UTC)",
+      "days_oos": 7.0,
       "price_note": "Discounted -46% (was £50.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2107,12 +2156,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-05T17:22:15+00:00",
       "last_seen_in_stock_at": "2026-12-01T22:43:38+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-05 17:22 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 6h (since 2026-12-05 17:22 UTC)",
+      "days_oos": 3.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 21.0,
@@ -2131,19 +2180,19 @@
       "normalized_product_key": "moisture_balancing_conditioner_500ml",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-moisture-balancing-conditioner-500ml",
       "sku_code": "PCOD92186C",
-      "current_price": 69.0,
+      "current_price": 70.0,
       "compare_at_price": null,
       "last_in_stock_price": 63.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-12-01T22:43:38+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:58:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:43 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:43 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 52.0,
@@ -2162,19 +2211,19 @@
       "normalized_product_key": "pure_blonde_silver_shampoo_conditioner_duo_pure_blonde_silver_duo",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-pure-blonde-silver-shampoo-250ml-conditioner-200ml-duo",
       "sku_code": "PCOD92215",
-      "current_price": 69.0,
+      "current_price": 70.0,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-07T06:02:09+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:09+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2190,19 +2239,19 @@
       "normalized_product_key": "swimcap_mask",
       "product_url": "https://us.facethefuture.store/products/philip-kingsley-swimcap-water-resistant-mask-200ml",
       "sku_code": "PCOD92728",
-      "current_price": 53.0,
+      "current_price": 54.0,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:08+00:00",
-      "last_seen_at": "2026-12-05T17:22:15+00:00",
+      "last_seen_at": "2026-12-08T23:37:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 40.0,
@@ -2232,12 +2281,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:33+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:27:03+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 29.0,
@@ -2267,12 +2316,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Below DTC RRP -24% (DTC £12.50)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 12.5,
@@ -2299,12 +2348,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:21+00:00",
       "last_seen_in_stock_at": "2026-11-04T19:54:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2327,12 +2376,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-31T14:41:28+00:00",
       "last_seen_in_stock_at": "2026-10-29T15:18:01+00:00",
       "silent_removed_at": null,
-      "duration_label": "35d 2h (since 2026-10-31 14:41 UTC)",
-      "days_oos": 35.1,
+      "duration_label": "38d 8h (since 2026-10-31 14:41 UTC)",
+      "days_oos": 38.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2355,12 +2404,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:33+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:27:03+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -2368,8 +2417,7 @@
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
         "escentual.com",
-        "facethefuture.co.uk",
-        "selfridges.com"
+        "facethefuture.co.uk"
       ]
     },
     {
@@ -2388,12 +2436,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £30.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2418,12 +2466,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-19T13:19:26+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:41:15+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 4h (since 2026-11-19 13:19 UTC)",
-      "days_oos": 16.2,
+      "duration_label": "19d 10h (since 2026-11-19 13:19 UTC)",
+      "days_oos": 19.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -2452,12 +2500,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-14T11:35:19+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:46:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "21d 5h (since 2026-11-14 11:35 UTC)",
-      "days_oos": 21.2,
+      "duration_label": "24d 12h (since 2026-11-14 11:35 UTC)",
+      "days_oos": 24.5,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -2486,12 +2534,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £23.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2514,12 +2562,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £30.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -2547,12 +2595,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-08T20:38:07+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:02:21+00:00",
       "silent_removed_at": null,
-      "duration_label": "26d 20h (since 2026-11-08 20:38 UTC)",
-      "days_oos": 26.9,
+      "duration_label": "30d 3h (since 2026-11-08 20:38 UTC)",
+      "days_oos": 30.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 43.0,
@@ -2583,12 +2631,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:21+00:00",
       "last_seen_in_stock_at": "2026-11-04T19:54:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 22.0,
@@ -2617,12 +2665,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-02T18:27:03+00:00",
       "last_seen_in_stock_at": "2026-10-31T14:41:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "32d 22h (since 2026-11-02 18:27 UTC)",
-      "days_oos": 33.0,
+      "duration_label": "36d 5h (since 2026-11-02 18:27 UTC)",
+      "days_oos": 36.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 41.0,
@@ -2653,12 +2701,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2681,12 +2729,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-25T14:27:03+00:00",
       "last_seen_in_stock_at": "2026-11-22T06:57:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 2h (since 2026-11-25 14:27 UTC)",
-      "days_oos": 10.1,
+      "duration_label": "13d 9h (since 2026-11-25 14:27 UTC)",
+      "days_oos": 13.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2714,12 +2762,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-07T06:02:21+00:00",
       "last_seen_in_stock_at": "2026-11-04T19:54:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "28d 11h (since 2026-11-07 06:02 UTC)",
-      "days_oos": 28.5,
+      "duration_label": "31d 17h (since 2026-11-07 06:02 UTC)",
+      "days_oos": 31.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2744,12 +2792,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2775,12 +2823,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-11-04T19:54:33+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:27:03+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 21h (since 2026-11-04 19:54 UTC)",
-      "days_oos": 30.9,
+      "duration_label": "34d 3h (since 2026-11-04 19:54 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -2807,12 +2855,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Below DTC RRP -21% (DTC £14.50)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.5,
@@ -2838,12 +2886,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £31.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2866,12 +2914,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £25.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2894,12 +2942,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2922,12 +2970,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -62% (was £21.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 21.0,
@@ -2953,12 +3001,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £76.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 29.0,
@@ -2983,12 +3031,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-12-01T22:43:50+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:58:30+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:43 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:43 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 12.5,
@@ -3014,12 +3062,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -59% (was £29.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3042,12 +3090,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3070,12 +3118,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3100,12 +3148,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -50% (was £74.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3128,12 +3176,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £31.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3156,12 +3204,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -61% (was £31.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3184,12 +3232,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Below DTC RRP -22% (DTC £13.50)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 13.5,
@@ -3214,12 +3262,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -25% (was £12.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3242,47 +3290,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:18:25+00:00",
-      "last_seen_at": "2026-12-05T17:22:27+00:00",
+      "last_seen_at": "2026-12-08T23:37:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Discounted -30% (was £39.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
-      "domain": "lookfantastic.com",
-      "brand": "Philip Kingsley",
-      "product_title": "Philip Kingsley Bond Builder Restructuring Treatment 40ml",
-      "variant_title": "40ml",
-      "normalized_product_key": "bond_builder_restructuring_treatment_40ml",
-      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-bond-builder-restructuring-treatment-40ml/14188072/",
-      "sku_code": "p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
-      "current_price": 9.24,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
-      "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "facethefuture.co.uk"
-      ]
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-daily-damage-defence-leave-in-conditioner-250ml_10620690",
@@ -3300,12 +3318,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
       "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -3314,8 +3332,7 @@
         "cultbeauty.co.uk",
         "escentual.com",
         "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "selfridges.com"
+        "fenwick.co.uk"
       ]
     },
     {
@@ -3334,12 +3351,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
       "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3347,6 +3364,34 @@
       "in_stock_elsewhere": [
         "fenwick.co.uk"
       ]
+    },
+    {
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
+      "domain": "lookfantastic.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Pure Blonde/Silver Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
+      "variant_title": "250ml",
+      "normalized_product_key": "pure_blonde_silver_shampoo_conditioner_duo",
+      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo/15630729/",
+      "sku_code": "p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
+      "current_price": 52.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 36.4,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:03:51+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
+      "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
+      "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
+      "silent_removed_at": null,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
+      "price_note": "Full Price",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 51.04,
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-non-wash-day-hair-saviours_15949094",
@@ -3364,12 +3409,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "last_seen_at": "2026-12-08T23:37:56+00:00",
       "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "3d 18h (since 2026-12-01 22:44 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "7d 0h (since 2026-12-01 22:44 UTC)",
+      "days_oos": 7.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3392,12 +3437,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:36+00:00",
-      "last_seen_at": "2026-12-05T17:23:54+00:00",
+      "last_seen_at": "2026-12-08T23:38:56+00:00",
       "first_seen_oos_at": "2026-10-29T15:19:35+00:00",
       "last_seen_in_stock_at": "2026-10-26T21:04:36+00:00",
       "silent_removed_at": null,
-      "duration_label": "37d 2h (since 2026-10-29 15:19 UTC)",
-      "days_oos": 37.1,
+      "duration_label": "40d 8h (since 2026-10-29 15:19 UTC)",
+      "days_oos": 40.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 32.0,
@@ -3406,8 +3451,7 @@
         "cultbeauty.co.uk",
         "escentual.com",
         "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "selfridges.com"
+        "fenwick.co.uk"
       ]
     },
     {
@@ -3426,12 +3470,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:04:36+00:00",
-      "last_seen_at": "2026-12-05T17:23:54+00:00",
+      "last_seen_at": "2026-12-08T23:38:56+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 2h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.1,
+      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -3465,9 +3509,7 @@
       "missing_in": [
         "boots.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £35.10 (-14% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "elasticizer_treatment",
@@ -3492,9 +3534,7 @@
       "missing_in": [
         "boots.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £35.10 (-18% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "body_building_conditioner",
@@ -3520,9 +3560,7 @@
         "boots.com",
         "lookfantastic.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £25.20 (-13% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "body_building_shampoo",
@@ -3547,34 +3585,6 @@
       "missing_in": [
         "boots.com",
         "lookfantastic.com"
-      ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £25.20 (-13% vs RRP)"
-      ]
-    },
-    {
-      "normalized_key": "daily_damage_defence_spray",
-      "product_family": "Daily Damage Defence Protective Priming Mist 200ml",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 32.0,
-      "stores_carrying": 7,
-      "total_stores": 9,
-      "penetration_pct": 78,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "escentual.com",
-        "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "selfridges.com"
-      ],
-      "oos_in": [
-        "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "missing_in": [
-        "boots.com",
-        "hollandandbarrett.com"
       ],
       "undercut_alerts": []
     },
@@ -3601,9 +3611,7 @@
         "boots.com",
         "lookfantastic.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £27.90 (-13% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "swimcap_mask",
@@ -3630,10 +3638,36 @@
       ],
       "undercut_alerts": [
         "`fenwick.co.uk` £26.00 (-35% vs RRP)",
-        "`hollandandbarrett.com` £22.50 (-44% vs RRP)",
+        "`hollandandbarrett.com` £26.00 (-35% vs RRP)",
         "`selfridges.com` £26.00 (-35% vs RRP)",
         "`spacenk.com` £26.00 (-35% vs RRP)"
       ]
+    },
+    {
+      "normalized_key": "daily_damage_defence_spray",
+      "product_family": "Daily Damage Defence Protective Priming Mist 200ml",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 32.0,
+      "stores_carrying": 6,
+      "total_stores": 9,
+      "penetration_pct": 67,
+      "is_hero": true,
+      "in_stock_in": [
+        "cultbeauty.co.uk",
+        "escentual.com",
+        "facethefuture.co.uk",
+        "fenwick.co.uk"
+      ],
+      "oos_in": [
+        "lookfantastic.com",
+        "spacenk.com"
+      ],
+      "missing_in": [
+        "boots.com",
+        "hollandandbarrett.com",
+        "selfridges.com"
+      ],
+      "undercut_alerts": []
     },
     {
       "normalized_key": "density_conditioner",
@@ -3659,9 +3693,7 @@
         "cultbeauty.co.uk",
         "lookfantastic.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £27.90 (-13% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "density_scalp_drops",
@@ -3813,9 +3845,7 @@
         "lookfantastic.com",
         "selfridges.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £27.90 (-13% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "moisture_balancing_conditioner",
@@ -3972,9 +4002,57 @@
         "selfridges.com",
         "spacenk.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £25.20 (-13% vs RRP)"
-      ]
+      "undercut_alerts": []
+    },
+    {
+      "normalized_key": "body_building_discovery_collection",
+      "product_family": "Body Building Discovery Collection Worth £44",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 30.0,
+      "stores_carrying": 4,
+      "total_stores": 9,
+      "penetration_pct": 44,
+      "is_hero": true,
+      "in_stock_in": [
+        "cultbeauty.co.uk",
+        "facethefuture.co.uk",
+        "fenwick.co.uk",
+        "selfridges.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "escentual.com",
+        "hollandandbarrett.com",
+        "lookfantastic.com",
+        "spacenk.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
+      "normalized_key": "bond_builder_restructuring_treatment",
+      "product_family": "Philip Kingsley Bond Builder Restructuring Treatment",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 4,
+      "total_stores": 9,
+      "penetration_pct": 44,
+      "is_hero": true,
+      "in_stock_in": [
+        "escentual.com",
+        "facethefuture.co.uk",
+        "fenwick.co.uk",
+        "lookfantastic.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "cultbeauty.co.uk",
+        "hollandandbarrett.com",
+        "selfridges.com",
+        "spacenk.com"
+      ],
+      "undercut_alerts": []
     },
     {
       "normalized_key": "density_protein_spray",
@@ -4129,31 +4207,6 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "moisture_balancing_conditioner_75ml",
-      "product_family": "Moisture Balancing Combination Conditioner 75ml",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 13.5,
-      "stores_carrying": 4,
-      "total_stores": 9,
-      "penetration_pct": 44,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "escentual.com",
-        "facethefuture.co.uk",
-        "selfridges.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com",
-        "fenwick.co.uk",
-        "hollandandbarrett.com",
-        "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
       "normalized_key": "re_moisturizing_conditioner",
       "product_family": "Re-Moisturizing Smoothing Conditioner 200ml",
       "dtc_status": "IN_STOCK_ON_DTC",
@@ -4205,35 +4258,6 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "body_building_discovery_collection",
-      "product_family": "Body Building Discovery Collection",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 44.0,
-      "stores_carrying": 3,
-      "total_stores": 9,
-      "penetration_pct": 33,
-      "is_hero": true,
-      "in_stock_in": [
-        "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "selfridges.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com",
-        "cultbeauty.co.uk",
-        "escentual.com",
-        "hollandandbarrett.com",
-        "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "undercut_alerts": [
-        "`facethefuture.co.uk` £40.00 (-9% vs RRP)",
-        "`fenwick.co.uk` £30.00 (-32% vs RRP)",
-        "`selfridges.com` £30.00 (-32% vs RRP)"
-      ]
-    },
-    {
       "normalized_key": "body_building_shampoo_500ml",
       "product_family": "Body Building Weightless Shampoo 500ml",
       "dtc_status": "IN_STOCK_ON_DTC",
@@ -4254,31 +4278,6 @@
         "escentual.com",
         "hollandandbarrett.com",
         "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
-      "normalized_key": "bond_builder_restructuring_treatment",
-      "product_family": "Philip Kingsley Bond Builder Restructuring Hair Treatment 150ml",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "stores_carrying": 3,
-      "total_stores": 9,
-      "penetration_pct": 33,
-      "is_hero": true,
-      "in_stock_in": [
-        "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "lookfantastic.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com",
-        "cultbeauty.co.uk",
-        "escentual.com",
-        "hollandandbarrett.com",
-        "selfridges.com",
         "spacenk.com"
       ],
       "undercut_alerts": []
@@ -4310,9 +4309,9 @@
     },
     {
       "normalized_key": "density_discovery_collection",
-      "product_family": "Density Discovery Collection",
+      "product_family": "Density Discovery Collection Worth £58",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 58.0,
+      "dtc_rrp": 47.24,
       "stores_carrying": 3,
       "total_stores": 9,
       "penetration_pct": 33,
@@ -4328,6 +4327,31 @@
         "escentual.com",
         "hollandandbarrett.com",
         "lookfantastic.com",
+        "selfridges.com",
+        "spacenk.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
+      "normalized_key": "elasticizer_extreme_treatment_1000ml_refill",
+      "product_family": "Philip Kingsley Elasticizer Extreme Rich Deep-Conditioning Treatment Eco Refill Pouch 1000ml",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 3,
+      "total_stores": 9,
+      "penetration_pct": 33,
+      "is_hero": true,
+      "in_stock_in": [
+        "escentual.com",
+        "facethefuture.co.uk",
+        "lookfantastic.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "cultbeauty.co.uk",
+        "fenwick.co.uk",
+        "hollandandbarrett.com",
         "selfridges.com",
         "spacenk.com"
       ],
@@ -4381,31 +4405,6 @@
         "lookfantastic.com",
         "selfridges.com",
         "spacenk.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
-      "normalized_key": "flaky_itchy_scalp_anti_dandruff_shampoo_500ml",
-      "product_family": "Flaky/Itchy Scalp Anti-Dandruff Shampoo 500ml",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 55.0,
-      "stores_carrying": 3,
-      "total_stores": 9,
-      "penetration_pct": 33,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "selfridges.com",
-        "spacenk.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com",
-        "escentual.com",
-        "facethefuture.co.uk",
-        "fenwick.co.uk",
-        "hollandandbarrett.com",
-        "lookfantastic.com"
       ],
       "undercut_alerts": []
     },
@@ -4565,6 +4564,31 @@
       "undercut_alerts": []
     },
     {
+      "normalized_key": "moisture_balancing_conditioner_75ml",
+      "product_family": "Moisture Balancing Combination Conditioner 75ml",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 13.5,
+      "stores_carrying": 3,
+      "total_stores": 9,
+      "penetration_pct": 33,
+      "is_hero": true,
+      "in_stock_in": [
+        "escentual.com",
+        "facethefuture.co.uk",
+        "selfridges.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "cultbeauty.co.uk",
+        "fenwick.co.uk",
+        "hollandandbarrett.com",
+        "lookfantastic.com",
+        "spacenk.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
       "normalized_key": "moisture_balancing_shampoo_75ml",
       "product_family": "Moisture Balancing Combination Shampoo 75ml",
       "dtc_status": "IN_STOCK_ON_DTC",
@@ -4612,9 +4636,7 @@
         "selfridges.com",
         "spacenk.com"
       ],
-      "undercut_alerts": [
-        "`hollandandbarrett.com` £25.20 (-13% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "no_scent_no_colour_conditioner",
@@ -4737,32 +4759,6 @@
         "escentual.com",
         "hollandandbarrett.com",
         "lookfantastic.com",
-        "selfridges.com",
-        "spacenk.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
-      "normalized_key": "bond_builder_restructuring_treatment_40ml",
-      "product_family": "Philip Kingsley Bond Builder Restructuring Hair Treatment 40ml",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "stores_carrying": 2,
-      "total_stores": 9,
-      "penetration_pct": 22,
-      "is_hero": true,
-      "in_stock_in": [
-        "facethefuture.co.uk"
-      ],
-      "oos_in": [
-        "lookfantastic.com"
-      ],
-      "missing_in": [
-        "boots.com",
-        "cultbeauty.co.uk",
-        "escentual.com",
-        "fenwick.co.uk",
-        "hollandandbarrett.com",
         "selfridges.com",
         "spacenk.com"
       ],
@@ -4895,8 +4891,8 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "elasticizer_effects_discovery_collection",
-      "product_family": "Philip Kingsley Elasticizer Effects Discovery Collection (Worth £43.50)",
+      "normalized_key": "elasticizer_effect_discovery_collection",
+      "product_family": "Philip Kingsley Elasticizer Effect Discovery Collection",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "stores_carrying": 2,
@@ -4904,40 +4900,15 @@
       "penetration_pct": 22,
       "is_hero": true,
       "in_stock_in": [
-        "cultbeauty.co.uk",
-        "fenwick.co.uk"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com",
-        "escentual.com",
         "facethefuture.co.uk",
-        "hollandandbarrett.com",
-        "lookfantastic.com",
-        "selfridges.com",
-        "spacenk.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
-      "normalized_key": "elasticizer_extreme_treatment_1000ml_refill",
-      "product_family": "Philip Kingsley Elasticizer Extreme Rich Deep-Conditioning Treatment Eco Refill Pouch",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "stores_carrying": 2,
-      "total_stores": 9,
-      "penetration_pct": 22,
-      "is_hero": true,
-      "in_stock_in": [
-        "escentual.com",
-        "facethefuture.co.uk"
+        "hollandandbarrett.com"
       ],
       "oos_in": [],
       "missing_in": [
         "boots.com",
         "cultbeauty.co.uk",
+        "escentual.com",
         "fenwick.co.uk",
-        "hollandandbarrett.com",
         "lookfantastic.com",
         "selfridges.com",
         "spacenk.com"
@@ -4996,6 +4967,31 @@
       "undercut_alerts": []
     },
     {
+      "normalized_key": "flaky_itchy_scalp_8_day_kit",
+      "product_family": "Philip Kingsley Flaky/Itchy Scalp 8-Day Kit (Worth £44)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 2,
+      "total_stores": 9,
+      "penetration_pct": 22,
+      "is_hero": true,
+      "in_stock_in": [
+        "cultbeauty.co.uk",
+        "lookfantastic.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "escentual.com",
+        "facethefuture.co.uk",
+        "fenwick.co.uk",
+        "hollandandbarrett.com",
+        "selfridges.com",
+        "spacenk.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
       "normalized_key": "flaky_itchy_scalp_anti_dandruff_scalp_toner",
       "product_family": "Philip Kingsley Flaky/Itchy Scalp Anti-Dandruff Scalp Toner",
       "dtc_status": "NOT_ON_DTC",
@@ -5018,6 +5014,31 @@
         "lookfantastic.com",
         "selfridges.com",
         "spacenk.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
+      "normalized_key": "flaky_itchy_scalp_anti_dandruff_shampoo_500ml",
+      "product_family": "Flaky/Itchy Scalp Anti-Dandruff Shampoo 500ml",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 55.0,
+      "stores_carrying": 2,
+      "total_stores": 9,
+      "penetration_pct": 22,
+      "is_hero": true,
+      "in_stock_in": [
+        "cultbeauty.co.uk",
+        "spacenk.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "boots.com",
+        "escentual.com",
+        "facethefuture.co.uk",
+        "fenwick.co.uk",
+        "hollandandbarrett.com",
+        "lookfantastic.com",
+        "selfridges.com"
       ],
       "undercut_alerts": []
     },
@@ -5455,27 +5476,6 @@
   ],
   "silent_removals": [
     {
-      "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-body-building-discovery-collection_13507100",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Philip Kingsley",
-      "product_title": "Philip Kingsley Body Building Discovery Collection (Worth £40.00)",
-      "variant_title": "Standard",
-      "normalized_product_key": "body_building_discovery_collection",
-      "product_url": "https://www.cultbeauty.co.uk/p/philip-kingsley-body-building-discovery-collection/13507100/",
-      "sku_code": "p_philip-kingsley-body-building-discovery-collection_13507100",
-      "current_price": 30.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 30.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-26T21:03:16+00:00",
-      "last_seen_at": "2026-10-27T14:17:33+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-10-27T14:17:33+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
-    },
-    {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-body-building-shampoo-250ml-and-conditioner-200ml-duo_14362089",
       "domain": "cultbeauty.co.uk",
       "brand": "Philip Kingsley",
@@ -5494,7 +5494,7 @@
       "last_seen_at": "2026-11-25T14:26:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:26:20+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-body-building-weightless-conditioner-75ml_12040218",
@@ -5515,7 +5515,7 @@
       "last_seen_at": "2026-11-25T14:26:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:26:20+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-bond-builder-restructuring-treatment-150ml_13167465",
@@ -5536,7 +5536,7 @@
       "last_seen_at": "2026-11-02T18:26:23+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-02T18:26:23+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-density-amino-acid-protein-booster-supplement_15952827",
@@ -5557,7 +5557,7 @@
       "last_seen_at": "2026-11-25T14:26:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:26:20+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-density-preserving-scalp-drops-85ml_13647201",
@@ -5578,7 +5578,7 @@
       "last_seen_at": "2026-12-01T22:43:09+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:43:09+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-elasti-styler-5-in-1-treatment-100ml_14004586",
@@ -5599,7 +5599,7 @@
       "last_seen_at": "2026-11-22T06:56:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:56:56+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-elasti-styler-extreme-curl-cream-150ml_17736669",
@@ -5620,7 +5620,7 @@
       "last_seen_at": "2026-11-22T06:56:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:56:56+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-elasticizer-1000ml_10780664",
@@ -5641,7 +5641,7 @@
       "last_seen_at": "2026-11-28T07:57:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:57:54+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-elasticizer-deep-conditioning-treatment-eco-refill-pouch-1000ml_15416112",
@@ -5662,7 +5662,49 @@
       "last_seen_at": "2026-11-28T07:57:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:57:54+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
+    },
+    {
+      "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-elasticizer-effects-discovery-collection_14053344",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Elasticizer Effects Discovery Collection (Worth £43.50)",
+      "variant_title": "Standard",
+      "normalized_product_key": "elasticizer_effects_discovery_collection",
+      "product_url": "https://www.cultbeauty.co.uk/p/philip-kingsley-elasticizer-effects-discovery-collection/14053344/",
+      "sku_code": "p_philip-kingsley-elasticizer-effects-discovery-collection_14053344",
+      "current_price": 30.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 30.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T21:03:16+00:00",
+      "last_seen_at": "2026-12-05T17:21:46+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-05T17:21:46+00:00",
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
+    },
+    {
+      "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-mask-2-x-20mls_12013990",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Flaky Itchy Scalp Mask 2 x 20mls",
+      "variant_title": "Standard",
+      "normalized_product_key": "flaky_itchy_scalp_mask_2_x_20mls",
+      "product_url": "https://www.cultbeauty.co.uk/p/philip-kingsley-flaky-itchy-scalp-mask-2-x-20mls/12013990/",
+      "sku_code": "p_philip-kingsley-flaky-itchy-scalp-mask-2-x-20mls_12013990",
+      "current_price": 22.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 22.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-25T14:26:20+00:00",
+      "last_seen_at": "2026-12-05T17:21:46+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-05T17:21:46+00:00",
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-conditioner-75ml_12552841",
@@ -5683,7 +5725,7 @@
       "last_seen_at": "2026-11-25T14:26:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:26:20+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-hydrating-curl-anti-dandruff-shampoo-1000ml_16808389",
@@ -5704,7 +5746,7 @@
       "last_seen_at": "2026-11-14T11:34:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T11:34:36+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-hydrating-curl-anti-dandruff-shampoo-250ml_16808387",
@@ -5725,7 +5767,7 @@
       "last_seen_at": "2026-11-22T06:56:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:56:56+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-shampoo-250ml-and-conditioner-200ml-duo_14362088",
@@ -5746,7 +5788,7 @@
       "last_seen_at": "2026-11-22T06:56:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:56:56+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-hair-mail-little-luxuries-stocking-filler_17897677",
@@ -5767,7 +5809,28 @@
       "last_seen_at": "2026-11-28T07:57:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:57:54+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
+    },
+    {
+      "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-moisture-balancing-combination-conditioner-75ml_12040219",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Moisture Balancing Combination Conditioner 75ml",
+      "variant_title": "75ml",
+      "normalized_product_key": "moisture_balancing_conditioner_75ml",
+      "product_url": "https://www.cultbeauty.co.uk/p/philip-kingsley-moisture-balancing-combination-conditioner-75ml/12040219/",
+      "sku_code": "p_philip-kingsley-moisture-balancing-combination-conditioner-75ml_12040219",
+      "current_price": 13.5,
+      "compare_at_price": null,
+      "last_in_stock_price": 13.5,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-25T14:26:20+00:00",
+      "last_seen_at": "2026-12-05T17:21:46+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-05T17:21:46+00:00",
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-moisture-balancing-combination-shampoo-75ml_12040214",
@@ -5788,7 +5851,7 @@
       "last_seen_at": "2026-11-28T07:57:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:57:54+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-moisture-extreme-enriching-conditioner-75ml_12040221",
@@ -5809,7 +5872,7 @@
       "last_seen_at": "2026-11-28T07:57:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:57:54+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-moisture-extreme-shampoo-250ml_10375611",
@@ -5830,7 +5893,7 @@
       "last_seen_at": "2026-11-16T18:40:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-16T18:40:35+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-moisture-extreme-shampoo-75ml_12040216",
@@ -5851,7 +5914,7 @@
       "last_seen_at": "2026-11-22T06:56:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:56:56+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-no-scent-no-colour-gentle-shampoo-250ml_10303601",
@@ -5872,7 +5935,7 @@
       "last_seen_at": "2026-11-25T14:26:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:26:20+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-pure-blonde-silver-brightening-daily-shampoo-8.45-fl.-oz._12902962",
@@ -5893,49 +5956,7 @@
       "last_seen_at": "2026-10-27T14:17:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:17:33+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
-    },
-    {
-      "sku_key": "cultbeauty.co.uk::philip-kingsley::p_philip-kingsley-styling-density-thickening-protein-spray-120ml_14968293",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Philip Kingsley",
-      "product_title": "Philip Kingsley Styling Density Thickening Protein Spray 120ml",
-      "variant_title": "120ml",
-      "normalized_product_key": "styling_density_protein_spray",
-      "product_url": "https://www.cultbeauty.co.uk/p/philip-kingsley-styling-density-thickening-protein-spray-120ml/14968293/",
-      "sku_code": "p_philip-kingsley-styling-density-thickening-protein-spray-120ml_14968293",
-      "current_price": 42.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 42.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-19T13:18:48+00:00",
-      "last_seen_at": "2026-11-22T06:56:56+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-22T06:56:56+00:00",
-      "silent_removed_at": "2026-12-05T17:21:46+00:00"
-    },
-    {
-      "sku_key": "escentual.com::philip-kingsley::philip-kingsley-bond-builder-restructuring-treatment-150ml::49266653331780",
-      "domain": "escentual.com",
-      "brand": "Philip Kingsley",
-      "product_title": "Philip Kingsley Bond Builder Restructuring Treatment",
-      "variant_title": "150ml",
-      "normalized_product_key": "bond_builder_restructuring_treatment",
-      "product_url": "https://escentual.com/products/philip-kingsley-bond-builder-restructuring-treatment-150ml",
-      "sku_code": "philipkingsley085",
-      "current_price": 32.0,
-      "compare_at_price": 32.0,
-      "last_in_stock_price": 32.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T15:17:35+00:00",
-      "last_seen_at": "2026-11-04T19:54:03+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-04T19:54:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:01+00:00"
+      "silent_removed_at": "2026-12-08T23:36:43+00:00"
     },
     {
       "sku_key": "escentual.com::philip-kingsley::philip-kingsley-moisture-extreme-enriching-conditioner::49265915363652",
@@ -5956,7 +5977,7 @@
       "last_seen_at": "2026-11-08T20:37:38+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T20:37:38+00:00",
-      "silent_removed_at": "2026-12-05T17:22:01+00:00"
+      "silent_removed_at": "2026-12-08T23:36:57+00:00"
     },
     {
       "sku_key": "escentual.com::philip-kingsley::philip-kingsley-moisture-extreme-enriching-shampoo::49266287444292",
@@ -5977,7 +5998,7 @@
       "last_seen_at": "2026-11-22T06:57:09+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:57:09+00:00",
-      "silent_removed_at": "2026-12-05T17:22:01+00:00"
+      "silent_removed_at": "2026-12-08T23:36:57+00:00"
     },
     {
       "sku_key": "facethefuture.co.uk::philip-kingsley::philip-kingsley-nourish-volume-jet-set::43612958851234",
@@ -5998,7 +6019,7 @@
       "last_seen_at": "2026-11-22T06:57:22+00:00",
       "first_seen_oos_at": "2026-11-19T13:19:14+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:41:02+00:00",
-      "silent_removed_at": "2026-12-05T17:22:15+00:00"
+      "silent_removed_at": "2026-12-08T23:37:10+00:00"
     },
     {
       "sku_key": "facethefuture.co.uk::philip-kingsley::philip-kingsley-pure-blonde-silver-shampoo::43612958392482",
@@ -6019,7 +6040,7 @@
       "last_seen_at": "2026-11-14T11:35:05+00:00",
       "first_seen_oos_at": "2026-10-31T14:41:15+00:00",
       "last_seen_in_stock_at": "2026-10-29T15:17:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:15+00:00"
+      "silent_removed_at": "2026-12-08T23:37:10+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::superself-organic-matcha-green-tea-powder-ceremonial-grade-120g-6100022705",
@@ -6040,7 +6061,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -6061,7 +6082,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -6082,7 +6103,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -6103,7 +6124,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -6124,7 +6145,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -6145,7 +6166,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
@@ -6166,7 +6187,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -6187,7 +6208,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-shake-strawberry-1-28-kg-6100025914",
@@ -6208,7 +6229,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -6229,7 +6250,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-fibre-complex-300-g-6100028186",
@@ -6250,7 +6271,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -6271,7 +6292,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -6292,7 +6313,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-banana-7-x-57-g-6100020843",
@@ -6313,7 +6334,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -6334,7 +6355,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -6355,7 +6376,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -6376,7 +6397,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -6397,7 +6418,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -6418,7 +6439,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -6439,7 +6460,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -6460,7 +6481,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -6481,7 +6502,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-slim-tea-60014637",
@@ -6502,7 +6523,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -6523,7 +6544,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -6544,7 +6565,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::spacegoods-rainbow-dust-chocolate-240g-6100002032",
@@ -6565,7 +6586,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::spacegoods-rainbow-dust-coffee-caramel-240g-6100017168",
@@ -6586,7 +6607,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::yfood-classic-choco-drink-6100152408",
@@ -6607,7 +6628,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::yfood-cold-brew-coffee-drink-6100150009",
@@ -6628,7 +6649,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::yfood-fresh-berry-drink-6100152405",
@@ -6649,7 +6670,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::yfood-happy-banana-drink-6100150014",
@@ -6670,7 +6691,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::yfood-smooth-vanilla-drink-6100147989",
@@ -6691,7 +6712,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::luna-daily-the-everywhere-wash-fragrance-free-400ml-6100021694",
@@ -6712,7 +6733,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::oliva-pure-olive-oil-soap-60038772",
@@ -6733,7 +6754,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::faith-in-nature-tea-tree-soap-60028653",
@@ -6754,7 +6775,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::dr-organic-tea-tree-body-wash-60083571",
@@ -6775,7 +6796,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::faith-in-nature-coconut-soap-60028643",
@@ -6796,7 +6817,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::faith-in-nature-lavender-and-geranium-body-wash-60094010",
@@ -6817,7 +6838,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::faith-in-nature-aloe-vera-with-ylang-ylang-soap-60028641",
@@ -6838,7 +6859,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::wild-coconut-vanilla-body-wash-refill-300ml-6100006503",
@@ -6859,7 +6880,7 @@
       "last_seen_at": "2026-11-19T13:19:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:19:43+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-hydration-mango-ginger-14-x-3-g-6100028188",
@@ -6880,7 +6901,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -6901,7 +6922,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-250-60039665",
@@ -6922,7 +6943,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-100-60039662",
@@ -6943,7 +6964,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-100-6100139844",
@@ -6964,7 +6985,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-250-6100283727",
@@ -6985,7 +7006,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-40-60039658",
@@ -7006,7 +7027,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-40-6100139839",
@@ -7027,7 +7048,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-550-60063617",
@@ -7048,7 +7069,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-70-60039660",
@@ -7069,7 +7090,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-manuka-honey-mgo-70-6100141253",
@@ -7090,7 +7111,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-monofloral-manuka-honey-mgo-200-350g-6100006425",
@@ -7111,7 +7132,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::egmont-honey-monofloral-manuka-honey-mgo-400-250g-6100006421",
@@ -7132,7 +7153,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -7153,7 +7174,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -7174,7 +7195,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -7195,7 +7216,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -7216,7 +7237,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -7237,7 +7258,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -7258,7 +7279,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -7279,7 +7300,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -7300,7 +7321,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -7321,7 +7342,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::green-origins-freeze-dried-blueberry-powder-100-g-6100025792",
@@ -7342,7 +7363,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -7363,7 +7384,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-super-seeds-tea-60013084",
@@ -7384,7 +7405,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-apple-cinnamon-tea-60014648",
@@ -7405,7 +7426,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-dandelion-burdock-hawthorn-tea-60014633",
@@ -7426,7 +7447,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-echinacea-cranberry-tea-60014636",
@@ -7447,7 +7468,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-morning-time-tea-60014638",
@@ -7468,7 +7489,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-oriental-chai-liquorice-tea-60014661",
@@ -7489,7 +7510,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-rosehip-tea-60014646",
@@ -7510,7 +7531,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::heath-heather-organic-root-remedy-tea-60013083",
@@ -7531,7 +7552,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::holland-barrett-cranberry-blueberry-mix-420g-6100001535",
@@ -7552,7 +7573,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::fibre-seed-mix-500g-6100016879",
@@ -7573,7 +7594,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::holland-barrett-nut-mix-850g-6100001564",
@@ -7594,7 +7615,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::holland-barrett-pecan-halves-400g-6100001413",
@@ -7615,7 +7636,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::holland-barrett-pumpkin-seeds-1kg-6100001500",
@@ -7636,7 +7657,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::holland-barrett-soft-lerida-figs-700g-6100001360",
@@ -7657,7 +7678,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::holland-barrett-whole-brazil-nuts-420g-6101945893",
@@ -7678,7 +7699,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -7699,7 +7720,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -7720,7 +7741,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::ideal-health-energitee-10s-60007621",
@@ -7741,7 +7762,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::linwoods-fibre-boost-200-g-6100025794",
@@ -7762,7 +7783,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::linwoods-milled-organic-flaxseed-60083440",
@@ -7783,7 +7804,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::linwoods-protein-boost-200-g-6100025791",
@@ -7804,7 +7825,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::linwoods-psyllium-husk-powder-100-g-6100025783",
@@ -7825,7 +7846,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::revibed-superfoods-ube-purple-yam-powder-120g-6100028211",
@@ -7846,7 +7867,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -7867,7 +7888,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::rosten-keto-high-protein-seed-snack-rosemary-70g-6100028248",
@@ -7888,7 +7909,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::philip-kingsley::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -7909,7 +7930,7 @@
       "last_seen_at": "2026-11-28T07:58:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:58:46+00:00",
-      "silent_removed_at": "2026-12-05T17:22:42+00:00"
+      "silent_removed_at": "2026-12-08T23:37:41+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-moisture-extreme-shampoo-250ml-and-conditioner-200ml-duo_15630725",
@@ -7930,7 +7951,7 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-body-building-shampoo-250ml-and-conditioner-200ml-duo_14362089",
@@ -7951,7 +7972,28 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": "2026-11-28T07:59:03+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:27:40+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
+      "domain": "lookfantastic.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Philip Kingsley Bond Builder Restructuring Treatment 40ml",
+      "variant_title": "40ml",
+      "normalized_product_key": "bond_builder_restructuring_treatment_40ml",
+      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-bond-builder-restructuring-treatment-40ml/14188072/",
+      "sku_code": "p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
+      "current_price": 9.24,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-01T22:44:26+00:00",
+      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-density-preserving-scalp-drops-85ml_13647201",
@@ -7972,7 +8014,7 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-density-regime-thicken-preserve-trio_17625944",
@@ -7993,7 +8035,7 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-elasticizer-deep-conditioning-treatment-eco-refill-pouch-1000ml_15416112",
@@ -8014,7 +8056,7 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-shampoo-250ml-and-conditioner-200ml-duo_14362088",
@@ -8035,28 +8077,28 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
-      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-no-scent-no-colour-shampoo-250ml-and-conditioner-200ml-duo_15630726",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
-      "product_title": "Philip Kingsley Pure Blonde/Silver Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
+      "product_title": "Philip Kingsley No Scent No Colour Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
       "variant_title": "250ml",
-      "normalized_product_key": "pure_blonde_silver_shampoo_conditioner_duo",
-      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo/15630729/",
-      "sku_code": "p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
+      "normalized_product_key": "no_scent_no_colour_shampoo_conditioner_duo",
+      "product_url": "https://www.lookfantastic.com/p/philip-kingsley-no-scent-no-colour-shampoo-250ml-and-conditioner-200ml-duo/15630726/",
+      "sku_code": "p_philip-kingsley-no-scent-no-colour-shampoo-250ml-and-conditioner-200ml-duo_15630726",
       "current_price": 52.0,
       "compare_at_price": null,
-      "last_in_stock_price": 36.4,
+      "last_in_stock_price": 52.0,
       "currency": "GBP",
-      "is_available": 0,
+      "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-26T21:03:51+00:00",
-      "last_seen_at": "2026-12-01T22:44:26+00:00",
-      "first_seen_oos_at": "2026-12-01T22:44:26+00:00",
-      "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "last_seen_at": "2026-12-05T17:22:58+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-05T17:22:58+00:00",
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-rose-lychee-moisture-balancing-conditioner-500ml_17710773",
@@ -8077,7 +8119,7 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-swimcap-water-resistant-mask-100ml_14975526",
@@ -8098,7 +8140,7 @@
       "last_seen_at": "2026-11-28T07:59:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:03+00:00",
-      "silent_removed_at": "2026-12-05T17:22:58+00:00"
+      "silent_removed_at": "2026-12-08T23:37:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::density-amino-acid-protein-booster",
@@ -8119,7 +8161,7 @@
       "last_seen_at": "2026-11-08T20:36:40+00:00",
       "first_seen_oos_at": "2026-10-29T15:16:36+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::density-preserving-scalp-foam-120ml",
@@ -8140,7 +8182,7 @@
       "last_seen_at": "2026-11-14T11:33:51+00:00",
       "first_seen_oos_at": "2026-10-29T15:16:36+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::finishing-touch-frizz-fighting-gloss-50ml",
@@ -8161,7 +8203,7 @@
       "last_seen_at": "2026-10-29T15:16:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-29T15:16:36+00:00",
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::philip-kingsley-maximizer::125ml",
@@ -8182,7 +8224,7 @@
       "last_seen_at": "2026-11-16T18:39:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-16T18:39:55+00:00",
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::philip-kingsley-maximizer-200ml",
@@ -8203,7 +8245,7 @@
       "last_seen_at": "2026-11-22T06:56:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:56:13+00:00",
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::192::1000ml",
@@ -8224,7 +8266,7 @@
       "last_seen_at": "2026-11-19T13:18:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:18:03+00:00",
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
     },
     {
       "sku_key": "philipkingsley.co.uk::philip-kingsley::192::200ml",
@@ -8245,7 +8287,49 @@
       "last_seen_at": "2026-11-19T13:18:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:18:03+00:00",
-      "silent_removed_at": "2026-12-05T17:21:05+00:00"
+      "silent_removed_at": "2026-12-08T23:35:56+00:00"
+    },
+    {
+      "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-daily-damage-defence-leave-in-conditioner-250ml_R04580487",
+      "domain": "selfridges.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Daily Damage Defence Leave-In Conditioner 250ml",
+      "variant_title": "250ml",
+      "normalized_product_key": "daily_damage_defence_spray",
+      "product_url": "https://www.selfridges.com/GB/en/product/philip-kingsley-daily-damage-defence-leave-in-conditioner-250ml_R04580487/",
+      "sku_code": "philip-kingsley-daily-damage-defence-leave-in-conditioner-250ml_R04580487",
+      "current_price": 32.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 32.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-29T15:18:53+00:00",
+      "last_seen_at": "2026-12-05T17:23:15+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-05T17:23:15+00:00",
+      "silent_removed_at": "2026-12-08T23:38:15+00:00"
+    },
+    {
+      "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-flaky-itchy-scalp-anti-dandruff-shampoo-500ml_R04493629",
+      "domain": "selfridges.com",
+      "brand": "Philip Kingsley",
+      "product_title": "Flaky Itchy Scalp Anti-Dandruff Shampoo 500ml",
+      "variant_title": "500ml",
+      "normalized_product_key": "flaky_itchy_scalp_anti_dandruff_shampoo_500ml",
+      "product_url": "https://www.selfridges.com/GB/en/product/philip-kingsley-flaky-itchy-scalp-anti-dandruff-shampoo-500ml_R04493629/",
+      "sku_code": "philip-kingsley-flaky-itchy-scalp-anti-dandruff-shampoo-500ml_R04493629",
+      "current_price": 55.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 55.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-29T15:18:53+00:00",
+      "last_seen_at": "2026-12-05T17:23:15+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-05T17:23:15+00:00",
+      "silent_removed_at": "2026-12-08T23:38:15+00:00"
     },
     {
       "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-flaky-itchy-scalp-toner-250ml_334-3004682-PHI109",
@@ -8266,7 +8350,7 @@
       "last_seen_at": "2026-11-28T07:59:23+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:59:23+00:00",
-      "silent_removed_at": "2026-12-05T17:23:15+00:00"
+      "silent_removed_at": "2026-12-08T23:38:15+00:00"
     },
     {
       "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-flakyitchy-scalp-hydrating-conditioner-200ml_R03726060",
@@ -8287,13 +8371,13 @@
       "last_seen_at": "2026-11-22T06:58:24+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T06:58:24+00:00",
-      "silent_removed_at": "2026-12-05T17:23:15+00:00"
+      "silent_removed_at": "2026-12-08T23:38:15+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 43692,
-      "occurred_at": "2026-12-05T17:23:15+00:00",
+      "id": 47622,
+      "occurred_at": "2026-12-08T23:38:15+00:00",
       "domain": "selfridges.com",
       "brand": "Philip Kingsley",
       "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-flakyitchy-scalp-hydrating-conditioner-200ml_R03726060",
@@ -8305,8 +8389,21 @@
       "details": "Vanished from storefront (last seen 2026-11-22T06:58:24+00:00)"
     },
     {
-      "id": 43691,
-      "occurred_at": "2026-12-05T17:23:15+00:00",
+      "id": 47621,
+      "occurred_at": "2026-12-08T23:38:15+00:00",
+      "domain": "selfridges.com",
+      "brand": "Philip Kingsley",
+      "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-daily-damage-defence-leave-in-conditioner-250ml_R04580487",
+      "product_title": "Daily Damage Defence Leave-In Conditioner 250ml",
+      "variant_title": "250ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 32.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-05T17:23:15+00:00)"
+    },
+    {
+      "id": 47620,
+      "occurred_at": "2026-12-08T23:38:15+00:00",
       "domain": "selfridges.com",
       "brand": "Philip Kingsley",
       "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-flaky-itchy-scalp-toner-250ml_334-3004682-PHI109",
@@ -8318,34 +8415,47 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:23+00:00)"
     },
     {
-      "id": 43690,
-      "occurred_at": "2026-12-05T17:23:15+00:00",
+      "id": 47619,
+      "occurred_at": "2026-12-08T23:38:15+00:00",
       "domain": "selfridges.com",
       "brand": "Philip Kingsley",
-      "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-overnight-scalp-barrier-serum-60ml_R04289724",
-      "product_title": "Overnight Scalp Barrier Serum 60ml",
-      "variant_title": "60ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 32.0,
-      "details": "Initial discovery"
+      "sku_key": "selfridges.com::philip-kingsley::philip-kingsley-flaky-itchy-scalp-anti-dandruff-shampoo-500ml_R04493629",
+      "product_title": "Flaky Itchy Scalp Anti-Dandruff Shampoo 500ml",
+      "variant_title": "500ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 55.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-05T17:23:15+00:00)"
     },
     {
-      "id": 43689,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47618,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
-      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-pure-blonde-silver-shampoo-250ml-and-conditioner-200ml-duo_15630729",
-      "product_title": "Philip Kingsley Pure Blonde/Silver Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-bond-builder-restructuring-treatment-40ml_14188072",
+      "product_title": "Philip Kingsley Bond Builder Restructuring Treatment 40ml",
+      "variant_title": "40ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.24,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-05T17:22:58+00:00)"
+    },
+    {
+      "id": 47617,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Philip Kingsley",
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-no-scent-no-colour-shampoo-250ml-and-conditioner-200ml-duo_15630726",
+      "product_title": "Philip Kingsley No Scent No Colour Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
       "variant_title": "250ml",
       "event_type": "SILENT_REMOVED",
       "old_price": 52.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-01T22:44:26+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-05T17:22:58+00:00)"
     },
     {
-      "id": 43688,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47616,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-moisture-extreme-shampoo-250ml-and-conditioner-200ml-duo_15630725",
@@ -8357,8 +8467,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43687,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47615,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-density-regime-thicken-preserve-trio_17625944",
@@ -8370,8 +8480,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43686,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47614,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-rose-lychee-moisture-balancing-conditioner-500ml_17710773",
@@ -8383,8 +8493,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43685,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47613,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-swimcap-water-resistant-mask-100ml_14975526",
@@ -8396,8 +8506,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43684,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47612,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-elasticizer-deep-conditioning-treatment-eco-refill-pouch-1000ml_15416112",
@@ -8409,8 +8519,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43683,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47611,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-density-preserving-scalp-drops-85ml_13647201",
@@ -8422,8 +8532,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43682,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47610,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-body-building-shampoo-250ml-and-conditioner-200ml-duo_14362089",
@@ -8435,8 +8545,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43681,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47609,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
       "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-flaky-itchy-scalp-shampoo-250ml-and-conditioner-200ml-duo_14362088",
@@ -8448,34 +8558,21 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:59:03+00:00)"
     },
     {
-      "id": 43680,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
+      "id": 47608,
+      "occurred_at": "2026-12-08T23:37:56+00:00",
       "domain": "lookfantastic.com",
       "brand": "Philip Kingsley",
-      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-no-scent-no-colour-shampoo-250ml-and-conditioner-200ml-duo_15630726",
-      "product_title": "Philip Kingsley No Scent No Colour Shampoo 250ml & Conditioner 200ml Duo (Worth £56.00)",
-      "variant_title": "250ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 39.0,
-      "new_price": 52.0,
-      "details": "Price changed 39.0 -> 52"
+      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-elasticizer-extreme-rich-deep-conditioning-treatment-eco-refill-pouch-1000ml_15416113",
+      "product_title": "Philip Kingsley Elasticizer Extreme Rich Deep-Conditioning Treatment Eco Refill Pouch 1000ml",
+      "variant_title": "1000ml",
+      "event_type": "NEW_IN_STOCK",
+      "old_price": null,
+      "new_price": 102.0,
+      "details": "Initial discovery"
     },
     {
-      "id": 43679,
-      "occurred_at": "2026-12-05T17:22:58+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Philip Kingsley",
-      "sku_key": "lookfantastic.com::philip-kingsley::p_philip-kingsley-elasticizer-deep-conditioning-treatment-150ml_10305894",
-      "product_title": "Philip Kingsley Elasticizer Intensive Treatment 150ml",
-      "variant_title": "150ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 31.2,
-      "new_price": 41.0,
-      "details": "Price changed 31.2 -> 41"
-    },
-    {
-      "id": 43678,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47607,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -8487,8 +8584,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43677,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47606,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -8500,8 +8597,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43676,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47605,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -8513,8 +8610,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43675,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47604,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -8526,8 +8623,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43674,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47603,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -8539,8 +8636,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43673,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47602,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -8552,8 +8649,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43672,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47601,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -8565,8 +8662,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43671,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47600,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -8578,8 +8675,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43670,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47599,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -8591,8 +8688,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43669,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47598,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -8604,8 +8701,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43668,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47597,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -8617,8 +8714,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43667,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47596,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -8630,8 +8727,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43666,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47595,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -8643,8 +8740,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43665,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47594,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -8656,8 +8753,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43664,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47593,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -8669,8 +8766,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43663,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47592,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -8682,8 +8779,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43662,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47591,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -8695,8 +8792,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43661,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47590,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
@@ -8708,8 +8805,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43660,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47589,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -8721,8 +8818,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43659,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47588,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-banana-7-x-57-g-6100020843",
@@ -8734,8 +8831,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43658,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47587,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -8747,8 +8844,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43657,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47586,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::ideal-health-energitee-10s-60007621",
@@ -8760,8 +8857,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43656,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47585,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -8773,8 +8870,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43655,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47584,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -8786,8 +8883,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43654,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47583,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -8799,8 +8896,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43653,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47582,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -8812,8 +8909,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43652,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47581,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -8825,8 +8922,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43651,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47580,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -8838,8 +8935,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43650,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47579,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -8851,8 +8948,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43649,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47578,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -8864,8 +8961,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43648,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47577,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -8877,8 +8974,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43647,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47576,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -8890,8 +8987,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43646,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47575,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -8903,8 +9000,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43645,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47574,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -8916,8 +9013,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     },
     {
-      "id": 43644,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
+      "id": 47573,
+      "occurred_at": "2026-12-08T23:37:41+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Philip Kingsley",
       "sku_key": "hollandandbarrett.com::philip-kingsley::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -8925,19 +9022,6 @@
       "variant_title": "57 g",
       "event_type": "SILENT_REMOVED",
       "old_price": 9.34,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
-    },
-    {
-      "id": 43643,
-      "occurred_at": "2026-12-05T17:22:42+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Philip Kingsley",
-      "sku_key": "hollandandbarrett.com::philip-kingsley::adday-fibre-complex-300-g-6100028186",
-      "product_title": "18+ Adday Adday Fibre Complex 300 g",
-      "variant_title": "300 g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 10.99,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T07:58:46+00:00)"
     }
