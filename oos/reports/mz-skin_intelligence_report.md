@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: MZ SKIN
 
-- **Generated:** 2026-12-05 17:16 UTC
+- **Generated:** 2026-12-08 11:05 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 175 (142 In Stock | **33 OOS**)
 - **Retailer Out-of-Stock Alerts:** **7** (**4 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,13 +12,13 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | Bio-Placenta Hyaluronic Acid Serum | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **4d 15h (since 2026-12-01 02:13 UTC)** |
-| `spacenk.com` | Gua Sha | Standard | £45.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **4d 15h (since 2026-12-01 02:13 UTC)** |
-| `spacenk.com` | Hyaluronic Acid Hydrating Serum | Standard | £62.50 (Discounted -50% (was £125.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **42d 2h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Hydrate & Nourish Age Defence Retinol Day Moisturiser SPF 30 | Standard | £110.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **4d 15h (since 2026-12-01 02:13 UTC)** |
-| `spacenk.com` | LightMAX Hydracolloidal Patch | Standard | £28.00 (Discounted -30% (was £40.00)) | - | **Retail Exclusive OOS** | _None_ | **42d 2h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Radiance & Renewal Instant Clarity Refining Mask | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **21d 16h (since 2026-11-14 01:02 UTC)** |
-| `spacenk.com` | The Icons Edit | Standard | £125.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **4d 15h (since 2026-12-01 02:13 UTC)** |
+| `spacenk.com` | Bio-Placenta Hyaluronic Acid Serum | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **7d 8h (since 2026-12-01 02:13 UTC)** |
+| `spacenk.com` | Gua Sha | Standard | £45.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **7d 8h (since 2026-12-01 02:13 UTC)** |
+| `spacenk.com` | Hyaluronic Acid Hydrating Serum | Standard | £62.50 (Discounted -50% (was £125.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **44d 20h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Hydrate & Nourish Age Defence Retinol Day Moisturiser SPF 30 | Standard | £110.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **7d 8h (since 2026-12-01 02:13 UTC)** |
+| `spacenk.com` | LightMAX Hydracolloidal Patch | Standard | £28.00 (Discounted -30% (was £40.00)) | - | **Retail Exclusive OOS** | _None_ | **44d 20h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Radiance & Renewal Instant Clarity Refining Mask | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **24d 10h (since 2026-11-14 01:02 UTC)** |
+| `spacenk.com` | The Icons Edit | Standard | £125.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **7d 8h (since 2026-12-01 02:13 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -88,9 +88,9 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | MZ Skin Anti-Pollution Illuminating Eye Masks (5 Pack) | Standard | £32.00 | 2026-12-05T17:15:45+00:00 |
-| `lookfantastic.com` | MZ Skin Bio-Placenta Peptide Reviving Hydrogel Face Mask - Single | Standard | £30.00 | 2026-12-05T17:15:45+00:00 |
-| `lookfantastic.com` | MZ Skin Reviving Antioxidant Facial Oil 30ml | 30ml | £112.00 | 2026-12-05T17:15:45+00:00 |
+| `lookfantastic.com` | MZ Skin Anti-Pollution Illuminating Eye Masks (5 Pack) | Standard | £32.00 | 2026-12-08T11:04:41+00:00 |
+| `lookfantastic.com` | MZ Skin Bio-Placenta Peptide Reviving Hydrogel Face Mask - Single | Standard | £30.00 | 2026-12-08T11:04:41+00:00 |
+| `lookfantastic.com` | MZ Skin Reviving Antioxidant Facial Oil 30ml | 30ml | £112.00 | 2026-12-08T11:04:41+00:00 |
 
 ---
 

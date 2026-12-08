@@ -1,16 +1,18 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Mirror Water
 
-- **Generated:** 2026-12-05 17:16 UTC
+- **Generated:** 2026-12-08 11:05 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 3 (3 In Stock | **0 OOS**)
-- **Retailer Out-of-Stock Alerts:** **0** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 3 (2 In Stock | **1 OOS**)
+- **Retailer Out-of-Stock Alerts:** **1** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **0**
 
 ---
 
 ## 1A. Major UK Retailer Out-of-Stock Alerts (Cross-Checked Against Official DTC)
 
-_All tracked variants across monitored UK retail stockists are currently In Stock._
+| Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
+|---|---|---|---|---|---|---|---|
+| `ohmycream.co.uk` | Smooth Body Oil | 50 ml | £27.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-08 11:05 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -37,5 +39,5 @@ _No removed variants detected yet._
 |---|---|---|---|---|---|---|
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 0 | 0 | **0** | https://www.cultbeauty.co.uk/c/brands/mirror-water/ |
 | `mirrorwater.earth` | Official Brand DTC (Master Catalog) | Shopify | 0 | 0 | **0** | https://mirrorwater.earth |
-| `ohmycream.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 3 | 3 | **0** | https://ohmycream.co.uk/collections/mirror-water |
+| `ohmycream.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 3 | 2 | **1** | https://ohmycream.co.uk/collections/mirror-water |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 0 | 0 | **0** | https://www.spacenk.com/uk/brands/m/mirror-water |

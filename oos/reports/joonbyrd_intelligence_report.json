@@ -1,15 +1,15 @@
 {
   "brand": "Joonbyrd",
   "brand_slug": "joonbyrd",
-  "generated_at": "2026-12-05T07:59:10+00:00",
+  "generated_at": "2026-12-08T11:02:13+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
     "total_listed_skus_variants": 191,
-    "in_stock_skus_variants": 187,
-    "out_of_stock_skus_variants": 4,
-    "retail_out_of_stock_variants": 2,
-    "unforced_retail_outages": 1,
+    "in_stock_skus_variants": 186,
+    "out_of_stock_skus_variants": 5,
+    "retail_out_of_stock_variants": 3,
+    "unforced_retail_outages": 2,
     "factory_shortages_on_dtc": 0,
     "silent_removed_skus": 16
   },
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:12:31+00:00",
-      "last_seen_at": "2026-12-05T07:57:30+00:00",
+      "last_seen_at": "2026-12-08T11:00:36+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "41d 16h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 41.7,
+      "duration_label": "44d 19h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 44.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.0,
@@ -58,17 +58,47 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:12:31+00:00",
-      "last_seen_at": "2026-12-05T07:57:30+00:00",
+      "last_seen_at": "2026-12-08T11:00:36+00:00",
       "first_seen_oos_at": "2026-11-25T00:48:32+00:00",
       "last_seen_in_stock_at": "2026-11-21T21:50:16+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-25 00:48 UTC)",
-      "days_oos": 10.3,
+      "duration_label": "13d 10h (since 2026-11-25 00:48 UTC)",
+      "days_oos": 13.4,
       "price_note": "Below DTC RRP -72% (DTC £50.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 50.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-body-language-hydrating-body-wash-lotion-duo_17966286",
+      "domain": "lookfantastic.com",
+      "brand": "Joonbyrd",
+      "product_title": "Joonbyrd Body Language Set (Worth £94)",
+      "variant_title": "Standard",
+      "normalized_product_key": "body_language_set",
+      "product_url": "https://www.lookfantastic.com/p/joonbyrd-body-language-hydrating-body-wash-lotion-duo/17966286/",
+      "sku_code": "p_joonbyrd-body-language-hydrating-body-wash-lotion-duo_17966286",
+      "current_price": 60.0,
+      "compare_at_price": 80.0,
+      "last_in_stock_price": 60.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T05:13:14+00:00",
+      "last_seen_at": "2026-12-08T11:01:12+00:00",
+      "first_seen_oos_at": "2026-12-08T11:01:12+00:00",
+      "last_seen_in_stock_at": "2026-12-05T07:58:12+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 11:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -25% (was £80.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "in_stock_elsewhere": [
+        "spacenk.com"
+      ]
     },
     {
       "sku_key": "spacenk.com::joonbyrd::3-little-byrds-mini-trio-MUK200057283",
@@ -86,12 +116,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:14:18+00:00",
-      "last_seen_at": "2026-12-05T07:59:09+00:00",
+      "last_seen_at": "2026-12-08T11:02:12+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "41d 16h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 41.7,
+      "duration_label": "44d 19h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 44.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -116,12 +146,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:14:18+00:00",
-      "last_seen_at": "2026-12-05T07:59:09+00:00",
+      "last_seen_at": "2026-12-08T11:02:12+00:00",
       "first_seen_oos_at": "2026-11-28T00:15:16+00:00",
       "last_seen_in_stock_at": "2026-11-21T21:51:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 7h (since 2026-11-28 00:15 UTC)",
-      "days_oos": 7.3,
+      "duration_label": "10d 10h (since 2026-11-28 00:15 UTC)",
+      "days_oos": 10.4,
       "price_note": "Discounted -60% (was £26.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -131,6 +161,36 @@
   ],
   "retail_out_of_stock_alerts": [
     {
+      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-body-language-hydrating-body-wash-lotion-duo_17966286",
+      "domain": "lookfantastic.com",
+      "brand": "Joonbyrd",
+      "product_title": "Joonbyrd Body Language Set (Worth £94)",
+      "variant_title": "Standard",
+      "normalized_product_key": "body_language_set",
+      "product_url": "https://www.lookfantastic.com/p/joonbyrd-body-language-hydrating-body-wash-lotion-duo/17966286/",
+      "sku_code": "p_joonbyrd-body-language-hydrating-body-wash-lotion-duo_17966286",
+      "current_price": 60.0,
+      "compare_at_price": 80.0,
+      "last_in_stock_price": 60.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T05:13:14+00:00",
+      "last_seen_at": "2026-12-08T11:01:12+00:00",
+      "first_seen_oos_at": "2026-12-08T11:01:12+00:00",
+      "last_seen_in_stock_at": "2026-12-05T07:58:12+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-08 11:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -25% (was £80.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "in_stock_elsewhere": [
+        "spacenk.com"
+      ]
+    },
+    {
       "sku_key": "spacenk.com::joonbyrd::3-little-byrds-mini-trio-MUK200057283",
       "domain": "spacenk.com",
       "brand": "Joonbyrd",
@@ -146,12 +206,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:14:18+00:00",
-      "last_seen_at": "2026-12-05T07:59:09+00:00",
+      "last_seen_at": "2026-12-08T11:02:12+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "41d 16h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 41.7,
+      "duration_label": "44d 19h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 44.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -176,12 +236,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:14:18+00:00",
-      "last_seen_at": "2026-12-05T07:59:09+00:00",
+      "last_seen_at": "2026-12-08T11:02:12+00:00",
       "first_seen_oos_at": "2026-11-28T00:15:16+00:00",
       "last_seen_in_stock_at": "2026-11-21T21:51:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 7h (since 2026-11-28 00:15 UTC)",
-      "days_oos": 7.3,
+      "duration_label": "10d 10h (since 2026-11-28 00:15 UTC)",
+      "days_oos": 10.4,
       "price_note": "Discounted -60% (was £26.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -206,12 +266,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:12:31+00:00",
-      "last_seen_at": "2026-12-05T07:57:30+00:00",
+      "last_seen_at": "2026-12-08T11:00:36+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "41d 16h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 41.7,
+      "duration_label": "44d 19h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 44.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.0,
@@ -234,12 +294,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:12:31+00:00",
-      "last_seen_at": "2026-12-05T07:57:30+00:00",
+      "last_seen_at": "2026-12-08T11:00:36+00:00",
       "first_seen_oos_at": "2026-11-25T00:48:32+00:00",
       "last_seen_in_stock_at": "2026-11-21T21:50:16+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-25 00:48 UTC)",
-      "days_oos": 10.3,
+      "duration_label": "13d 10h (since 2026-11-25 00:48 UTC)",
+      "days_oos": 13.4,
       "price_note": "Below DTC RRP -72% (DTC £50.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 50.0,
@@ -477,10 +537,11 @@
       "penetration_pct": 67,
       "is_hero": true,
       "in_stock_in": [
-        "lookfantastic.com",
         "spacenk.com"
       ],
-      "oos_in": [],
+      "oos_in": [
+        "lookfantastic.com"
+      ],
       "missing_in": [
         "cultbeauty.co.uk"
       ],
@@ -735,7 +796,7 @@
       "last_seen_at": "2026-11-28T00:13:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:13:56+00:00",
-      "silent_removed_at": "2026-12-05T07:57:51+00:00"
+      "silent_removed_at": "2026-12-08T11:00:55+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-functional-fragrance-trio_18114103",
@@ -756,7 +817,7 @@
       "last_seen_at": "2026-11-19T02:04:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T02:04:16+00:00",
-      "silent_removed_at": "2026-12-05T07:57:51+00:00"
+      "silent_removed_at": "2026-12-08T11:00:55+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-palm-wild-hand-wash-mini-50ml_16583166",
@@ -777,7 +838,7 @@
       "last_seen_at": "2026-12-01T02:09:37+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T02:09:37+00:00",
-      "silent_removed_at": "2026-12-05T07:57:51+00:00"
+      "silent_removed_at": "2026-12-08T11:00:55+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-violet-haze-body-scrub-mini-30ml_16583160",
@@ -798,7 +859,7 @@
       "last_seen_at": "2026-11-25T00:48:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:48:51+00:00",
-      "silent_removed_at": "2026-12-05T07:57:51+00:00"
+      "silent_removed_at": "2026-12-08T11:00:55+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-wonder.land-hand-lotion-mini-50ml_16583174",
@@ -819,7 +880,7 @@
       "last_seen_at": "2026-11-19T02:04:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T02:04:16+00:00",
-      "silent_removed_at": "2026-12-05T07:57:51+00:00"
+      "silent_removed_at": "2026-12-08T11:00:55+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-x-cult-beauty-exclusive-set-worth-50_16723817",
@@ -840,7 +901,7 @@
       "last_seen_at": "2026-12-01T02:09:37+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T02:09:37+00:00",
-      "silent_removed_at": "2026-12-05T07:57:51+00:00"
+      "silent_removed_at": "2026-12-08T11:00:55+00:00"
     },
     {
       "sku_key": "joonbyrd.com::joonbyrd::future-romance::57685665743221",
@@ -861,7 +922,7 @@
       "last_seen_at": "2026-11-11T06:26:37+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T06:26:37+00:00",
-      "silent_removed_at": "2026-12-05T07:57:30+00:00"
+      "silent_removed_at": "2026-12-08T11:00:36+00:00"
     },
     {
       "sku_key": "joonbyrd.com::joonbyrd::kaleidoscope-smoothing-body-serum::55454974574965",
@@ -882,7 +943,7 @@
       "last_seen_at": "2026-11-25T00:48:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:48:32+00:00",
-      "silent_removed_at": "2026-12-05T07:57:30+00:00"
+      "silent_removed_at": "2026-12-08T11:00:36+00:00"
     },
     {
       "sku_key": "joonbyrd.com::joonbyrd::little-love-hydrating-body-lotion::55454993416565",
@@ -903,7 +964,7 @@
       "last_seen_at": "2026-11-25T00:48:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:48:32+00:00",
-      "silent_removed_at": "2026-12-05T07:57:30+00:00"
+      "silent_removed_at": "2026-12-08T11:00:36+00:00"
     },
     {
       "sku_key": "joonbyrd.com::joonbyrd::natural-marine-collagen-mixed-trial-pack::57495243063669",
@@ -924,7 +985,7 @@
       "last_seen_at": "2026-11-02T06:08:55+00:00",
       "first_seen_oos_at": "2026-10-31T05:52:56+00:00",
       "last_seen_in_stock_at": "2026-10-29T05:53:46+00:00",
-      "silent_removed_at": "2026-12-05T07:57:30+00:00"
+      "silent_removed_at": "2026-12-08T11:00:36+00:00"
     },
     {
       "sku_key": "joonbyrd.com::joonbyrd::natural-marine-collagen-sachets-original::57495236378997",
@@ -945,7 +1006,7 @@
       "last_seen_at": "2026-11-02T06:08:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-05T07:57:30+00:00"
+      "silent_removed_at": "2026-12-08T11:00:36+00:00"
     },
     {
       "sku_key": "joonbyrd.com::joonbyrd::sunday-sofa-moisturizing-body-butter::55455028511093",
@@ -966,7 +1027,7 @@
       "last_seen_at": "2026-11-25T00:48:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:48:32+00:00",
-      "silent_removed_at": "2026-12-05T07:57:30+00:00"
+      "silent_removed_at": "2026-12-08T11:00:36+00:00"
     },
     {
       "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-we-belong-together-hand-body-essentials-kit_16583172",
@@ -987,7 +1048,7 @@
       "last_seen_at": "2026-11-21T21:50:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T21:50:58+00:00",
-      "silent_removed_at": "2026-12-05T07:58:12+00:00"
+      "silent_removed_at": "2026-12-08T11:01:12+00:00"
     },
     {
       "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-wonder.land-hand-lotion-mini-50ml_16583174",
@@ -1008,7 +1069,7 @@
       "last_seen_at": "2026-11-19T02:04:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T02:04:35+00:00",
-      "silent_removed_at": "2026-12-05T07:58:12+00:00"
+      "silent_removed_at": "2026-12-08T11:01:12+00:00"
     },
     {
       "sku_key": "spacenk.com::joonbyrd::future-romance-body-glaze-MUK200063126",
@@ -1029,7 +1090,7 @@
       "last_seen_at": "2026-11-02T06:10:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-02T06:10:25+00:00",
-      "silent_removed_at": "2026-12-05T07:59:09+00:00"
+      "silent_removed_at": "2026-12-08T11:02:12+00:00"
     },
     {
       "sku_key": "spacenk.com::joonbyrd::UK200050702",
@@ -1050,10 +1111,231 @@
       "last_seen_at": "2026-11-16T06:41:04+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-05T07:59:09+00:00"
+      "silent_removed_at": "2026-12-08T11:02:12+00:00"
     }
   ],
   "recent_events": [
+    {
+      "id": 47100,
+      "occurred_at": "2026-12-08T11:02:12+00:00",
+      "domain": "spacenk.com",
+      "brand": "Joonbyrd",
+      "sku_key": "spacenk.com::joonbyrd::UK200050702",
+      "product_title": "Joonbyrd Daydreamer Body Serum 100ml",
+      "variant_title": "100ML",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 78.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-16T06:41:04+00:00)"
+    },
+    {
+      "id": 47099,
+      "occurred_at": "2026-12-08T11:02:12+00:00",
+      "domain": "spacenk.com",
+      "brand": "Joonbyrd",
+      "sku_key": "spacenk.com::joonbyrd::future-romance-body-glaze-MUK200063126",
+      "product_title": "Future Romance Body Glaze",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 62.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-02T06:10:25+00:00)"
+    },
+    {
+      "id": 47098,
+      "occurred_at": "2026-12-08T11:01:12+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Joonbyrd",
+      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-we-belong-together-hand-body-essentials-kit_16583172",
+      "product_title": "Joonbyrd We Belong Together Hand & Body Essentials Kit",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 32.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-21T21:50:58+00:00)"
+    },
+    {
+      "id": 47097,
+      "occurred_at": "2026-12-08T11:01:12+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Joonbyrd",
+      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-wonder.land-hand-lotion-mini-50ml_16583174",
+      "product_title": "Joonbyrd Wonder.Land Hand Lotion Mini 50ml",
+      "variant_title": "50ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 14.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-19T02:04:35+00:00)"
+    },
+    {
+      "id": 47096,
+      "occurred_at": "2026-12-08T11:01:12+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Joonbyrd",
+      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-body-language-hydrating-body-wash-lotion-duo_17966286",
+      "product_title": "Joonbyrd Body Language Set (Worth £94)",
+      "variant_title": "Standard",
+      "event_type": "WENT_OOS",
+      "old_price": 60.0,
+      "new_price": 60.0,
+      "details": "Transitioned from In Stock to OOS"
+    },
+    {
+      "id": 47095,
+      "occurred_at": "2026-12-08T11:00:55+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Joonbyrd",
+      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-functional-fragrance-trio_18114103",
+      "product_title": "Joonbyrd Functional Fragrance Trio",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 75.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-19T02:04:16+00:00)"
+    },
+    {
+      "id": 47094,
+      "occurred_at": "2026-12-08T11:00:55+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Joonbyrd",
+      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-x-cult-beauty-exclusive-set-worth-50_16723817",
+      "product_title": "Joonbyrd X Cult Beauty Exclusive Set (Worth £50)",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 28.5,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-01T02:09:37+00:00)"
+    },
+    {
+      "id": 47093,
+      "occurred_at": "2026-12-08T11:00:55+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Joonbyrd",
+      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-violet-haze-body-scrub-mini-30ml_16583160",
+      "product_title": "Joonbyrd Violet Haze Body Scrub Mini 30ml",
+      "variant_title": "30ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-25T00:48:51+00:00)"
+    },
+    {
+      "id": 47092,
+      "occurred_at": "2026-12-08T11:00:55+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Joonbyrd",
+      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-palm-wild-hand-wash-mini-50ml_16583166",
+      "product_title": "Joonbyrd Palm Wild Hand Wash Mini 50ml",
+      "variant_title": "50ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-01T02:09:37+00:00)"
+    },
+    {
+      "id": 47091,
+      "occurred_at": "2026-12-08T11:00:55+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Joonbyrd",
+      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-wonder.land-hand-lotion-mini-50ml_16583174",
+      "product_title": "Joonbyrd Wonder.Land Hand Lotion Mini 50ml",
+      "variant_title": "50ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 14.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-19T02:04:16+00:00)"
+    },
+    {
+      "id": 47090,
+      "occurred_at": "2026-12-08T11:00:55+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Joonbyrd",
+      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-bliss-mood-jelly_18039901",
+      "product_title": "Joonbyrd Bliss Mood Jelly",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 19.6,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-28T00:13:56+00:00)"
+    },
+    {
+      "id": 47089,
+      "occurred_at": "2026-12-08T11:00:36+00:00",
+      "domain": "joonbyrd.com",
+      "brand": "Joonbyrd",
+      "sku_key": "joonbyrd.com::joonbyrd::future-romance::57685665743221",
+      "product_title": "Future Romance",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 50.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-11T06:26:37+00:00)"
+    },
+    {
+      "id": 47088,
+      "occurred_at": "2026-12-08T11:00:36+00:00",
+      "domain": "joonbyrd.com",
+      "brand": "Joonbyrd",
+      "sku_key": "joonbyrd.com::joonbyrd::little-love-hydrating-body-lotion::55454993416565",
+      "product_title": "Little Love",
+      "variant_title": "Travel Size (50ml)",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 14.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-25T00:48:32+00:00)"
+    },
+    {
+      "id": 47087,
+      "occurred_at": "2026-12-08T11:00:36+00:00",
+      "domain": "joonbyrd.com",
+      "brand": "Joonbyrd",
+      "sku_key": "joonbyrd.com::joonbyrd::sunday-sofa-moisturizing-body-butter::55455028511093",
+      "product_title": "Sunday Sofa",
+      "variant_title": "Travel Size (30ml)",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 14.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-25T00:48:32+00:00)"
+    },
+    {
+      "id": 47086,
+      "occurred_at": "2026-12-08T11:00:36+00:00",
+      "domain": "joonbyrd.com",
+      "brand": "Joonbyrd",
+      "sku_key": "joonbyrd.com::joonbyrd::kaleidoscope-smoothing-body-serum::55454974574965",
+      "product_title": "Kaleidoscope",
+      "variant_title": "Travel Size (15ml)",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 18.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-25T00:48:32+00:00)"
+    },
+    {
+      "id": 47085,
+      "occurred_at": "2026-12-08T11:00:36+00:00",
+      "domain": "joonbyrd.com",
+      "brand": "Joonbyrd",
+      "sku_key": "joonbyrd.com::joonbyrd::natural-marine-collagen-sachets-original::57495236378997",
+      "product_title": "Natural Marine Collagen - Original",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 10.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-02T06:08:55+00:00)"
+    },
+    {
+      "id": 47084,
+      "occurred_at": "2026-12-08T11:00:36+00:00",
+      "domain": "joonbyrd.com",
+      "brand": "Joonbyrd",
+      "sku_key": "joonbyrd.com::joonbyrd::natural-marine-collagen-mixed-trial-pack::57495243063669",
+      "product_title": "Natural Marine Collagen - Original",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 16.5,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-02T06:08:55+00:00)"
+    },
     {
       "id": 42704,
       "occurred_at": "2026-12-05T07:59:09+00:00",
@@ -1482,227 +1764,6 @@
       "old_price": 29.25,
       "new_price": 39.0,
       "details": "Price changed 29.25 -> 39"
-    },
-    {
-      "id": 42671,
-      "occurred_at": "2026-12-05T07:58:12+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Joonbyrd",
-      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-sunday-sofa-body-butter-200ml_16583175",
-      "product_title": "Joonbyrd Sunday Sofa Body Butter 200ml",
-      "variant_title": "200ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 39.0,
-      "new_price": 52.0,
-      "details": "Price changed 39.0 -> 52"
-    },
-    {
-      "id": 42670,
-      "occurred_at": "2026-12-05T07:58:12+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Joonbyrd",
-      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-confetti-sky-hand-treatment-25ml_17545389",
-      "product_title": "JoonByrd Confetti Sky Hand Treatment 25ml",
-      "variant_title": "25ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 15.0,
-      "new_price": 20.0,
-      "details": "Price changed 15.0 -> 20"
-    },
-    {
-      "id": 42669,
-      "occurred_at": "2026-12-05T07:58:12+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Joonbyrd",
-      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-moon-swim-body-wash-350ml_16583169",
-      "product_title": "Joonbyrd Moon Swim Body Wash 350ml",
-      "variant_title": "350ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 28.5,
-      "new_price": 38.0,
-      "details": "Price changed 28.5 -> 38"
-    },
-    {
-      "id": 42668,
-      "occurred_at": "2026-12-05T07:58:12+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Joonbyrd",
-      "sku_key": "lookfantastic.com::joonbyrd::p_joonbyrd-3-little-byrds-mini-trio_17376943",
-      "product_title": "Joonbyrd 3 Little Byrds Mini Trio",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 28.5,
-      "new_price": 38.0,
-      "details": "Price changed 28.5 -> 38"
-    },
-    {
-      "id": 42667,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-functional-fragrance-trio_18114103",
-      "product_title": "Joonbyrd Functional Fragrance Trio",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 75.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-19T02:04:16+00:00)"
-    },
-    {
-      "id": 42666,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-x-cult-beauty-exclusive-set-worth-50_16723817",
-      "product_title": "Joonbyrd X Cult Beauty Exclusive Set (Worth £50)",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 28.5,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-01T02:09:37+00:00)"
-    },
-    {
-      "id": 42665,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-violet-haze-body-scrub-mini-30ml_16583160",
-      "product_title": "Joonbyrd Violet Haze Body Scrub Mini 30ml",
-      "variant_title": "30ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-25T00:48:51+00:00)"
-    },
-    {
-      "id": 42664,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-palm-wild-hand-wash-mini-50ml_16583166",
-      "product_title": "Joonbyrd Palm Wild Hand Wash Mini 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-01T02:09:37+00:00)"
-    },
-    {
-      "id": 42663,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-wonder.land-hand-lotion-mini-50ml_16583174",
-      "product_title": "Joonbyrd Wonder.Land Hand Lotion Mini 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 14.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-19T02:04:16+00:00)"
-    },
-    {
-      "id": 42662,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-bliss-mood-jelly_18039901",
-      "product_title": "Joonbyrd Bliss Mood Jelly",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 19.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T00:13:56+00:00)"
-    },
-    {
-      "id": 42661,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-heartwarmer-body-gua-sha_16583168",
-      "product_title": "Joonbyrd Heartwarmer Body Gua Sha",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 48.0,
-      "new_price": 80.0,
-      "details": "Price changed 48.0 -> 80"
-    },
-    {
-      "id": 42660,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-cleansing-polishing-and-intensely-hydrating-dermatological-body-care-bundle_18114105",
-      "product_title": "Joonbyrd Cleansing, Polishing and Intensely Hydrating Dermatological Body Care Bundle",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 26.25,
-      "new_price": 35.0,
-      "details": "Price changed 26.25 -> 35"
-    },
-    {
-      "id": 42659,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-cleansing-firming-hydrating-dermatological-body-care-ritual_18114099",
-      "product_title": "Joonbyrd Cleansing, Firming & Hydrating Dermatological Body Care Ritual",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 27.3,
-      "new_price": 39.0,
-      "details": "Price changed 27.3 -> 39"
-    },
-    {
-      "id": 42658,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-polish-hydrate-duo-violet-haze-body-scrub-sunday-sofa-body-butter-minis_18114100",
-      "product_title": "Joonbyrd Polish & Hydrate Duo - Violet Haze Body Scrub & Sunday Sofa Body Butter Minis",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 16.8,
-      "new_price": 24.0,
-      "details": "Price changed 16.8 -> 24"
-    },
-    {
-      "id": 42657,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-better-together-body-essentials-kit_16583170",
-      "product_title": "Joonbyrd Better Together Body Essentials Kit",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 61.5,
-      "new_price": 82.0,
-      "details": "Price changed 61.5 -> 82"
-    },
-    {
-      "id": 42656,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-ultimate-pro-aging-duo-daydreamer-future-romance-longevity-body-serum-duo_18114102",
-      "product_title": "Joonbyrd Ultimate Pro-Aging Duo - Daydreamer & Future Romance Longevity Body Serum Duo",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 22.5,
-      "new_price": 30.0,
-      "details": "Price changed 22.5 -> 30"
-    },
-    {
-      "id": 42655,
-      "occurred_at": "2026-12-05T07:57:51+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Joonbyrd",
-      "sku_key": "cultbeauty.co.uk::joonbyrd::p_joonbyrd-daydreamer-body-serum-mini-15ml_16583164",
-      "product_title": "Joonbyrd Daydreamer Body Serum Mini 15ml",
-      "variant_title": "15ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 13.5,
-      "new_price": 18.0,
-      "details": "Price changed 13.5 -> 18"
     }
   ]
 }
