@@ -1,17 +1,17 @@
 {
   "brand": "DIRTEA",
   "brand_slug": "dirtea",
-  "generated_at": "2026-12-06T01:51:05+00:00",
+  "generated_at": "2026-12-09T11:27:40+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 222,
-    "in_stock_skus_variants": 218,
+    "total_listed_skus_variants": 217,
+    "in_stock_skus_variants": 213,
     "out_of_stock_skus_variants": 4,
     "retail_out_of_stock_variants": 1,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 81
+    "silent_removed_skus": 86
   },
   "out_of_stock_alerts": [
     {
@@ -23,22 +23,22 @@
       "normalized_product_key": "chai_3_pouches",
       "product_url": "https://us.dirteaworld.com/products/dirtea-chai",
       "sku_code": "CHAISTACK",
-      "current_price": 97.42,
+      "current_price": 97.7,
       "compare_at_price": null,
       "last_in_stock_price": 98.24,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-12-06T01:50:15+00:00",
+      "last_seen_at": "2026-12-09T11:26:37+00:00",
       "first_seen_oos_at": "2026-12-02T21:40:29+00:00",
       "last_seen_in_stock_at": "2026-11-28T17:02:40+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 4h (since 2026-12-02 21:40 UTC)",
-      "days_oos": 3.2,
+      "duration_label": "6d 13h (since 2026-12-02 21:40 UTC)",
+      "days_oos": 6.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 97.42,
+      "dtc_rrp": 97.7,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -51,22 +51,22 @@
       "normalized_product_key": "tremella_mushroom_powder_refill",
       "product_url": "https://us.dirteaworld.com/products/tremella-mushroom-powder-60g-pouch",
       "sku_code": "PPTRV260GPUK",
-      "current_price": 49.36,
+      "current_price": 49.5,
       "compare_at_price": null,
       "last_in_stock_price": 50.08,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-12-06T01:50:15+00:00",
+      "last_seen_at": "2026-12-09T11:26:37+00:00",
       "first_seen_oos_at": "2026-11-20T07:19:28+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:05:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 18h (since 2026-11-20 07:19 UTC)",
-      "days_oos": 15.8,
+      "duration_label": "19d 4h (since 2026-11-20 07:19 UTC)",
+      "days_oos": 19.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 49.36,
+      "dtc_rrp": 49.5,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -86,15 +86,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-12-06T01:50:15+00:00",
+      "last_seen_at": "2026-12-09T11:26:37+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 20h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.8,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 49.36,
+      "dtc_rrp": 49.5,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -107,20 +107,20 @@
       "normalized_product_key": "cacao_mushroom_super_blend_7x_sachets",
       "product_url": "https://www.hollandandbarrett.com/shop/product/cacao-blend-with-mushroom-extracts-and-added-vitamins-6100010419",
       "sku_code": "cacao-blend-with-mushroom-extracts-and-added-vitamins-6100010419",
-      "current_price": 5.19,
+      "current_price": 4.79,
       "compare_at_price": 15.99,
       "last_in_stock_price": 5.19,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:45+00:00",
-      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "last_seen_at": "2026-12-09T11:27:18+00:00",
       "first_seen_oos_at": "2026-12-02T21:41:08+00:00",
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 4h (since 2026-12-02 21:41 UTC)",
-      "days_oos": 3.2,
-      "price_note": "Discounted -68% (was £15.99)",
+      "duration_label": "6d 13h (since 2026-12-02 21:41 UTC)",
+      "days_oos": 6.6,
+      "price_note": "Discounted -70% (was £15.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -137,20 +137,20 @@
       "normalized_product_key": "cacao_mushroom_super_blend_7x_sachets",
       "product_url": "https://www.hollandandbarrett.com/shop/product/cacao-blend-with-mushroom-extracts-and-added-vitamins-6100010419",
       "sku_code": "cacao-blend-with-mushroom-extracts-and-added-vitamins-6100010419",
-      "current_price": 5.19,
+      "current_price": 4.79,
       "compare_at_price": 15.99,
       "last_in_stock_price": 5.19,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:45+00:00",
-      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "last_seen_at": "2026-12-09T11:27:18+00:00",
       "first_seen_oos_at": "2026-12-02T21:41:08+00:00",
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 4h (since 2026-12-02 21:41 UTC)",
-      "days_oos": 3.2,
-      "price_note": "Discounted -68% (was £15.99)",
+      "duration_label": "6d 13h (since 2026-12-02 21:41 UTC)",
+      "days_oos": 6.6,
+      "price_note": "Discounted -70% (was £15.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -167,22 +167,22 @@
       "normalized_product_key": "chai_3_pouches",
       "product_url": "https://us.dirteaworld.com/products/dirtea-chai",
       "sku_code": "CHAISTACK",
-      "current_price": 97.42,
+      "current_price": 97.7,
       "compare_at_price": null,
       "last_in_stock_price": 98.24,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-12-06T01:50:15+00:00",
+      "last_seen_at": "2026-12-09T11:26:37+00:00",
       "first_seen_oos_at": "2026-12-02T21:40:29+00:00",
       "last_seen_in_stock_at": "2026-11-28T17:02:40+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 4h (since 2026-12-02 21:40 UTC)",
-      "days_oos": 3.2,
+      "duration_label": "6d 13h (since 2026-12-02 21:40 UTC)",
+      "days_oos": 6.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 97.42,
+      "dtc_rrp": 97.7,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -195,22 +195,22 @@
       "normalized_product_key": "tremella_mushroom_powder_refill",
       "product_url": "https://us.dirteaworld.com/products/tremella-mushroom-powder-60g-pouch",
       "sku_code": "PPTRV260GPUK",
-      "current_price": 49.36,
+      "current_price": 49.5,
       "compare_at_price": null,
       "last_in_stock_price": 50.08,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-12-06T01:50:15+00:00",
+      "last_seen_at": "2026-12-09T11:26:37+00:00",
       "first_seen_oos_at": "2026-11-20T07:19:28+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:05:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 18h (since 2026-11-20 07:19 UTC)",
-      "days_oos": 15.8,
+      "duration_label": "19d 4h (since 2026-11-20 07:19 UTC)",
+      "days_oos": 19.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 49.36,
+      "dtc_rrp": 49.5,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -230,15 +230,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:46:05+00:00",
-      "last_seen_at": "2026-12-06T01:50:15+00:00",
+      "last_seen_at": "2026-12-09T11:26:37+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "42d 10h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "45d 20h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 45.8,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 49.36,
+      "dtc_rrp": 49.5,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     }
@@ -264,7 +264,7 @@
       "last_seen_at": "2026-11-05T01:03:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T01:03:53+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048327479677",
@@ -285,7 +285,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048327512445",
@@ -306,7 +306,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-collagen-new-template-test::59048985756029",
@@ -327,7 +327,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048327545213",
@@ -348,7 +348,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048327577981",
@@ -369,7 +369,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::coffee-with-creatine-new-template-test::59048985788797",
@@ -390,7 +390,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048327348605",
@@ -411,7 +411,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048327381373",
@@ -432,7 +432,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-collagen-new-template-test::59048985690493",
@@ -453,7 +453,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048327414141",
@@ -474,7 +474,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048327446909",
@@ -495,7 +495,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "dirteaworld.com::dirtea::matcha-with-creatine-new-template-test::59048985723261",
@@ -516,7 +516,7 @@
       "last_seen_at": "2026-11-09T06:41:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:14+00:00",
-      "silent_removed_at": "2026-12-06T01:50:15+00:00"
+      "silent_removed_at": "2026-12-09T11:26:37+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
@@ -537,7 +537,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -558,7 +558,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -579,7 +579,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -600,7 +600,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -621,7 +621,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -642,7 +642,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::trip-mindful-blend-120mg-magnesium-wild-strawberry-drink-250ml-6100011544",
@@ -663,7 +663,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-protein-water-6100014447",
@@ -684,7 +684,28 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::beautypro-photon-led-light-therapy-mask-6100011946",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "4.24 Online only BEAUTYPRO Beautypro Photon Led Light Therapy Mask 60% Off",
+      "variant_title": "Standard",
+      "normalized_product_key": "4_24_online_only_beautypro_beautypro_photon_led_light_therapy_mask_60_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-photon-led-light-therapy-mask-6100011946",
+      "sku_code": "beautypro-photon-led-light-therapy-mask-6100011946",
+      "current_price": 78.0,
+      "compare_at_price": 195.0,
+      "last_in_stock_price": 78.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:46:45+00:00",
+      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:50:50+00:00",
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -705,7 +726,28 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::sea-magik-algimud-active-seaweed-face-mask-60087999",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "4.5 Sea Magik Algimud Active Seaweed Face Mask 25g",
+      "variant_title": "25g",
+      "normalized_product_key": "4_5_sea_magik_algimud_active_seaweed_face_mask",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/sea-magik-algimud-active-seaweed-face-mask-60087999",
+      "sku_code": "sea-magik-algimud-active-seaweed-face-mask-60087999",
+      "current_price": 5.5,
+      "compare_at_price": null,
+      "last_in_stock_price": 5.5,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-31T20:09:16+00:00",
+      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:50:50+00:00",
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-eye-therapy-under-eye-mask-3-pairs-6100011925",
@@ -726,7 +768,7 @@
       "last_seen_at": "2026-11-05T01:04:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T01:04:32+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-watermelon-protein-water-500ml-6100004106",
@@ -747,7 +789,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -768,7 +810,28 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::sea-magik-black-clay-sos-60038004",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "4.64 Sea Magik - Black Clay SOS",
+      "variant_title": "Standard",
+      "normalized_product_key": "4_64_sea_magik_black_clay_sos",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/sea-magik-black-clay-sos-60038004",
+      "sku_code": "sea-magik-black-clay-sos-60038004",
+      "current_price": 13.75,
+      "compare_at_price": null,
+      "last_in_stock_price": 13.75,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-31T20:09:16+00:00",
+      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:50:50+00:00",
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::vitaskin-vitamin-c-glow-gel-mask-60060432",
@@ -789,7 +852,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::fiji-water-6100144724",
@@ -810,7 +873,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::actiph-alkaline-ionised-water-6100140314",
@@ -831,7 +894,7 @@
       "last_seen_at": "2026-10-27T14:46:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:46:45+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
@@ -852,7 +915,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-warming-eye-mask-box-of-5-6100011926",
@@ -873,7 +936,28 @@
       "last_seen_at": "2026-10-31T20:09:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T20:09:16+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "4.88 New In BEAUTYPRO Beautypro Retinol Anti-Ageing Sheet Mask 30% Off",
+      "variant_title": "Standard",
+      "normalized_product_key": "4_88_in_beautypro_beautypro_retinol_anti_ageing_sheet_mask_30_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "sku_code": "beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "current_price": 4.2,
+      "compare_at_price": 6.0,
+      "last_in_stock_price": 4.2,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-28T17:03:19+00:00",
+      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:50:50+00:00",
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::head-to-toe-spa-set-1item-6100017962",
@@ -894,7 +978,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::pamper-hamper-1item-6100017958",
@@ -915,7 +999,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::aimx-sheet-mask-with-peptides-and-collagen-renew-me-5-sheets-25ml-6100010170",
@@ -936,7 +1020,7 @@
       "last_seen_at": "2026-11-22T16:26:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:26:32+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::aimx-sheet-mask-with-vitamin-c-brighten-me-25ml-6100010174",
@@ -957,7 +1041,7 @@
       "last_seen_at": "2026-11-09T06:41:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T06:41:54+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -978,7 +1062,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -999,7 +1083,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -1020,7 +1104,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::coffee-blend-with-mushroom-extract-and-added-vitamins-6100010420",
@@ -1041,7 +1125,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": "2026-11-20T07:20:09+00:00",
       "last_seen_in_stock_at": "2026-11-17T03:06:26+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::dirtea-mushroom-superblend-cacao-180g-6100013490",
@@ -1062,7 +1146,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::dirtea-mushroom-superblend-coffee-150g-6100013489",
@@ -1083,7 +1167,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": "2026-11-28T17:03:19+00:00",
       "last_seen_in_stock_at": "2026-11-26T00:24:55+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -1104,7 +1188,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -1125,7 +1209,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-lavender-pure-oil-10ml-6100006073",
@@ -1146,7 +1230,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -1167,7 +1251,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::feel-complete-magnesium-glycinate-high-strength-1364mg-100-clean-90-capsules-6102139549",
@@ -1188,7 +1272,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::adaptocalm-56-capsules-6102146179",
@@ -1209,7 +1293,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::heath-heather-organic-camomile-spearmint-tea-60014639",
@@ -1230,7 +1314,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
@@ -1251,7 +1335,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::heath-heather-organic-night-time-tea-60014634",
@@ -1272,7 +1356,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::minimalist-alpha-arbutin-02-face-serum-30ml-6100011485",
@@ -1293,7 +1377,7 @@
       "last_seen_at": "2026-11-17T03:06:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T03:06:26+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -1314,7 +1398,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::calm-magnesium-glycinate-6100023424",
@@ -1335,7 +1419,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -1356,7 +1440,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::new-nordic-melissa-dream-tablets-60020977",
@@ -1377,7 +1461,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::novomins-night-time-60-gummies-6100004214",
@@ -1398,7 +1482,28 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::dirtea::glow-all-out-gift-set-1item-6100017960",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "product_title": "Online only 7th Heaven Glow All Out Gift Set - Face Masks",
+      "variant_title": "Standard",
+      "normalized_product_key": "online_only_7th_heaven_glow_all_out_gift_set_face_masks",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/glow-all-out-gift-set-1item-6100017960",
+      "sku_code": "glow-all-out-gift-set-1item-6100017960",
+      "current_price": 19.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 19.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-31T20:09:16+00:00",
+      "last_seen_at": "2026-12-06T01:50:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T01:50:50+00:00",
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::pukka-organic-peace-tea-60038850",
@@ -1419,7 +1524,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::qa-magnesium-body-butter-200-ml-6100021686",
@@ -1440,7 +1545,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -1461,7 +1566,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
@@ -1482,7 +1587,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -1503,7 +1608,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -1524,7 +1629,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::solaray-magnesium-glycinate-350mg-high-strength-magnesium-bisglycinate-120-capsules-6100024876",
@@ -1545,7 +1650,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::spacegoods-astro-dust-chai-240g-6100013497",
@@ -1566,7 +1671,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -1587,7 +1692,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -1608,7 +1713,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -1629,7 +1734,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-aroma-spa-diffuser-60007139",
@@ -1650,7 +1755,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -1671,7 +1776,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
@@ -1692,7 +1797,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-little-box-of-de-stress-3x10ml-60049511",
@@ -1713,7 +1818,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-bath-oil-60051384",
@@ -1734,7 +1839,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-body-and-massage-oil-60006625",
@@ -1755,7 +1860,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-diffuser-oil-60049329",
@@ -1776,7 +1881,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-pillow-mist-60049319",
@@ -1797,7 +1902,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-roller-ball-60099166",
@@ -1818,7 +1923,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -1839,7 +1944,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::relax-gummies-50s-6100009890",
@@ -1860,7 +1965,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::weleda-lavender-body-oil-60053692",
@@ -1881,7 +1986,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::westlab-sleep-bathing-salts-60034073",
@@ -1902,7 +2007,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -1923,7 +2028,7 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::dirtea::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -1944,13 +2049,13 @@
       "last_seen_at": "2026-11-28T17:03:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:03:19+00:00",
-      "silent_removed_at": "2026-12-06T01:50:50+00:00"
+      "silent_removed_at": "2026-12-09T11:27:18+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 44498,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48332,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
@@ -1962,8 +2067,21 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44497,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48331,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "DIRTEA",
+      "sku_key": "hollandandbarrett.com::dirtea::beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "product_title": "4.88 New In BEAUTYPRO Beautypro Retinol Anti-Ageing Sheet Mask 30% Off",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 4.2,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-06T01:50:50+00:00)"
+    },
+    {
+      "id": 48330,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -1975,8 +2093,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44496,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48329,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::relax-gummies-50s-6100009890",
@@ -1988,8 +2106,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44495,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48328,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -2001,8 +2119,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44494,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48327,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::adaptocalm-56-capsules-6102146179",
@@ -2014,8 +2132,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44493,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48326,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -2027,8 +2145,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44492,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48325,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -2040,8 +2158,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44491,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48324,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -2053,8 +2171,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44490,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48323,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::calm-magnesium-glycinate-6100023424",
@@ -2066,8 +2184,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44489,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48322,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -2079,8 +2197,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44488,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48321,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -2092,8 +2210,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44487,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48320,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -2105,8 +2223,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44486,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48319,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -2118,8 +2236,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44485,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48318,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-diffuser-oil-60049329",
@@ -2131,8 +2249,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44484,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48317,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::new-nordic-melissa-dream-tablets-60020977",
@@ -2144,8 +2262,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44483,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48316,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -2157,8 +2275,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44482,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48315,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::spacegoods-astro-dust-chai-240g-6100013497",
@@ -2170,8 +2288,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44481,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48314,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -2183,8 +2301,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44480,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48313,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -2196,8 +2314,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44479,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48312,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -2209,8 +2327,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44478,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48311,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
@@ -2222,8 +2340,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44477,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48310,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -2235,8 +2353,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44476,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48309,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -2248,8 +2366,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44475,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48308,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -2261,8 +2379,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44474,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48307,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -2274,8 +2392,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44473,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48306,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -2287,8 +2405,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44472,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48305,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-bath-oil-60051384",
@@ -2300,8 +2418,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44471,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48304,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -2313,8 +2431,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44470,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48303,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-roller-ball-60099166",
@@ -2326,8 +2444,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44469,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48302,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -2339,8 +2457,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44468,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48301,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -2352,8 +2470,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44467,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48300,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -2365,8 +2483,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44466,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48299,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -2378,8 +2496,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44465,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48298,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::weleda-lavender-body-oil-60053692",
@@ -2391,8 +2509,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44464,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48297,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
@@ -2404,8 +2522,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44463,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48296,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-body-and-massage-oil-60006625",
@@ -2417,8 +2535,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44462,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48295,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-aroma-spa-diffuser-60007139",
@@ -2430,8 +2548,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44461,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48294,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
@@ -2443,8 +2561,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44460,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48293,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::heath-heather-organic-night-time-tea-60014634",
@@ -2456,8 +2574,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44459,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48292,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
@@ -2469,8 +2587,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44458,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48291,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-sleep-better-pillow-mist-60049319",
@@ -2482,8 +2600,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44457,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48290,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::qa-magnesium-body-butter-200-ml-6100021686",
@@ -2495,8 +2613,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44456,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48289,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::tisserand-little-box-of-de-stress-3x10ml-60049511",
@@ -2508,8 +2626,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44455,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48288,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::pukka-organic-peace-tea-60038850",
@@ -2521,8 +2639,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44454,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48287,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::dr-organic-lavender-pure-oil-10ml-6100006073",
@@ -2534,8 +2652,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44453,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48286,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::trip-mindful-blend-120mg-magnesium-wild-strawberry-drink-250ml-6100011544",
@@ -2547,8 +2665,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44452,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48285,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::solaray-magnesium-glycinate-350mg-high-strength-magnesium-bisglycinate-120-capsules-6100024876",
@@ -2560,8 +2678,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44451,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48284,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::feel-complete-magnesium-glycinate-high-strength-1364mg-100-clean-90-capsules-6102139549",
@@ -2573,8 +2691,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     },
     {
-      "id": 44450,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
+      "id": 48283,
+      "occurred_at": "2026-12-09T11:27:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "DIRTEA",
       "sku_key": "hollandandbarrett.com::dirtea::heath-heather-organic-camomile-spearmint-tea-60014639",
@@ -2582,19 +2700,6 @@
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 2.28,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
-    },
-    {
-      "id": 44449,
-      "occurred_at": "2026-12-06T01:50:50+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "DIRTEA",
-      "sku_key": "hollandandbarrett.com::dirtea::westlab-sleep-bathing-salts-60034073",
-      "product_title": "Westlab Westlab Sleep Bathing Salts 1kg",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 3.38,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T17:03:19+00:00)"
     }
