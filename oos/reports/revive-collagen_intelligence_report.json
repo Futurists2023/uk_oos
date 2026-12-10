@@ -1,17 +1,17 @@
 {
   "brand": "Revive Collagen",
   "brand_slug": "revive-collagen",
-  "generated_at": "2026-12-06T22:52:13+00:00",
+  "generated_at": "2026-12-10T03:12:15+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 198,
-    "in_stock_skus_variants": 185,
-    "out_of_stock_skus_variants": 13,
-    "retail_out_of_stock_variants": 1,
+    "total_listed_skus_variants": 199,
+    "in_stock_skus_variants": 183,
+    "out_of_stock_skus_variants": 16,
+    "retail_out_of_stock_variants": 2,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 75
+    "silent_removed_skus": 76
   },
   "out_of_stock_alerts": [
     {
@@ -23,20 +23,48 @@
       "normalized_product_key": "18_sleep_inner_calm_functional_mushroom_adaptogen_blend_6_000mg_of_type_1_hydrolysed_marine_collagen_28_x_sachets",
       "product_url": "https://www.hollandandbarrett.com/shop/product/revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006092",
       "sku_code": "revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006092",
-      "current_price": 52.25,
+      "current_price": 56.15,
       "compare_at_price": 77.99,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:39+00:00",
-      "last_seen_at": "2026-12-06T22:51:56+00:00",
+      "last_seen_at": "2026-12-10T03:11:58+00:00",
       "first_seen_oos_at": "2026-10-28T05:48:39+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 05:48 UTC)",
-      "days_oos": 39.7,
-      "price_note": "Discounted -33% (was £77.99)",
+      "duration_label": "42d 21h (since 2026-10-28 05:48 UTC)",
+      "days_oos": 42.9,
+      "price_note": "Discounted -28% (was £77.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-nootropics-day-night-bundle-2-x-14-sachets_17679792",
+      "domain": "lookfantastic.com",
+      "brand": "Revive Collagen",
+      "product_title": "Revive Collagen Nootropics Day & Night Bundle (2 x 14 Sachets)",
+      "variant_title": "14 Sachets",
+      "normalized_product_key": "nootropics_day_night_bundle_2_x_duo",
+      "product_url": "https://www.lookfantastic.com/p/revive-collagen-nootropics-day-night-bundle-2-x-14-sachets/17679792/",
+      "sku_code": "p_revive-collagen-nootropics-day-night-bundle-2-x-14-sachets_17679792",
+      "current_price": 91.98,
+      "compare_at_price": null,
+      "last_in_stock_price": 91.98,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:48:56+00:00",
+      "last_seen_at": "2026-12-10T03:12:14+00:00",
+      "first_seen_oos_at": "2026-12-10T03:12:14+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:52:12+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:12 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -58,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -20% (was £139.89)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 111.4,
@@ -86,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 23.69,
@@ -114,12 +142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -15% (was £46.10)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 39.05,
@@ -142,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -16% (was £43.53)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 36.49,
@@ -155,34 +183,60 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "revivecollagen.com::revive-collagen::revive-collagen-daily-glow-up-gummies::56154965672311",
+      "sku_key": "revivecollagen.com::revive-collagen::new-customer-offer::55793294967159",
       "domain": "revivecollagen.com",
       "brand": "Revive Collagen",
-      "product_title": "Revive Collagen Daily Glow Up Gummies",
-      "variant_title": "Standard",
-      "normalized_product_key": "daily_glow_up_gummies",
-      "product_url": "https://us.revivecollagen.com/products/revive-collagen-daily-glow-up-gummies",
-      "sku_code": "RC-MVG",
-      "current_price": 51.2,
+      "product_title": "New customer offer",
+      "variant_title": "Original / 28 days",
+      "normalized_product_key": "customer_offer_original_28_days",
+      "product_url": "https://us.revivecollagen.com/products/new-customer-offer",
+      "sku_code": "RCO-28",
+      "current_price": 82.69,
       "compare_at_price": null,
-      "last_in_stock_price": 51.2,
+      "last_in_stock_price": 82.69,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
-      "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
-      "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
+      "first_seen_oos_at": "2026-12-10T03:11:20+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:51:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "0h (first detected 2026-12-10 03:11 UTC)",
+      "days_oos": 0.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 51.2,
+      "dtc_rrp": 82.69,
       "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "lookfantastic.com"
-      ]
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "revivecollagen.com::revive-collagen::menopause-lp::57322162389367",
+      "domain": "revivecollagen.com",
+      "brand": "Revive Collagen",
+      "product_title": "New customer offer (Copy)",
+      "variant_title": "Original / 28 days",
+      "normalized_product_key": "customer_offer_copy_original_28_days",
+      "product_url": "https://us.revivecollagen.com/products/menopause-lp",
+      "sku_code": "RCO-28",
+      "current_price": 82.69,
+      "compare_at_price": null,
+      "last_in_stock_price": 82.69,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:48:02+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
+      "first_seen_oos_at": "2026-12-10T03:11:20+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:51:19+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:11 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 82.69,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "revivecollagen.com::revive-collagen::revive-collagen-discovery-kit::54997809135991",
@@ -200,12 +254,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-10-28T05:48:02+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 05:48 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "42d 21h (since 2026-10-28 05:48 UTC)",
+      "days_oos": 42.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.61,
@@ -228,12 +282,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 121.63,
@@ -256,12 +310,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 66.57,
@@ -284,12 +338,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-11-20T17:07:02+00:00",
       "last_seen_in_stock_at": "2026-11-17T23:36:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 5h (since 2026-11-20 17:07 UTC)",
-      "days_oos": 16.2,
+      "duration_label": "19d 10h (since 2026-11-20 17:07 UTC)",
+      "days_oos": 19.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 51.2,
@@ -312,15 +366,43 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-20T17:07:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -30% (was £151.05)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 105.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "revivecollagen.com::revive-collagen::new-customer-offer-eu::56999745094007",
+      "domain": "revivecollagen.com",
+      "brand": "Revive Collagen",
+      "product_title": "[EU] New customer offer",
+      "variant_title": "Original / 28 days",
+      "normalized_product_key": "eu_customer_offer_original_28_days",
+      "product_url": "https://us.revivecollagen.com/products/new-customer-offer-eu",
+      "sku_code": "RCO-28",
+      "current_price": 82.69,
+      "compare_at_price": null,
+      "last_in_stock_price": 82.69,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:48:02+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
+      "first_seen_oos_at": "2026-12-10T03:11:20+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:51:19+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:11 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 82.69,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -340,12 +422,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-10-28T05:48:02+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 05:48 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "42d 21h (since 2026-10-28 05:48 UTC)",
+      "days_oos": 42.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.61,
@@ -368,12 +450,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
@@ -391,20 +473,48 @@
       "normalized_product_key": "18_sleep_inner_calm_functional_mushroom_adaptogen_blend_6_000mg_of_type_1_hydrolysed_marine_collagen_28_x_sachets",
       "product_url": "https://www.hollandandbarrett.com/shop/product/revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006092",
       "sku_code": "revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006092",
-      "current_price": 52.25,
+      "current_price": 56.15,
       "compare_at_price": 77.99,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:39+00:00",
-      "last_seen_at": "2026-12-06T22:51:56+00:00",
+      "last_seen_at": "2026-12-10T03:11:58+00:00",
       "first_seen_oos_at": "2026-10-28T05:48:39+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 05:48 UTC)",
-      "days_oos": 39.7,
-      "price_note": "Discounted -33% (was £77.99)",
+      "duration_label": "42d 21h (since 2026-10-28 05:48 UTC)",
+      "days_oos": 42.9,
+      "price_note": "Discounted -28% (was £77.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-nootropics-day-night-bundle-2-x-14-sachets_17679792",
+      "domain": "lookfantastic.com",
+      "brand": "Revive Collagen",
+      "product_title": "Revive Collagen Nootropics Day & Night Bundle (2 x 14 Sachets)",
+      "variant_title": "14 Sachets",
+      "normalized_product_key": "nootropics_day_night_bundle_2_x_duo",
+      "product_url": "https://www.lookfantastic.com/p/revive-collagen-nootropics-day-night-bundle-2-x-14-sachets/17679792/",
+      "sku_code": "p_revive-collagen-nootropics-day-night-bundle-2-x-14-sachets_17679792",
+      "current_price": 91.98,
+      "compare_at_price": null,
+      "last_in_stock_price": 91.98,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:48:56+00:00",
+      "last_seen_at": "2026-12-10T03:12:14+00:00",
+      "first_seen_oos_at": "2026-12-10T03:12:14+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:52:12+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:12 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -428,12 +538,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -20% (was £139.89)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 111.4,
@@ -456,12 +566,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 23.69,
@@ -484,12 +594,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -15% (was £46.10)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 39.05,
@@ -512,12 +622,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T05:59:35+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -16% (was £43.53)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 36.49,
@@ -525,34 +635,60 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "revivecollagen.com::revive-collagen::revive-collagen-daily-glow-up-gummies::56154965672311",
+      "sku_key": "revivecollagen.com::revive-collagen::new-customer-offer::55793294967159",
       "domain": "revivecollagen.com",
       "brand": "Revive Collagen",
-      "product_title": "Revive Collagen Daily Glow Up Gummies",
-      "variant_title": "Standard",
-      "normalized_product_key": "daily_glow_up_gummies",
-      "product_url": "https://us.revivecollagen.com/products/revive-collagen-daily-glow-up-gummies",
-      "sku_code": "RC-MVG",
-      "current_price": 51.2,
+      "product_title": "New customer offer",
+      "variant_title": "Original / 28 days",
+      "normalized_product_key": "customer_offer_original_28_days",
+      "product_url": "https://us.revivecollagen.com/products/new-customer-offer",
+      "sku_code": "RCO-28",
+      "current_price": 82.69,
       "compare_at_price": null,
-      "last_in_stock_price": 51.2,
+      "last_in_stock_price": 82.69,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
-      "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
-      "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
+      "first_seen_oos_at": "2026-12-10T03:11:20+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:51:19+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "0h (first detected 2026-12-10 03:11 UTC)",
+      "days_oos": 0.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 51.2,
+      "dtc_rrp": 82.69,
       "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "lookfantastic.com"
-      ]
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "revivecollagen.com::revive-collagen::menopause-lp::57322162389367",
+      "domain": "revivecollagen.com",
+      "brand": "Revive Collagen",
+      "product_title": "New customer offer (Copy)",
+      "variant_title": "Original / 28 days",
+      "normalized_product_key": "customer_offer_copy_original_28_days",
+      "product_url": "https://us.revivecollagen.com/products/menopause-lp",
+      "sku_code": "RCO-28",
+      "current_price": 82.69,
+      "compare_at_price": null,
+      "last_in_stock_price": 82.69,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:48:02+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
+      "first_seen_oos_at": "2026-12-10T03:11:20+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:51:19+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:11 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 82.69,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "revivecollagen.com::revive-collagen::revive-collagen-discovery-kit::54997809135991",
@@ -570,12 +706,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-10-28T05:48:02+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 05:48 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "42d 21h (since 2026-10-28 05:48 UTC)",
+      "days_oos": 42.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.61,
@@ -598,12 +734,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 121.63,
@@ -626,12 +762,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 66.57,
@@ -654,12 +790,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-11-20T17:07:02+00:00",
       "last_seen_in_stock_at": "2026-11-17T23:36:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 5h (since 2026-11-20 17:07 UTC)",
-      "days_oos": 16.2,
+      "duration_label": "19d 10h (since 2026-11-20 17:07 UTC)",
+      "days_oos": 19.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 51.2,
@@ -682,15 +818,43 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-20T17:07:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Discounted -30% (was £151.05)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 105.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "revivecollagen.com::revive-collagen::new-customer-offer-eu::56999745094007",
+      "domain": "revivecollagen.com",
+      "brand": "Revive Collagen",
+      "product_title": "[EU] New customer offer",
+      "variant_title": "Original / 28 days",
+      "normalized_product_key": "eu_customer_offer_original_28_days",
+      "product_url": "https://us.revivecollagen.com/products/new-customer-offer-eu",
+      "sku_code": "RCO-28",
+      "current_price": 82.69,
+      "compare_at_price": null,
+      "last_in_stock_price": 82.69,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:48:02+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
+      "first_seen_oos_at": "2026-12-10T03:11:20+00:00",
+      "last_seen_in_stock_at": "2026-12-06T22:51:19+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:11 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 82.69,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -710,12 +874,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-10-28T05:48:02+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 05:48 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "42d 21h (since 2026-10-28 05:48 UTC)",
+      "days_oos": 42.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.61,
@@ -738,12 +902,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:48:02+00:00",
-      "last_seen_at": "2026-12-06T22:51:19+00:00",
+      "last_seen_at": "2026-12-10T03:11:20+00:00",
       "first_seen_oos_at": "2026-12-04T01:14:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 21h (since 2026-12-04 01:14 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 1h (since 2026-12-04 01:14 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
@@ -772,7 +936,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -793,7 +957,28 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::revive-collagen::squishmallows-sonic-kids-battery-toothbrush-auggie-6102029237",
+      "domain": "hollandandbarrett.com",
+      "brand": "Revive Collagen",
+      "product_title": "3 New In ORDO Squishmallows Sonic Kids Battery Toothbrush - Auggie 20% Off",
+      "variant_title": "Standard",
+      "normalized_product_key": "3_in_ordo_squishmallows_sonic_kids_battery_toothbrush_auggie_20_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/squishmallows-sonic-kids-battery-toothbrush-auggie-6102029237",
+      "sku_code": "squishmallows-sonic-kids-battery-toothbrush-auggie-6102029237",
+      "current_price": 10.0,
+      "compare_at_price": 12.5,
+      "last_in_stock_price": 10.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-15T06:37:33+00:00",
+      "last_seen_at": "2026-12-06T22:51:56+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T22:51:56+00:00",
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::hydro-sonic-water-flosser-white-silver-6100029133",
@@ -814,28 +999,7 @@
       "last_seen_at": "2026-10-30T06:00:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-30T06:00:12+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::revive-collagen::huel-lite-chocolate-nutritionally-complete-meals-6x-500ml-6100020854",
-      "domain": "hollandandbarrett.com",
-      "brand": "Revive Collagen",
-      "product_title": "4.2 Huel Lite Chocolate Nutritionally Complete Meals 6x 500ml 2 for",
-      "variant_title": "500ml",
-      "normalized_product_key": "4_2_huel_lite_chocolate_nutritionally_complete_meals_6x_2_500ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/huel-lite-chocolate-nutritionally-complete-meals-6x-500ml-6100020854",
-      "sku_code": "huel-lite-chocolate-nutritionally-complete-meals-6x-500ml-6100020854",
-      "current_price": 21.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 21.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-01T06:10:52+00:00",
-      "last_seen_at": "2026-12-04T01:14:55+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-04T01:14:55+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::ordo-sonic-rose-gold-6100029188",
@@ -856,7 +1020,7 @@
       "last_seen_at": "2026-11-01T06:10:52+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T06:10:52+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::pure-nail-strengthening-treatment-9ml-6100020351",
@@ -877,7 +1041,7 @@
       "last_seen_at": "2026-12-04T01:14:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T01:14:55+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::dr-organic-royal-jelly-leg-vein-cream-60086380",
@@ -898,7 +1062,7 @@
       "last_seen_at": "2026-11-10T02:49:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-10T02:49:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::extra-tough-hand-nail-brush-with-cactus-bristle-6100022284",
@@ -919,7 +1083,7 @@
       "last_seen_at": "2026-11-17T23:37:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T23:37:04+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::noughty-hello-curls-define-and-reshape-curl-primer-200ml-6100006156",
@@ -940,7 +1104,7 @@
       "last_seen_at": "2026-11-26T14:03:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:03:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::noughty-get-set-grow-thickening-shampoo-250ml-6100006148",
@@ -961,7 +1125,7 @@
       "last_seen_at": "2026-12-04T01:14:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T01:14:55+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::the-humble-co-stainless-steel-tongue-scraper-6100004232",
@@ -982,7 +1146,7 @@
       "last_seen_at": "2026-11-07T20:24:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-07T20:24:02+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::sonic-edge-charcoal-grey-6100028351",
@@ -1003,7 +1167,7 @@
       "last_seen_at": "2026-11-15T06:37:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T06:37:33+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::holland-barrett-dark-chocolate-blueberries-12x-30g-6100006297",
@@ -1024,7 +1188,7 @@
       "last_seen_at": "2026-11-26T14:03:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:03:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::squishmallows-sonic-kids-rechargeable-toothbrush-samir-6100029139",
@@ -1045,7 +1209,7 @@
       "last_seen_at": "2026-11-15T06:37:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T06:37:33+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::sonic-brush-heads-pearl-violet-x-4-6100029192",
@@ -1066,7 +1230,7 @@
       "last_seen_at": "2026-11-15T06:37:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T06:37:33+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::dr-organic-manuka-honey-hand-nail-cream-60083589",
@@ -1087,7 +1251,7 @@
       "last_seen_at": "2026-11-03T12:06:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T12:06:25+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::nature-spell-rosemary-oil-for-hair-skin-150ml-6100002158",
@@ -1108,7 +1272,7 @@
       "last_seen_at": "2026-11-17T23:37:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T23:37:04+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::yfood-ready-to-drink-complete-meal-heavenly-hazelnut-500ml-6100004262",
@@ -1129,7 +1293,7 @@
       "last_seen_at": "2026-11-05T22:04:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T22:04:19+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::beauty-advent-calendar-2026-6101407249",
@@ -1150,7 +1314,7 @@
       "last_seen_at": "2026-11-03T12:06:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T12:06:25+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
@@ -1171,7 +1335,7 @@
       "last_seen_at": "2026-12-04T01:14:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T01:14:55+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::noughty-microfibre-hair-towel-wrap-the-purple-one-6100011491",
@@ -1192,7 +1356,7 @@
       "last_seen_at": "2026-11-26T14:03:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:03:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::nourishing-nail-cuticle-serum-pen-15ml-6100020347",
@@ -1213,7 +1377,7 @@
       "last_seen_at": "2026-11-07T20:24:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-07T20:24:02+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::pure-repairing-hand-cream-75ml-6100020348",
@@ -1234,7 +1398,28 @@
       "last_seen_at": "2026-11-26T14:03:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:03:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::revive-collagen::squishmallows-battery-brush-heads-daxxon-x-2-6100029137",
+      "domain": "hollandandbarrett.com",
+      "brand": "Revive Collagen",
+      "product_title": "5 New In ORDO Squishmallows Battery Brush Heads - Daxxon x 2 44% Off",
+      "variant_title": "Standard",
+      "normalized_product_key": "5_in_ordo_squishmallows_battery_brush_heads_daxxon_x_2_44_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/squishmallows-battery-brush-heads-daxxon-x-2-6100029137",
+      "sku_code": "squishmallows-battery-brush-heads-daxxon-x-2-6100029137",
+      "current_price": 5.0,
+      "compare_at_price": 8.99,
+      "last_in_stock_price": 5.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-10T02:49:17+00:00",
+      "last_seen_at": "2026-12-06T22:51:56+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T22:51:56+00:00",
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::iodine-tablets-180-tablets-6100009124",
@@ -1255,7 +1440,7 @@
       "last_seen_at": "2026-11-07T20:24:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-07T20:24:02+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::nursem-caring-skin-fix-50ml-6100007338",
@@ -1276,7 +1461,7 @@
       "last_seen_at": "2026-11-23T14:44:01+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-23T14:44:01+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::nursem-unfragranced-caring-hand-cream-75ml-6100007348",
@@ -1297,7 +1482,7 @@
       "last_seen_at": "2026-11-26T14:03:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:03:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::sonic-lite-stone-6100029119",
@@ -1318,7 +1503,7 @@
       "last_seen_at": "2026-11-23T14:44:01+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-23T14:44:01+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::squishmallows-sonic-kids-rechargeable-toothbrush-patty-6100029140",
@@ -1339,7 +1524,7 @@
       "last_seen_at": "2026-11-23T14:44:01+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-23T14:44:01+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -1360,7 +1545,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::dose-co-marine-collagen-221g-60061950",
@@ -1381,7 +1566,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -1402,7 +1587,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -1423,7 +1608,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -1444,28 +1629,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::revive-collagen::lyfefocus-acupressure-mat-pillow-black-6102096082",
-      "domain": "hollandandbarrett.com",
-      "brand": "Revive Collagen",
-      "product_title": "Lyfe Focus LyfeFocus Acupressure Mat & Pillow Black 20% Off",
-      "variant_title": "Standard",
-      "normalized_product_key": "lyfe_focus_lyfefocus_acupressure_mat_pillow_black_20_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/lyfefocus-acupressure-mat-pillow-black-6102096082",
-      "sku_code": "lyfefocus-acupressure-mat-pillow-black-6102096082",
-      "current_price": 27.99,
-      "compare_at_price": 34.99,
-      "last_in_stock_price": 27.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-20T17:07:40+00:00",
-      "last_seen_at": "2026-11-20T17:07:40+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-20T17:07:40+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -1486,7 +1650,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::new-nordic-collagen-shot-sachets-60051907",
@@ -1507,7 +1671,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -1528,7 +1692,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::nursem-caring-hand-wash-300ml-6100007344",
@@ -1549,7 +1713,7 @@
       "last_seen_at": "2026-11-10T02:49:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-10T02:49:17+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::mega-bundle-charcoal-grey-6100029195",
@@ -1570,7 +1734,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::mega-bundle-pearl-violet-6100029197",
@@ -1591,7 +1755,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::squishmallows-battery-brush-heads-auggie-x-2-6100029193",
@@ -1612,7 +1776,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::squishmallows-battery-brush-heads-samir-x-2-6102029264",
@@ -1633,7 +1797,7 @@
       "last_seen_at": "2026-11-15T06:37:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T06:37:33+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-body-butter-200ml-6100005117",
@@ -1654,7 +1818,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-body-oil-150ml-6100017125",
@@ -1675,7 +1839,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -1696,7 +1860,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-face-cream-60040664",
@@ -1717,7 +1881,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-facial-serum-30-ml-6100024195",
@@ -1738,7 +1902,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-lip-balm-10-ml-6100021689",
@@ -1759,7 +1923,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::revive-collagen-enhanced-plus-premium-liquid-marine-collagen-drink-10000mgs-56-sachets-6100028385",
@@ -1780,7 +1944,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::revive-collagen-premium-liquid-marine-collagen-drink-8500mgs-56-sachets-6100028386",
@@ -1801,7 +1965,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::sixways-wild-marine-collagen-196g-6100003663",
@@ -1822,7 +1986,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -1843,7 +2007,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -1864,7 +2028,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -1885,7 +2049,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -1906,7 +2070,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -1927,7 +2091,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -1948,7 +2112,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::collagen-vitamin-c-gummies-50s-6100009848",
@@ -1969,7 +2133,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vow-nutrition-collagen-chews-6100014386",
@@ -1990,7 +2154,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::vow-nutrition-collagen-chews-6100014387",
@@ -2011,7 +2175,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -2032,7 +2196,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -2053,7 +2217,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -2074,7 +2238,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -2095,7 +2259,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -2116,7 +2280,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -2137,7 +2301,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -2158,7 +2322,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -2179,7 +2343,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -2200,7 +2364,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-collagen-x14-sachets-6100004523",
@@ -2221,7 +2385,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -2242,7 +2406,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -2263,7 +2427,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::revive-collagen::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -2284,7 +2448,7 @@
       "last_seen_at": "2026-11-29T13:28:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:59+00:00",
-      "silent_removed_at": "2026-12-06T22:51:56+00:00"
+      "silent_removed_at": "2026-12-10T03:11:58+00:00"
     },
     {
       "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-premium-liquid-hydrolysed-marine-collagen-drink-28-sachets_13106843",
@@ -2305,7 +2469,28 @@
       "last_seen_at": "2026-11-29T13:29:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:29:16+00:00",
-      "silent_removed_at": "2026-12-06T22:52:12+00:00"
+      "silent_removed_at": "2026-12-10T03:12:14+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::revive-collagen::p_pbo-skincare-ltd-revive-collagen-sleep-inner-14s_15997403",
+      "domain": "lookfantastic.com",
+      "brand": "Revive Collagen",
+      "product_title": "Revive Collagen Sleep & Inner Calm Functional Mushroom and Adaptogen Blend with 6000mg Marine Collagen 14 x 22g",
+      "variant_title": "22g",
+      "normalized_product_key": "sleep_inner_calm_functional_mushroom_adaptogen_blend_6000mg_marine_collagen_14_x",
+      "product_url": "https://www.lookfantastic.com/p/pbo-skincare-ltd-revive-collagen-sleep-inner-14s/15997403/",
+      "sku_code": "p_pbo-skincare-ltd-revive-collagen-sleep-inner-14s_15997403",
+      "current_price": 44.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 44.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T05:48:56+00:00",
+      "last_seen_at": "2026-12-06T22:52:12+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-06T22:52:12+00:00",
+      "silent_removed_at": "2026-12-10T03:12:14+00:00"
     },
     {
       "sku_key": "revivecollagen.com::revive-collagen::limited-edition-beauty-crackers-sleep-inner-calm::57553823170935",
@@ -2326,13 +2511,13 @@
       "last_seen_at": "2026-11-29T13:28:22+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:28:22+00:00",
-      "silent_removed_at": "2026-12-06T22:51:19+00:00"
+      "silent_removed_at": "2026-12-10T03:11:20+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 45221,
-      "occurred_at": "2026-12-06T22:52:12+00:00",
+      "id": 49192,
+      "occurred_at": "2026-12-10T03:12:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "Revive Collagen",
       "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-premium-liquid-hydrolysed-marine-collagen-drink-28-sachets_13106843",
@@ -2344,34 +2529,73 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:29:16+00:00)"
     },
     {
-      "id": 45220,
-      "occurred_at": "2026-12-06T22:52:12+00:00",
+      "id": 49191,
+      "occurred_at": "2026-12-10T03:12:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "Revive Collagen",
-      "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-enhanced-plus-10-000mgs-liquid-hydrolysed-marine-collagen-sachet-14-day_13861182",
-      "product_title": "Revive Collagen Enhanced Plus 10,000mgs Liquid Hydrolysed Marine Collagen Sachet (14 Day)",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 33.74,
-      "new_price": 38.24,
-      "details": "Price changed 33.74 -> 38.24"
+      "sku_key": "lookfantastic.com::revive-collagen::p_pbo-skincare-ltd-revive-collagen-sleep-inner-14s_15997403",
+      "product_title": "Revive Collagen Sleep & Inner Calm Functional Mushroom and Adaptogen Blend with 6000mg Marine Collagen 14 x 22g",
+      "variant_title": "22g",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 44.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-06T22:52:12+00:00)"
     },
     {
-      "id": 45219,
-      "occurred_at": "2026-12-06T22:52:12+00:00",
+      "id": 49190,
+      "occurred_at": "2026-12-10T03:12:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Revive Collagen",
+      "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-nootropics-day-night-bundle-2-x-14-sachets_17679792",
+      "product_title": "Revive Collagen Nootropics Day & Night Bundle (2 x 14 Sachets)",
+      "variant_title": "14 Sachets",
+      "event_type": "WENT_OOS",
+      "old_price": 91.98,
+      "new_price": 91.98,
+      "details": "Transitioned from In Stock to OOS"
+    },
+    {
+      "id": 49189,
+      "occurred_at": "2026-12-10T03:12:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Revive Collagen",
+      "sku_key": "lookfantastic.com::revive-collagen::p_pbo-skincare-ltd-concent-clarity-x28-sachet-28_15997404",
+      "product_title": "Revive Collagen Concentration & Clarity Functional Mushroom and Adaptogen Blend with 6000mg Marine Collagen 28 x 22g",
+      "variant_title": "22g",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 81.99,
+      "new_price": 65.59,
+      "details": "Price changed 81.99 -> 65.59"
+    },
+    {
+      "id": 49188,
+      "occurred_at": "2026-12-10T03:12:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "Revive Collagen",
       "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-enhanced-plus-10-000mgs-liquid-hydrolysed-marine-collagen-sachet-28-day_13861183",
       "product_title": "Revive Collagen Enhanced Plus 10,000mgs Liquid Hydrolysed Marine Collagen Sachet (28 Day)",
       "variant_title": "Standard",
       "event_type": "PRICE_CHANGED",
-      "old_price": 76.99,
-      "new_price": 73.14,
-      "details": "Price changed 76.99 -> 73.14"
+      "old_price": 73.14,
+      "new_price": 76.99,
+      "details": "Price changed 73.14 -> 76.99"
     },
     {
-      "id": 45218,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49187,
+      "occurred_at": "2026-12-10T03:12:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Revive Collagen",
+      "sku_key": "lookfantastic.com::revive-collagen::p_revive-collagen-enhanced-plus-10-000mgs-liquid-hydrolysed-marine-collagen-sachet-14-day_13861182",
+      "product_title": "Revive Collagen Enhanced Plus 10,000mgs Liquid Hydrolysed Marine Collagen Sachet (14 Day)",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 38.24,
+      "new_price": 40.49,
+      "details": "Price changed 38.24 -> 40.49"
+    },
+    {
+      "id": 49186,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::pure-nail-strengthening-treatment-9ml-6100020351",
@@ -2383,8 +2607,8 @@
       "details": "Vanished from storefront (last seen 2026-12-04T01:14:55+00:00)"
     },
     {
-      "id": 45217,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49185,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
@@ -2396,8 +2620,8 @@
       "details": "Vanished from storefront (last seen 2026-12-04T01:14:55+00:00)"
     },
     {
-      "id": 45216,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49184,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::mega-bundle-charcoal-grey-6100029195",
@@ -2409,8 +2633,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45215,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49183,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::collagen-vitamin-c-gummies-50s-6100009848",
@@ -2422,8 +2646,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45214,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49182,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vow-nutrition-collagen-chews-6100014386",
@@ -2435,8 +2659,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45213,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49181,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -2448,8 +2672,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45212,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49180,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vow-nutrition-collagen-chews-6100014387",
@@ -2461,8 +2685,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45211,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49179,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -2474,8 +2698,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45210,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49178,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -2487,8 +2711,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45209,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49177,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -2500,8 +2724,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45208,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49176,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -2513,8 +2737,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45207,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49175,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::sixways-wild-marine-collagen-196g-6100003663",
@@ -2526,8 +2750,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45206,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49174,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -2539,8 +2763,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45205,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49173,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -2552,8 +2776,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45204,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49172,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -2565,8 +2789,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45203,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49171,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -2578,8 +2802,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45202,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49170,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -2591,8 +2815,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45201,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49169,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -2604,8 +2828,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45200,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49168,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -2617,8 +2841,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45199,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49167,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -2630,8 +2854,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45198,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49166,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-body-butter-200ml-6100005117",
@@ -2643,8 +2867,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45197,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49165,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -2656,8 +2880,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45196,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49164,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-lip-balm-10-ml-6100021689",
@@ -2669,8 +2893,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45195,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49163,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -2682,8 +2906,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45194,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49162,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-body-oil-150ml-6100017125",
@@ -2695,8 +2919,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45193,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49161,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -2708,8 +2932,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45192,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49160,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -2721,8 +2945,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45191,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49159,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -2734,8 +2958,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45190,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49158,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::dr-organic-pro-collagen-plus-bakuchiol-moisturiser-60043578",
@@ -2747,8 +2971,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45189,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49157,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -2760,8 +2984,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45188,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49156,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -2773,8 +2997,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45187,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49155,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::dose-co-marine-collagen-221g-60061950",
@@ -2786,8 +3010,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45186,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49154,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -2799,8 +3023,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45185,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49153,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -2812,8 +3036,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45184,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49152,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-face-cream-60040664",
@@ -2825,8 +3049,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45183,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49151,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::qa-collagen-facial-serum-30-ml-6100024195",
@@ -2838,8 +3062,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45182,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49150,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -2851,8 +3075,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45181,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49149,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::new-nordic-collagen-shot-sachets-60051907",
@@ -2864,8 +3088,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45180,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49148,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-collagen-x14-sachets-6100004523",
@@ -2877,8 +3101,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45179,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49147,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -2890,8 +3114,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45178,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49146,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -2903,8 +3127,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45177,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49145,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -2916,8 +3140,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:28:59+00:00)"
     },
     {
-      "id": 45176,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49144,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::nursem-caring-skin-fix-50ml-6100007338",
@@ -2929,21 +3153,8 @@
       "details": "Vanished from storefront (last seen 2026-11-23T14:44:01+00:00)"
     },
     {
-      "id": 45175,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Revive Collagen",
-      "sku_key": "hollandandbarrett.com::revive-collagen::lyfefocus-acupressure-mat-pillow-black-6102096082",
-      "product_title": "Lyfe Focus LyfeFocus Acupressure Mat & Pillow Black 20% Off",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 27.99,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-20T17:07:40+00:00)"
-    },
-    {
-      "id": 45174,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
+      "id": 49143,
+      "occurred_at": "2026-12-10T03:11:58+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Revive Collagen",
       "sku_key": "hollandandbarrett.com::revive-collagen::pure-repairing-hand-cream-75ml-6100020348",
@@ -2953,32 +3164,6 @@
       "old_price": 11.7,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-26T14:03:17+00:00)"
-    },
-    {
-      "id": 45173,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Revive Collagen",
-      "sku_key": "hollandandbarrett.com::revive-collagen::nature-spell-rosemary-oil-for-hair-skin-150ml-6100002158",
-      "product_title": "4.75 Nature Spell Rosemary Oil for Hair 150ml 25% Off",
-      "variant_title": "150ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 6.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-17T23:37:04+00:00)"
-    },
-    {
-      "id": 45172,
-      "occurred_at": "2026-12-06T22:51:56+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Revive Collagen",
-      "sku_key": "hollandandbarrett.com::revive-collagen::extra-tough-hand-nail-brush-with-cactus-bristle-6100022284",
-      "product_title": "4.5 Hydréa London Extra Tough Hand & Nail Brush with Cactus Bristle",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 6.29,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-17T23:37:04+00:00)"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "brand": "Margaret Dabbs London",
   "brand_slug": "margaret-dabbs-london",
-  "generated_at": "2026-12-06T13:38:08+00:00",
+  "generated_at": "2026-12-10T03:05:52+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
     "total_listed_skus_variants": 40,
-    "in_stock_skus_variants": 27,
-    "out_of_stock_skus_variants": 13,
-    "retail_out_of_stock_variants": 13,
-    "unforced_retail_outages": 4,
+    "in_stock_skus_variants": 28,
+    "out_of_stock_skus_variants": 12,
+    "retail_out_of_stock_variants": 12,
+    "unforced_retail_outages": 5,
     "factory_shortages_on_dtc": 0,
     "silent_removed_skus": 58
   },
@@ -23,20 +23,20 @@
       "normalized_product_key": "crystal_nail_file_cover",
       "product_url": "https://www.hollandandbarrett.com/shop/product/crystal-nail-file-cover-1each-6100020739",
       "sku_code": "crystal-nail-file-cover-1each-6100020739",
-      "current_price": 13.0,
-      "compare_at_price": 20.0,
+      "current_price": 20.0,
+      "compare_at_price": null,
       "last_in_stock_price": 13.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £20.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -51,20 +51,20 @@
       "normalized_product_key": "foot_hygiene_cream",
       "product_url": "https://www.hollandandbarrett.com/shop/product/foot-hygiene-cream-100g-6100020737",
       "sku_code": "foot-hygiene-cream-100g-6100020737",
-      "current_price": 15.6,
-      "compare_at_price": 24.0,
+      "current_price": 24.0,
+      "compare_at_price": null,
       "last_in_stock_price": 15.6,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-11-29T01:23:28+00:00",
       "last_seen_in_stock_at": "2026-11-26T13:56:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 12h (since 2026-11-29 01:23 UTC)",
-      "days_oos": 7.5,
-      "price_note": "Discounted -35% (was £24.00)",
+      "duration_label": "11d 1h (since 2026-11-29 01:23 UTC)",
+      "days_oos": 11.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
@@ -81,26 +81,54 @@
       "normalized_product_key": "intensive_hydrating_foot_lotion",
       "product_url": "https://www.hollandandbarrett.com/shop/product/intensive-hydrating-foot-lotion-200ml-6100020350",
       "sku_code": "intensive-hydrating-foot-lotion-200ml-6100020350",
-      "current_price": 16.9,
-      "compare_at_price": 26.0,
+      "current_price": 26.0,
+      "compare_at_price": null,
       "last_in_stock_price": 16.9,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £26.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
+    },
+    {
+      "sku_key": "hollandandbarrett.com::margaret-dabbs-london::intensive-treatment-foot-oil-100ml-6100020733",
+      "domain": "hollandandbarrett.com",
+      "brand": "Margaret Dabbs London",
+      "product_title": "Margaret Dabbs London Intensive Treatment Foot Oil",
+      "variant_title": "Standard",
+      "normalized_product_key": "intensive_treatment_foot_oil",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/intensive-treatment-foot-oil-100ml-6100020733",
+      "sku_code": "intensive-treatment-foot-oil-100ml-6100020733",
+      "current_price": 23.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.95,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T20:51:18+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
+      "first_seen_oos_at": "2026-12-10T03:05:07+00:00",
+      "last_seen_in_stock_at": "2026-12-06T13:37:28+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:05 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::luxury-hemp-socks-1each-6100020736",
@@ -111,20 +139,20 @@
       "normalized_product_key": "luxury_hemp_socks",
       "product_url": "https://www.hollandandbarrett.com/shop/product/luxury-hemp-socks-1each-6100020736",
       "sku_code": "luxury-hemp-socks-1each-6100020736",
-      "current_price": 7.8,
-      "compare_at_price": 12.0,
+      "current_price": 12.0,
+      "compare_at_price": null,
       "last_in_stock_price": 7.8,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £12.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -139,20 +167,20 @@
       "normalized_product_key": "miracle_foot_cream",
       "product_url": "https://www.hollandandbarrett.com/shop/product/miracle-foot-cream-100ml-6100020434",
       "sku_code": "miracle-foot-cream-100ml-6100020434",
-      "current_price": 15.6,
-      "compare_at_price": 24.0,
+      "current_price": 24.0,
+      "compare_at_price": null,
       "last_in_stock_price": 15.6,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-11-29T01:23:28+00:00",
       "last_seen_in_stock_at": "2026-11-26T13:56:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 12h (since 2026-11-29 01:23 UTC)",
-      "days_oos": 7.5,
-      "price_note": "Discounted -35% (was £24.00)",
+      "duration_label": "11d 1h (since 2026-11-29 01:23 UTC)",
+      "days_oos": 11.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
@@ -169,20 +197,20 @@
       "normalized_product_key": "nourishing_nail_cuticle_serum_pen",
       "product_url": "https://www.hollandandbarrett.com/shop/product/nourishing-nail-cuticle-serum-pen-15ml-6100020347",
       "sku_code": "nourishing-nail-cuticle-serum-pen-15ml-6100020347",
-      "current_price": 9.75,
-      "compare_at_price": 15.0,
+      "current_price": 15.0,
+      "compare_at_price": null,
       "last_in_stock_price": 9.75,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £15.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
@@ -191,84 +219,28 @@
       ]
     },
     {
-      "sku_key": "hollandandbarrett.com::margaret-dabbs-london::pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "domain": "hollandandbarrett.com",
-      "brand": "Margaret Dabbs London",
-      "product_title": "Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml 35% Off",
-      "variant_title": "45ml",
-      "normalized_product_key": "pure_cracked_heel_treatment_balm_35_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "sku_code": "pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "current_price": 11.7,
-      "compare_at_price": 18.0,
-      "last_in_stock_price": 11.7,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
-      "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
-      "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £18.00)",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::margaret-dabbs-london::pure-repairing-hand-cream-75ml-6100020348",
-      "domain": "hollandandbarrett.com",
-      "brand": "Margaret Dabbs London",
-      "product_title": "Margaret Dabbs London PURE Repairing Hand Cream 75 ml",
-      "variant_title": "75 ml",
-      "normalized_product_key": "pure_repairing_hand_cream_75ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/pure-repairing-hand-cream-75ml-6100020348",
-      "sku_code": "pure-repairing-hand-cream-75ml-6100020348",
-      "current_price": 11.7,
-      "compare_at_price": 18.0,
-      "last_in_stock_price": 11.7,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
-      "first_seen_oos_at": "2026-12-06T13:37:28+00:00",
-      "last_seen_in_stock_at": "2026-12-04T01:08:02+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 13:37 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -35% (was £18.00)",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::professional-foot-file-2-replacement-pads-6100020712",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
-      "product_title": "Margaret Dabbs London Professional Foot File + 2 Replacement Pads 35% Off",
+      "product_title": "Margaret Dabbs London Professional Foot File + 2 Replacement Pads",
       "variant_title": "Standard",
-      "normalized_product_key": "professional_foot_file_2_replacement_pads_35_off",
+      "normalized_product_key": "professional_foot_file_2_replacement_pads",
       "product_url": "https://www.hollandandbarrett.com/shop/product/professional-foot-file-2-replacement-pads-6100020712",
       "sku_code": "professional-foot-file-2-replacement-pads-6100020712",
-      "current_price": 19.5,
-      "compare_at_price": 30.0,
+      "current_price": 30.0,
+      "compare_at_price": null,
       "last_in_stock_price": 19.5,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-26T13:56:37+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £30.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -290,12 +262,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:34+00:00",
-      "last_seen_at": "2026-12-06T13:37:44+00:00",
+      "last_seen_at": "2026-12-10T03:05:27+00:00",
       "first_seen_oos_at": "2026-11-17T13:36:10+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:00:44+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-17 13:36 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "22d 13h (since 2026-11-17 13:36 UTC)",
+      "days_oos": 22.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -318,12 +290,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:54+00:00",
-      "last_seen_at": "2026-12-06T13:38:06+00:00",
+      "last_seen_at": "2026-12-10T03:05:51+00:00",
       "first_seen_oos_at": "2026-11-12T16:52:58+00:00",
       "last_seen_in_stock_at": "2026-11-09T18:57:32+00:00",
       "silent_removed_at": null,
-      "duration_label": "23d 20h (since 2026-11-12 16:52 UTC)",
-      "days_oos": 23.9,
+      "duration_label": "27d 10h (since 2026-11-12 16:52 UTC)",
+      "days_oos": 27.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -346,17 +318,19 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:54+00:00",
-      "last_seen_at": "2026-12-06T13:38:06+00:00",
+      "last_seen_at": "2026-12-10T03:05:51+00:00",
       "first_seen_oos_at": "2026-11-26T13:57:16+00:00",
       "last_seen_in_stock_at": "2026-11-23T01:01:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "9d 23h (since 2026-11-26 13:57 UTC)",
-      "days_oos": 10.0,
+      "duration_label": "13d 13h (since 2026-11-26 13:57 UTC)",
+      "days_oos": 13.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "in_stock_elsewhere": [
+        "hollandandbarrett.com"
+      ]
     },
     {
       "sku_key": "spacenk.com::margaret-dabbs-london::nourishing-hand-wash-MUK200014957",
@@ -374,12 +348,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:54+00:00",
-      "last_seen_at": "2026-12-06T13:38:06+00:00",
+      "last_seen_at": "2026-12-10T03:05:51+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:44+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:24:07+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -397,20 +371,20 @@
       "normalized_product_key": "crystal_nail_file_cover",
       "product_url": "https://www.hollandandbarrett.com/shop/product/crystal-nail-file-cover-1each-6100020739",
       "sku_code": "crystal-nail-file-cover-1each-6100020739",
-      "current_price": 13.0,
-      "compare_at_price": 20.0,
+      "current_price": 20.0,
+      "compare_at_price": null,
       "last_in_stock_price": 13.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £20.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -425,20 +399,20 @@
       "normalized_product_key": "foot_hygiene_cream",
       "product_url": "https://www.hollandandbarrett.com/shop/product/foot-hygiene-cream-100g-6100020737",
       "sku_code": "foot-hygiene-cream-100g-6100020737",
-      "current_price": 15.6,
-      "compare_at_price": 24.0,
+      "current_price": 24.0,
+      "compare_at_price": null,
       "last_in_stock_price": 15.6,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-11-29T01:23:28+00:00",
       "last_seen_in_stock_at": "2026-11-26T13:56:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 12h (since 2026-11-29 01:23 UTC)",
-      "days_oos": 7.5,
-      "price_note": "Discounted -35% (was £24.00)",
+      "duration_label": "11d 1h (since 2026-11-29 01:23 UTC)",
+      "days_oos": 11.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
@@ -455,26 +429,54 @@
       "normalized_product_key": "intensive_hydrating_foot_lotion",
       "product_url": "https://www.hollandandbarrett.com/shop/product/intensive-hydrating-foot-lotion-200ml-6100020350",
       "sku_code": "intensive-hydrating-foot-lotion-200ml-6100020350",
-      "current_price": 16.9,
-      "compare_at_price": 26.0,
+      "current_price": 26.0,
+      "compare_at_price": null,
       "last_in_stock_price": 16.9,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £26.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
+    },
+    {
+      "sku_key": "hollandandbarrett.com::margaret-dabbs-london::intensive-treatment-foot-oil-100ml-6100020733",
+      "domain": "hollandandbarrett.com",
+      "brand": "Margaret Dabbs London",
+      "product_title": "Margaret Dabbs London Intensive Treatment Foot Oil",
+      "variant_title": "Standard",
+      "normalized_product_key": "intensive_treatment_foot_oil",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/intensive-treatment-foot-oil-100ml-6100020733",
+      "sku_code": "intensive-treatment-foot-oil-100ml-6100020733",
+      "current_price": 23.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.95,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T20:51:18+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
+      "first_seen_oos_at": "2026-12-10T03:05:07+00:00",
+      "last_seen_in_stock_at": "2026-12-06T13:37:28+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-10 03:05 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::luxury-hemp-socks-1each-6100020736",
@@ -485,20 +487,20 @@
       "normalized_product_key": "luxury_hemp_socks",
       "product_url": "https://www.hollandandbarrett.com/shop/product/luxury-hemp-socks-1each-6100020736",
       "sku_code": "luxury-hemp-socks-1each-6100020736",
-      "current_price": 7.8,
-      "compare_at_price": 12.0,
+      "current_price": 12.0,
+      "compare_at_price": null,
       "last_in_stock_price": 7.8,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £12.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -513,20 +515,20 @@
       "normalized_product_key": "miracle_foot_cream",
       "product_url": "https://www.hollandandbarrett.com/shop/product/miracle-foot-cream-100ml-6100020434",
       "sku_code": "miracle-foot-cream-100ml-6100020434",
-      "current_price": 15.6,
-      "compare_at_price": 24.0,
+      "current_price": 24.0,
+      "compare_at_price": null,
       "last_in_stock_price": 15.6,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-11-29T01:23:28+00:00",
       "last_seen_in_stock_at": "2026-11-26T13:56:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 12h (since 2026-11-29 01:23 UTC)",
-      "days_oos": 7.5,
-      "price_note": "Discounted -35% (was £24.00)",
+      "duration_label": "11d 1h (since 2026-11-29 01:23 UTC)",
+      "days_oos": 11.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
@@ -543,20 +545,20 @@
       "normalized_product_key": "nourishing_nail_cuticle_serum_pen",
       "product_url": "https://www.hollandandbarrett.com/shop/product/nourishing-nail-cuticle-serum-pen-15ml-6100020347",
       "sku_code": "nourishing-nail-cuticle-serum-pen-15ml-6100020347",
-      "current_price": 9.75,
-      "compare_at_price": 15.0,
+      "current_price": 15.0,
+      "compare_at_price": null,
       "last_in_stock_price": 9.75,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £15.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
@@ -565,84 +567,28 @@
       ]
     },
     {
-      "sku_key": "hollandandbarrett.com::margaret-dabbs-london::pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "domain": "hollandandbarrett.com",
-      "brand": "Margaret Dabbs London",
-      "product_title": "Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml 35% Off",
-      "variant_title": "45ml",
-      "normalized_product_key": "pure_cracked_heel_treatment_balm_35_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "sku_code": "pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "current_price": 11.7,
-      "compare_at_price": 18.0,
-      "last_in_stock_price": 11.7,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
-      "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
-      "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £18.00)",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::margaret-dabbs-london::pure-repairing-hand-cream-75ml-6100020348",
-      "domain": "hollandandbarrett.com",
-      "brand": "Margaret Dabbs London",
-      "product_title": "Margaret Dabbs London PURE Repairing Hand Cream 75 ml",
-      "variant_title": "75 ml",
-      "normalized_product_key": "pure_repairing_hand_cream_75ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/pure-repairing-hand-cream-75ml-6100020348",
-      "sku_code": "pure-repairing-hand-cream-75ml-6100020348",
-      "current_price": 11.7,
-      "compare_at_price": 18.0,
-      "last_in_stock_price": 11.7,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:51:18+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
-      "first_seen_oos_at": "2026-12-06T13:37:28+00:00",
-      "last_seen_in_stock_at": "2026-12-04T01:08:02+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-06 13:37 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -35% (was £18.00)",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::professional-foot-file-2-replacement-pads-6100020712",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
-      "product_title": "Margaret Dabbs London Professional Foot File + 2 Replacement Pads 35% Off",
+      "product_title": "Margaret Dabbs London Professional Foot File + 2 Replacement Pads",
       "variant_title": "Standard",
-      "normalized_product_key": "professional_foot_file_2_replacement_pads_35_off",
+      "normalized_product_key": "professional_foot_file_2_replacement_pads",
       "product_url": "https://www.hollandandbarrett.com/shop/product/professional-foot-file-2-replacement-pads-6100020712",
       "sku_code": "professional-foot-file-2-replacement-pads-6100020712",
-      "current_price": 19.5,
-      "compare_at_price": 30.0,
+      "current_price": 30.0,
+      "compare_at_price": null,
       "last_in_stock_price": 19.5,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-26T13:56:37+00:00",
-      "last_seen_at": "2026-12-06T13:37:28+00:00",
+      "last_seen_at": "2026-12-10T03:05:07+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:02+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
-      "price_note": "Discounted -35% (was £30.00)",
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
+      "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -664,12 +610,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:34+00:00",
-      "last_seen_at": "2026-12-06T13:37:44+00:00",
+      "last_seen_at": "2026-12-10T03:05:27+00:00",
       "first_seen_oos_at": "2026-11-17T13:36:10+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:00:44+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-17 13:36 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "22d 13h (since 2026-11-17 13:36 UTC)",
+      "days_oos": 22.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -692,12 +638,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:54+00:00",
-      "last_seen_at": "2026-12-06T13:38:06+00:00",
+      "last_seen_at": "2026-12-10T03:05:51+00:00",
       "first_seen_oos_at": "2026-11-12T16:52:58+00:00",
       "last_seen_in_stock_at": "2026-11-09T18:57:32+00:00",
       "silent_removed_at": null,
-      "duration_label": "23d 20h (since 2026-11-12 16:52 UTC)",
-      "days_oos": 23.9,
+      "duration_label": "27d 10h (since 2026-11-12 16:52 UTC)",
+      "days_oos": 27.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -720,17 +666,19 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:54+00:00",
-      "last_seen_at": "2026-12-06T13:38:06+00:00",
+      "last_seen_at": "2026-12-10T03:05:51+00:00",
       "first_seen_oos_at": "2026-11-26T13:57:16+00:00",
       "last_seen_in_stock_at": "2026-11-23T01:01:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "9d 23h (since 2026-11-26 13:57 UTC)",
-      "days_oos": 10.0,
+      "duration_label": "13d 13h (since 2026-11-26 13:57 UTC)",
+      "days_oos": 13.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "in_stock_elsewhere": [
+        "hollandandbarrett.com"
+      ]
     },
     {
       "sku_key": "spacenk.com::margaret-dabbs-london::nourishing-hand-wash-MUK200014957",
@@ -748,12 +696,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:51:54+00:00",
-      "last_seen_at": "2026-12-06T13:38:06+00:00",
+      "last_seen_at": "2026-12-10T03:05:51+00:00",
       "first_seen_oos_at": "2026-12-04T01:08:44+00:00",
       "last_seen_in_stock_at": "2026-11-29T01:24:07+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 12h (since 2026-12-04 01:08 UTC)",
-      "days_oos": 2.5,
+      "duration_label": "6d 1h (since 2026-12-04 01:08 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -763,6 +711,26 @@
   ],
   "dtc_out_of_stock": [],
   "hero_benchmarks": [
+    {
+      "normalized_key": "firming_leg_serum",
+      "product_family": "Margaret Dabbs London Firming Leg Serum 200 ml",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 2,
+      "total_stores": 4,
+      "penetration_pct": 50,
+      "is_hero": true,
+      "in_stock_in": [
+        "hollandandbarrett.com",
+        "spacenk.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "cultbeauty.co.uk",
+        "lookfantastic.com"
+      ],
+      "undercut_alerts": []
+    },
     {
       "normalized_key": "foot_hygiene_cream",
       "product_family": "Margaret Dabbs London Foot Hygiene Cream",
@@ -848,6 +816,46 @@
       "undercut_alerts": []
     },
     {
+      "normalized_key": "pure_cracked_heel_treatment_balm",
+      "product_family": "Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 2,
+      "total_stores": 4,
+      "penetration_pct": 50,
+      "is_hero": true,
+      "in_stock_in": [
+        "hollandandbarrett.com",
+        "spacenk.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "cultbeauty.co.uk",
+        "lookfantastic.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
+      "normalized_key": "pure_repairing_hand_cream",
+      "product_family": "Margaret Dabbs London PURE Repairing Hand Cream 300ml",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 2,
+      "total_stores": 4,
+      "penetration_pct": 50,
+      "is_hero": true,
+      "in_stock_in": [
+        "hollandandbarrett.com",
+        "spacenk.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "cultbeauty.co.uk",
+        "lookfantastic.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
       "normalized_key": "pure_repairing_hand_cream_75ml",
       "product_family": "Margaret Dabbs London PURE Repairing Hand Cream 75 ml",
       "dtc_status": "NOT_ON_DTC",
@@ -856,9 +864,10 @@
       "total_stores": 4,
       "penetration_pct": 50,
       "is_hero": true,
-      "in_stock_in": [],
+      "in_stock_in": [
+        "hollandandbarrett.com"
+      ],
       "oos_in": [
-        "hollandandbarrett.com",
         "spacenk.com"
       ],
       "missing_in": [
@@ -888,7 +897,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -909,7 +918,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-mini-elixir-40ml-6100009155",
@@ -930,7 +939,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-shampoo-for-oily-hair-350ml-6100009150",
@@ -951,7 +960,7 @@
       "last_seen_at": "2026-10-31T23:32:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T23:32:51+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-healthy-hair-vitamins-60-capsules-60062596",
@@ -972,7 +981,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-shampoo-x-350ml-conditioner-x-350ml-set-60049389",
@@ -993,7 +1002,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-long-and-healthy-hair-mask-220ml-6100009025",
@@ -1014,7 +1023,7 @@
       "last_seen_at": "2026-11-09T18:56:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:56:57+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-long-and-healthy-hair-mask-30ml-6100009295",
@@ -1035,7 +1044,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-chewable-heart-hair-vitamins-1-month-supply-60010813",
@@ -1056,7 +1065,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::the-humble-co-stainless-steel-tongue-scraper-6100004232",
@@ -1077,7 +1086,7 @@
       "last_seen_at": "2026-10-27T20:51:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:51:18+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-unflavoured-6100148487",
@@ -1098,7 +1107,7 @@
       "last_seen_at": "2026-11-09T18:56:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:56:57+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::wild-amber-oud-soap-bar-125g-6100006510",
@@ -1119,7 +1128,7 @@
       "last_seen_at": "2026-10-27T20:51:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:51:18+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::beauty-advent-calendar-2026-6101407249",
@@ -1140,7 +1149,7 @@
       "last_seen_at": "2026-10-27T20:51:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:51:18+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-original-shampoo-for-longer-stronger-hair-350ml-6100009158",
@@ -1161,7 +1170,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-mini-shampoo-60ml-6100009149",
@@ -1182,7 +1191,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::fussy-natural-deodorant-refill-lavender-fields-40g-6100009751",
@@ -1203,7 +1212,7 @@
       "last_seen_at": "2026-10-27T20:51:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:51:18+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-conditioner-for-dry-damaged-hair-350ml-6100009003",
@@ -1224,7 +1233,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-hair-growth-essentials-6100013040",
@@ -1245,7 +1254,7 @@
       "last_seen_at": "2026-10-27T20:51:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:51:18+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-scalp-massage-brush-6100009738",
@@ -1266,7 +1275,7 @@
       "last_seen_at": "2026-11-17T13:35:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T13:35:55+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -1287,7 +1296,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::dose-co-marine-collagen-221g-60061950",
@@ -1308,7 +1317,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -1329,7 +1338,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -1350,7 +1359,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::fussy-natural-deodorant-refill-wilderness-40g-6100019385",
@@ -1371,7 +1380,7 @@
       "last_seen_at": "2026-10-27T20:51:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:51:18+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -1392,7 +1401,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -1413,7 +1422,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::new-nordic-collagen-shot-sachets-60051907",
@@ -1434,7 +1443,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -1455,7 +1464,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-body-butter-200ml-6100005117",
@@ -1476,7 +1485,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-body-oil-150ml-6100017125",
@@ -1497,7 +1506,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -1518,7 +1527,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-face-cream-60040664",
@@ -1539,7 +1548,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-facial-serum-30-ml-6100024195",
@@ -1560,7 +1569,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-lip-balm-10-ml-6100021689",
@@ -1581,7 +1590,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::sixways-wild-marine-collagen-196g-6100003663",
@@ -1602,7 +1611,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -1623,7 +1632,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -1644,7 +1653,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -1665,7 +1674,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -1686,7 +1695,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -1707,7 +1716,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -1728,7 +1737,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::collagen-vitamin-c-gummies-50s-6100009848",
@@ -1749,7 +1758,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vow-nutrition-collagen-chews-6100014386",
@@ -1770,7 +1779,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vow-nutrition-collagen-chews-6100014387",
@@ -1791,7 +1800,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -1812,7 +1821,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -1833,7 +1842,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -1854,7 +1863,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -1875,7 +1884,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -1896,7 +1905,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -1917,7 +1926,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -1938,7 +1947,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -1959,7 +1968,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -1980,7 +1989,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-collagen-x14-sachets-6100004523",
@@ -2001,7 +2010,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -2022,7 +2031,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -2043,7 +2052,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -2064,7 +2073,7 @@
       "last_seen_at": "2026-11-29T01:23:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:23:28+00:00",
-      "silent_removed_at": "2026-12-06T13:37:28+00:00"
+      "silent_removed_at": "2026-12-10T03:05:07+00:00"
     },
     {
       "sku_key": "spacenk.com::margaret-dabbs-london::pure-cracked-heel-treatment-balm-MUK200028811",
@@ -2085,13 +2094,13 @@
       "last_seen_at": "2026-10-31T23:33:24+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T23:33:24+00:00",
-      "silent_removed_at": "2026-12-06T13:38:06+00:00"
+      "silent_removed_at": "2026-12-10T03:05:51+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 44894,
-      "occurred_at": "2026-12-06T13:38:06+00:00",
+      "id": 48810,
+      "occurred_at": "2026-12-10T03:05:51+00:00",
       "domain": "spacenk.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "spacenk.com::margaret-dabbs-london::pure-cracked-heel-treatment-balm-MUK200028811",
@@ -2103,8 +2112,8 @@
       "details": "Vanished from storefront (last seen 2026-10-31T23:33:24+00:00)"
     },
     {
-      "id": 44893,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48809,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::collagen-vitamin-c-gummies-50s-6100009848",
@@ -2116,8 +2125,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44892,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48808,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vow-nutrition-collagen-chews-6100014387",
@@ -2129,8 +2138,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44891,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48807,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vow-nutrition-collagen-chews-6100014386",
@@ -2142,8 +2151,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44890,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48806,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -2155,8 +2164,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44889,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48805,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -2168,8 +2177,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44888,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48804,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -2181,8 +2190,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44887,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48803,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -2194,8 +2203,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44886,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48802,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-body-butter-200ml-6100005117",
@@ -2207,8 +2216,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44885,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48801,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::sixways-wild-marine-collagen-196g-6100003663",
@@ -2220,8 +2229,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44884,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48800,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -2233,8 +2242,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44883,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48799,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -2246,8 +2255,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44882,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48798,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -2259,8 +2268,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44881,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48797,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -2272,8 +2281,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44880,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48796,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -2285,8 +2294,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44879,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48795,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -2298,8 +2307,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44878,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48794,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -2311,8 +2320,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44877,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48793,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -2324,8 +2333,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44876,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48792,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -2337,8 +2346,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44875,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48791,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -2350,8 +2359,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44874,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48790,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -2363,8 +2372,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44873,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48789,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -2376,8 +2385,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44872,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48788,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-lip-balm-10-ml-6100021689",
@@ -2389,8 +2398,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44871,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48787,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -2402,8 +2411,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44870,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48786,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -2415,8 +2424,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44869,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48785,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::dr-organic-pro-collagen-plus-bakuchiol-moisturiser-60043578",
@@ -2428,8 +2437,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44868,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48784,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -2441,8 +2450,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44867,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48783,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -2454,8 +2463,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44866,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48782,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -2467,8 +2476,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44865,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48781,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-facial-serum-30-ml-6100024195",
@@ -2480,8 +2489,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44864,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48780,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -2493,8 +2502,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44863,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48779,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-body-oil-150ml-6100017125",
@@ -2506,8 +2515,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44862,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48778,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::dose-co-marine-collagen-221g-60061950",
@@ -2519,8 +2528,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44861,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48777,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -2532,8 +2541,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44860,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48776,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -2545,8 +2554,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44859,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48775,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::qa-collagen-face-cream-60040664",
@@ -2558,8 +2567,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44858,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48774,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::new-nordic-collagen-shot-sachets-60051907",
@@ -2571,8 +2580,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44857,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48773,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -2584,8 +2593,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44856,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48772,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::zooki-super-collagen-x14-sachets-6100004523",
@@ -2597,8 +2606,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44855,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48771,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -2610,8 +2619,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T01:23:28+00:00)"
     },
     {
-      "id": 44854,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48770,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-scalp-massage-brush-6100009738",
@@ -2623,8 +2632,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T13:35:55+00:00)"
     },
     {
-      "id": 44853,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48769,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-mini-shampoo-60ml-6100009149",
@@ -2636,8 +2645,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T13:35:55+00:00)"
     },
     {
-      "id": 44852,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48768,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-mini-elixir-40ml-6100009155",
@@ -2649,8 +2658,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T13:35:55+00:00)"
     },
     {
-      "id": 44851,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48767,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-long-and-healthy-hair-mask-220ml-6100009025",
@@ -2662,8 +2671,8 @@
       "details": "Vanished from storefront (last seen 2026-11-09T18:56:57+00:00)"
     },
     {
-      "id": 44850,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48766,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-healthy-hair-vitamins-60-capsules-60062596",
@@ -2675,8 +2684,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T13:35:55+00:00)"
     },
     {
-      "id": 44849,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48765,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-shampoo-for-oily-hair-350ml-6100009150",
@@ -2688,8 +2697,8 @@
       "details": "Vanished from storefront (last seen 2026-10-31T23:32:51+00:00)"
     },
     {
-      "id": 44848,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48764,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-conditioner-for-dry-damaged-hair-350ml-6100009003",
@@ -2701,8 +2710,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T13:35:55+00:00)"
     },
     {
-      "id": 44847,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48763,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::hairburst-shampoo-x-350ml-conditioner-x-350ml-set-60049389",
@@ -2714,8 +2723,8 @@
       "details": "Vanished from storefront (last seen 2026-11-17T13:35:55+00:00)"
     },
     {
-      "id": 44846,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48762,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::beauty-advent-calendar-2026-6101407249",
@@ -2727,8 +2736,8 @@
       "details": "Vanished from storefront (last seen 2026-10-27T20:51:18+00:00)"
     },
     {
-      "id": 44845,
-      "occurred_at": "2026-12-06T13:37:28+00:00",
+      "id": 48761,
+      "occurred_at": "2026-12-10T03:05:07+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Margaret Dabbs London",
       "sku_key": "hollandandbarrett.com::margaret-dabbs-london::vital-proteins-collagen-peptides-unflavoured-6100148487",
