@@ -1,8 +1,8 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Zelens
 
-- **Generated:** 2026-12-07 08:16 UTC
+- **Generated:** 2026-12-10 19:50 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
-- **Total Tracked Variants:** 82 (53 In Stock | **29 OOS**)
+- **Total Tracked Variants:** 84 (55 In Stock | **29 OOS**)
 - **Retailer Out-of-Stock Alerts:** **2** (**2 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **6**
 
@@ -12,8 +12,8 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Zelens Emulsion D Fortifying Moisturiser 50ml | 50ml | £75.00 (Full Price) | £75.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **21d 16h (since 2026-11-15 15:43 UTC)** |
-| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £47.00 (Below DTC RRP -62% (DTC £125.00)) | £125.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **21d 16h (since 2026-11-15 15:43 UTC)** |
+| `lookfantastic.com` | Zelens Emulsion D Fortifying Moisturiser 50ml | 50ml | £75.00 (Full Price) | £75.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **25d 4h (since 2026-11-15 15:43 UTC)** |
+| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £47.00 (Below DTC RRP -62% (DTC £125.00)) | £125.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **25d 4h (since 2026-11-15 15:43 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -60,12 +60,12 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Zelens 3T Complex Anti-Ageing Cream 50ml | 50ml | £110.00 | 2026-12-07T08:16:56+00:00 |
-| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-12-07T08:16:56+00:00 |
-| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-12-07T08:16:56+00:00 |
-| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-12-07T08:16:20+00:00 |
-| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-12-07T08:16:20+00:00 |
-| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-12-07T08:16:20+00:00 |
+| `lookfantastic.com` | Zelens 3T Complex Anti-Ageing Cream 50ml | 50ml | £110.00 | 2026-12-10T19:50:41+00:00 |
+| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-12-10T19:50:41+00:00 |
+| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-12-10T19:50:41+00:00 |
+| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-12-10T19:50:06+00:00 |
+| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-12-10T19:50:06+00:00 |
+| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-12-10T19:50:06+00:00 |
 
 ---
 
@@ -75,4 +75,4 @@
 |---|---|---|---|---|---|---|
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 0 | 0 | **0** | https://www.cultbeauty.co.uk/c/brands/zelens/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 18 | 16 | **2** | https://www.lookfantastic.com/c/brands/zelens/ |
-| `zelens.com` | Official Brand DTC (Master Catalog) | Shopify | 64 | 37 | **27** | https://zelens.com |
+| `zelens.com` | Official Brand DTC (Master Catalog) | Shopify | 66 | 39 | **27** | https://zelens.com |

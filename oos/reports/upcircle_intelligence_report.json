@@ -1,47 +1,19 @@
 {
   "brand": "UpCircle",
   "brand_slug": "upcircle",
-  "generated_at": "2026-12-07T08:19:22+00:00",
+  "generated_at": "2026-12-10T19:53:04+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
     "total_listed_skus_variants": 159,
-    "in_stock_skus_variants": 149,
-    "out_of_stock_skus_variants": 10,
-    "retail_out_of_stock_variants": 1,
+    "in_stock_skus_variants": 151,
+    "out_of_stock_skus_variants": 8,
+    "retail_out_of_stock_variants": 0,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 120
+    "silent_removed_skus": 121
   },
   "out_of_stock_alerts": [
-    {
-      "sku_key": "hollandandbarrett.com::upcircle::upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
-      "domain": "hollandandbarrett.com",
-      "brand": "UpCircle",
-      "product_title": "UpCircle Cleansing Face Milk with Aloe Vera + upcycled Oat Powder 120ml",
-      "variant_title": "120ml",
-      "normalized_product_key": "cleansing_face_milk_aloe_vera_upcycled_oat_powder",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
-      "sku_code": "upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
-      "current_price": 14.99,
-      "compare_at_price": 19.99,
-      "last_in_stock_price": 9.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:13:29+00:00",
-      "last_seen_at": "2026-12-07T08:19:08+00:00",
-      "first_seen_oos_at": "2026-12-04T14:03:49+00:00",
-      "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:03 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -25% (was £19.99)",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
     {
       "sku_key": "upcirclebeauty.com::upcircle::eye-cream-refill::39686479347878",
       "domain": "upcirclebeauty.com",
@@ -58,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.59,
@@ -86,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.59,
@@ -114,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 9.59,
@@ -142,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.59,
@@ -170,12 +142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.99,
@@ -198,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 19.99,
@@ -226,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.99,
@@ -254,77 +226,20 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-11-29T22:46:10+00:00",
       "last_seen_in_stock_at": "2026-11-27T00:45:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 9h (since 2026-11-29 22:46 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 21h (since 2026-11-29 22:46 UTC)",
+      "days_oos": 10.9,
       "price_note": "Discounted -15% (was £59.99)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 50.98,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "upcirclebeauty.com::upcircle::jumbo-shampoo::45872192716966",
-      "domain": "upcirclebeauty.com",
-      "brand": "UpCircle",
-      "product_title": "Shampoo Crème with Pink Berry - Jumbo",
-      "variant_title": "Standard",
-      "normalized_product_key": "shampoo_cr_me_pink_berry_supersize",
-      "product_url": "https://upcirclebeauty.com/products/jumbo-shampoo",
-      "sku_code": "SPB-J",
-      "current_price": 25.49,
-      "compare_at_price": 29.99,
-      "last_in_stock_price": 25.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
-      "first_seen_oos_at": "2026-11-29T22:46:10+00:00",
-      "last_seen_in_stock_at": "2026-11-27T00:45:28+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 9h (since 2026-11-29 22:46 UTC)",
-      "days_oos": 7.4,
-      "price_note": "Discounted -15% (was £29.99)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 25.49,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
     }
   ],
-  "retail_out_of_stock_alerts": [
-    {
-      "sku_key": "hollandandbarrett.com::upcircle::upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
-      "domain": "hollandandbarrett.com",
-      "brand": "UpCircle",
-      "product_title": "UpCircle Cleansing Face Milk with Aloe Vera + upcycled Oat Powder 120ml",
-      "variant_title": "120ml",
-      "normalized_product_key": "cleansing_face_milk_aloe_vera_upcycled_oat_powder",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
-      "sku_code": "upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
-      "current_price": 14.99,
-      "compare_at_price": 19.99,
-      "last_in_stock_price": 9.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:13:29+00:00",
-      "last_seen_at": "2026-12-07T08:19:08+00:00",
-      "first_seen_oos_at": "2026-12-04T14:03:49+00:00",
-      "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:03 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -25% (was £19.99)",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    }
-  ],
+  "retail_out_of_stock_alerts": [],
   "dtc_out_of_stock": [
     {
       "sku_key": "upcirclebeauty.com::upcircle::eye-cream-refill::39686479347878",
@@ -342,12 +257,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.59,
@@ -370,12 +285,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.59,
@@ -398,12 +313,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 9.59,
@@ -426,12 +341,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.59,
@@ -454,12 +369,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.99,
@@ -482,12 +397,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 19.99,
@@ -510,12 +425,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:12:24+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:12 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:12 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.99,
@@ -538,43 +453,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
+      "last_seen_at": "2026-12-10T19:52:14+00:00",
       "first_seen_oos_at": "2026-11-29T22:46:10+00:00",
       "last_seen_in_stock_at": "2026-11-27T00:45:28+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 9h (since 2026-11-29 22:46 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 21h (since 2026-11-29 22:46 UTC)",
+      "days_oos": 10.9,
       "price_note": "Discounted -15% (was £59.99)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 50.98,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "upcirclebeauty.com::upcircle::jumbo-shampoo::45872192716966",
-      "domain": "upcirclebeauty.com",
-      "brand": "UpCircle",
-      "product_title": "Shampoo Crème with Pink Berry - Jumbo",
-      "variant_title": "Standard",
-      "normalized_product_key": "shampoo_cr_me_pink_berry_supersize",
-      "product_url": "https://upcirclebeauty.com/products/jumbo-shampoo",
-      "sku_code": "SPB-J",
-      "current_price": 25.49,
-      "compare_at_price": 29.99,
-      "last_in_stock_price": 25.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:12:24+00:00",
-      "last_seen_at": "2026-12-07T08:18:29+00:00",
-      "first_seen_oos_at": "2026-11-29T22:46:10+00:00",
-      "last_seen_in_stock_at": "2026-11-27T00:45:28+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 9h (since 2026-11-29 22:46 UTC)",
-      "days_oos": 7.4,
-      "price_note": "Discounted -15% (was £29.99)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 25.49,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     }
@@ -600,7 +487,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -621,7 +508,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -642,7 +529,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-creatine-monohydrate-strawberry-raspberry-250g-6100002251",
@@ -663,7 +550,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -684,7 +571,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -705,7 +592,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -726,7 +613,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -747,7 +634,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-training-fuel-tropical-180g-6100023589",
@@ -768,7 +655,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -789,7 +676,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -810,7 +697,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -831,7 +718,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -852,7 +739,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
@@ -873,7 +760,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -894,7 +781,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -915,7 +802,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -936,7 +823,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::berry-flavour-effervescent-tablets-with-added-vitamins-minerals-and-sweetener-6100007151",
@@ -957,7 +844,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -978,7 +865,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -999,7 +886,28 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::upcircle::liver-health-lemon-ginger-flavour-30-sachets-6100006269",
+      "domain": "hollandandbarrett.com",
+      "brand": "UpCircle",
+      "product_title": "3.85 Free Gift Zooki Hydration+ Liver Health, Lemon Ginger Flavour 30 Sachets 3 for 2 Mix & Match",
+      "variant_title": "30 Sachets",
+      "normalized_product_key": "3_85_free_gift_zooki_hydration_liver_health_lemon_ginger_flavour_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/liver-health-lemon-ginger-flavour-30-sachets-6100006269",
+      "sku_code": "liver-health-lemon-ginger-flavour-30-sachets-6100006269",
+      "current_price": 39.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 39.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-27T00:46:07+00:00",
+      "last_seen_at": "2026-12-07T08:19:08+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:19:08+00:00",
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::energy-focus-peach-flavour-30-sachets-6100006281",
@@ -1020,7 +928,7 @@
       "last_seen_at": "2026-10-28T15:13:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:13:29+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::energy-focus-peach-flavour-7-sachets-6100006280",
@@ -1041,28 +949,7 @@
       "last_seen_at": "2026-11-06T06:53:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-06T06:53:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::upcircle::skin-radiance-pomegranate-flavour-7-sachets-6100006234",
-      "domain": "hollandandbarrett.com",
-      "brand": "UpCircle",
-      "product_title": "4.3 Zooki Electrolytes+ Skin Radiance, Pomegranate Flavour 7 Sachets 3 for 2 Mix & Match",
-      "variant_title": "7 Sachets",
-      "normalized_product_key": "4_3_zooki_electrolytes_skin_radiance_pomegranate_flavour_3_2_mix_match",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/skin-radiance-pomegranate-flavour-7-sachets-6100006234",
-      "sku_code": "skin-radiance-pomegranate-flavour-7-sachets-6100006234",
-      "current_price": 12.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 12.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-07T23:51:09+00:00",
-      "last_seen_at": "2026-11-24T02:59:51+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-24T02:59:51+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::skin-radiance-pomegranate-flavour-30-sachets-6100006235",
@@ -1083,28 +970,28 @@
       "last_seen_at": "2026-12-04T14:03:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:03:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::upcircle::zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
+      "sku_key": "hollandandbarrett.com::upcircle::zooki-creatine-for-women-powder-summer-fruits-flavour-30-sachets-6100014344",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
-      "product_title": "4.33 18+ Zooki Creatine+ For Women Powder Summer Fruits Flavour 7 Sachets 3 for 2 Mix & Match",
-      "variant_title": "7 Sachets",
-      "normalized_product_key": "4_33_18_zooki_creatine_women_powder_summer_fruits_flavour_3_2_mix_match",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
-      "sku_code": "zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
-      "current_price": 12.99,
+      "product_title": "4.34 Free Gift 18+ Zooki Creatine+ For Women Powder Summer Fruits Flavour 30 Sachets 3 for 2 Mix & Match",
+      "variant_title": "30 Sachets",
+      "normalized_product_key": "4_34_free_gift_18_zooki_creatine_women_powder_summer_fruits_flavour_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-creatine-for-women-powder-summer-fruits-flavour-30-sachets-6100014344",
+      "sku_code": "zooki-creatine-for-women-powder-summer-fruits-flavour-30-sachets-6100014344",
+      "current_price": 39.99,
       "compare_at_price": null,
-      "last_in_stock_price": 12.99,
+      "last_in_stock_price": 39.99,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
-      "first_seen_at": "2026-10-30T15:14:53+00:00",
-      "last_seen_at": "2026-11-27T00:46:07+00:00",
+      "first_seen_at": "2026-12-07T08:19:08+00:00",
+      "last_seen_at": "2026-12-07T08:19:08+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "last_seen_in_stock_at": "2026-12-07T08:19:08+00:00",
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-lipos-magnesium-x14-sachets-6100004525",
@@ -1125,7 +1012,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::vitabiotics-wellwoman-capsules-60088966",
@@ -1146,7 +1033,7 @@
       "last_seen_at": "2026-10-28T15:13:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:13:29+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::solgar-vitamin-b12-100-g-100-tablets-6100007075",
@@ -1167,28 +1054,28 @@
       "last_seen_at": "2026-11-10T12:47:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-10T12:47:16+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::upcircle::magnesium-complex-4in1-glycinate-citrate-malate-oxide-120-capsules-6100025544",
+      "sku_key": "hollandandbarrett.com::upcircle::zooki-kids-immune-support-liquid-sachets-vitamin-c-vitamin-d3-k2-berry-14-sachets-6101975000",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
-      "product_title": "4.67 Online Exclusive New Leaf Products Magnesium Complex 4in1 Glycinate Citrate, Malate, Oxide 120 Capsules 25% Off",
-      "variant_title": "120 Capsules",
-      "normalized_product_key": "4_67_online_exclusive_leaf_products_magnesium_complex_4in1_glycinate_citrate_malate_oxide_25_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/magnesium-complex-4in1-glycinate-citrate-malate-oxide-120-capsules-6100025544",
-      "sku_code": "magnesium-complex-4in1-glycinate-citrate-malate-oxide-120-capsules-6100025544",
-      "current_price": 11.21,
-      "compare_at_price": 14.95,
-      "last_in_stock_price": 11.21,
+      "product_title": "4.67 Free Gift Zooki Kids Immune Support Liquid Sachets - Vitamin C & Vitamin D3 + K2 Berry 14 Sachets 3 for 2 Mix & Match",
+      "variant_title": "14 Sachets",
+      "normalized_product_key": "4_67_free_gift_zooki_kids_immune_support_liquid_sachets_vitamin_c_vitamin_d3_k2_berry_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-kids-immune-support-liquid-sachets-vitamin-c-vitamin-d3-k2-berry-14-sachets-6101975000",
+      "sku_code": "zooki-kids-immune-support-liquid-sachets-vitamin-c-vitamin-d3-k2-berry-14-sachets-6101975000",
+      "current_price": 14.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.99,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-28T15:13:29+00:00",
-      "last_seen_at": "2026-12-04T14:03:49+00:00",
+      "last_seen_at": "2026-12-07T08:19:08+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-04T14:03:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "last_seen_in_stock_at": "2026-12-07T08:19:08+00:00",
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::betteryou-pure-energy-b12-boost-oral-spray-60099160",
@@ -1209,7 +1096,28 @@
       "last_seen_at": "2026-11-15T15:45:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T15:45:53+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomal-vitamin-c-1000mg-capsules-60-capsules-6100004524",
+      "domain": "hollandandbarrett.com",
+      "brand": "UpCircle",
+      "product_title": "4.68 Free Gift Zooki Liposomal Vitamin C 1000mg Capsules 30 Servings 60 Capsules 3 for 2 Mix & Match",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "4_68_free_gift_zooki_liposomal_vitamin_c_1000mg_capsules_30_servings_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-vitamin-c-1000mg-capsules-60-capsules-6100004524",
+      "sku_code": "zooki-liposomal-vitamin-c-1000mg-capsules-60-capsules-6100004524",
+      "current_price": 24.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 24.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-30T15:14:53+00:00",
+      "last_seen_at": "2026-12-07T08:19:08+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:19:08+00:00",
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomal-vitamin-d3k2-3000iu-capsules-30-day-supply-75-mcg-60-capsules-6100025559",
@@ -1230,7 +1138,7 @@
       "last_seen_at": "2026-11-24T02:59:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T02:59:51+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -1251,7 +1159,7 @@
       "last_seen_at": "2026-11-18T07:38:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T07:38:46+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::vitabiotics-wellwoman-max-60014246",
@@ -1272,7 +1180,7 @@
       "last_seen_at": "2026-11-06T06:53:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-06T06:53:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomal-magnesium-bisglycinate-840mg-60-capsules-6100025718",
@@ -1293,7 +1201,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::h-b-abc-to-z-multi-effervesce-20-6100005256",
@@ -1314,7 +1222,7 @@
       "last_seen_at": "2026-11-15T15:45:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T15:45:53+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-super-collagen-x14-sachets-6100004523",
@@ -1335,7 +1243,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-creatine-for-men-powder-wild-berry-flavour-30-sachets-6100014347",
@@ -1356,7 +1264,7 @@
       "last_seen_at": "2026-12-04T14:03:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:03:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::beauty-advent-calendar-2026-6101407249",
@@ -1377,7 +1285,7 @@
       "last_seen_at": "2026-11-03T19:40:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T19:40:56+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomal-vitamin-b12-2500mcg-strawberry-flavour-30-sachet-6100014354",
@@ -1398,7 +1306,7 @@
       "last_seen_at": "2026-10-30T15:14:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-30T15:14:53+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::spatone-apple-liquid-iron-supplement-60007026",
@@ -1419,7 +1327,7 @@
       "last_seen_at": "2026-11-03T19:40:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T19:40:56+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomaal-vitamin-c-1000-mg-6100004522",
@@ -1440,7 +1348,7 @@
       "last_seen_at": "2026-10-28T15:13:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:13:29+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomal-hair-max-raspberry-14-sachets-6102209429",
@@ -1461,7 +1369,7 @@
       "last_seen_at": "2026-11-24T02:59:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T02:59:51+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-liposomal-nad-300mg-capsules-30-day-supply-30-capsules-6102006477",
@@ -1482,7 +1390,7 @@
       "last_seen_at": "2026-10-28T15:13:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:13:29+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -1503,7 +1411,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-clear-protein-6100014383",
@@ -1524,7 +1432,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-clear-protein-6100014384",
@@ -1545,7 +1453,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-critical-whey-protein-powder-caramel-latte-825g-6100022608",
@@ -1566,7 +1474,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -1587,7 +1495,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -1608,7 +1516,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -1629,7 +1537,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -1650,7 +1558,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::balmonds-skin-salvation-6100138428",
@@ -1671,7 +1579,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -1692,7 +1600,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-daily-defence-cream-spf-50-50g-6100006479",
@@ -1713,7 +1621,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-gentle-clear-triple-action-blemish-face-serum-30ml-6100007342",
@@ -1734,7 +1642,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-gentle-exfoliating-sa-cleanser-236ml-6100006323",
@@ -1755,7 +1663,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-gentle-skin-cleanser-face-body-wash-refill-pouch-710ml-6100007336",
@@ -1776,7 +1684,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-healthy-radiance-brightening-day-protection-face-cream-50g-6100007370",
@@ -1797,7 +1705,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-healthy-radiance-brightness-refresh-facial-toner-150ml-6100007346",
@@ -1818,7 +1726,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-hydrating-foaming-cream-cleanser-face-wash-473ml-6100007337",
@@ -1839,7 +1747,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-moisturising-face-body-lotion-1l-6100007334",
@@ -1860,7 +1768,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-pro-redness-tinted-day-cream-spf-30-50ml-6100006486",
@@ -1881,7 +1789,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::cetaphil-daily-defence-cream-spf-30-50g-6100006480",
@@ -1902,7 +1810,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-boost-exfoliating-hydra-bha-serum-30-ml-6100024163",
@@ -1923,7 +1831,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-boost-smoothing-phyto-retinol-serum-30-ml-6100024191",
@@ -1944,7 +1852,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-manuka-honey-face-scrub-60092577",
@@ -1965,7 +1873,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-rose-otto-day-cream-60086399",
@@ -1986,7 +1894,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-rose-otto-eye-serum-60086404",
@@ -2007,7 +1915,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-rose-otto-facial-serum-60086409",
@@ -2028,7 +1936,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::dr-organic-rose-otto-hand-nail-cream-60086405",
@@ -2049,7 +1957,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-hair-skin-and-nails-gummies-blueberry-60-gummies-6100023919",
@@ -2070,7 +1978,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::grenade-black-ops-capsules-60032287",
@@ -2091,7 +1999,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::grenade-thermo-detonator-capsules-6100152711",
@@ -2112,7 +2020,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::hairburst-conditioner-for-curly-wavy-hair-350ml-6100009685",
@@ -2133,7 +2041,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::hairburst-volume-growth-elixir-spray-60049075",
@@ -2154,7 +2062,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -2175,7 +2083,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-powder-chocolate-900-g-6100029146",
@@ -2196,7 +2104,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-powder-vanilla-900-g-6100028644",
@@ -2217,7 +2125,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2238,7 +2146,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2259,7 +2167,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::nature-spell-dandruff-complex-conditioner-300ml-6100021146",
@@ -2280,7 +2188,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::nature-spell-dandruff-complex-hair-mask-400-ml-6100021137",
@@ -2301,7 +2209,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::noughty-back-to-balance-oil-controlling-shampoo-250ml-6100006359",
@@ -2322,7 +2230,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::noughty-let-s-bond-shampoo-250ml-6100006150",
@@ -2343,7 +2251,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -2364,7 +2272,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -2385,7 +2293,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::phd-smart-protein-plant-salted-caramel-60043263",
@@ -2406,7 +2314,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -2427,7 +2335,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -2448,7 +2356,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::multivitamin-120serving-6100016511",
@@ -2469,7 +2377,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::hydrate90-tablets-20serving-6100016709",
@@ -2490,7 +2398,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::pro-grade-collagen-shot-12serving-6100018193",
@@ -2511,7 +2419,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::vitamin-d3-120serving-6100016491",
@@ -2532,7 +2440,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::solgar-biotin-5000g-vegi-capsules-6100126954",
@@ -2553,7 +2461,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::solgar-biotin-5000g-vegi-capsules-60001379",
@@ -2574,7 +2482,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::solgar-skin-nails-and-hair-formula-tablets-6100155256",
@@ -2595,7 +2503,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::solgar-skin-nails-and-hair-formula-tablets-60001411",
@@ -2616,7 +2524,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::sukin-glowactive-c-vitamin-c-2-in-1-exfoliator-50ml-6100009734",
@@ -2637,7 +2545,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::sukin-glowactive-c-vitamin-c-boost-cream-50ml-6100009016",
@@ -2658,7 +2566,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::sukin-glowactive-c-vitamin-c-brightening-mist-125ml-6100009302",
@@ -2679,7 +2587,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::sukin-glowactive-c-vitamin-c-dark-spot-corrector-15ml-6100009036",
@@ -2700,7 +2608,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -2721,7 +2629,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -2742,7 +2650,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -2763,7 +2671,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -2784,7 +2692,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::tribe-protein-superblend-berry-500-g-6100023912",
@@ -2805,7 +2713,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::trilogy-ultra-hydrating-face-cream-60038110",
@@ -2826,7 +2734,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::usn-creatine-hydrator-6100014389",
@@ -2847,7 +2755,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::upcircle-conditioner-creme-with-rosemary-oil-bamboo-extract-vitamin-e-100ml-6100008146",
@@ -2868,7 +2776,7 @@
       "last_seen_at": "2026-11-15T15:45:53+00:00",
       "first_seen_oos_at": "2026-11-06T06:53:07+00:00",
       "last_seen_in_stock_at": "2026-11-03T19:40:56+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -2889,7 +2797,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -2910,7 +2818,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -2931,7 +2839,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::hair-lush-locks-gummies-60s-6100009895",
@@ -2952,7 +2860,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::weleda-calendula-face-cream-60098251",
@@ -2973,7 +2881,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::weleda-skin-food-light-60032997",
@@ -2994,7 +2902,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::zooki-super-strength-collagen-advent-calendar-limited-edition-flavour-hotel-6102138302",
@@ -3015,7 +2923,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -3036,7 +2944,7 @@
       "last_seen_at": "2026-11-29T22:46:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:46:49+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::careleaf-beauty-electrolyte-gummies-peach-flavor-60-gummies-6102138283",
@@ -3057,7 +2965,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::upcircle::careleaf-sugar-free-women-s-carepack-4-in-1-mixed-flavors-4-gummies-15-packs-6100028712",
@@ -3078,7 +2986,7 @@
       "last_seen_at": "2026-11-27T00:46:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:46:07+00:00",
-      "silent_removed_at": "2026-12-07T08:19:08+00:00"
+      "silent_removed_at": "2026-12-10T19:52:52+00:00"
     },
     {
       "sku_key": "upcirclebeauty.com::upcircle::vegan-hand-cream::43740576252070",
@@ -3099,13 +3007,26 @@
       "last_seen_at": "2026-11-15T15:45:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T15:45:16+00:00",
-      "silent_removed_at": "2026-12-07T08:18:29+00:00"
+      "silent_removed_at": "2026-12-10T19:52:14+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 45880,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49882,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "UpCircle",
+      "sku_key": "hollandandbarrett.com::upcircle::zooki-creatine-for-women-powder-summer-fruits-flavour-30-sachets-6100014344",
+      "product_title": "4.34 Free Gift 18+ Zooki Creatine+ For Women Powder Summer Fruits Flavour 30 Sachets 3 for 2 Mix & Match",
+      "variant_title": "30 Sachets",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 39.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T08:19:08+00:00)"
+    },
+    {
+      "id": 49881,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::zooki-creatine-for-men-powder-wild-berry-flavour-30-sachets-6100014347",
@@ -3117,8 +3038,8 @@
       "details": "Vanished from storefront (last seen 2026-12-04T14:03:49+00:00)"
     },
     {
-      "id": 45879,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49880,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::zooki-super-strength-collagen-advent-calendar-limited-edition-flavour-hotel-6102138302",
@@ -3130,8 +3051,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45878,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49879,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -3143,8 +3064,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45877,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49878,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -3156,8 +3077,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45876,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49877,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -3169,8 +3090,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45875,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49876,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -3182,8 +3103,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45874,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49875,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -3195,8 +3116,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45873,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49874,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::multivitamin-120serving-6100016511",
@@ -3208,8 +3129,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45872,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49873,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::vitamin-d3-120serving-6100016491",
@@ -3221,8 +3142,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45871,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49872,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::hydrate90-tablets-20serving-6100016709",
@@ -3234,8 +3155,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45870,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49871,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::pro-grade-collagen-shot-12serving-6100018193",
@@ -3247,8 +3168,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45869,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49870,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -3260,8 +3181,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45868,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49869,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -3273,8 +3194,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45867,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49868,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -3286,8 +3207,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45866,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49867,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-clear-protein-6100014384",
@@ -3299,8 +3220,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45865,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49866,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::usn-creatine-hydrator-6100014389",
@@ -3312,8 +3233,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45864,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49865,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -3325,8 +3246,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45863,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49864,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -3338,8 +3259,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45862,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49863,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -3351,8 +3272,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45861,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49862,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -3364,8 +3285,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45860,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49861,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -3377,8 +3298,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45859,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49860,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -3390,8 +3311,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45858,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49859,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -3403,8 +3324,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45857,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49858,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::tribe-protein-superblend-berry-500-g-6100023912",
@@ -3416,8 +3337,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45856,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49857,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-training-fuel-tropical-180g-6100023589",
@@ -3429,8 +3350,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45855,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49856,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-clear-protein-6100014383",
@@ -3442,8 +3363,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45854,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49855,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -3455,8 +3376,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45853,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49854,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -3468,8 +3389,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45852,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49853,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -3481,8 +3402,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45851,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49852,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -3494,8 +3415,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45850,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49851,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -3507,8 +3428,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45849,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49850,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -3520,8 +3441,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45848,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49849,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -3533,8 +3454,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45847,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49848,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -3546,8 +3467,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45846,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49847,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -3559,8 +3480,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45845,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49846,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -3572,8 +3493,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45844,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49845,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::grenade-black-ops-capsules-60032287",
@@ -3585,8 +3506,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45843,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49844,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -3598,8 +3519,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45842,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49843,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::grenade-thermo-detonator-capsules-6100152711",
@@ -3611,8 +3532,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45841,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49842,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -3624,8 +3545,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45840,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49841,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -3637,8 +3558,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45839,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49840,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -3650,8 +3571,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45838,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49839,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -3663,8 +3584,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45837,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49838,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -3676,8 +3597,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45836,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49837,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -3689,8 +3610,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45835,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49836,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -3702,8 +3623,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45834,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49835,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -3715,8 +3636,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45833,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49834,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -3728,8 +3649,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     },
     {
-      "id": 45832,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
+      "id": 49833,
+      "occurred_at": "2026-12-10T19:52:52+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "UpCircle",
       "sku_key": "hollandandbarrett.com::upcircle::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -3737,19 +3658,6 @@
       "variant_title": "250 g",
       "event_type": "SILENT_REMOVED",
       "old_price": 9.72,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
-    },
-    {
-      "id": 45831,
-      "occurred_at": "2026-12-07T08:19:08+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "UpCircle",
-      "sku_key": "hollandandbarrett.com::upcircle::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
-      "product_title": "18+ Optimum Nutrition Optimum Nutrition Gold Standard Pre Workout Fruit Punch 330g",
-      "variant_title": "330g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 24.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-29T22:46:49+00:00)"
     }

@@ -1,17 +1,17 @@
 {
   "brand": "Zooki",
   "brand_slug": "zooki",
-  "generated_at": "2026-12-07T08:18:12+00:00",
+  "generated_at": "2026-12-10T19:51:56+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 423,
-    "in_stock_skus_variants": 399,
-    "out_of_stock_skus_variants": 24,
+    "total_listed_skus_variants": 424,
+    "in_stock_skus_variants": 405,
+    "out_of_stock_skus_variants": 19,
     "retail_out_of_stock_variants": 1,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 122
+    "silent_removed_skus": 121
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:08+00:00",
-      "last_seen_at": "2026-12-07T08:18:11+00:00",
+      "last_seen_at": "2026-12-10T19:51:56+00:00",
       "first_seen_oos_at": "2026-11-29T22:45:51+00:00",
       "last_seen_in_stock_at": "2026-11-27T00:45:11+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 9h (since 2026-11-29 22:45 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 21h (since 2026-11-29 22:45 UTC)",
+      "days_oos": 10.9,
       "price_note": "Discounted -30% (was £59.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -51,22 +51,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_30_servings_save_7",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_30",
-      "current_price": 74.99,
+      "current_price": 59.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 74.99,
+      "dtc_rrp": 59.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -79,22 +79,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_14_servings",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_14",
-      "current_price": 39.99,
+      "current_price": 29.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 39.99,
+      "dtc_rrp": 29.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -107,22 +107,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_90_servings_save_10",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_90",
-      "current_price": 231.06,
+      "current_price": 173.49,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 231.06,
+      "dtc_rrp": 173.49,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -135,22 +135,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_180_servings_save_25",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_180",
-      "current_price": 3.83,
+      "current_price": 2.89,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 3.83,
+      "dtc_rrp": 2.89,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -163,22 +163,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_360_servings_save_33",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_360",
-      "current_price": 6.81,
+      "current_price": 5.15,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 6.81,
+      "dtc_rrp": 5.15,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -191,22 +191,22 @@
       "normalized_product_key": "collagen_starter_pack",
       "product_url": "https://zooki.com/products/collagen-starter-pack",
       "sku_code": "COLL_STAR_01_IE",
-      "current_price": 64.0,
-      "compare_at_price": 199.0,
+      "current_price": 47.99,
+      "compare_at_price": 149.93,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -68% (was £199.00)",
+      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 6.2,
+      "price_note": "Discounted -68% (was £149.93)",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 64.0,
+      "dtc_rrp": 47.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -219,22 +219,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_7_servings",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_07",
-      "current_price": 18.0,
+      "current_price": 12.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 18.0,
+      "dtc_rrp": 12.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -247,22 +247,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_30_servings_save_28",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_30",
-      "current_price": 53.0,
+      "current_price": 39.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 53.0,
+      "dtc_rrp": 39.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -275,22 +275,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_90_servings_save_32",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_90",
-      "current_price": 151.0,
+      "current_price": 113.57,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 151.0,
+      "dtc_rrp": 113.57,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -303,22 +303,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_180_servings_save_36",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_180",
-      "current_price": 2.83,
+      "current_price": 213.78,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 2.83,
+      "dtc_rrp": 213.78,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -331,22 +331,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_360_servings_save_40",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_360",
-      "current_price": 5.3,
+      "current_price": 4.01,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 5.3,
+      "dtc_rrp": 4.01,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -359,22 +359,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_30_servings_save_7",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_30",
-      "current_price": 59.99,
+      "current_price": 49.8,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 59.99,
+      "dtc_rrp": 49.8,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -387,22 +387,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_14_servings",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_14",
-      "current_price": 34.99,
+      "current_price": 24.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 34.99,
+      "dtc_rrp": 24.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -415,22 +415,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_90_servings_save_10",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_90",
-      "current_price": 202.17,
+      "current_price": 144.59,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 202.17,
+      "dtc_rrp": 144.59,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -443,22 +443,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_180_servings_save_25",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_180",
-      "current_price": 3.19,
+      "current_price": 240.98,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 3.19,
+      "dtc_rrp": 240.98,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -471,22 +471,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_360_servings_save_33",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_360",
-      "current_price": 5.7,
+      "current_price": 4.31,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 5.7,
+      "dtc_rrp": 4.31,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -499,22 +499,22 @@
       "normalized_product_key": "super_strength_collagen_starter_pack",
       "product_url": "https://zooki.com/products/super-strength-collagen-starter-pack",
       "sku_code": "SCOL_STAR_01_IE",
-      "current_price": 85.0,
-      "compare_at_price": 225.0,
+      "current_price": 63.99,
+      "compare_at_price": 169.93,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -62% (was £225.00)",
+      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 6.2,
+      "price_note": "Discounted -62% (was £169.93)",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 85.0,
+      "dtc_rrp": 63.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -527,162 +527,22 @@
       "normalized_product_key": "super_strength_collagen_advent_calendar",
       "product_url": "https://zooki.com/products/super-strength-collagen-advent-calendar",
       "sku_code": "ADVE_CALE_01",
-      "current_price": 80.0,
-      "compare_at_price": 106.0,
+      "current_price": 59.99,
+      "compare_at_price": 79.99,
       "last_in_stock_price": 80.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": "2026-11-29T22:44:49+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -25% (was £106.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 80.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088600761",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 30 servings (Save 7%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_30_servings_save_7",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_30",
-      "current_price": 59.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 59.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
+      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 6.2,
+      "price_note": "Discounted -25% (was £79.99)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088535225",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 14 servings",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_14_servings",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_14",
-      "current_price": 34.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 34.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 34.99,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088666297",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 90 servings (Save 10%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_90_servings_save_10",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_90",
-      "current_price": 202.17,
-      "compare_at_price": null,
-      "last_in_stock_price": 202.17,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 202.17,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::44622536868025",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 180 servings (Save 25%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_180_servings_save_25",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_180",
-      "current_price": 3.18,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.19,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 3.18,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088731833",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 360 servings (Save 33%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_360_servings_save_33",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_360",
-      "current_price": 5.69,
-      "compare_at_price": null,
-      "last_in_stock_price": 5.71,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 5.69,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     }
@@ -704,12 +564,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:08+00:00",
-      "last_seen_at": "2026-12-07T08:18:11+00:00",
+      "last_seen_at": "2026-12-10T19:51:56+00:00",
       "first_seen_oos_at": "2026-11-29T22:45:51+00:00",
       "last_seen_in_stock_at": "2026-11-27T00:45:11+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 9h (since 2026-11-29 22:45 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "10d 21h (since 2026-11-29 22:45 UTC)",
+      "days_oos": 10.9,
       "price_note": "Discounted -30% (was £59.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -727,22 +587,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_30_servings_save_7",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_30",
-      "current_price": 74.99,
+      "current_price": 59.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 74.99,
+      "dtc_rrp": 59.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -755,22 +615,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_14_servings",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_14",
-      "current_price": 39.99,
+      "current_price": 29.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 39.99,
+      "dtc_rrp": 29.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -783,22 +643,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_90_servings_save_10",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_90",
-      "current_price": 231.06,
+      "current_price": 173.49,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 231.06,
+      "dtc_rrp": 173.49,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -811,22 +671,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_180_servings_save_25",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_180",
-      "current_price": 3.83,
+      "current_price": 2.89,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 3.83,
+      "dtc_rrp": 2.89,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -839,22 +699,22 @@
       "normalized_product_key": "ashwagandha_liposomal_liquid_sachets_passion_fruit_360_servings_save_33",
       "product_url": "https://zooki.com/products/liposomal-ashwagandha-ksm66-liquid",
       "sku_code": "ASHW_PASS_360",
-      "current_price": 6.81,
+      "current_price": 5.15,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 6.81,
+      "dtc_rrp": 5.15,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -867,22 +727,22 @@
       "normalized_product_key": "collagen_starter_pack",
       "product_url": "https://zooki.com/products/collagen-starter-pack",
       "sku_code": "COLL_STAR_01_IE",
-      "current_price": 64.0,
-      "compare_at_price": 199.0,
+      "current_price": 47.99,
+      "compare_at_price": 149.93,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -68% (was £199.00)",
+      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 6.2,
+      "price_note": "Discounted -68% (was £149.93)",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 64.0,
+      "dtc_rrp": 47.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -895,22 +755,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_7_servings",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_07",
-      "current_price": 18.0,
+      "current_price": 12.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 18.0,
+      "dtc_rrp": 12.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -923,22 +783,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_30_servings_save_28",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_30",
-      "current_price": 53.0,
+      "current_price": 39.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 53.0,
+      "dtc_rrp": 39.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -951,22 +811,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_90_servings_save_32",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_90",
-      "current_price": 151.0,
+      "current_price": 113.57,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 151.0,
+      "dtc_rrp": 113.57,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -979,22 +839,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_180_servings_save_36",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_180",
-      "current_price": 2.83,
+      "current_price": 213.78,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 2.83,
+      "dtc_rrp": 213.78,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1007,22 +867,22 @@
       "normalized_product_key": "electrolytes_liver_health_lemon_ginger_360_servings_save_40",
       "product_url": "https://zooki.com/products/hydration-liver-health",
       "sku_code": "HYLH_LEMO_360",
-      "current_price": 5.3,
+      "current_price": 4.01,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 5.3,
+      "dtc_rrp": 4.01,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1035,22 +895,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_30_servings_save_7",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_30",
-      "current_price": 59.99,
+      "current_price": 49.8,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 59.99,
+      "dtc_rrp": 49.8,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1063,22 +923,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_14_servings",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_14",
-      "current_price": 34.99,
+      "current_price": 24.99,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 34.99,
+      "dtc_rrp": 24.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1091,22 +951,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_90_servings_save_10",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_90",
-      "current_price": 202.17,
+      "current_price": 144.59,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 202.17,
+      "dtc_rrp": 144.59,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1119,22 +979,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_180_servings_save_25",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_180",
-      "current_price": 3.19,
+      "current_price": 240.98,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 3.19,
+      "dtc_rrp": 240.98,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1147,22 +1007,22 @@
       "normalized_product_key": "iron_liposomal_liquid_sachets_pomegranate_360_servings_save_33",
       "product_url": "https://zooki.com/products/liposomal-iron-liquid",
       "sku_code": "IRON_POME_360",
-      "current_price": 5.7,
+      "current_price": 4.31,
       "compare_at_price": null,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 43.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 5.7,
+      "dtc_rrp": 4.31,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1175,22 +1035,22 @@
       "normalized_product_key": "super_strength_collagen_starter_pack",
       "product_url": "https://zooki.com/products/super-strength-collagen-starter-pack",
       "sku_code": "SCOL_STAR_01_IE",
-      "current_price": 85.0,
-      "compare_at_price": 225.0,
+      "current_price": 63.99,
+      "compare_at_price": 169.93,
       "last_in_stock_price": null,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -62% (was £225.00)",
+      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 6.2,
+      "price_note": "Discounted -62% (was £169.93)",
       "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 85.0,
+      "dtc_rrp": 63.99,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -1203,170 +1063,30 @@
       "normalized_product_key": "super_strength_collagen_advent_calendar",
       "product_url": "https://zooki.com/products/super-strength-collagen-advent-calendar",
       "sku_code": "ADVE_CALE_01",
-      "current_price": 80.0,
-      "compare_at_price": 106.0,
+      "current_price": 59.99,
+      "compare_at_price": 79.99,
       "last_in_stock_price": 80.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
+      "last_seen_at": "2026-12-10T19:50:58+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": "2026-11-29T22:44:49+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 18h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 2.8,
-      "price_note": "Discounted -25% (was £106.00)",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 80.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088600761",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 30 servings (Save 7%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_30_servings_save_7",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_30",
-      "current_price": 59.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 59.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
+      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 6.2,
+      "price_note": "Discounted -25% (was £79.99)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088535225",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 14 servings",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_14_servings",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_14",
-      "current_price": 34.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 34.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 34.99,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088666297",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 90 servings (Save 10%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_90_servings_save_10",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_90",
-      "current_price": 202.17,
-      "compare_at_price": null,
-      "last_in_stock_price": 202.17,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 202.17,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::44622536868025",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 180 servings (Save 25%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_180_servings_save_25",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_180",
-      "current_price": 3.18,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.19,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 3.18,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "yourzooki.com::zooki::liposomal-vitamin-b12-liquid::43240088731833",
-      "domain": "yourzooki.com",
-      "brand": "Zooki",
-      "product_title": "Vitamin B12, Liposomal Liquid Sachets",
-      "variant_title": "Strawberry / 360 servings (Save 33%)",
-      "normalized_product_key": "vitamin_b12_liposomal_liquid_sachets_strawberry_360_servings_save_33",
-      "product_url": "https://zooki.com/products/liposomal-vitamin-b12-liquid",
-      "sku_code": "B12X_STRA_360",
-      "current_price": 5.69,
-      "compare_at_price": null,
-      "last_in_stock_price": 5.71,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-07T08:17:13+00:00",
-      "first_seen_oos_at": "2026-11-27T00:44:14+00:00",
-      "last_seen_in_stock_at": "2026-11-24T02:57:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 7h (since 2026-11-27 00:44 UTC)",
-      "days_oos": 10.3,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 5.69,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     }
   ],
   "hero_benchmarks": [
     {
-      "normalized_key": "liposomal_men_s_multivitamin_daily_nutrient_complex_capsules_30_day_supply",
-      "product_family": "Zooki Liposomal Men’s Multivitamin And Daily Nutrient Complex Capsules 30 Day Supply",
+      "normalized_key": "electrolytes_skin_radiance_pomegranate_flavour",
+      "product_family": "Zooki Electrolytes+ Skin Radiance, Pomegranate Flavour - 30 Sachets",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "stores_carrying": 3,
@@ -1419,25 +1139,6 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "electrolytes_skin_radiance_pomegranate_flavour",
-      "product_family": "Zooki Electrolytes+ Skin Radiance, Pomegranate Flavour - 30 Sachets",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "stores_carrying": 2,
-      "total_stores": 3,
-      "penetration_pct": 67,
-      "is_hero": true,
-      "in_stock_in": [
-        "boots.com",
-        "lookfantastic.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "hollandandbarrett.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
       "normalized_key": "liposomal_astaxanthin_8mg_capsules_30_day_supply",
       "product_family": "Zooki Liposomal Astaxanthin 8mg Capsules - 30 Day Supply",
       "dtc_status": "NOT_ON_DTC",
@@ -1459,6 +1160,25 @@
     {
       "normalized_key": "liposomal_glutathione_500mg_capsules_30_day_supply",
       "product_family": "Zooki Liposomal Glutathione 500mg Capsules - 30 Day Supply",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 2,
+      "total_stores": 3,
+      "penetration_pct": 67,
+      "is_hero": true,
+      "in_stock_in": [
+        "boots.com",
+        "lookfantastic.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "hollandandbarrett.com"
+      ],
+      "undercut_alerts": []
+    },
+    {
+      "normalized_key": "liposomal_men_s_multivitamin_daily_nutrient_complex_capsules_30_day_supply",
+      "product_family": "Zooki Liposomal Men’s Multivitamin And Daily Nutrient Complex Capsules 30 Day Supply",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "stores_carrying": 2,
@@ -1667,7 +1387,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -1688,7 +1408,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -1709,7 +1429,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-creatine-monohydrate-strawberry-raspberry-250g-6100002251",
@@ -1730,7 +1450,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -1751,7 +1471,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -1772,7 +1492,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -1793,7 +1513,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -1814,7 +1534,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-training-fuel-tropical-180g-6100023589",
@@ -1835,7 +1555,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -1856,7 +1576,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -1877,7 +1597,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -1898,7 +1618,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -1919,7 +1639,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
@@ -1940,7 +1660,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -1961,7 +1681,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -1982,7 +1702,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -2003,7 +1723,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::berry-flavour-effervescent-tablets-with-added-vitamins-minerals-and-sweetener-6100007151",
@@ -2024,7 +1744,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -2045,7 +1765,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -2066,7 +1786,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-creatine-for-men-powder-wild-berry-flavour-30-sachets-6100014347",
@@ -2087,7 +1807,7 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-creatine-for-men-powder-wild-berry-flavour-7-sachets-6100014345",
@@ -2108,49 +1828,7 @@
       "last_seen_at": "2026-11-24T02:58:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T02:58:39+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "18+ Zooki Creatine+ For Women Powder Summer Fruits Flavour 7 Sachets",
-      "variant_title": "7 Sachets",
-      "normalized_product_key": "18_creatine_women_powder_summer_fruits_flavour",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
-      "sku_code": "zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
-      "current_price": 12.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 12.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-11-27T00:44:55+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::energy-focus-peach-flavour-30-sachets-6100006281",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "18+ Zooki Electrolytes+ Energy & Focus, Peach Flavour 30 Sachets",
-      "variant_title": "30 Sachets",
-      "normalized_product_key": "18_electrolytes_energy_focus_peach_flavour",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/energy-focus-peach-flavour-30-sachets-6100006281",
-      "sku_code": "energy-focus-peach-flavour-30-sachets-6100006281",
-      "current_price": 39.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 39.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-11-18T07:37:35+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-18T07:37:35+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -2171,7 +1849,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014383",
@@ -2192,7 +1870,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014384",
@@ -2213,7 +1891,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-critical-whey-protein-powder-caramel-latte-825g-6100022608",
@@ -2234,7 +1912,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -2255,7 +1933,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -2276,7 +1954,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -2297,7 +1975,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -2318,7 +1996,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::balmonds-skin-salvation-6100138428",
@@ -2339,7 +2017,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -2360,7 +2038,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-daily-defence-cream-spf-50-50g-6100006479",
@@ -2381,7 +2059,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-gentle-clear-triple-action-blemish-face-serum-30ml-6100007342",
@@ -2402,7 +2080,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-gentle-exfoliating-sa-cleanser-236ml-6100006323",
@@ -2423,7 +2101,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-gentle-skin-cleanser-face-body-wash-refill-pouch-710ml-6100007336",
@@ -2444,7 +2122,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-healthy-radiance-brightening-day-protection-face-cream-50g-6100007370",
@@ -2465,7 +2143,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-healthy-radiance-brightness-refresh-facial-toner-150ml-6100007346",
@@ -2486,7 +2164,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-hydrating-foaming-cream-cleanser-face-wash-473ml-6100007337",
@@ -2507,7 +2185,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-moisturising-face-body-lotion-1l-6100007334",
@@ -2528,7 +2206,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-pro-redness-tinted-day-cream-spf-30-50ml-6100006486",
@@ -2549,7 +2227,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-daily-defence-cream-spf-30-50g-6100006480",
@@ -2570,7 +2248,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-boost-exfoliating-hydra-bha-serum-30-ml-6100024163",
@@ -2591,7 +2269,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-boost-smoothing-phyto-retinol-serum-30-ml-6100024191",
@@ -2612,7 +2290,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-manuka-honey-face-scrub-60092577",
@@ -2633,7 +2311,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-day-cream-60086399",
@@ -2654,7 +2332,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-eye-serum-60086404",
@@ -2675,7 +2353,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-facial-serum-60086409",
@@ -2696,7 +2374,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-hand-nail-cream-60086405",
@@ -2717,7 +2395,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-hair-skin-and-nails-gummies-blueberry-60-gummies-6100023919",
@@ -2738,7 +2416,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::grenade-black-ops-capsules-60032287",
@@ -2759,7 +2437,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::grenade-thermo-detonator-capsules-6100152711",
@@ -2780,7 +2458,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hairburst-conditioner-for-curly-wavy-hair-350ml-6100009685",
@@ -2801,7 +2479,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hairburst-volume-growth-elixir-spray-60049075",
@@ -2822,7 +2500,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -2843,7 +2521,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-powder-chocolate-900-g-6100029146",
@@ -2864,7 +2542,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-powder-vanilla-900-g-6100028644",
@@ -2885,7 +2563,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2906,7 +2584,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2927,7 +2605,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::nature-spell-dandruff-complex-conditioner-300ml-6100021146",
@@ -2948,7 +2626,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::nature-spell-dandruff-complex-hair-mask-400-ml-6100021137",
@@ -2969,7 +2647,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::noughty-back-to-balance-oil-controlling-shampoo-250ml-6100006359",
@@ -2990,7 +2668,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::noughty-let-s-bond-shampoo-250ml-6100006150",
@@ -3011,7 +2689,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -3032,7 +2710,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -3053,7 +2731,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::phd-smart-protein-plant-salted-caramel-60043263",
@@ -3074,7 +2752,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -3095,7 +2773,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -3116,7 +2794,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::multivitamin-120serving-6100016511",
@@ -3137,7 +2815,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hydrate90-tablets-20serving-6100016709",
@@ -3158,7 +2836,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::pro-grade-collagen-shot-12serving-6100018193",
@@ -3179,7 +2857,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vitamin-d3-120serving-6100016491",
@@ -3200,7 +2878,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-biotin-5000g-vegi-capsules-6100126954",
@@ -3221,7 +2899,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-biotin-5000g-vegi-capsules-60001379",
@@ -3242,7 +2920,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-skin-nails-and-hair-formula-tablets-6100155256",
@@ -3263,7 +2941,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-skin-nails-and-hair-formula-tablets-60001411",
@@ -3284,7 +2962,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-2-in-1-exfoliator-50ml-6100009734",
@@ -3305,7 +2983,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-boost-cream-50ml-6100009016",
@@ -3326,7 +3004,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-brightening-mist-125ml-6100009302",
@@ -3347,7 +3025,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-dark-spot-corrector-15ml-6100009036",
@@ -3368,7 +3046,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -3389,7 +3067,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -3410,7 +3088,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -3431,7 +3109,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -3452,7 +3130,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-superblend-berry-500-g-6100023912",
@@ -3473,7 +3151,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::trilogy-ultra-hydrating-face-cream-60038110",
@@ -3494,7 +3172,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::usn-creatine-hydrator-6100014389",
@@ -3515,7 +3193,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -3536,7 +3214,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -3557,7 +3235,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -3578,7 +3256,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hair-lush-locks-gummies-60s-6100009895",
@@ -3599,7 +3277,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::weleda-calendula-face-cream-60098251",
@@ -3620,7 +3298,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::weleda-skin-food-light-60032997",
@@ -3641,28 +3319,28 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-collagen-glow-heroes-large-gift-set-6102138305",
+      "sku_key": "hollandandbarrett.com::zooki::zooki-biotics-brain-clarity-dual-capsule-30-capsules-6100012365",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
-      "product_title": "Zooki Collagen Glow Heroes - Large Gift Set 14% Off",
-      "variant_title": "Standard",
-      "normalized_product_key": "collagen_glow_heroes_large_gift_set_14_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-collagen-glow-heroes-large-gift-set-6102138305",
-      "sku_code": "zooki-collagen-glow-heroes-large-gift-set-6102138305",
-      "current_price": 59.99,
-      "compare_at_price": 69.99,
-      "last_in_stock_price": 59.99,
+      "product_title": "Zooki Biotics+ Brain Clarity Dual Capsule 30 Capsules",
+      "variant_title": "30 Capsules",
+      "normalized_product_key": "biotics_brain_clarity_dual_capsule",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-biotics-brain-clarity-dual-capsule-30-capsules-6100012365",
+      "sku_code": "zooki-biotics-brain-clarity-dual-capsule-30-capsules-6100012365",
+      "current_price": 39.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 39.99,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-11-21T01:41:10+00:00",
+      "first_seen_at": "2026-11-18T07:37:35+00:00",
+      "last_seen_at": "2026-12-07T08:17:57+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-21T01:41:10+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::exercise-recover-cherry-flavour-30-sachets-6100006272",
@@ -3683,7 +3361,7 @@
       "last_seen_at": "2026-11-18T07:37:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T07:37:35+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::exercise-recover-cherry-flavour-7-sachets-6100006271",
@@ -3704,28 +3382,7 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::skin-radiance-pomegranate-flavour-7-sachets-6100006234",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "Zooki Electrolytes+ Skin Radiance, Pomegranate Flavour 7 Sachets",
-      "variant_title": "7 Sachets",
-      "normalized_product_key": "electrolytes_skin_radiance_pomegranate_flavour",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/skin-radiance-pomegranate-flavour-7-sachets-6100006234",
-      "sku_code": "skin-radiance-pomegranate-flavour-7-sachets-6100006234",
-      "current_price": 12.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 12.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-11-24T02:58:39+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-24T02:58:39+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-frosted-glass-bottle-750ml-1-each-6102117623",
@@ -3746,7 +3403,7 @@
       "last_seen_at": "2026-11-18T07:37:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T07:37:35+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::liver-health-lemon-ginger-flavour-7-sachets-6100006268",
@@ -3767,7 +3424,7 @@
       "last_seen_at": "2026-11-24T02:58:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T02:58:39+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-kids-immune-support-liquid-sachets-vitamin-c-vitamin-d3-k2-berry-30-sachets-6101975009",
@@ -3788,7 +3445,7 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-hyaluronic-acid-200mg-capsules-30-day-supply-6102138241",
@@ -3809,7 +3466,7 @@
       "last_seen_at": "2026-11-13T12:16:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-13T12:16:25+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-lions-mane-mushroom-600mg-capsules-30-day-supply-6102138308",
@@ -3830,7 +3487,28 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-mens-multivitamin-daily-nutrient-complex-capsules-30-day-supply-60-capsules-6100025561",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "Zooki Liposomal Men’s Multivitamin + Daily Nutrient Complex Capsules - 30 Day Supply 60 Capsules",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "liposomal_men_s_multivitamin_daily_nutrient_complex_capsules_30_day_supply",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-mens-multivitamin-daily-nutrient-complex-capsules-30-day-supply-60-capsules-6100025561",
+      "sku_code": "zooki-liposomal-mens-multivitamin-daily-nutrient-complex-capsules-30-day-supply-60-capsules-6100025561",
+      "current_price": 39.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 39.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T15:11:53+00:00",
+      "last_seen_at": "2026-12-07T08:17:57+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-vitamin-c-1000mg-30-sachets-6100019288",
@@ -3851,7 +3529,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-14x15ml-liquid-sachets-6102196903",
@@ -3872,28 +3550,7 @@
       "last_seen_at": "2026-11-13T12:16:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-13T12:16:25+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-vitamin-d3k2-3000iu-capsules-30-day-supply-75-mcg-60-capsules-6100025559",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "Zooki Liposomal Vitamin D3+K2 3000iu Capsules - 30 Day Supply 75 mcg 60 Capsules",
-      "variant_title": "60 Capsules",
-      "normalized_product_key": "liposomal_vitamin_d3_k2_3000iu_capsules_30_day_supply_75_mcg",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-vitamin-d3k2-3000iu-capsules-30-day-supply-75-mcg-60-capsules-6100025559",
-      "sku_code": "zooki-liposomal-vitamin-d3k2-3000iu-capsules-30-day-supply-75-mcg-60-capsules-6100025559",
-      "current_price": 14.99,
-      "compare_at_price": 24.99,
-      "last_in_stock_price": 14.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-11-29T22:45:33+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -3914,7 +3571,49 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "Zooki Marine Collagen 5,000mg Berry Flavour 30 Sachets",
+      "variant_title": "30 Sachets",
+      "normalized_product_key": "marine_collagen_5_000mg_berry_flavour",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
+      "sku_code": "zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
+      "current_price": 59.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 59.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T15:11:53+00:00",
+      "last_seen_at": "2026-12-07T08:17:57+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "Zooki Marine Collagen 5,000mg Variety Pack 14 Sachets",
+      "variant_title": "14 Sachets",
+      "normalized_product_key": "marine_collagen_5_000mg_variety_pack",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
+      "sku_code": "zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
+      "current_price": 29.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 29.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T15:11:53+00:00",
+      "last_seen_at": "2026-12-07T08:17:57+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-super-strength-collagen-advent-calendar-limited-edition-flavour-hotel-6102138302",
@@ -3935,7 +3634,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -3956,7 +3655,7 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -3977,7 +3676,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::careleaf-beauty-electrolyte-gummies-peach-flavor-60-gummies-6102138283",
@@ -3998,7 +3697,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::careleaf-sugar-free-women-s-carepack-4-in-1-mixed-flavors-4-gummies-15-packs-6100028712",
@@ -4019,7 +3718,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-07T08:17:57+00:00"
+      "silent_removed_at": "2026-12-10T19:51:39+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660460729",
@@ -4040,7 +3739,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660493497",
@@ -4061,7 +3760,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660526265",
@@ -4082,7 +3781,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660559033",
@@ -4103,7 +3802,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269722297",
@@ -4124,7 +3823,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269755065",
@@ -4145,7 +3844,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269787833",
@@ -4166,7 +3865,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269820601",
@@ -4187,7 +3886,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269853369",
@@ -4208,13 +3907,13 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:17:13+00:00"
+      "silent_removed_at": "2026-12-10T19:50:58+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 45757,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49738,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -4226,8 +3925,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45756,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49737,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -4239,8 +3938,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45755,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49736,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -4252,8 +3951,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45754,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49735,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -4265,8 +3964,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45753,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49734,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -4278,8 +3977,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45752,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49733,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::multivitamin-120serving-6100016511",
@@ -4291,8 +3990,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45751,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49732,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vitamin-d3-120serving-6100016491",
@@ -4304,8 +4003,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45750,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49731,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::hydrate90-tablets-20serving-6100016709",
@@ -4317,8 +4016,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45749,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49730,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::pro-grade-collagen-shot-12serving-6100018193",
@@ -4330,8 +4029,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45748,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49729,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -4343,8 +4042,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45747,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49728,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -4356,8 +4055,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45746,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49727,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -4369,8 +4068,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45745,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49726,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014384",
@@ -4382,8 +4081,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45744,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49725,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::usn-creatine-hydrator-6100014389",
@@ -4395,8 +4094,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45743,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49724,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -4408,8 +4107,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45742,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49723,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -4421,8 +4120,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45741,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49722,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -4434,8 +4133,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45740,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49721,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -4447,8 +4146,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45739,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49720,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -4460,8 +4159,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45738,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49719,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -4473,8 +4172,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45737,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49718,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -4486,8 +4185,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45736,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49717,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-superblend-berry-500-g-6100023912",
@@ -4499,8 +4198,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45735,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49716,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-training-fuel-tropical-180g-6100023589",
@@ -4512,8 +4211,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45734,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49715,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014383",
@@ -4525,8 +4224,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45733,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49714,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -4538,8 +4237,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45732,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49713,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -4551,8 +4250,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45731,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49712,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -4564,8 +4263,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45730,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49711,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -4577,8 +4276,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45729,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49710,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -4590,8 +4289,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45728,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49709,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -4603,8 +4302,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45727,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49708,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -4616,8 +4315,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45726,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49707,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -4629,8 +4328,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45725,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49706,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -4642,8 +4341,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45724,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49705,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -4655,8 +4354,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45723,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49704,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::grenade-black-ops-capsules-60032287",
@@ -4668,8 +4367,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45722,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49703,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -4681,8 +4380,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45721,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49702,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::grenade-thermo-detonator-capsules-6100152711",
@@ -4694,8 +4393,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45720,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49701,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -4707,8 +4406,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45719,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49700,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -4720,8 +4419,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45718,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49699,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -4733,8 +4432,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45717,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49698,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -4746,8 +4445,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45716,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49697,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -4759,8 +4458,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45715,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49696,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -4772,8 +4471,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45714,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49695,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -4785,8 +4484,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45713,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49694,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -4798,8 +4497,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45712,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49693,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -4811,8 +4510,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45711,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49692,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -4824,8 +4523,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45710,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49691,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
@@ -4837,8 +4536,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45709,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49690,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-critical-whey-protein-powder-caramel-latte-825g-6100022608",
@@ -4850,8 +4549,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 45708,
-      "occurred_at": "2026-12-07T08:17:57+00:00",
+      "id": 49689,
+      "occurred_at": "2026-12-10T19:51:39+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::berry-flavour-effervescent-tablets-with-added-vitamins-minerals-and-sweetener-6100007151",
