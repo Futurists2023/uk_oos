@@ -1,19 +1,131 @@
 {
   "brand": "The INKEY List",
   "brand_slug": "the-inkey-list",
-  "generated_at": "2026-12-07T22:01:56+00:00",
+  "generated_at": "2026-12-11T10:24:53+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 224,
-    "in_stock_skus_variants": 215,
-    "out_of_stock_skus_variants": 9,
-    "retail_out_of_stock_variants": 0,
+    "total_listed_skus_variants": 223,
+    "in_stock_skus_variants": 209,
+    "out_of_stock_skus_variants": 14,
+    "retail_out_of_stock_variants": 4,
     "unforced_retail_outages": 0,
-    "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 48
+    "factory_shortages_on_dtc": 1,
+    "silent_removed_skus": 49
   },
   "out_of_stock_alerts": [
+    {
+      "sku_key": "spacenk.com::the-inkey-list::clearer-skin-starts-here-set-MUK200054988",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Clearer Skin Starts Here Set",
+      "variant_title": "Standard",
+      "normalized_product_key": "clearer_skin_starts_here_set",
+      "product_url": "https://www.spacenk.com/uk/brands/t/the-inkey-list/clearer-skin-starts-here-set-MUK200054988.html",
+      "sku_code": "clearer-skin-starts-here-set-MUK200054988",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-12-04T23:25:22+00:00",
+      "last_seen_in_stock_at": "2026-11-30T08:29:06+00:00",
+      "silent_removed_at": null,
+      "duration_label": "6d 10h (since 2026-12-04 23:25 UTC)",
+      "days_oos": 6.5,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::pha-toner-MUK200055196",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "PHA Toner",
+      "variant_title": "Standard",
+      "normalized_product_key": "pha_toner",
+      "product_url": "https://www.spacenk.com/uk/skincare/toner/toners/pha-toner-MUK200055196.html",
+      "sku_code": "pha-toner-MUK200055196",
+      "current_price": 14.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-11-21T12:48:47+00:00",
+      "last_seen_in_stock_at": "2026-11-18T17:28:09+00:00",
+      "silent_removed_at": null,
+      "duration_label": "19d 21h (since 2026-11-21 12:48 UTC)",
+      "days_oos": 19.9,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 14.0,
+      "diagnosis": "⚠️ FACTORY SHORTAGE (Also OOS on DTC)",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::retinol-serum-MUK200055214",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Retinol Serum",
+      "variant_title": "Standard",
+      "normalized_product_key": "retinol_serum",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/retinol-serum-MUK200055214.html",
+      "sku_code": "retinol-serum-MUK200055214",
+      "current_price": 9.8,
+      "compare_at_price": 14.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "47d 19h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 47.8,
+      "price_note": "Discounted -30% (was £14.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::you-need-to-build-barriers-MUK200057280",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "You Need to Build Barriers",
+      "variant_title": "Standard",
+      "normalized_product_key": "you_need_to_build_barriers",
+      "product_url": "https://www.spacenk.com/uk/skincare/skincare-set/you-need-to-build-barriers-MUK200057280.html",
+      "sku_code": "you-need-to-build-barriers-MUK200057280",
+      "current_price": 30.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 30.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-11-18T17:28:09+00:00",
+      "last_seen_in_stock_at": "2026-11-15T21:09:57+00:00",
+      "silent_removed_at": null,
+      "duration_label": "22d 16h (since 2026-11-18 17:28 UTC)",
+      "days_oos": 22.7,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::eleanors-discount-test-product::46066869960867",
       "domain": "uk.theinkeylist.com",
@@ -30,12 +142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T20:55:46+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-10-30T20:55:46+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "38d 1h (since 2026-10-30 20:55 UTC)",
-      "days_oos": 38.0,
+      "duration_label": "41d 13h (since 2026-10-30 20:55 UTC)",
+      "days_oos": 41.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.0,
@@ -58,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-21T12:47:05+00:00",
       "last_seen_in_stock_at": "2026-11-18T17:26:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 9h (since 2026-11-21 12:47 UTC)",
-      "days_oos": 16.4,
+      "duration_label": "19d 21h (since 2026-11-21 12:47 UTC)",
+      "days_oos": 19.9,
       "price_note": "Discounted -10% (was £45.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 40.5,
@@ -86,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-21T12:47:05+00:00",
       "last_seen_in_stock_at": "2026-11-18T17:26:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 9h (since 2026-11-21 12:47 UTC)",
-      "days_oos": 16.4,
+      "duration_label": "19d 21h (since 2026-11-21 12:47 UTC)",
+      "days_oos": 19.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.0,
@@ -118,12 +230,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T23:23:45+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-12-07T22:00:15+00:00",
       "last_seen_in_stock_at": "2026-12-04T23:23:45+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-07 22:00 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 12h (since 2026-12-07 22:00 UTC)",
+      "days_oos": 3.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.0,
@@ -146,12 +258,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-27T14:00:10+00:00",
       "last_seen_in_stock_at": "2026-11-24T14:55:59+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 8h (since 2026-11-27 14:00 UTC)",
-      "days_oos": 10.3,
+      "duration_label": "13d 20h (since 2026-11-27 14:00 UTC)",
+      "days_oos": 13.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 14.0,
@@ -174,12 +286,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-24T14:55:59+00:00",
       "last_seen_in_stock_at": "2026-11-21T12:47:05+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 7h (since 2026-11-24 14:55 UTC)",
-      "days_oos": 13.3,
+      "duration_label": "16d 19h (since 2026-11-24 14:55 UTC)",
+      "days_oos": 16.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 18.0,
@@ -202,12 +314,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-30T08:27:26+00:00",
       "last_seen_in_stock_at": "2026-11-27T14:00:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 13h (since 2026-11-30 08:27 UTC)",
-      "days_oos": 7.6,
+      "duration_label": "11d 1h (since 2026-11-30 08:27 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 14.0,
@@ -230,12 +342,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-30T08:27:26+00:00",
       "last_seen_in_stock_at": "2026-11-27T14:00:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 13h (since 2026-11-30 08:27 UTC)",
-      "days_oos": 7.6,
+      "duration_label": "11d 1h (since 2026-11-30 08:27 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.0,
@@ -243,6 +355,34 @@
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
+    },
+    {
+      "sku_key": "uk.theinkeylist.com::the-inkey-list::retinol-eye-cream::33619378733191",
+      "domain": "uk.theinkeylist.com",
+      "brand": "The INKEY List",
+      "product_title": "Retinol Eye Cream",
+      "variant_title": "Standard",
+      "normalized_product_key": "retinol_eye_cream",
+      "product_url": "https://uk.theinkeylist.com/products/retinol-eye-cream",
+      "sku_code": "IF022KE",
+      "current_price": 13.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 13.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:38:11+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
+      "first_seen_oos_at": "2026-12-11T10:23:15+00:00",
+      "last_seen_in_stock_at": "2026-12-07T22:00:15+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-11 10:23 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 13.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::tranexamic-acid-serum::33619405111431",
@@ -260,12 +400,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-12-04T23:23:45+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 22h (since 2026-12-04 23:23 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 11h (since 2026-12-04 23:23 UTC)",
+      "days_oos": 6.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.0,
@@ -275,7 +415,120 @@
       ]
     }
   ],
-  "retail_out_of_stock_alerts": [],
+  "retail_out_of_stock_alerts": [
+    {
+      "sku_key": "spacenk.com::the-inkey-list::clearer-skin-starts-here-set-MUK200054988",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Clearer Skin Starts Here Set",
+      "variant_title": "Standard",
+      "normalized_product_key": "clearer_skin_starts_here_set",
+      "product_url": "https://www.spacenk.com/uk/brands/t/the-inkey-list/clearer-skin-starts-here-set-MUK200054988.html",
+      "sku_code": "clearer-skin-starts-here-set-MUK200054988",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-12-04T23:25:22+00:00",
+      "last_seen_in_stock_at": "2026-11-30T08:29:06+00:00",
+      "silent_removed_at": null,
+      "duration_label": "6d 10h (since 2026-12-04 23:25 UTC)",
+      "days_oos": 6.5,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::pha-toner-MUK200055196",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "PHA Toner",
+      "variant_title": "Standard",
+      "normalized_product_key": "pha_toner",
+      "product_url": "https://www.spacenk.com/uk/skincare/toner/toners/pha-toner-MUK200055196.html",
+      "sku_code": "pha-toner-MUK200055196",
+      "current_price": 14.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-11-21T12:48:47+00:00",
+      "last_seen_in_stock_at": "2026-11-18T17:28:09+00:00",
+      "silent_removed_at": null,
+      "duration_label": "19d 21h (since 2026-11-21 12:48 UTC)",
+      "days_oos": 19.9,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 14.0,
+      "diagnosis": "⚠️ FACTORY SHORTAGE (Also OOS on DTC)",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::retinol-serum-MUK200055214",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Retinol Serum",
+      "variant_title": "Standard",
+      "normalized_product_key": "retinol_serum",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/retinol-serum-MUK200055214.html",
+      "sku_code": "retinol-serum-MUK200055214",
+      "current_price": 9.8,
+      "compare_at_price": 14.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "47d 19h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 47.8,
+      "price_note": "Discounted -30% (was £14.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::you-need-to-build-barriers-MUK200057280",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "You Need to Build Barriers",
+      "variant_title": "Standard",
+      "normalized_product_key": "you_need_to_build_barriers",
+      "product_url": "https://www.spacenk.com/uk/skincare/skincare-set/you-need-to-build-barriers-MUK200057280.html",
+      "sku_code": "you-need-to-build-barriers-MUK200057280",
+      "current_price": 30.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 30.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-11T10:24:53+00:00",
+      "first_seen_oos_at": "2026-11-18T17:28:09+00:00",
+      "last_seen_in_stock_at": "2026-11-15T21:09:57+00:00",
+      "silent_removed_at": null,
+      "duration_label": "22d 16h (since 2026-11-18 17:28 UTC)",
+      "days_oos": 22.7,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    }
+  ],
   "dtc_out_of_stock": [
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::eleanors-discount-test-product::46066869960867",
@@ -293,12 +546,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-30T20:55:46+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-10-30T20:55:46+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "38d 1h (since 2026-10-30 20:55 UTC)",
-      "days_oos": 38.0,
+      "duration_label": "41d 13h (since 2026-10-30 20:55 UTC)",
+      "days_oos": 41.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.0,
@@ -321,12 +574,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-21T12:47:05+00:00",
       "last_seen_in_stock_at": "2026-11-18T17:26:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 9h (since 2026-11-21 12:47 UTC)",
-      "days_oos": 16.4,
+      "duration_label": "19d 21h (since 2026-11-21 12:47 UTC)",
+      "days_oos": 19.9,
       "price_note": "Discounted -10% (was £45.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 40.5,
@@ -349,12 +602,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-21T12:47:05+00:00",
       "last_seen_in_stock_at": "2026-11-18T17:26:22+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 9h (since 2026-11-21 12:47 UTC)",
-      "days_oos": 16.4,
+      "duration_label": "19d 21h (since 2026-11-21 12:47 UTC)",
+      "days_oos": 19.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.0,
@@ -381,12 +634,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T23:23:45+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-12-07T22:00:15+00:00",
       "last_seen_in_stock_at": "2026-12-04T23:23:45+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-07 22:00 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 12h (since 2026-12-07 22:00 UTC)",
+      "days_oos": 3.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.0,
@@ -409,12 +662,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-27T14:00:10+00:00",
       "last_seen_in_stock_at": "2026-11-24T14:55:59+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 8h (since 2026-11-27 14:00 UTC)",
-      "days_oos": 10.3,
+      "duration_label": "13d 20h (since 2026-11-27 14:00 UTC)",
+      "days_oos": 13.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 14.0,
@@ -437,12 +690,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-24T14:55:59+00:00",
       "last_seen_in_stock_at": "2026-11-21T12:47:05+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 7h (since 2026-11-24 14:55 UTC)",
-      "days_oos": 13.3,
+      "duration_label": "16d 19h (since 2026-11-24 14:55 UTC)",
+      "days_oos": 16.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 18.0,
@@ -465,12 +718,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-30T08:27:26+00:00",
       "last_seen_in_stock_at": "2026-11-27T14:00:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 13h (since 2026-11-30 08:27 UTC)",
-      "days_oos": 7.6,
+      "duration_label": "11d 1h (since 2026-11-30 08:27 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 14.0,
@@ -493,12 +746,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-11-30T08:27:26+00:00",
       "last_seen_in_stock_at": "2026-11-27T14:00:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 13h (since 2026-11-30 08:27 UTC)",
-      "days_oos": 7.6,
+      "duration_label": "11d 1h (since 2026-11-30 08:27 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 15.0,
@@ -506,6 +759,34 @@
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
+    },
+    {
+      "sku_key": "uk.theinkeylist.com::the-inkey-list::retinol-eye-cream::33619378733191",
+      "domain": "uk.theinkeylist.com",
+      "brand": "The INKEY List",
+      "product_title": "Retinol Eye Cream",
+      "variant_title": "Standard",
+      "normalized_product_key": "retinol_eye_cream",
+      "product_url": "https://uk.theinkeylist.com/products/retinol-eye-cream",
+      "sku_code": "IF022KE",
+      "current_price": 13.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 13.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T15:38:11+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
+      "first_seen_oos_at": "2026-12-11T10:23:15+00:00",
+      "last_seen_in_stock_at": "2026-12-07T22:00:15+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-11 10:23 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 13.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::tranexamic-acid-serum::33619405111431",
@@ -523,12 +804,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:38:11+00:00",
-      "last_seen_at": "2026-12-07T22:00:15+00:00",
+      "last_seen_at": "2026-12-11T10:23:15+00:00",
       "first_seen_oos_at": "2026-12-04T23:23:45+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "2d 22h (since 2026-12-04 23:23 UTC)",
-      "days_oos": 2.9,
+      "duration_label": "6d 11h (since 2026-12-04 23:23 UTC)",
+      "days_oos": 6.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 17.0,
@@ -539,26 +820,6 @@
     }
   ],
   "hero_benchmarks": [
-    {
-      "normalized_key": "15_vitamin_c_egf_serum",
-      "product_family": "15% Vitamin C + EGF Serum",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 16.0,
-      "stores_carrying": 3,
-      "total_stores": 4,
-      "penetration_pct": 75,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com"
-      ],
-      "undercut_alerts": []
-    },
     {
       "normalized_key": "advanced_retinal_serum",
       "product_family": "The INKEY List Advanced Retinal Serum 15ml",
@@ -604,26 +865,6 @@
       "product_family": "Bio-Active Ceramide Neck Stick",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 15.0,
-      "stores_carrying": 3,
-      "total_stores": 4,
-      "penetration_pct": 75,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "boots.com"
-      ],
-      "undercut_alerts": []
-    },
-    {
-      "normalized_key": "caffeine_eye_cream",
-      "product_family": "Caffeine Eye Cream",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 12.0,
       "stores_carrying": 3,
       "total_stores": 4,
       "penetration_pct": 75,
@@ -860,8 +1101,8 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "360_skin_clearing_serum",
-      "product_family": "360° Skin Clearing Serum",
+      "normalized_key": "15_vitamin_c_egf_serum",
+      "product_family": "15% Vitamin C + EGF Serum",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 16.0,
       "stores_carrying": 2,
@@ -869,21 +1110,21 @@
       "penetration_pct": 50,
       "is_hero": true,
       "in_stock_in": [
-        "lookfantastic.com",
-        "spacenk.com"
+        "cultbeauty.co.uk",
+        "lookfantastic.com"
       ],
       "oos_in": [],
       "missing_in": [
         "boots.com",
-        "cultbeauty.co.uk"
+        "spacenk.com"
       ],
       "undercut_alerts": []
     },
     {
-      "normalized_key": "beta_hydroxy_acid_serum",
-      "product_family": "The INKEY List Beta Hydroxy Acid Serum 30ml",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
+      "normalized_key": "360_skin_clearing_serum",
+      "product_family": "360° Skin Clearing Serum",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 16.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -920,22 +1161,22 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "exosome_hydro_glow_complex",
-      "product_family": "The INKEY List Exosome Hydro-Glow Complex 30ml",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
+      "normalized_key": "caffeine_eye_cream",
+      "product_family": "Caffeine Eye Cream",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 12.0,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
       "is_hero": true,
       "in_stock_in": [
         "cultbeauty.co.uk",
-        "spacenk.com"
+        "lookfantastic.com"
       ],
       "oos_in": [],
       "missing_in": [
         "boots.com",
-        "lookfantastic.com"
+        "spacenk.com"
       ],
       "undercut_alerts": []
     },
@@ -960,8 +1201,8 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "glycolic_acid_toner",
-      "product_family": "Glycolic Acid Toner",
+      "normalized_key": "glycolic_acid_exfoliating_scalp_scrub",
+      "product_family": "Glycolic Acid Exfoliating Scalp Scrub",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.0,
       "stores_carrying": 2,
@@ -980,10 +1221,10 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "hyaluronic_acid_serum_supersize",
-      "product_family": "Supersize Hyaluronic Acid Serum - 100ml",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 28.0,
+      "normalized_key": "hydro_surge_dewy_face_mist_75ml",
+      "product_family": "The INKEY List Hydro-Surge Dewy Face Mist 75ml",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
       "stores_carrying": 2,
       "total_stores": 4,
       "penetration_pct": 50,
@@ -1160,7 +1401,7 @@
       "last_seen_at": "2026-11-24T14:56:42+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:56:42+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-beta-hydroxy-acid-serum-30ml_12208003",
@@ -1181,7 +1422,7 @@
       "last_seen_at": "2026-11-15T21:09:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T21:09:00+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_beauty-box_the-cult-beauty-advent-calendar-special-edition-worth-over-1-100_17921439",
@@ -1202,7 +1443,7 @@
       "last_seen_at": "2026-10-26T15:39:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:39:06+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml_13228958",
@@ -1223,7 +1464,7 @@
       "last_seen_at": "2026-11-24T14:56:42+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:56:42+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-pha-toner-100ml_12276070",
@@ -1244,7 +1485,7 @@
       "last_seen_at": "2026-11-18T17:27:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:27:03+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-retinol-eye-cream-15ml_12435689",
@@ -1265,7 +1506,7 @@
       "last_seen_at": "2026-11-24T14:56:42+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:56:42+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-succinic-acid-treatment-15ml_12806730",
@@ -1286,7 +1527,7 @@
       "last_seen_at": "2026-11-27T14:00:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T14:00:54+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-tranexamic-acid-serum-30ml_12597298",
@@ -1307,7 +1548,7 @@
       "last_seen_at": "2026-11-30T08:28:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:28:10+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-glycerin-gentle-purifying-cleanser-180ml_17879360",
@@ -1328,7 +1569,7 @@
       "last_seen_at": "2026-11-18T17:27:03+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:27:03+00:00",
-      "silent_removed_at": "2026-12-07T22:00:57+00:00"
+      "silent_removed_at": "2026-12-11T10:23:54+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_beauty-box_the-grooming-advent-calendar-worth-over-469_17691385",
@@ -1349,7 +1590,28 @@
       "last_seen_at": "2026-10-26T15:39:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:39:31+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-beta-hydroxy-acid-serum-30ml_12208003",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "product_title": "The INKEY List Beta Hydroxy Acid Serum 30ml",
+      "variant_title": "30ml",
+      "normalized_product_key": "beta_hydroxy_acid_serum",
+      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-beta-hydroxy-acid-serum-30ml/12208003/",
+      "sku_code": "p_the-inkey-list-beta-hydroxy-acid-serum-30ml_12208003",
+      "current_price": 12.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:39:31+00:00",
+      "last_seen_at": "2026-12-07T22:01:16+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:16+00:00",
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-brighten-i-eye-cream-15ml_12276071",
@@ -1370,49 +1632,49 @@
       "last_seen_at": "2026-11-21T12:48:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:48:10+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml_13228958",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycolic-acid-toner-100ml_14272889",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
-      "product_title": "The INKEY List Glycolic Acid Exfoliating Scalp Scrub 150ml",
-      "variant_title": "150ml",
-      "normalized_product_key": "glycolic_acid_exfoliating_scalp_scrub",
-      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml/13228958/",
-      "sku_code": "p_the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml_13228958",
-      "current_price": 11.2,
-      "compare_at_price": 14.0,
-      "last_in_stock_price": 11.2,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-13T19:53:17+00:00",
-      "last_seen_at": "2026-11-21T12:48:10+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-21T12:48:10+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-hydro-surge-dewy-face-mist-75ml_16345571",
-      "domain": "lookfantastic.com",
-      "brand": "The INKEY List",
-      "product_title": "The INKEY List Hydro-Surge Dewy Face Mist 75ml",
-      "variant_title": "75ml",
-      "normalized_product_key": "hydro_surge_dewy_face_mist_75ml",
-      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-hydro-surge-dewy-face-mist-75ml/16345571/",
-      "sku_code": "p_the-inkey-list-hydro-surge-dewy-face-mist-75ml_16345571",
-      "current_price": 9.0,
-      "compare_at_price": 12.0,
-      "last_in_stock_price": 9.0,
+      "product_title": "The INKEY List Glycolic Acid Toner 100ml",
+      "variant_title": "100ml",
+      "normalized_product_key": "glycolic_acid_toner",
+      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-glycolic-acid-toner-100ml/14272889/",
+      "sku_code": "p_the-inkey-list-glycolic-acid-toner-100ml_14272889",
+      "current_price": 14.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 14.0,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-26T15:39:31+00:00",
-      "last_seen_at": "2026-11-24T14:57:01+00:00",
+      "last_seen_at": "2026-12-07T22:01:16+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-24T14:57:01+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "last_seen_in_stock_at": "2026-12-07T22:01:16+00:00",
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-oat-balm-cleanser-50ml_17753631",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "product_title": "The INKEY List Oat Makeup Removing Cleansing Balm 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "oat_makeup_removing_cleansing_balm",
+      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-oat-balm-cleanser-50ml/17753631/",
+      "sku_code": "p_the-inkey-list-oat-balm-cleanser-50ml_17753631",
+      "current_price": 8.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 8.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:39:31+00:00",
+      "last_seen_at": "2026-12-07T22:01:16+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:16+00:00",
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-pha-exfoliating-and-hydrating-body-water-cream-150ml_15209895",
@@ -1433,7 +1695,7 @@
       "last_seen_at": "2026-11-10T21:52:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-10T21:52:30+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-pha-toner-100ml_12276070",
@@ -1454,28 +1716,7 @@
       "last_seen_at": "2026-11-18T17:27:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:27:25+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-polyglutamic-acid-dewy-sunscreen-spf30-50ml_14289955",
-      "domain": "lookfantastic.com",
-      "brand": "The INKEY List",
-      "product_title": "The INKEY List Polyglutamic Acid Dewy Sunscreen SPF30 50ml",
-      "variant_title": "50ml",
-      "normalized_product_key": "polyglutamic_acid_dewy_sunscreen_spf30",
-      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-polyglutamic-acid-dewy-sunscreen-spf30-50ml/14289955/",
-      "sku_code": "p_the-inkey-list-polyglutamic-acid-dewy-sunscreen-spf30-50ml_14289955",
-      "current_price": 15.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 15.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-21T12:48:10+00:00",
-      "last_seen_at": "2026-11-21T12:48:10+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-21T12:48:10+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-polyglutamic-acid-serum-30ml_12211787",
@@ -1496,7 +1737,7 @@
       "last_seen_at": "2026-11-24T14:57:01+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:57:01+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-retinol-eye-cream-15ml_12435689",
@@ -1517,7 +1758,7 @@
       "last_seen_at": "2026-11-24T14:57:01+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:57:01+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-succinic-acid-treatment-15ml_12806730",
@@ -1538,7 +1779,28 @@
       "last_seen_at": "2026-11-21T12:48:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:48:10+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-supersize-hyaluronic-acid-serum-100ml_14199575",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "product_title": "The INKEY List Supersize Hyaluronic Acid Serum 100ml (Worth £26.63)",
+      "variant_title": "100ml",
+      "normalized_product_key": "hyaluronic_acid_serum_supersize",
+      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-supersize-hyaluronic-acid-serum-100ml/14199575/",
+      "sku_code": "p_the-inkey-list-supersize-hyaluronic-acid-serum-100ml_14199575",
+      "current_price": 28.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 28.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-21T12:48:10+00:00",
+      "last_seen_at": "2026-12-07T22:01:16+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:16+00:00",
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-tranexamic-acid-serum-30ml_12597298",
@@ -1559,7 +1821,7 @@
       "last_seen_at": "2026-11-30T08:28:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:28:28+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-tripeptide-plumping-lip-balm-clear_14895554",
@@ -1580,28 +1842,7 @@
       "last_seen_at": "2026-11-18T17:27:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:27:25+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-biome-balancing-moisturizer-50ml_17879359",
-      "domain": "lookfantastic.com",
-      "brand": "The INKEY List",
-      "product_title": "The Inkey List Biome Balancing Moisturizer 50ml",
-      "variant_title": "50ml",
-      "normalized_product_key": "biome_balancing_moisturizer",
-      "product_url": "https://www.lookfantastic.com/p/the-inkey-list-biome-balancing-moisturizer-50ml/17879359/",
-      "sku_code": "p_the-inkey-list-biome-balancing-moisturizer-50ml_17879359",
-      "current_price": 12.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 12.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-13T19:53:17+00:00",
-      "last_seen_at": "2026-11-18T17:27:25+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-18T17:27:25+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycerin-gentle-purifying-cleanser-180ml_17879360",
@@ -1622,28 +1863,70 @@
       "last_seen_at": "2026-11-18T17:27:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:27:25+00:00",
-      "silent_removed_at": "2026-12-07T22:01:16+00:00"
+      "silent_removed_at": "2026-12-11T10:24:14+00:00"
     },
     {
-      "sku_key": "spacenk.com::the-inkey-list::clearer-skin-starts-here-set-MUK200054988",
+      "sku_key": "spacenk.com::the-inkey-list::15-vitamin-c-egf-serum-MUK200054959",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
-      "product_title": "Clearer Skin Starts Here Set",
+      "product_title": "15% Vitamin C + EGF Serum",
       "variant_title": "Standard",
-      "normalized_product_key": "clearer_skin_starts_here_set",
-      "product_url": "https://www.spacenk.com/uk/brands/t/the-inkey-list/clearer-skin-starts-here-set-MUK200054988.html",
-      "sku_code": "clearer-skin-starts-here-set-MUK200054988",
-      "current_price": 20.0,
+      "normalized_product_key": "15_vitamin_c_egf_serum",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/15-vitamin-c-egf-serum-MUK200054959.html",
+      "sku_code": "15-vitamin-c-egf-serum-MUK200054959",
+      "current_price": 16.0,
       "compare_at_price": null,
-      "last_in_stock_price": 14.0,
+      "last_in_stock_price": 16.0,
       "currency": "GBP",
-      "is_available": 0,
+      "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-26T15:40:04+00:00",
-      "last_seen_at": "2026-12-04T23:25:22+00:00",
-      "first_seen_oos_at": "2026-12-04T23:25:22+00:00",
-      "last_seen_in_stock_at": "2026-11-30T08:29:06+00:00",
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "last_seen_at": "2026-12-07T22:01:55+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:55+00:00",
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::bio-active-ceramide-repairing-and-plumping-moisturiser-MUK200054962",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Bio-Active Ceramide Repairing and Plumping Moisturiser",
+      "variant_title": "Standard",
+      "normalized_product_key": "bio_active_ceramide_repairing_plumping_moisturiser",
+      "product_url": "https://www.spacenk.com/uk/skincare/moisturisers/day-moisturiser/bio-active-ceramide-repairing-and-plumping-moisturiser-MUK200054962.html",
+      "sku_code": "bio-active-ceramide-repairing-and-plumping-moisturiser-MUK200054962",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 20.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-07T22:01:55+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:55+00:00",
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::caffeine-eye-cream-MUK200054985",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Caffeine Eye Cream",
+      "variant_title": "Standard",
+      "normalized_product_key": "caffeine_eye_cream",
+      "product_url": "https://www.spacenk.com/uk/skincare/eyecare/eye-treatment/caffeine-eye-cream-MUK200054985.html",
+      "sku_code": "caffeine-eye-cream-MUK200054985",
+      "current_price": 12.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-07T22:01:55+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:55+00:00",
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::collagen-peptide-serum-MUK200054989",
@@ -1664,7 +1947,28 @@
       "last_seen_at": "2026-11-30T08:29:06+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::the-inkey-list::exosome-hydro-glow-complex-MUK200054991",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "product_title": "Exosome Hydro-Glow Complex",
+      "variant_title": "Standard",
+      "normalized_product_key": "exosome_hydro_glow_complex",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/exosome-hydro-glow-complex-MUK200054991.html",
+      "sku_code": "exosome-hydro-glow-complex-MUK200054991",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 20.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:40:04+00:00",
+      "last_seen_at": "2026-12-07T22:01:55+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:55+00:00",
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::glow-hard-or-go-home-MUK200057281",
@@ -1685,7 +1989,7 @@
       "last_seen_at": "2026-11-30T08:29:06+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::hyaluronic-acid-cleanser-MUK200055102",
@@ -1706,7 +2010,7 @@
       "last_seen_at": "2026-11-30T08:29:06+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::hyaluronic-acid-serum-MUK200055103",
@@ -1727,7 +2031,7 @@
       "last_seen_at": "2026-10-26T15:40:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:40:04+00:00",
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::milk-cleanser-MUK200056641",
@@ -1748,7 +2052,7 @@
       "last_seen_at": "2026-10-26T15:40:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:40:04+00:00",
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::oat-balm-cleanser-MUK200064371",
@@ -1769,28 +2073,7 @@
       "last_seen_at": "2026-10-26T15:40:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:40:04+00:00",
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
-    },
-    {
-      "sku_key": "spacenk.com::the-inkey-list::pha-toner-MUK200055196",
-      "domain": "spacenk.com",
-      "brand": "The INKEY List",
-      "product_title": "PHA Toner",
-      "variant_title": "Standard",
-      "normalized_product_key": "pha_toner",
-      "product_url": "https://www.spacenk.com/uk/skincare/toner/toners/pha-toner-MUK200055196.html",
-      "sku_code": "pha-toner-MUK200055196",
-      "current_price": 14.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 14.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-26T15:40:04+00:00",
-      "last_seen_at": "2026-12-04T23:25:22+00:00",
-      "first_seen_oos_at": "2026-11-21T12:48:47+00:00",
-      "last_seen_in_stock_at": "2026-11-18T17:28:09+00:00",
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::renewed-skin-starts-here-set-MUK200055212",
@@ -1811,28 +2094,28 @@
       "last_seen_at": "2026-11-30T08:29:06+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
-      "sku_key": "spacenk.com::the-inkey-list::retinol-serum-MUK200055214",
+      "sku_key": "spacenk.com::the-inkey-list::retinol-eye-cream-MUK200055213",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
-      "product_title": "Retinol Serum",
+      "product_title": "Retinol Eye Cream",
       "variant_title": "Standard",
-      "normalized_product_key": "retinol_serum",
-      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/retinol-serum-MUK200055214.html",
-      "sku_code": "retinol-serum-MUK200055214",
-      "current_price": 9.8,
-      "compare_at_price": 14.0,
-      "last_in_stock_price": null,
+      "normalized_product_key": "retinol_eye_cream",
+      "product_url": "https://www.spacenk.com/uk/skincare/eyecare/eye-treatment/retinol-eye-cream-MUK200055213.html",
+      "sku_code": "retinol-eye-cream-MUK200055213",
+      "current_price": 13.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 13.0,
       "currency": "GBP",
-      "is_available": 0,
+      "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-26T15:40:04+00:00",
-      "last_seen_at": "2026-12-04T23:25:22+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "last_seen_at": "2026-12-07T22:01:55+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T22:01:55+00:00",
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::supersolutions-10-urea-moisturiser-MUK200055202",
@@ -1853,7 +2136,7 @@
       "last_seen_at": "2026-11-30T08:29:06+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "spacenk.com::the-inkey-list::supersolutions-2-novoretin-blemish-clearing-moisturiser-MUK200054963",
@@ -1874,28 +2157,7 @@
       "last_seen_at": "2026-11-30T08:29:06+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
-    },
-    {
-      "sku_key": "spacenk.com::the-inkey-list::you-need-to-build-barriers-MUK200057280",
-      "domain": "spacenk.com",
-      "brand": "The INKEY List",
-      "product_title": "You Need to Build Barriers",
-      "variant_title": "Standard",
-      "normalized_product_key": "you_need_to_build_barriers",
-      "product_url": "https://www.spacenk.com/uk/skincare/skincare-set/you-need-to-build-barriers-MUK200057280.html",
-      "sku_code": "you-need-to-build-barriers-MUK200057280",
-      "current_price": 30.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 30.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-26T15:40:04+00:00",
-      "last_seen_at": "2026-12-04T23:25:22+00:00",
-      "first_seen_oos_at": "2026-11-18T17:28:09+00:00",
-      "last_seen_in_stock_at": "2026-11-15T21:09:57+00:00",
-      "silent_removed_at": "2026-12-07T22:01:55+00:00"
+      "silent_removed_at": "2026-12-11T10:24:53+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::anti-ageing-duo::42013586161827",
@@ -1916,7 +2178,7 @@
       "last_seen_at": "2026-11-24T14:55:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:55:59+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-bestsellers-skincare-set::67736700747939",
@@ -1937,7 +2199,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-blemish-skincare-set::67737226838179",
@@ -1958,7 +2220,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-glow-skincare-set::67737224773795",
@@ -1979,7 +2241,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-stronger-skin-set::67737226707107",
@@ -2000,7 +2262,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-skin-barrier-repair-set::67737226379427",
@@ -2021,7 +2283,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::caffeine-retinol-eye-cream-duo::43219915309219",
@@ -2042,7 +2304,7 @@
       "last_seen_at": "2026-11-24T14:55:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:55:59+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::hydrating-cleanser-oil-free-moisturiser-duo::45910218113187",
@@ -2063,7 +2325,7 @@
       "last_seen_at": "2026-11-15T21:08:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T21:08:18+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::hyperpigmentation-scar-solution-routine::42881772093603",
@@ -2084,7 +2346,7 @@
       "last_seen_at": "2026-11-15T21:08:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T21:08:18+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::insiders-black-friday-mystery-bundle::67751614840995",
@@ -2105,7 +2367,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::sensitive-blemish-prone-skin-routine::46101460713635",
@@ -2126,7 +2388,7 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:27:26+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     },
     {
       "sku_key": "uk.theinkeylist.com::the-inkey-list::tripeptide-plumping-lip-balm-pink-tint::44391676903587",
@@ -2147,13 +2409,13 @@
       "last_seen_at": "2026-11-30T08:27:26+00:00",
       "first_seen_oos_at": "2026-11-30T08:27:26+00:00",
       "last_seen_in_stock_at": "2026-11-27T14:00:10+00:00",
-      "silent_removed_at": "2026-12-07T22:00:15+00:00"
+      "silent_removed_at": "2026-12-11T10:23:15+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 46308,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50396,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::supersolutions-2-novoretin-blemish-clearing-moisturiser-MUK200054963",
@@ -2165,8 +2427,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:29:06+00:00)"
     },
     {
-      "id": 46307,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50395,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::glow-hard-or-go-home-MUK200057281",
@@ -2178,8 +2440,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:29:06+00:00)"
     },
     {
-      "id": 46306,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50394,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::renewed-skin-starts-here-set-MUK200055212",
@@ -2191,8 +2453,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:29:06+00:00)"
     },
     {
-      "id": 46305,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50393,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::supersolutions-10-urea-moisturiser-MUK200055202",
@@ -2204,21 +2466,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:29:06+00:00)"
     },
     {
-      "id": 46304,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
-      "domain": "spacenk.com",
-      "brand": "The INKEY List",
-      "sku_key": "spacenk.com::the-inkey-list::retinol-serum-MUK200055214",
-      "product_title": "Retinol Serum",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.8,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-04T23:25:22+00:00)"
-    },
-    {
-      "id": 46303,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50392,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::hyaluronic-acid-cleanser-MUK200055102",
@@ -2230,8 +2479,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:29:06+00:00)"
     },
     {
-      "id": 46302,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50391,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::collagen-peptide-serum-MUK200054989",
@@ -2243,8 +2492,34 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:29:06+00:00)"
     },
     {
-      "id": 46301,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50390,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "sku_key": "spacenk.com::the-inkey-list::retinol-eye-cream-MUK200055213",
+      "product_title": "Retinol Eye Cream",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 13.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:55+00:00)"
+    },
+    {
+      "id": 50389,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "sku_key": "spacenk.com::the-inkey-list::exosome-hydro-glow-complex-MUK200054991",
+      "product_title": "Exosome Hydro-Glow Complex",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 20.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:55+00:00)"
+    },
+    {
+      "id": 50388,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::hyaluronic-acid-serum-MUK200055103",
@@ -2256,21 +2531,8 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:40:04+00:00)"
     },
     {
-      "id": 46300,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
-      "domain": "spacenk.com",
-      "brand": "The INKEY List",
-      "sku_key": "spacenk.com::the-inkey-list::pha-toner-MUK200055196",
-      "product_title": "PHA Toner",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 14.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-04T23:25:22+00:00)"
-    },
-    {
-      "id": 46299,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50387,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::milk-cleanser-MUK200056641",
@@ -2282,34 +2544,47 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:40:04+00:00)"
     },
     {
-      "id": 46298,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50386,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
-      "sku_key": "spacenk.com::the-inkey-list::you-need-to-build-barriers-MUK200057280",
-      "product_title": "You Need to Build Barriers",
+      "sku_key": "spacenk.com::the-inkey-list::caffeine-eye-cream-MUK200054985",
+      "product_title": "Caffeine Eye Cream",
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
-      "old_price": 30.0,
+      "old_price": 12.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-04T23:25:22+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:55+00:00)"
     },
     {
-      "id": 46297,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50385,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
-      "sku_key": "spacenk.com::the-inkey-list::clearer-skin-starts-here-set-MUK200054988",
-      "product_title": "Clearer Skin Starts Here Set",
+      "sku_key": "spacenk.com::the-inkey-list::bio-active-ceramide-repairing-and-plumping-moisturiser-MUK200054962",
+      "product_title": "Bio-Active Ceramide Repairing and Plumping Moisturiser",
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 20.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-04T23:25:22+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:55+00:00)"
     },
     {
-      "id": 46296,
-      "occurred_at": "2026-12-07T22:01:55+00:00",
+      "id": 50384,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
+      "domain": "spacenk.com",
+      "brand": "The INKEY List",
+      "sku_key": "spacenk.com::the-inkey-list::15-vitamin-c-egf-serum-MUK200054959",
+      "product_title": "15% Vitamin C + EGF Serum",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 16.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:55+00:00)"
+    },
+    {
+      "id": 50383,
+      "occurred_at": "2026-12-11T10:24:53+00:00",
       "domain": "spacenk.com",
       "brand": "The INKEY List",
       "sku_key": "spacenk.com::the-inkey-list::oat-balm-cleanser-MUK200064371",
@@ -2321,8 +2596,8 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:40:04+00:00)"
     },
     {
-      "id": 46295,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50382,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-succinic-acid-treatment-15ml_12806730",
@@ -2334,8 +2609,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:48:10+00:00)"
     },
     {
-      "id": 46294,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50381,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-brighten-i-eye-cream-15ml_12276071",
@@ -2347,21 +2622,21 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:48:10+00:00)"
     },
     {
-      "id": 46293,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50380,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-polyglutamic-acid-dewy-sunscreen-spf30-50ml_14289955",
-      "product_title": "The INKEY List Polyglutamic Acid Dewy Sunscreen SPF30 50ml",
-      "variant_title": "50ml",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-supersize-hyaluronic-acid-serum-100ml_14199575",
+      "product_title": "The INKEY List Supersize Hyaluronic Acid Serum 100ml (Worth £26.63)",
+      "variant_title": "100ml",
       "event_type": "SILENT_REMOVED",
-      "old_price": 15.0,
+      "old_price": 28.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:48:10+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:16+00:00)"
     },
     {
-      "id": 46292,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50379,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-tripeptide-plumping-lip-balm-clear_14895554",
@@ -2373,34 +2648,8 @@
       "details": "Vanished from storefront (last seen 2026-11-18T17:27:25+00:00)"
     },
     {
-      "id": 46291,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "The INKEY List",
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-biome-balancing-moisturizer-50ml_17879359",
-      "product_title": "The Inkey List Biome Balancing Moisturizer 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 12.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-18T17:27:25+00:00)"
-    },
-    {
-      "id": 46290,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "The INKEY List",
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml_13228958",
-      "product_title": "The INKEY List Glycolic Acid Exfoliating Scalp Scrub 150ml",
-      "variant_title": "150ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 11.2,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:48:10+00:00)"
-    },
-    {
-      "id": 46289,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50378,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycerin-gentle-purifying-cleanser-180ml_17879360",
@@ -2412,8 +2661,21 @@
       "details": "Vanished from storefront (last seen 2026-11-18T17:27:25+00:00)"
     },
     {
-      "id": 46288,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50377,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-beta-hydroxy-acid-serum-30ml_12208003",
+      "product_title": "The INKEY List Beta Hydroxy Acid Serum 30ml",
+      "variant_title": "30ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 12.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:16+00:00)"
+    },
+    {
+      "id": 50376,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-polyglutamic-acid-serum-30ml_12211787",
@@ -2425,8 +2687,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:57:01+00:00)"
     },
     {
-      "id": 46287,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50375,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-retinol-eye-cream-15ml_12435689",
@@ -2438,8 +2700,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:57:01+00:00)"
     },
     {
-      "id": 46286,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50374,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-tranexamic-acid-serum-30ml_12597298",
@@ -2451,8 +2713,21 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:28:28+00:00)"
     },
     {
-      "id": 46285,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50373,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycolic-acid-toner-100ml_14272889",
+      "product_title": "The INKEY List Glycolic Acid Toner 100ml",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 14.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:16+00:00)"
+    },
+    {
+      "id": 50372,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-pha-toner-100ml_12276070",
@@ -2464,8 +2739,8 @@
       "details": "Vanished from storefront (last seen 2026-11-18T17:27:25+00:00)"
     },
     {
-      "id": 46284,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50371,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-pha-exfoliating-and-hydrating-body-water-cream-150ml_15209895",
@@ -2477,21 +2752,21 @@
       "details": "Vanished from storefront (last seen 2026-11-10T21:52:30+00:00)"
     },
     {
-      "id": 46283,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50370,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
-      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-hydro-surge-dewy-face-mist-75ml_16345571",
-      "product_title": "The INKEY List Hydro-Surge Dewy Face Mist 75ml",
-      "variant_title": "75ml",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-oat-balm-cleanser-50ml_17753631",
+      "product_title": "The INKEY List Oat Makeup Removing Cleansing Balm 50ml",
+      "variant_title": "50ml",
       "event_type": "SILENT_REMOVED",
-      "old_price": 9.0,
+      "old_price": 8.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-24T14:57:01+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-07T22:01:16+00:00)"
     },
     {
-      "id": 46282,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50369,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_beauty-box_the-grooming-advent-calendar-worth-over-469_17691385",
@@ -2503,21 +2778,47 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:39:31+00:00)"
     },
     {
-      "id": 46281,
-      "occurred_at": "2026-12-07T22:01:16+00:00",
+      "id": 50368,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-hydro-surge-dewy-face-mist-75ml_16345571",
+      "product_title": "The INKEY List Hydro-Surge Dewy Face Mist 75ml",
+      "variant_title": "75ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 9.0,
+      "new_price": 12.0,
+      "details": "Price changed 9.0 -> 12"
+    },
+    {
+      "id": 50367,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
       "domain": "lookfantastic.com",
       "brand": "The INKEY List",
       "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-caffeine-stimulating-scalp-treatment-150ml_13228956",
       "product_title": "The INKEY List Caffeine Stimulating Scalp Treatment 150ml",
       "variant_title": "150ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 12.75,
-      "new_price": 15.0,
-      "details": "Price changed 12.75 -> 15"
+      "old_price": 15.0,
+      "new_price": 14.25,
+      "details": "Price changed 15.0 -> 14.25"
     },
     {
-      "id": 46280,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50366,
+      "occurred_at": "2026-12-11T10:24:14+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "The INKEY List",
+      "sku_key": "lookfantastic.com::the-inkey-list::p_the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml_13228958",
+      "product_title": "The INKEY List Glycolic Acid Exfoliating Scalp Scrub 150ml",
+      "variant_title": "150ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 11.2,
+      "new_price": 13.3,
+      "details": "Price changed 11.2 -> 13.3"
+    },
+    {
+      "id": 50365,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-glycolic-acid-exfoliating-scalp-scrub-150ml_13228958",
@@ -2529,8 +2830,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:56:42+00:00)"
     },
     {
-      "id": 46279,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50364,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-360-skin-clearing-serum-30ml_17073580",
@@ -2542,8 +2843,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:56:42+00:00)"
     },
     {
-      "id": 46278,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50363,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-beta-hydroxy-acid-serum-30ml_12208003",
@@ -2555,8 +2856,8 @@
       "details": "Vanished from storefront (last seen 2026-11-15T21:09:00+00:00)"
     },
     {
-      "id": 46277,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50362,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-succinic-acid-treatment-15ml_12806730",
@@ -2568,8 +2869,8 @@
       "details": "Vanished from storefront (last seen 2026-11-27T14:00:54+00:00)"
     },
     {
-      "id": 46276,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50361,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-retinol-eye-cream-15ml_12435689",
@@ -2581,8 +2882,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:56:42+00:00)"
     },
     {
-      "id": 46275,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50360,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-tranexamic-acid-serum-30ml_12597298",
@@ -2594,8 +2895,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:28:10+00:00)"
     },
     {
-      "id": 46274,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50359,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-pha-toner-100ml_12276070",
@@ -2607,8 +2908,8 @@
       "details": "Vanished from storefront (last seen 2026-11-18T17:27:03+00:00)"
     },
     {
-      "id": 46273,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50358,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_the-inkey-list-glycerin-gentle-purifying-cleanser-180ml_17879360",
@@ -2620,8 +2921,8 @@
       "details": "Vanished from storefront (last seen 2026-11-18T17:27:03+00:00)"
     },
     {
-      "id": 46272,
-      "occurred_at": "2026-12-07T22:00:57+00:00",
+      "id": 50357,
+      "occurred_at": "2026-12-11T10:23:54+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "The INKEY List",
       "sku_key": "cultbeauty.co.uk::the-inkey-list::p_beauty-box_the-cult-beauty-advent-calendar-special-edition-worth-over-1-100_17921439",
@@ -2633,8 +2934,8 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:39:06+00:00)"
     },
     {
-      "id": 46271,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50356,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::insiders-black-friday-mystery-bundle::67751614840995",
@@ -2646,8 +2947,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
     },
     {
-      "id": 46270,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50355,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-glow-skincare-set::67737224773795",
@@ -2659,8 +2960,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
     },
     {
-      "id": 46269,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50354,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-bestsellers-skincare-set::67736700747939",
@@ -2672,8 +2973,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
     },
     {
-      "id": 46268,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50353,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-blemish-skincare-set::67737226838179",
@@ -2685,8 +2986,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
     },
     {
-      "id": 46267,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50352,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-stronger-skin-set::67737226707107",
@@ -2698,8 +2999,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
     },
     {
-      "id": 46266,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50351,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::black-friday-skin-barrier-repair-set::67737226379427",
@@ -2711,8 +3012,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
     },
     {
-      "id": 46265,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50350,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::anti-ageing-duo::42013586161827",
@@ -2724,8 +3025,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:55:59+00:00)"
     },
     {
-      "id": 46264,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50349,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::hyperpigmentation-scar-solution-routine::42881772093603",
@@ -2737,8 +3038,8 @@
       "details": "Vanished from storefront (last seen 2026-11-15T21:08:18+00:00)"
     },
     {
-      "id": 46263,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50348,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::caffeine-retinol-eye-cream-duo::43219915309219",
@@ -2750,8 +3051,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T14:55:59+00:00)"
     },
     {
-      "id": 46262,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
+      "id": 50347,
+      "occurred_at": "2026-12-11T10:23:15+00:00",
       "domain": "uk.theinkeylist.com",
       "brand": "The INKEY List",
       "sku_key": "uk.theinkeylist.com::the-inkey-list::tripeptide-plumping-lip-balm-pink-tint::44391676903587",
@@ -2761,45 +3062,6 @@
       "old_price": 11.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
-    },
-    {
-      "id": 46261,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
-      "domain": "uk.theinkeylist.com",
-      "brand": "The INKEY List",
-      "sku_key": "uk.theinkeylist.com::the-inkey-list::hydrating-cleanser-oil-free-moisturiser-duo::45910218113187",
-      "product_title": "Hydrating Cleanser & Oil-Free Moisturiser Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 27.55,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-15T21:08:18+00:00)"
-    },
-    {
-      "id": 46260,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
-      "domain": "uk.theinkeylist.com",
-      "brand": "The INKEY List",
-      "sku_key": "uk.theinkeylist.com::the-inkey-list::sensitive-blemish-prone-skin-routine::46101460713635",
-      "product_title": "Sensitive Blemish-Prone Skin Routine",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 45.9,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-30T08:27:26+00:00)"
-    },
-    {
-      "id": 46259,
-      "occurred_at": "2026-12-07T22:00:15+00:00",
-      "domain": "uk.theinkeylist.com",
-      "brand": "The INKEY List",
-      "sku_key": "uk.theinkeylist.com::the-inkey-list::exosome-glow-boosting-mist::67703062036643",
-      "product_title": "Exosome Glow Boosting Mist",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 15.0,
-      "new_price": 15.0,
-      "details": "Transitioned from In Stock to OOS"
     }
   ]
 }

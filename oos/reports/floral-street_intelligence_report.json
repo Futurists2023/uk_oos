@@ -1,17 +1,17 @@
 {
   "brand": "Floral Street",
   "brand_slug": "floral-street",
-  "generated_at": "2026-12-07T08:20:54+00:00",
+  "generated_at": "2026-12-11T10:18:07+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 121,
-    "in_stock_skus_variants": 118,
+    "total_listed_skus_variants": 123,
+    "in_stock_skus_variants": 120,
     "out_of_stock_skus_variants": 3,
     "retail_out_of_stock_variants": 0,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 32
+    "silent_removed_skus": 30
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:14:18+00:00",
-      "last_seen_at": "2026-12-07T08:19:37+00:00",
+      "last_seen_at": "2026-12-11T10:16:41+00:00",
       "first_seen_oos_at": "2026-11-18T07:39:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T15:46:20+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-18 07:39 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "23d 2h (since 2026-11-18 07:39 UTC)",
+      "days_oos": 23.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.0,
@@ -58,19 +58,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:14:18+00:00",
-      "last_seen_at": "2026-12-07T08:19:37+00:00",
+      "last_seen_at": "2026-12-11T10:16:41+00:00",
       "first_seen_oos_at": "2026-10-28T15:14:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:14 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 19h (since 2026-10-28 15:14 UTC)",
+      "days_oos": 43.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.0,
       "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "lookfantastic.com"
-      ]
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "floralstreet.com::floral-street::ylang-ylang-espresso-eau-de-parfum::57993487483267",
@@ -88,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:14:18+00:00",
-      "last_seen_at": "2026-12-07T08:19:37+00:00",
+      "last_seen_at": "2026-12-11T10:16:41+00:00",
       "first_seen_oos_at": "2026-10-28T15:14:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:14 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 19h (since 2026-10-28 15:14 UTC)",
+      "days_oos": 43.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.0,
@@ -121,12 +119,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:14:18+00:00",
-      "last_seen_at": "2026-12-07T08:19:37+00:00",
+      "last_seen_at": "2026-12-11T10:16:41+00:00",
       "first_seen_oos_at": "2026-11-18T07:39:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T15:46:20+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-18 07:39 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "23d 2h (since 2026-11-18 07:39 UTC)",
+      "days_oos": 23.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.0,
@@ -149,19 +147,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:14:18+00:00",
-      "last_seen_at": "2026-12-07T08:19:37+00:00",
+      "last_seen_at": "2026-12-11T10:16:41+00:00",
       "first_seen_oos_at": "2026-10-28T15:14:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:14 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 19h (since 2026-10-28 15:14 UTC)",
+      "days_oos": 43.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.0,
       "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "lookfantastic.com"
-      ]
+      "in_stock_elsewhere": []
     },
     {
       "sku_key": "floralstreet.com::floral-street::ylang-ylang-espresso-eau-de-parfum::57993487483267",
@@ -179,12 +175,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:14:18+00:00",
-      "last_seen_at": "2026-12-07T08:19:37+00:00",
+      "last_seen_at": "2026-12-11T10:16:41+00:00",
       "first_seen_oos_at": "2026-10-28T15:14:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "39d 17h (since 2026-10-28 15:14 UTC)",
-      "days_oos": 39.7,
+      "duration_label": "43d 19h (since 2026-10-28 15:14 UTC)",
+      "days_oos": 43.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.0,
@@ -215,7 +211,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::arizona-bloom-black-lotus-50ml-bundle::43993011683526",
@@ -236,7 +232,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::berry-bloom-candle-limited-edition::44104950939846",
@@ -257,7 +253,7 @@
       "last_seen_at": "2026-10-28T15:14:18+00:00",
       "first_seen_oos_at": "2026-10-28T15:14:18+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::electric-rhubarb-ylang-ylang-espresso-50ml-bundle::43992995987654",
@@ -278,7 +274,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::electric-rhubarb-ylang-ylang-espresso-10ml-bundle::43992987828422",
@@ -299,7 +295,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::iris-goddess-body-cream::4142259208203",
@@ -320,7 +316,7 @@
       "last_seen_at": "2026-10-28T15:14:18+00:00",
       "first_seen_oos_at": "2026-10-28T15:14:18+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::london-poppy-iris-goddess-10ml-bundle::43992970821830",
@@ -341,7 +337,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::london-poppy-iris-goddess-50ml-bundle::43992976163014",
@@ -362,7 +358,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::neon-rose-chypre-sublime-10ml-bundle::43992996577478",
@@ -383,7 +379,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::neon-rose-chypre-sublime-50ml-bundle::43993001787590",
@@ -404,7 +400,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::sunflower-pop-sweet-almond-blossom-10ml-bundle::43992983142598",
@@ -425,7 +421,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::sunflower-pop-sweet-almond-blossom-50ml-bundle::43992986288326",
@@ -446,7 +442,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::wonderland-peony-wild-vanilla-orchid-10ml::43308650037446",
@@ -467,7 +463,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "floralstreet.com::floral-street::wonderland-peony-wild-vanilla-orchid::43483984363718",
@@ -488,28 +484,7 @@
       "last_seen_at": "2026-11-08T06:03:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:03:14+00:00",
-      "silent_removed_at": "2026-12-07T08:19:37+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-5-x-2ml-discovery-set_15311474",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "product_title": "Floral Street 5 x 2ml Discovery Set",
-      "variant_title": "2ml",
-      "normalized_product_key": "5_x_discovery_set",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-5-x-2ml-discovery-set/15311474/",
-      "sku_code": "p_floral-street-5-x-2ml-discovery-set_15311474",
-      "current_price": 11.2,
-      "compare_at_price": 16.0,
-      "last_in_stock_price": 11.2,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:15:03+00:00",
-      "last_seen_at": "2026-11-29T22:47:59+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-29T22:47:59+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:16:41+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-100ml_13278825",
@@ -530,28 +505,7 @@
       "last_seen_at": "2026-11-27T13:54:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-50ml_13278785",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "product_title": "Floral Street Arizona Bloom Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "normalized_product_key": "arizona_bloom_eau_de_parfum",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-arizona-bloom-eau-de-parfum-50ml/13278785/",
-      "sku_code": "p_floral-street-arizona-bloom-eau-de-parfum-50ml_13278785",
-      "current_price": 54.6,
-      "compare_at_price": 78.0,
-      "last_in_stock_price": 54.6,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:15:03+00:00",
-      "last_seen_at": "2026-11-27T13:54:27+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-layering-bundle_17887207",
@@ -572,7 +526,7 @@
       "last_seen_at": "2026-11-13T12:18:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-13T12:18:49+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-black-lotus-eau-de-parfum-10ml_13278795",
@@ -593,7 +547,7 @@
       "last_seen_at": "2026-11-10T12:48:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-10T12:48:29+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-black-lotus-eau-de-parfum-50ml_13278777",
@@ -614,7 +568,28 @@
       "last_seen_at": "2026-11-27T13:54:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-chypre-sublime-eau-de-parfum-10ml_13278806",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "product_title": "Floral Street Chypre Sublime Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "normalized_product_key": "chypre_sublime_eau_de_parfum",
+      "product_url": "https://www.lookfantastic.com/p/floral-street-chypre-sublime-eau-de-parfum-10ml/13278806/",
+      "sku_code": "p_floral-street-chypre-sublime-eau-de-parfum-10ml_13278806",
+      "current_price": 23.2,
+      "compare_at_price": 29.0,
+      "last_in_stock_price": 23.2,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-04T23:17:57+00:00",
+      "last_seen_at": "2026-12-07T08:20:20+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:20:20+00:00",
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-100ml_13278809",
@@ -635,7 +610,7 @@
       "last_seen_at": "2026-11-04T00:39:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-04T00:39:14+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-10ml_13278801",
@@ -656,7 +631,7 @@
       "last_seen_at": "2026-11-29T22:47:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:47:59+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-50ml_13278779",
@@ -677,7 +652,7 @@
       "last_seen_at": "2026-11-27T13:54:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-london-poppy-eau-de-parfum-10ml_13278793",
@@ -698,7 +673,70 @@
       "last_seen_at": "2026-11-29T22:47:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:47:59+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-neon-rose-eau-de-parfum-100ml_13278813",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "product_title": "Floral Street Neon Rose Eau de Parfum 100ml",
+      "variant_title": "100ml",
+      "normalized_product_key": "neon_rose_eau_de_parfum",
+      "product_url": "https://www.lookfantastic.com/p/floral-street-neon-rose-eau-de-parfum-100ml/13278813/",
+      "sku_code": "p_floral-street-neon-rose-eau-de-parfum-100ml_13278813",
+      "current_price": 92.0,
+      "compare_at_price": 115.0,
+      "last_in_stock_price": 92.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-24T03:01:01+00:00",
+      "last_seen_at": "2026-12-07T08:20:20+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:20:20+00:00",
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-neon-rose-eau-de-parfum-10ml_13278802",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "product_title": "Floral Street Neon Rose Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "normalized_product_key": "neon_rose_eau_de_parfum",
+      "product_url": "https://www.lookfantastic.com/p/floral-street-neon-rose-eau-de-parfum-10ml/13278802/",
+      "sku_code": "p_floral-street-neon-rose-eau-de-parfum-10ml_13278802",
+      "current_price": 23.2,
+      "compare_at_price": 29.0,
+      "last_in_stock_price": 23.2,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T15:15:03+00:00",
+      "last_seen_at": "2026-12-07T08:20:20+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:20:20+00:00",
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-neon-rose-eau-de-parfum-50ml_13278783",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "product_title": "Floral Street Neon Rose Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "neon_rose_eau_de_parfum",
+      "product_url": "https://www.lookfantastic.com/p/floral-street-neon-rose-eau-de-parfum-50ml/13278783/",
+      "sku_code": "p_floral-street-neon-rose-eau-de-parfum-50ml_13278783",
+      "current_price": 62.4,
+      "compare_at_price": 78.0,
+      "last_in_stock_price": 62.4,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-21T12:41:30+00:00",
+      "last_seen_at": "2026-12-07T08:20:20+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-07T08:20:20+00:00",
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-10ml_13278848",
@@ -719,28 +757,7 @@
       "last_seen_at": "2026-11-27T13:54:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-50ml_13278846",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "product_title": "Floral Street Sunflower Pop Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "normalized_product_key": "sunflower_pop_eau_de_parfum",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-sunflower-pop-eau-de-parfum-50ml/13278846/",
-      "sku_code": "p_floral-street-sunflower-pop-eau-de-parfum-50ml_13278846",
-      "current_price": 54.6,
-      "compare_at_price": 78.0,
-      "last_in_stock_price": 54.6,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:15:03+00:00",
-      "last_seen_at": "2026-11-29T22:47:59+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-29T22:47:59+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-100ml_14880535",
@@ -761,7 +778,7 @@
       "last_seen_at": "2026-11-27T13:54:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-10ml_14880533",
@@ -782,97 +799,86 @@
       "last_seen_at": "2026-11-27T13:54:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:54:27+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     },
     {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-50ml_14880534",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-ylang-ylang-espresso-eau-de-parfum-10ml_13278807",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
-      "product_title": "Floral Street Sweet Almond Blossom Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "normalized_product_key": "sweet_almond_blossom_eau_de_parfum",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-sweet-almond-blossom-eau-de-parfum-50ml/14880534/",
-      "sku_code": "p_floral-street-sweet-almond-blossom-eau-de-parfum-50ml_14880534",
-      "current_price": 62.4,
-      "compare_at_price": 78.0,
-      "last_in_stock_price": 62.4,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:15:03+00:00",
-      "last_seen_at": "2026-12-04T23:17:57+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-04T23:17:57+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-10ml_13278799",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "product_title": "Floral Street Wonderland Peony Eau de Parfum 10ml",
+      "product_title": "Floral Street Ylang Ylang Espresso Eau de Parfum 10ml",
       "variant_title": "10ml",
-      "normalized_product_key": "wonderland_peony_eau_de_parfum",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-wonderland-peony-eau-de-parfum-10ml/13278799/",
-      "sku_code": "p_floral-street-wonderland-peony-eau-de-parfum-10ml_13278799",
-      "current_price": 20.3,
-      "compare_at_price": 29.0,
-      "last_in_stock_price": 20.3,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:15:03+00:00",
-      "last_seen_at": "2026-11-29T22:47:59+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-29T22:47:59+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-50ml_13278788",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "product_title": "Floral Street Wonderland Peony Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "normalized_product_key": "wonderland_peony_eau_de_parfum",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-wonderland-peony-eau-de-parfum-50ml/13278788/",
-      "sku_code": "p_floral-street-wonderland-peony-eau-de-parfum-50ml_13278788",
-      "current_price": 54.6,
-      "compare_at_price": 78.0,
-      "last_in_stock_price": 54.6,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:15:03+00:00",
-      "last_seen_at": "2026-11-29T22:47:59+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-29T22:47:59+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-ylang-ylang-espresso-eau-de-parfum-50ml_13278790",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "product_title": "Floral Street Ylang Ylang Espresso Eau de Parfum 50ml",
-      "variant_title": "50ml",
       "normalized_product_key": "ylang_ylang_espresso_eau_de_parfum",
-      "product_url": "https://www.lookfantastic.com/p/floral-street-ylang-ylang-espresso-eau-de-parfum-50ml/13278790/",
-      "sku_code": "p_floral-street-ylang-ylang-espresso-eau-de-parfum-50ml_13278790",
-      "current_price": 62.4,
-      "compare_at_price": 78.0,
-      "last_in_stock_price": 62.4,
+      "product_url": "https://www.lookfantastic.com/p/floral-street-ylang-ylang-espresso-eau-de-parfum-10ml/13278807/",
+      "sku_code": "p_floral-street-ylang-ylang-espresso-eau-de-parfum-10ml_13278807",
+      "current_price": 23.2,
+      "compare_at_price": 29.0,
+      "last_in_stock_price": 23.2,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
-      "first_seen_at": "2026-10-30T20:49:42+00:00",
-      "last_seen_at": "2026-11-13T12:18:49+00:00",
+      "first_seen_at": "2026-11-13T12:18:49+00:00",
+      "last_seen_at": "2026-12-07T08:20:20+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-13T12:18:49+00:00",
-      "silent_removed_at": "2026-12-07T08:20:20+00:00"
+      "last_seen_in_stock_at": "2026-12-07T08:20:20+00:00",
+      "silent_removed_at": "2026-12-11T10:17:29+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 45912,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49936,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-chypre-sublime-eau-de-parfum-10ml_13278806",
+      "product_title": "Floral Street Chypre Sublime Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 23.2,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T08:20:20+00:00)"
+    },
+    {
+      "id": 49935,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-neon-rose-eau-de-parfum-100ml_13278813",
+      "product_title": "Floral Street Neon Rose Eau de Parfum 100ml",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 92.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T08:20:20+00:00)"
+    },
+    {
+      "id": 49934,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-neon-rose-eau-de-parfum-50ml_13278783",
+      "product_title": "Floral Street Neon Rose Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 62.4,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T08:20:20+00:00)"
+    },
+    {
+      "id": 49933,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-ylang-ylang-espresso-eau-de-parfum-10ml_13278807",
+      "product_title": "Floral Street Ylang Ylang Espresso Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 23.2,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T08:20:20+00:00)"
+    },
+    {
+      "id": 49932,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-black-lotus-eau-de-parfum-10ml_13278795",
@@ -884,8 +890,8 @@
       "details": "Vanished from storefront (last seen 2026-11-10T12:48:29+00:00)"
     },
     {
-      "id": 45911,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49931,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-london-poppy-eau-de-parfum-10ml_13278793",
@@ -897,8 +903,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
     },
     {
-      "id": 45910,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49930,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-black-lotus-eau-de-parfum-50ml_13278777",
@@ -910,8 +916,8 @@
       "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
     },
     {
-      "id": 45909,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49929,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-10ml_13278848",
@@ -923,21 +929,8 @@
       "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
     },
     {
-      "id": 45908,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-ylang-ylang-espresso-eau-de-parfum-50ml_13278790",
-      "product_title": "Floral Street Ylang Ylang Espresso Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 62.4,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-13T12:18:49+00:00)"
-    },
-    {
-      "id": 45907,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49928,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-100ml_14880535",
@@ -949,8 +942,8 @@
       "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
     },
     {
-      "id": 45906,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49927,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-10ml_14880533",
@@ -962,21 +955,8 @@
       "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
     },
     {
-      "id": 45905,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-50ml_13278846",
-      "product_title": "Floral Street Sunflower Pop Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 45904,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49926,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-100ml_13278825",
@@ -988,8 +968,21 @@
       "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
     },
     {
-      "id": 45903,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49925,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-neon-rose-eau-de-parfum-10ml_13278802",
+      "product_title": "Floral Street Neon Rose Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 23.2,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-07T08:20:20+00:00)"
+    },
+    {
+      "id": 49924,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-100ml_13278809",
@@ -1001,8 +994,8 @@
       "details": "Vanished from storefront (last seen 2026-11-04T00:39:14+00:00)"
     },
     {
-      "id": 45902,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49923,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-50ml_13278779",
@@ -1014,8 +1007,8 @@
       "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
     },
     {
-      "id": 45901,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49922,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-10ml_13278801",
@@ -1027,60 +1020,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
     },
     {
-      "id": 45900,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-10ml_13278799",
-      "product_title": "Floral Street Wonderland Peony Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 20.3,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 45899,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-50ml_14880534",
-      "product_title": "Floral Street Sweet Almond Blossom Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 62.4,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-04T23:17:57+00:00)"
-    },
-    {
-      "id": 45898,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-50ml_13278785",
-      "product_title": "Floral Street Arizona Bloom Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 45897,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-50ml_13278788",
-      "product_title": "Floral Street Wonderland Peony Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 45896,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49921,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-layering-bundle_17887207",
@@ -1092,21 +1033,320 @@
       "details": "Vanished from storefront (last seen 2026-11-13T12:18:49+00:00)"
     },
     {
-      "id": 45895,
-      "occurred_at": "2026-12-07T08:20:20+00:00",
+      "id": 49920,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-ylang-ylang-espresso-eau-de-parfum-50ml_13278790",
+      "product_title": "Floral Street Ylang Ylang Espresso Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 62.4,
+      "new_price": 58.5,
+      "details": "Price changed 62.4 -> 58.5"
+    },
+    {
+      "id": 49919,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-10ml_13278799",
+      "product_title": "Floral Street Wonderland Peony Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 20.3,
+      "new_price": 21.75,
+      "details": "Price changed 20.3 -> 21.75"
+    },
+    {
+      "id": 49918,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-london-poppy-eau-de-parfum-100ml_13278815",
+      "product_title": "Floral Street London Poppy Eau de Parfum 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 92.0,
+      "new_price": 86.25,
+      "details": "Price changed 92.0 -> 86.25"
+    },
+    {
+      "id": 49917,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-chypre-sublime-eau-de-parfum-50ml_13278786",
+      "product_title": "Floral Street Chypre Sublime Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 62.4,
+      "new_price": 58.5,
+      "details": "Price changed 62.4 -> 58.5"
+    },
+    {
+      "id": 49916,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-enchanted-masquerade-eau-de-parfum-100ml_17921137",
+      "product_title": "Floral Street Enchanted Masquerade Eau de Parfum 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 92.0,
+      "new_price": 86.25,
+      "details": "Price changed 92.0 -> 86.25"
+    },
+    {
+      "id": 49915,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-50ml_13278846",
+      "product_title": "Floral Street Sunflower Pop Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 54.6,
+      "new_price": 58.5,
+      "details": "Price changed 54.6 -> 58.5"
+    },
+    {
+      "id": 49914,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-enchanted-masquerade-eau-de-parfum-10ml_17664892",
+      "product_title": "Floral Street Enchanted Masquerade Eau de Parfum for Bridgerton 10ml",
+      "variant_title": "10ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 23.2,
+      "new_price": 21.75,
+      "details": "Price changed 23.2 -> 21.75"
+    },
+    {
+      "id": 49913,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-50ml_14880534",
+      "product_title": "Floral Street Sweet Almond Blossom Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 62.4,
+      "new_price": 58.5,
+      "details": "Price changed 62.4 -> 58.5"
+    },
+    {
+      "id": 49912,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-50ml_13278785",
+      "product_title": "Floral Street Arizona Bloom Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 54.6,
+      "new_price": 58.5,
+      "details": "Price changed 54.6 -> 58.5"
+    },
+    {
+      "id": 49911,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-100ml_13278823",
+      "product_title": "Floral Street Wonderland Peony Eau de Parfum 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 92.0,
+      "new_price": 86.25,
+      "details": "Price changed 92.0 -> 86.25"
+    },
+    {
+      "id": 49910,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wild-vanilla-orchid-eau-de-parfum-100ml_13278811",
+      "product_title": "Floral Street Wild Vanilla Orchid Eau de Parfum 100ml",
+      "variant_title": "100ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 92.0,
+      "new_price": 86.25,
+      "details": "Price changed 92.0 -> 86.25"
+    },
+    {
+      "id": 49909,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-iris-goddess-eau-de-parfum-10ml_13278797",
+      "product_title": "Floral Street Iris Goddess Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 23.2,
+      "new_price": 21.75,
+      "details": "Price changed 23.2 -> 21.75"
+    },
+    {
+      "id": 49908,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-london-poppy-eau-de-parfum-50ml_13278773",
+      "product_title": "Floral Street London Poppy Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 62.4,
+      "new_price": 58.5,
+      "details": "Price changed 62.4 -> 58.5"
+    },
+    {
+      "id": 49907,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-perfume-mist-125ml_17277574",
+      "product_title": "Floral Street Arizona Bloom Perfume Mist 125ml",
+      "variant_title": "125ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 19.2,
+      "new_price": 18.0,
+      "details": "Price changed 19.2 -> 18"
+    },
+    {
+      "id": 49906,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-10ml_13278804",
+      "product_title": "Floral Street Arizona Bloom Eau de Parfum 10ml",
+      "variant_title": "10ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 23.2,
+      "new_price": 21.75,
+      "details": "Price changed 23.2 -> 21.75"
+    },
+    {
+      "id": 49905,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-perfume-mist-125ml_17800890",
+      "product_title": "Floral Street Sunflower Pop Perfume Mist 125ml",
+      "variant_title": "125ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 19.2,
+      "new_price": 18.0,
+      "details": "Price changed 19.2 -> 18"
+    },
+    {
+      "id": 49904,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-perfume-mist-125ml_16031780",
+      "product_title": "Floral Street Sweet Almond Blossom Perfume Mist 125ml",
+      "variant_title": "125ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 19.2,
+      "new_price": 18.0,
+      "details": "Price changed 19.2 -> 18"
+    },
+    {
+      "id": 49903,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
       "domain": "lookfantastic.com",
       "brand": "Floral Street",
       "sku_key": "lookfantastic.com::floral-street::p_floral-street-5-x-2ml-discovery-set_15311474",
       "product_title": "Floral Street 5 x 2ml Discovery Set",
       "variant_title": "2ml",
-      "event_type": "SILENT_REMOVED",
+      "event_type": "PRICE_CHANGED",
       "old_price": 11.2,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
+      "new_price": 12.0,
+      "details": "Price changed 11.2 -> 12"
     },
     {
-      "id": 45894,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49902,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wild-vanilla-orchid-perfume-mist-125ml_16031778",
+      "product_title": "Floral Street Wild Vanilla Orchid Perfume Mist 125ml",
+      "variant_title": "125ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 19.2,
+      "new_price": 18.0,
+      "details": "Price changed 19.2 -> 18"
+    },
+    {
+      "id": 49901,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-enchanted-masquerade-perfume-mist-125ml_17748934",
+      "product_title": "Floral Street Enchanted Masquerade Perfume Mist 125ml",
+      "variant_title": "125ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 19.2,
+      "new_price": 18.0,
+      "details": "Price changed 19.2 -> 18"
+    },
+    {
+      "id": 49900,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-perfume-mist-125ml_16031776",
+      "product_title": "Floral Street Wonderland Peony Perfume Mist 125ml",
+      "variant_title": "125ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 19.2,
+      "new_price": 18.0,
+      "details": "Price changed 19.2 -> 18"
+    },
+    {
+      "id": 49899,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-50ml_13278788",
+      "product_title": "Floral Street Wonderland Peony Eau de Parfum 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 54.6,
+      "new_price": 58.5,
+      "details": "Price changed 54.6 -> 58.5"
+    },
+    {
+      "id": 49898,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-12-x-2ml-deluxe-discovery-wardrobe_15283401",
+      "product_title": "Floral Street 12 x 2ml Deluxe Discovery Wardrobe",
+      "variant_title": "2ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 24.0,
+      "new_price": 22.5,
+      "details": "Price changed 24.0 -> 22.5"
+    },
+    {
+      "id": 49897,
+      "occurred_at": "2026-12-11T10:17:29+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Floral Street",
+      "sku_key": "lookfantastic.com::floral-street::p_floral-street-enchanted-masquerade-eau-de-parfum-50ml_17664891",
+      "product_title": "Floral Street Enchanted Masquerade Eau de Parfum for Bridgerton 50ml",
+      "variant_title": "50ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 62.4,
+      "new_price": 58.5,
+      "details": "Price changed 62.4 -> 58.5"
+    },
+    {
+      "id": 49896,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::wonderland-peony-wild-vanilla-orchid-10ml::43308650037446",
@@ -1118,8 +1358,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45893,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49895,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::wonderland-peony-wild-vanilla-orchid::43483984363718",
@@ -1131,8 +1371,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45892,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49894,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::london-poppy-iris-goddess-10ml-bundle::43992970821830",
@@ -1144,8 +1384,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45891,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49893,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::sunflower-pop-sweet-almond-blossom-10ml-bundle::43992983142598",
@@ -1157,8 +1397,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45890,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49892,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::sunflower-pop-sweet-almond-blossom-50ml-bundle::43992986288326",
@@ -1170,8 +1410,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45889,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49891,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::electric-rhubarb-ylang-ylang-espresso-10ml-bundle::43992987828422",
@@ -1183,8 +1423,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45888,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49890,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::electric-rhubarb-ylang-ylang-espresso-50ml-bundle::43992995987654",
@@ -1196,8 +1436,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45887,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49889,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::neon-rose-chypre-sublime-10ml-bundle::43992996577478",
@@ -1209,8 +1449,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45886,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49888,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::neon-rose-chypre-sublime-50ml-bundle::43993001787590",
@@ -1222,8 +1462,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
     },
     {
-      "id": 45885,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
+      "id": 49887,
+      "occurred_at": "2026-12-11T10:16:41+00:00",
       "domain": "floralstreet.com",
       "brand": "Floral Street",
       "sku_key": "floralstreet.com::floral-street::arizona-bloom-black-lotus-10ml-bundle::43993010471110",
@@ -1233,292 +1473,6 @@
       "old_price": 59.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
-    },
-    {
-      "id": 45884,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
-      "domain": "floralstreet.com",
-      "brand": "Floral Street",
-      "sku_key": "floralstreet.com::floral-street::arizona-bloom-black-lotus-50ml-bundle::43993011683526",
-      "product_title": "Arizona Bloom + Black Lotus 1.7oz x 2 Bundle",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 158.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
-    },
-    {
-      "id": 45883,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
-      "domain": "floralstreet.com",
-      "brand": "Floral Street",
-      "sku_key": "floralstreet.com::floral-street::berry-bloom-candle-limited-edition::44104950939846",
-      "product_title": "Berry Bloom Candle - Limited Edition",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 52.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-10-28T15:14:18+00:00)"
-    },
-    {
-      "id": 45882,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
-      "domain": "floralstreet.com",
-      "brand": "Floral Street",
-      "sku_key": "floralstreet.com::floral-street::iris-goddess-body-cream::4142259208203",
-      "product_title": "Iris Goddess Body Cream",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 30.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-10-28T15:14:18+00:00)"
-    },
-    {
-      "id": 45881,
-      "occurred_at": "2026-12-07T08:19:37+00:00",
-      "domain": "floralstreet.com",
-      "brand": "Floral Street",
-      "sku_key": "floralstreet.com::floral-street::london-poppy-iris-goddess-50ml-bundle::43992976163014",
-      "product_title": "London Poppy + Iris Goddess 1.7oz x 2 Bundle",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 158.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-08T06:03:14+00:00)"
-    },
-    {
-      "id": 40491,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-black-lotus-eau-de-parfum-10ml_13278795",
-      "product_title": "Floral Street Black Lotus Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 23.2,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-10T12:48:29+00:00)"
-    },
-    {
-      "id": 40490,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-london-poppy-eau-de-parfum-10ml_13278793",
-      "product_title": "Floral Street London Poppy Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 20.3,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 40489,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-black-lotus-eau-de-parfum-50ml_13278777",
-      "product_title": "Floral Street Black Lotus Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40488,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-10ml_13278848",
-      "product_title": "Floral Street Sunflower Pop Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 20.3,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40487,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-ylang-ylang-espresso-eau-de-parfum-50ml_13278790",
-      "product_title": "Floral Street Ylang Ylang Espresso Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 62.4,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-13T12:18:49+00:00)"
-    },
-    {
-      "id": 40486,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-100ml_14880535",
-      "product_title": "Floral Street Sweet Almond Blossom Eau de Parfum 100ml",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 80.5,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40485,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sweet-almond-blossom-eau-de-parfum-10ml_14880533",
-      "product_title": "Floral Street Sweet Almond Blossom Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 20.3,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40484,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-sunflower-pop-eau-de-parfum-50ml_13278846",
-      "product_title": "Floral Street Sunflower Pop Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 40483,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-100ml_13278825",
-      "product_title": "Floral Street Arizona Bloom Eau de Parfum 100ml",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 80.5,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40482,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-100ml_13278809",
-      "product_title": "Floral Street Electric Rhubarb Eau de Parfum 100ml",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 92.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-04T00:39:14+00:00)"
-    },
-    {
-      "id": 40481,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-50ml_13278779",
-      "product_title": "Floral Street Electric Rhubarb Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40480,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-electric-rhubarb-eau-de-parfum-10ml_13278801",
-      "product_title": "Floral Street Electric Rhubarb Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 20.3,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 40479,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-10ml_13278799",
-      "product_title": "Floral Street Wonderland Peony Eau de Parfum 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 20.3,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 40478,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-eau-de-parfum-50ml_13278785",
-      "product_title": "Floral Street Arizona Bloom Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-27T13:54:27+00:00)"
-    },
-    {
-      "id": 40477,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-wonderland-peony-eau-de-parfum-50ml_13278788",
-      "product_title": "Floral Street Wonderland Peony Eau de Parfum 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 54.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 40476,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-arizona-bloom-layering-bundle_17887207",
-      "product_title": "Floral Street Arizona Bloom Layering Bundle",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 81.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-13T12:18:49+00:00)"
-    },
-    {
-      "id": 40475,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-5-x-2ml-discovery-set_15311474",
-      "product_title": "Floral Street 5 x 2ml Discovery Set",
-      "variant_title": "2ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 11.2,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:47:59+00:00)"
-    },
-    {
-      "id": 40474,
-      "occurred_at": "2026-12-04T23:17:57+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Floral Street",
-      "sku_key": "lookfantastic.com::floral-street::p_floral-street-london-poppy-eau-de-parfum-100ml_13278815",
-      "product_title": "Floral Street London Poppy Eau de Parfum 100ml",
-      "variant_title": "100ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 92.0,
-      "details": "Initial discovery"
     }
   ]
 }
