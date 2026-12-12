@@ -1,17 +1,17 @@
 {
   "brand": "Hello Sunday",
   "brand_slug": "hello-sunday",
-  "generated_at": "2026-12-08T10:58:44+00:00",
+  "generated_at": "2026-12-12T06:01:49+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 60,
-    "in_stock_skus_variants": 52,
-    "out_of_stock_skus_variants": 8,
-    "retail_out_of_stock_variants": 8,
-    "unforced_retail_outages": 0,
+    "total_listed_skus_variants": 70,
+    "in_stock_skus_variants": 59,
+    "out_of_stock_skus_variants": 11,
+    "retail_out_of_stock_variants": 11,
+    "unforced_retail_outages": 1,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 110
+    "silent_removed_skus": 102
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,99 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-08T10:58:05+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
       "first_seen_oos_at": "2026-12-01T02:06:49+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:06 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:06 UTC)",
+      "days_oos": 11.2,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hello-sunday::hello-sunday-the-everyday-one-face-moisturiser-spf50-50ml-6100008087",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday The Everyday One Face Moisturiser Spf50 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "the_everyday_one_face_moisturiser_spf50",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/hello-sunday-the-everyday-one-face-moisturiser-spf50-50ml-6100008087",
+      "sku_code": "hello-sunday-the-everyday-one-face-moisturiser-spf50-50ml-6100008087",
+      "current_price": 18.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 18.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:12:50+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
+      "first_seen_oos_at": "2026-12-12T06:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-08T10:58:05+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-12 06:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hello-sunday::hello-sunday-the-illuminating-one-glow-primer-spf50-50ml-6100008080",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday The Illuminating One Glow Primer Spf50 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "the_illuminating_one_glow_primer_spf50",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/hello-sunday-the-illuminating-one-glow-primer-spf50-50ml-6100008080",
+      "sku_code": "hello-sunday-the-illuminating-one-glow-primer-spf50-50ml-6100008080",
+      "current_price": 24.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 24.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:12:50+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
+      "first_seen_oos_at": "2026-12-12T06:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-08T10:58:05+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-12 06:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
+      "in_stock_elsewhere": [
+        "lookfantastic.com",
+        "spacenk.com"
+      ]
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hello-sunday::hello-sunday-the-one-for-your-hands-spf30-30ml-6100008090",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday The One For Your Hands Spf30 30ml",
+      "variant_title": "30ml",
+      "normalized_product_key": "the_one_your_hands_spf30",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/hello-sunday-the-one-for-your-hands-spf30-30ml-6100008090",
+      "sku_code": "hello-sunday-the-one-for-your-hands-spf30-30ml-6100008090",
+      "current_price": 11.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 11.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:12:50+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
+      "first_seen_oos_at": "2026-12-12T06:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-08T10:58:05+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-12 06:01 UTC)",
+      "days_oos": 0.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -58,12 +145,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-08T10:58:05+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
       "first_seen_oos_at": "2026-12-01T02:06:49+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:06 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:06 UTC)",
+      "days_oos": 11.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -86,12 +173,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-08T10:58:05+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
       "first_seen_oos_at": "2026-12-08T10:58:05+00:00",
       "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-08 10:58 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 19h (since 2026-12-08 10:58 UTC)",
+      "days_oos": 3.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -114,12 +201,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-11-11T06:24:48+00:00",
       "last_seen_in_stock_at": "2026-11-08T15:21:21+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 4h (since 2026-11-11 06:24 UTC)",
-      "days_oos": 27.2,
+      "duration_label": "30d 23h (since 2026-11-11 06:24 UTC)",
+      "days_oos": 31.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -142,12 +229,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "44d 19h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 44.8,
+      "duration_label": "48d 14h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 48.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -170,12 +257,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-12-01T02:07:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:48+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:07 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:07 UTC)",
+      "days_oos": 11.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -198,12 +285,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-12-01T02:07:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:48+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:07 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:07 UTC)",
+      "days_oos": 11.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -226,12 +313,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-11-08T15:21:21+00:00",
       "last_seen_in_stock_at": "2026-11-06T21:32:20+00:00",
       "silent_removed_at": null,
-      "duration_label": "29d 19h (since 2026-11-08 15:21 UTC)",
-      "days_oos": 29.8,
+      "duration_label": "33d 14h (since 2026-11-08 15:21 UTC)",
+      "days_oos": 33.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -256,12 +343,99 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-08T10:58:05+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
       "first_seen_oos_at": "2026-12-01T02:06:49+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:06 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:06 UTC)",
+      "days_oos": 11.2,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hello-sunday::hello-sunday-the-everyday-one-face-moisturiser-spf50-50ml-6100008087",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday The Everyday One Face Moisturiser Spf50 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "the_everyday_one_face_moisturiser_spf50",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/hello-sunday-the-everyday-one-face-moisturiser-spf50-50ml-6100008087",
+      "sku_code": "hello-sunday-the-everyday-one-face-moisturiser-spf50-50ml-6100008087",
+      "current_price": 18.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 18.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:12:50+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
+      "first_seen_oos_at": "2026-12-12T06:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-08T10:58:05+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-12 06:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hello-sunday::hello-sunday-the-illuminating-one-glow-primer-spf50-50ml-6100008080",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday The Illuminating One Glow Primer Spf50 50ml",
+      "variant_title": "50ml",
+      "normalized_product_key": "the_illuminating_one_glow_primer_spf50",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/hello-sunday-the-illuminating-one-glow-primer-spf50-50ml-6100008080",
+      "sku_code": "hello-sunday-the-illuminating-one-glow-primer-spf50-50ml-6100008080",
+      "current_price": 24.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 24.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:12:50+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
+      "first_seen_oos_at": "2026-12-12T06:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-08T10:58:05+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-12 06:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
+      "in_stock_elsewhere": [
+        "lookfantastic.com",
+        "spacenk.com"
+      ]
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hello-sunday::hello-sunday-the-one-for-your-hands-spf30-30ml-6100008090",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday The One For Your Hands Spf30 30ml",
+      "variant_title": "30ml",
+      "normalized_product_key": "the_one_your_hands_spf30",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/hello-sunday-the-one-for-your-hands-spf30-30ml-6100008090",
+      "sku_code": "hello-sunday-the-one-for-your-hands-spf30-30ml-6100008090",
+      "current_price": 11.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 11.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-26T21:12:50+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
+      "first_seen_oos_at": "2026-12-12T06:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-08T10:58:05+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-12 06:01 UTC)",
+      "days_oos": 0.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -284,12 +458,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-08T10:58:05+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
       "first_seen_oos_at": "2026-12-01T02:06:49+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:06 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:06 UTC)",
+      "days_oos": 11.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -312,12 +486,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-08T10:58:05+00:00",
+      "last_seen_at": "2026-12-12T06:01:18+00:00",
       "first_seen_oos_at": "2026-12-08T10:58:05+00:00",
       "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-08 10:58 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "3d 19h (since 2026-12-08 10:58 UTC)",
+      "days_oos": 3.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -340,12 +514,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-11-11T06:24:48+00:00",
       "last_seen_in_stock_at": "2026-11-08T15:21:21+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 4h (since 2026-11-11 06:24 UTC)",
-      "days_oos": 27.2,
+      "duration_label": "30d 23h (since 2026-11-11 06:24 UTC)",
+      "days_oos": 31.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -368,12 +542,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "44d 19h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 44.8,
+      "duration_label": "48d 14h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 48.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -396,12 +570,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-12-01T02:07:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:48+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:07 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:07 UTC)",
+      "days_oos": 11.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -424,12 +598,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-12-01T02:07:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:11:48+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 8h (since 2026-12-01 02:07 UTC)",
-      "days_oos": 7.4,
+      "duration_label": "11d 3h (since 2026-12-01 02:07 UTC)",
+      "days_oos": 11.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -452,12 +626,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:13:22+00:00",
-      "last_seen_at": "2026-12-08T10:58:43+00:00",
+      "last_seen_at": "2026-12-12T06:01:48+00:00",
       "first_seen_oos_at": "2026-11-08T15:21:21+00:00",
       "last_seen_in_stock_at": "2026-11-06T21:32:20+00:00",
       "silent_removed_at": null,
-      "duration_label": "29d 19h (since 2026-11-08 15:21 UTC)",
-      "days_oos": 29.8,
+      "duration_label": "33d 14h (since 2026-11-08 15:21 UTC)",
+      "days_oos": 33.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -477,11 +651,12 @@
       "penetration_pct": 75,
       "is_hero": true,
       "in_stock_in": [
-        "hollandandbarrett.com",
         "lookfantastic.com",
         "spacenk.com"
       ],
-      "oos_in": [],
+      "oos_in": [
+        "hollandandbarrett.com"
+      ],
       "missing_in": [
         "boots.com"
       ],
@@ -528,7 +703,7 @@
       "last_seen_at": "2026-11-11T06:23:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T06:23:31+00:00",
-      "silent_removed_at": "2026-12-08T10:57:25+00:00"
+      "silent_removed_at": "2026-12-12T06:00:36+00:00"
     },
     {
       "sku_key": "hellosundayspf.com::hello-sunday::the-invisible-one::55371085480318",
@@ -549,7 +724,7 @@
       "last_seen_at": "2026-11-11T06:23:31+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T10:57:25+00:00"
+      "silent_removed_at": "2026-12-12T06:00:36+00:00"
     },
     {
       "sku_key": "hellosundayspf.com::hello-sunday::the-matte-one-sebum-control-moisturiser-spf50-non-comedogenic::42889986998520",
@@ -570,7 +745,7 @@
       "last_seen_at": "2026-11-25T00:45:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:45:19+00:00",
-      "silent_removed_at": "2026-12-08T10:57:25+00:00"
+      "silent_removed_at": "2026-12-12T06:00:36+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::superself-organic-matcha-green-tea-powder-ceremonial-grade-120g-6100022705",
@@ -591,7 +766,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -612,7 +787,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -633,7 +808,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -654,7 +829,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -675,7 +850,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -696,7 +871,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
@@ -717,7 +892,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -738,7 +913,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-shake-strawberry-1-28-kg-6100025914",
@@ -759,7 +934,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -780,7 +955,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-fibre-complex-300-g-6100028186",
@@ -801,7 +976,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -822,7 +997,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -843,7 +1018,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-banana-7-x-57-g-6100020843",
@@ -864,7 +1039,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -885,7 +1060,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -906,7 +1081,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -927,7 +1102,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -948,7 +1123,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -969,7 +1144,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -990,7 +1165,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -1011,7 +1186,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -1032,7 +1207,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-slim-tea-60014637",
@@ -1053,7 +1228,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -1074,7 +1249,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -1095,7 +1270,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::spacegoods-rainbow-dust-chocolate-240g-6100002032",
@@ -1116,7 +1291,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::spacegoods-rainbow-dust-coffee-caramel-240g-6100017168",
@@ -1137,7 +1312,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::yfood-classic-choco-drink-6100152408",
@@ -1158,7 +1333,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::yfood-cold-brew-coffee-drink-6100150009",
@@ -1179,7 +1354,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::yfood-fresh-berry-drink-6100152405",
@@ -1200,7 +1375,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::yfood-happy-banana-drink-6100150014",
@@ -1221,7 +1396,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::yfood-smooth-vanilla-drink-6100147989",
@@ -1242,7 +1417,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-hydrating-conditioner-starter-kit-250-ml-6100028532",
@@ -1263,28 +1438,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hairburst-shampoo-x-350ml-conditioner-x-350ml-set-60049389",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "4.38 Hairburst Shampoo x 350ml & Conditioner x 350ml Set 33% Off",
-      "variant_title": "350ml",
-      "normalized_product_key": "4_38_hairburst_shampoo_x_conditioner_x_set_33_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hairburst-shampoo-x-350ml-conditioner-x-350ml-set-60049389",
-      "sku_code": "hairburst-shampoo-x-350ml-conditioner-x-350ml-set-60049389",
-      "current_price": 20.1,
-      "compare_at_price": 30.0,
-      "last_in_stock_price": 20.1,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-08T15:20:51+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::hairburst-chewable-heart-hair-vitamins-1-month-supply-60010813",
@@ -1305,7 +1459,7 @@
       "last_seen_at": "2026-11-04T12:17:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-04T12:17:16+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::the-humble-co-stainless-steel-tongue-scraper-6100004232",
@@ -1326,7 +1480,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::vital-proteins-collagen-peptides-unflavoured-6100148487",
@@ -1347,7 +1501,7 @@
       "last_seen_at": "2026-12-05T07:55:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::artah-digest-debloat-100ml-6102036561",
@@ -1368,7 +1522,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::philip-kingsley-finishing-touch-frizz-fighting-gloss-50ml-6100007105",
@@ -1389,7 +1543,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::philip-kingsley-moisture-extreme-shampoo-250ml-6100007112",
@@ -1410,49 +1564,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-gummies-apple-60-gummies-6100024403",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "5 Hair Gain Gummies Apple 60 Gummies 30% Off",
-      "variant_title": "Standard",
-      "normalized_product_key": "5_hair_gain_gummies_apple_60_gummies_30_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-gummies-apple-60-gummies-6100024403",
-      "sku_code": "hair-gain-gummies-apple-60-gummies-6100024403",
-      "current_price": 20.99,
-      "compare_at_price": 29.99,
-      "last_in_stock_price": 20.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-peptide-puff-dry-shampoo-5-g-6100021695",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "5 Hair Gain Peptide Puff Dry Shampoo 5 g 40% Off",
-      "variant_title": "5 g",
-      "normalized_product_key": "5_hair_gain_peptide_puff_dry_shampoo_40_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-peptide-puff-dry-shampoo-5-g-6100021695",
-      "sku_code": "hair-gain-peptide-puff-dry-shampoo-5-g-6100021695",
-      "current_price": 8.7,
-      "compare_at_price": 14.5,
-      "last_in_stock_price": 8.7,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-11-28T00:11:18+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::artah-advanced-multi-nutrient-120-capsules-6102111115",
@@ -1473,7 +1585,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::artah-cellular-hydration-250g-6102036552",
@@ -1494,7 +1606,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::artah-essential-creatine-200g-6102036540",
@@ -1515,7 +1627,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-hydration-mango-ginger-14-x-3-g-6100028188",
@@ -1536,7 +1648,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -1557,7 +1669,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-250-60039665",
@@ -1578,7 +1690,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-100-60039662",
@@ -1599,7 +1711,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-100-6100139844",
@@ -1620,7 +1732,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-250-6100283727",
@@ -1641,7 +1753,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-40-60039658",
@@ -1662,7 +1774,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-40-6100139839",
@@ -1683,7 +1795,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-550-60063617",
@@ -1704,7 +1816,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-70-60039660",
@@ -1725,7 +1837,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-70-6100141253",
@@ -1746,7 +1858,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-monofloral-manuka-honey-mgo-200-350g-6100006425",
@@ -1767,7 +1879,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-monofloral-manuka-honey-mgo-400-250g-6100006421",
@@ -1788,7 +1900,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -1809,7 +1921,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -1830,7 +1942,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -1851,7 +1963,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -1872,7 +1984,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -1893,7 +2005,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -1914,7 +2026,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -1935,7 +2047,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -1956,7 +2068,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -1977,7 +2089,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::green-origins-freeze-dried-blueberry-powder-100-g-6100025792",
@@ -1998,7 +2110,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -2019,7 +2131,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-capsules-3-month-supply-bundle-6102196885",
@@ -2040,28 +2152,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-topicals-trio-bundle-6102196886",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "Hair Gain Topicals Trio Bundle Bundles",
-      "variant_title": "Standard",
-      "normalized_product_key": "hair_gain_topicals_trio_bundle_bundles",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-topicals-trio-bundle-6102196886",
-      "sku_code": "hair-gain-topicals-trio-bundle-6102196886",
-      "current_price": 61.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 61.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-11-21T21:47:50+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-21T21:47:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-super-seeds-tea-60013084",
@@ -2082,7 +2173,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-apple-cinnamon-tea-60014648",
@@ -2103,7 +2194,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-dandelion-burdock-hawthorn-tea-60014633",
@@ -2124,7 +2215,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-echinacea-cranberry-tea-60014636",
@@ -2145,7 +2236,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-morning-time-tea-60014638",
@@ -2166,7 +2257,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-oriental-chai-liquorice-tea-60014661",
@@ -2187,7 +2278,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-rosehip-tea-60014646",
@@ -2208,7 +2299,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-root-remedy-tea-60013083",
@@ -2229,7 +2320,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::holland-barrett-cranberry-blueberry-mix-420g-6100001535",
@@ -2250,7 +2341,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::fibre-seed-mix-500g-6100016879",
@@ -2271,7 +2362,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::holland-barrett-nut-mix-850g-6100001564",
@@ -2292,7 +2383,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::holland-barrett-pecan-halves-400g-6100001413",
@@ -2313,7 +2404,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::holland-barrett-pumpkin-seeds-1kg-6100001500",
@@ -2334,7 +2425,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::holland-barrett-soft-lerida-figs-700g-6100001360",
@@ -2355,7 +2446,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::holland-barrett-whole-brazil-nuts-420g-6101945893",
@@ -2376,7 +2467,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2397,7 +2488,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2418,7 +2509,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::ideal-health-energitee-10s-60007621",
@@ -2439,7 +2530,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::linwoods-fibre-boost-200-g-6100025794",
@@ -2460,7 +2551,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::linwoods-milled-organic-flaxseed-60083440",
@@ -2481,7 +2572,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::linwoods-protein-boost-200-g-6100025791",
@@ -2502,7 +2593,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::linwoods-psyllium-husk-powder-100-g-6100025783",
@@ -2523,70 +2614,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-capsules-60-capsules-6100029460",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "New In Hair Gain Capsules 60 Capsules 30% Off",
-      "variant_title": "60 Capsules",
-      "normalized_product_key": "in_hair_gain_capsules_30_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-capsules-60-capsules-6100029460",
-      "sku_code": "hair-gain-capsules-60-capsules-6100029460",
-      "current_price": 25.89,
-      "compare_at_price": 36.99,
-      "last_in_stock_price": 25.89,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-26T21:12:50+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-hydrating-shampoo-refill-250-ml-6100021697",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "New In Hair Gain Hydrating Shampoo Refill 250 ml 30% Off",
-      "variant_title": "250 ml",
-      "normalized_product_key": "in_hair_gain_hydrating_shampoo_30_off_refill",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-hydrating-shampoo-refill-250-ml-6100021697",
-      "sku_code": "hair-gain-hydrating-shampoo-refill-250-ml-6100021697",
-      "current_price": 12.25,
-      "compare_at_price": 17.5,
-      "last_in_stock_price": 12.25,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-scalp-foam-50-ml-6100022363",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "New In Hair Gain Scalp Foam 50 ml 30% Off",
-      "variant_title": "50 ml",
-      "normalized_product_key": "in_hair_gain_scalp_foam_30_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-scalp-foam-50-ml-6100022363",
-      "sku_code": "hair-gain-scalp-foam-50-ml-6100022363",
-      "current_price": 22.4,
-      "compare_at_price": 32.0,
-      "last_in_stock_price": 22.4,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
@@ -2607,7 +2635,7 @@
       "last_seen_at": "2026-10-26T21:12:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T21:12:50+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::revibed-superfoods-ube-purple-yam-powder-120g-6100028211",
@@ -2628,7 +2656,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -2649,7 +2677,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::rosten-keto-high-protein-seed-snack-rosemary-70g-6100028248",
@@ -2670,7 +2698,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hello-sunday::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -2691,49 +2719,7 @@
       "last_seen_at": "2026-11-28T00:11:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:11:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-shampoo-conditioner-starter-kit-bundle-6102196883",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "Worth",
-      "variant_title": "Standard",
-      "normalized_product_key": "worth",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-shampoo-conditioner-starter-kit-bundle-6102196883",
-      "sku_code": "hair-gain-shampoo-conditioner-starter-kit-bundle-6102196883",
-      "current_price": 46.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 46.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hello-sunday::hair-gain-gummies-3-month-supply-bundle-6102196884",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "product_title": "Worth over",
-      "variant_title": "Standard",
-      "normalized_product_key": "worth_over",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/hair-gain-gummies-3-month-supply-bundle-6102196884",
-      "sku_code": "hair-gain-gummies-3-month-supply-bundle-6102196884",
-      "current_price": 89.97,
-      "compare_at_price": null,
-      "last_in_stock_price": 89.97,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-31T05:50:34+00:00",
-      "last_seen_at": "2026-12-05T07:55:13+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-05T07:55:13+00:00",
-      "silent_removed_at": "2026-12-08T10:58:05+00:00"
+      "silent_removed_at": "2026-12-12T06:01:18+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-hand-and-lip-hydration-duo_17705743",
@@ -2754,7 +2740,7 @@
       "last_seen_at": "2026-12-01T02:07:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T02:07:04+00:00",
-      "silent_removed_at": "2026-12-08T10:58:22+00:00"
+      "silent_removed_at": "2026-12-12T06:01:33+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-the-everyday-essentials-bestsellers-kit_16487087",
@@ -2775,7 +2761,7 @@
       "last_seen_at": "2026-11-25T00:46:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:46:18+00:00",
-      "silent_removed_at": "2026-12-08T10:58:22+00:00"
+      "silent_removed_at": "2026-12-12T06:01:33+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-the-one-for-your-hands-hand-cream-spf30-30ml_13313311",
@@ -2796,7 +2782,28 @@
       "last_seen_at": "2026-12-01T02:07:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T02:07:04+00:00",
-      "silent_removed_at": "2026-12-08T10:58:22+00:00"
+      "silent_removed_at": "2026-12-12T06:01:33+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-tinted-lip-balm-spf50-15ml-rose-bloom_15298441",
+      "domain": "lookfantastic.com",
+      "brand": "Hello Sunday",
+      "product_title": "Hello Sunday Tinted Lip Balm SPF50 15ml - Rose Bloom",
+      "variant_title": "15ml",
+      "normalized_product_key": "tinted_lip_balm_spf50_rose_bloom",
+      "product_url": "https://www.lookfantastic.com/p/hello-sunday-tinted-lip-balm-spf50-15ml-rose-bloom/15298441/",
+      "sku_code": "p_hello-sunday-tinted-lip-balm-spf50-15ml-rose-bloom_15298441",
+      "current_price": 11.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 11.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-06T21:32:00+00:00",
+      "last_seen_at": "2026-12-08T10:58:22+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-08T10:58:22+00:00",
+      "silent_removed_at": "2026-12-12T06:01:33+00:00"
     },
     {
       "sku_key": "spacenk.com::hello-sunday::the-recovery-one%3A-glow-face-mask-MUK200034780",
@@ -2817,13 +2824,13 @@
       "last_seen_at": "2026-11-08T15:21:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T10:58:43+00:00"
+      "silent_removed_at": "2026-12-12T06:01:48+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 47081,
-      "occurred_at": "2026-12-08T10:58:43+00:00",
+      "id": 50913,
+      "occurred_at": "2026-12-12T06:01:48+00:00",
       "domain": "spacenk.com",
       "brand": "Hello Sunday",
       "sku_key": "spacenk.com::hello-sunday::the-recovery-one%3A-glow-face-mask-MUK200034780",
@@ -2835,8 +2842,21 @@
       "details": "Vanished from storefront (last seen 2026-11-08T15:21:21+00:00)"
     },
     {
-      "id": 47080,
-      "occurred_at": "2026-12-08T10:58:22+00:00",
+      "id": 50912,
+      "occurred_at": "2026-12-12T06:01:33+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Hello Sunday",
+      "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-tinted-lip-balm-spf50-15ml-rose-bloom_15298441",
+      "product_title": "Hello Sunday Tinted Lip Balm SPF50 15ml - Rose Bloom",
+      "variant_title": "15ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 11.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-08T10:58:22+00:00)"
+    },
+    {
+      "id": 50911,
+      "occurred_at": "2026-12-12T06:01:33+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hello Sunday",
       "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-the-everyday-essentials-bestsellers-kit_16487087",
@@ -2848,8 +2868,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T00:46:18+00:00)"
     },
     {
-      "id": 47079,
-      "occurred_at": "2026-12-08T10:58:22+00:00",
+      "id": 50910,
+      "occurred_at": "2026-12-12T06:01:33+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hello Sunday",
       "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-hand-and-lip-hydration-duo_17705743",
@@ -2861,8 +2881,8 @@
       "details": "Vanished from storefront (last seen 2026-12-01T02:07:04+00:00)"
     },
     {
-      "id": 47078,
-      "occurred_at": "2026-12-08T10:58:22+00:00",
+      "id": 50909,
+      "occurred_at": "2026-12-12T06:01:33+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hello Sunday",
       "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-the-one-for-your-hands-hand-cream-spf30-30ml_13313311",
@@ -2874,8 +2894,21 @@
       "details": "Vanished from storefront (last seen 2026-12-01T02:07:04+00:00)"
     },
     {
-      "id": 47077,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50908,
+      "occurred_at": "2026-12-12T06:01:33+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Hello Sunday",
+      "sku_key": "lookfantastic.com::hello-sunday::p_hello-sunday-the-essential-one-spf30-body-moisturiser-150ml_13637623",
+      "product_title": "Hello Sunday The Essential One SPF30 Body Moisturiser 150ml",
+      "variant_title": "150ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 18.0,
+      "new_price": 14.4,
+      "details": "Price changed 18.0 -> 14.4"
+    },
+    {
+      "id": 50907,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2887,8 +2920,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47076,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50906,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -2900,8 +2933,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47075,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50905,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2913,8 +2946,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47074,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50904,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -2926,8 +2959,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47073,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50903,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -2939,8 +2972,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47072,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50902,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -2952,8 +2985,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47071,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50901,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -2965,8 +2998,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47070,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50900,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -2978,8 +3011,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47069,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50899,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -2991,8 +3024,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47068,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50898,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -3004,8 +3037,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47067,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50897,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -3017,8 +3050,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47066,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50896,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -3030,8 +3063,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47065,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50895,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -3043,8 +3076,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47064,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50894,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -3056,8 +3089,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47063,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50893,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -3069,8 +3102,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47062,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50892,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -3082,8 +3115,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47061,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50891,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::heath-heather-organic-oriental-chai-liquorice-tea-60014661",
@@ -3095,8 +3128,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47060,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50890,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-fibre-complex-300-g-6100028186",
@@ -3108,8 +3141,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47059,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50889,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -3121,8 +3154,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47058,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50888,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -3134,8 +3167,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47057,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50887,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -3147,8 +3180,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47056,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50886,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-hydration-mango-ginger-14-x-3-g-6100028188",
@@ -3160,8 +3193,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47055,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50885,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -3173,8 +3206,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47054,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50884,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -3186,8 +3219,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47053,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50883,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -3199,8 +3232,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47052,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50882,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -3212,8 +3245,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47051,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50881,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -3225,8 +3258,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47050,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50880,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -3238,8 +3271,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47049,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50879,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::rosten-keto-high-protein-seed-snack-rosemary-70g-6100028248",
@@ -3251,8 +3284,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47048,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50878,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::ideal-health-energitee-10s-60007621",
@@ -3264,8 +3297,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47047,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50877,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -3277,8 +3310,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47046,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50876,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -3290,8 +3323,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47045,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50875,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -3303,8 +3336,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47044,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50874,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -3316,8 +3349,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47043,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50873,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-banana-7-x-57-g-6100020843",
@@ -3329,8 +3362,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47042,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50872,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -3342,8 +3375,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47041,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50871,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -3355,8 +3388,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47040,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50870,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -3368,8 +3401,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47039,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50869,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::green-origins-freeze-dried-blueberry-powder-100-g-6100025792",
@@ -3381,8 +3414,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47038,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50868,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -3394,8 +3427,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47037,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50867,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-monofloral-manuka-honey-mgo-200-350g-6100006425",
@@ -3407,8 +3440,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47036,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50866,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-40-60039658",
@@ -3420,8 +3453,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47035,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50865,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-manuka-honey-mgo-70-60039660",
@@ -3433,8 +3466,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     },
     {
-      "id": 47034,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
+      "id": 50864,
+      "occurred_at": "2026-12-12T06:01:18+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hello Sunday",
       "sku_key": "hollandandbarrett.com::hello-sunday::egmont-honey-monofloral-manuka-honey-mgo-400-250g-6100006421",
@@ -3442,32 +3475,6 @@
       "variant_title": "250g",
       "event_type": "SILENT_REMOVED",
       "old_price": 17.5,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
-    },
-    {
-      "id": 47033,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "sku_key": "hollandandbarrett.com::hello-sunday::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
-      "product_title": "18+ Adday Adday Chocolate & Sea Salt Bar 7 x 55 g 45% Off",
-      "variant_title": "55 g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.34,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
-    },
-    {
-      "id": 47032,
-      "occurred_at": "2026-12-08T10:58:05+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hello Sunday",
-      "sku_key": "hollandandbarrett.com::hello-sunday::adday-complete-shake-vanilla-1-28-kg-6100025655",
-      "product_title": "18+ Adday Adday Complete+ Shake Vanilla 1.28 Kg",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 30.24,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T00:11:18+00:00)"
     }

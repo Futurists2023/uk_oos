@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: FACEGYM
 
-- **Generated:** 2026-12-07 22:08 UTC
+- **Generated:** 2026-12-12 05:56 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 73 (71 In Stock | **2 OOS**)
-- **Retailer Out-of-Stock Alerts:** **2** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **2**
+- **Total Tracked Variants:** 72 (68 In Stock | **4 OOS**)
+- **Retailer Out-of-Stock Alerts:** **4** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Removed / Delisted Variants:** **3**
 
 ---
 
@@ -12,8 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | FaceGym Signature Skin Mini Kit (Worth £82.00) | Standard | £55.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **44d 7h (since 2026-10-24 15:04 UTC)** |
-| `lookfantastic.com` | FaceGym Youth Reformer Firming Vitamin C and Nootropic Oil-in-Serum 30ml | 30ml | £73.60 (Discounted -20% (was £92.00)) | - | **Retail Exclusive OOS** | _None_ | **22d 0h (since 2026-11-15 21:16 UTC)** |
+| `cultbeauty.co.uk` | FaceGym Acne Light Shot Device | Standard | £63.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-12 05:56 UTC)** |
+| `cultbeauty.co.uk` | FaceGym Signature Skin Mini Kit (Worth £82.00) | Standard | £55.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **48d 14h (since 2026-10-24 15:04 UTC)** |
+| `lookfantastic.com` | FaceGym Acne Light Shot LED Device | Standard | £50.40 (Discounted -20% (was £63.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-12 05:56 UTC)** |
+| `lookfantastic.com` | FaceGym Youth Reformer Firming Vitamin C and Nootropic Oil-in-Serum 30ml | 30ml | £73.60 (Discounted -20% (was £92.00)) | - | **Retail Exclusive OOS** | _None_ | **26d 8h (since 2026-11-15 21:16 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -50,8 +52,9 @@ _100% of active products on the official Brand DTC storefront are currently In S
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £460.00 | 2026-12-07T22:07:41+00:00 |
-| `lookfantastic.com` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £345.00 | 2026-12-07T22:07:56+00:00 |
+| `cultbeauty.co.uk` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £460.00 | 2026-12-12T05:56:07+00:00 |
+| `lookfantastic.com` | FaceGym Acne Light Shot Set | Standard | £64.60 | 2026-12-12T05:56:23+00:00 |
+| `lookfantastic.com` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £345.00 | 2026-12-12T05:56:23+00:00 |
 
 ---
 
@@ -59,7 +62,7 @@ _100% of active products on the official Brand DTC storefront are currently In S
 
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 22 | 21 | **1** | https://www.cultbeauty.co.uk/c/brands/facegym/ |
-| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 28 | 27 | **1** | https://www.lookfantastic.com/c/brands/facegym/ |
+| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 22 | 20 | **2** | https://www.cultbeauty.co.uk/c/brands/facegym/ |
+| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 27 | 25 | **2** | https://www.lookfantastic.com/c/brands/facegym/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 23 | 23 | **0** | https://www.spacenk.com/uk/brands/f/facegym |
 | `uk.facegym.com` | Official Brand DTC (Master Catalog) | Shopify | 0 | 0 | **0** | https://uk.facegym.com |
