@@ -1,17 +1,17 @@
 {
   "brand": "VIEVE",
   "brand_slug": "vieve",
-  "generated_at": "2026-12-08T23:43:45+00:00",
+  "generated_at": "2026-12-13T00:23:57+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 418,
-    "in_stock_skus_variants": 370,
-    "out_of_stock_skus_variants": 48,
-    "retail_out_of_stock_variants": 33,
-    "unforced_retail_outages": 3,
-    "factory_shortages_on_dtc": 1,
-    "silent_removed_skus": 129
+    "total_listed_skus_variants": 410,
+    "in_stock_skus_variants": 373,
+    "out_of_stock_skus_variants": 37,
+    "retail_out_of_stock_variants": 32,
+    "unforced_retail_outages": 4,
+    "factory_shortages_on_dtc": 0,
+    "silent_removed_skus": 141
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:47+00:00",
-      "last_seen_at": "2026-12-08T23:42:39+00:00",
+      "last_seen_at": "2026-12-13T00:22:46+00:00",
       "first_seen_oos_at": "2026-12-01T22:49:17+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:49 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:49 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -58,16 +58,16 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-08T23:43:44+00:00",
       "last_seen_in_stock_at": "2026-12-05T17:28:44+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-08 23:43 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 0h (since 2026-12-08 23:43 UTC)",
+      "days_oos": 4.0,
       "price_note": "Below DTC RRP -25% (DTC £44.00)",
-      "dtc_status": "OOS_ON_DTC",
+      "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 44.0,
-      "diagnosis": "⚠️ FACTORY SHORTAGE (Also OOS on DTC)",
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "cultbeauty.co.uk"
       ]
@@ -88,12 +88,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -116,40 +116,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::vieve::the-edit-brush-set-MUK200036204",
-      "domain": "spacenk.com",
-      "brand": "VIEVE",
-      "product_title": "The Edit Brush Set",
-      "variant_title": "Standard",
-      "normalized_product_key": "the_edit_brush_set",
-      "product_url": "https://www.spacenk.com/uk/accessories/makeup-brushes/brush-sets/the-edit-brush-set-MUK200036204.html",
-      "sku_code": "the-edit-brush-set-MUK200036204",
-      "current_price": 100.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 75.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
-      "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
-      "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -172,12 +144,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Discounted -20% (was £49.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -200,12 +172,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Discounted -50% (was £58.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -228,12 +200,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -256,12 +228,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-08T20:44:34+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:08:59+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 2h (since 2026-11-08 20:44 UTC)",
-      "days_oos": 30.1,
+      "duration_label": "34d 3h (since 2026-11-08 20:44 UTC)",
+      "days_oos": 34.2,
       "price_note": "Discounted -20% (was £49.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -284,12 +256,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Discounted -50% (was £26.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -312,12 +284,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Discounted -40% (was £33.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 39.0,
@@ -340,12 +312,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 37.0,
@@ -368,12 +340,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -396,12 +368,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -424,12 +396,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -452,12 +424,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-08T20:44:34+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:08:59+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 2h (since 2026-11-08 20:44 UTC)",
-      "days_oos": 30.1,
+      "duration_label": "34d 3h (since 2026-11-08 20:44 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -480,12 +452,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-14T11:41:54+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:52:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 12h (since 2026-11-14 11:41 UTC)",
-      "days_oos": 24.5,
+      "duration_label": "28d 12h (since 2026-11-14 11:41 UTC)",
+      "days_oos": 28.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -508,12 +480,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -536,12 +508,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -564,12 +536,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-19T23:08:05+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:47:43+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-19 23:08 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "23d 1h (since 2026-11-19 23:08 UTC)",
+      "days_oos": 23.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -592,12 +564,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-08T23:43:44+00:00",
       "last_seen_in_stock_at": "2026-12-05T17:28:44+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-08 23:43 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 0h (since 2026-12-08 23:43 UTC)",
+      "days_oos": 4.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -620,12 +592,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -648,12 +620,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -676,12 +648,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-29T15:24:32+00:00",
       "last_seen_in_stock_at": "2026-10-27T14:37:50+00:00",
       "silent_removed_at": null,
-      "duration_label": "40d 8h (since 2026-10-29 15:24 UTC)",
-      "days_oos": 40.3,
+      "duration_label": "44d 8h (since 2026-10-29 15:24 UTC)",
+      "days_oos": 44.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -704,12 +676,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -732,12 +704,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -760,12 +732,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-19T23:08:05+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:47:43+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-19 23:08 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "23d 1h (since 2026-11-19 23:08 UTC)",
+      "days_oos": 23.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.0,
@@ -788,12 +760,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -816,12 +788,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -844,12 +816,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-14T11:41:54+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:52:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 12h (since 2026-11-14 11:41 UTC)",
-      "days_oos": 24.5,
+      "duration_label": "28d 12h (since 2026-11-14 11:41 UTC)",
+      "days_oos": 28.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -872,12 +844,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -900,12 +872,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-14T11:41:54+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:52:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 12h (since 2026-11-14 11:41 UTC)",
-      "days_oos": 24.5,
+      "duration_label": "28d 12h (since 2026-11-14 11:41 UTC)",
+      "days_oos": 28.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -928,47 +900,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::302-double-ended-build-blend-brush::55757998457217",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "302 Double-Ended Build & Blend Brush",
-      "variant_title": "Standard",
-      "normalized_product_key": "302_double_ended_build_blend_brush",
-      "product_url": "https://www.vievebeauty.com/products/302-double-ended-build-blend-brush",
-      "sku_code": "TBRUXXX18R",
-      "current_price": 44.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 44.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-07T06:07:09+00:00",
-      "last_seen_in_stock_at": "2026-11-04T19:59:11+00:00",
-      "silent_removed_at": null,
-      "duration_label": "31d 17h (since 2026-11-07 06:07 UTC)",
-      "days_oos": 31.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 44.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "cultbeauty.co.uk"
-      ]
     },
     {
       "sku_key": "vieve.co.uk::vieve::dimension-face-palette-dusk::45406648402215",
@@ -986,12 +928,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 49.0,
@@ -999,258 +941,6 @@
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884522000769",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "XS",
-      "normalized_product_key": "hotlips_x_socialite_xs",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITEXS",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498637185",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "S",
-      "normalized_product_key": "hotlips_x_socialite_s",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITES",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.05,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-19T23:06:21+00:00",
-      "last_seen_in_stock_at": "2026-11-16T18:45:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-19 23:06 UTC)",
-      "days_oos": 19.0,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498702721",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "L",
-      "normalized_product_key": "hotlips_x_socialite_l",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITEL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498735489",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "XL",
-      "normalized_product_key": "hotlips_x_socialite_xl",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITEXL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638163329",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "XS",
-      "normalized_product_key": "hotlips_x_supermodel_xs",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELXS",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638196097",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "S",
-      "normalized_product_key": "hotlips_x_supermodel_s",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELS",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.16,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638228865",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "M",
-      "normalized_product_key": "hotlips_x_supermodel_m",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELM",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.16,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638261633",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "L",
-      "normalized_product_key": "hotlips_x_supermodel_l",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.16,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638294401",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "XL",
-      "normalized_product_key": "hotlips_x_supermodel_xl",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELXL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-dew-mirror::48132868014375",
@@ -1268,12 +958,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-11-25T14:31:55+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:02:17+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:31 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:31 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 26.0,
@@ -1298,12 +988,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
+      "duration_label": "14d 16h (since 2026-11-28 08:03 UTC)",
+      "days_oos": 14.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 44.0,
@@ -1326,12 +1016,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-11-25T14:31:55+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:02:17+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:31 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:31 UTC)",
+      "days_oos": 17.4,
       "price_note": "Discounted -32% (was £44.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 30.0,
@@ -1356,12 +1046,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 13.0,
@@ -1386,12 +1076,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:47+00:00",
-      "last_seen_at": "2026-12-08T23:42:39+00:00",
+      "last_seen_at": "2026-12-13T00:22:46+00:00",
       "first_seen_oos_at": "2026-12-01T22:49:17+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:49 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:49 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1414,16 +1104,16 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-08T23:43:44+00:00",
       "last_seen_in_stock_at": "2026-12-05T17:28:44+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-08 23:43 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 0h (since 2026-12-08 23:43 UTC)",
+      "days_oos": 4.0,
       "price_note": "Below DTC RRP -25% (DTC £44.00)",
-      "dtc_status": "OOS_ON_DTC",
+      "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 44.0,
-      "diagnosis": "⚠️ FACTORY SHORTAGE (Also OOS on DTC)",
+      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "cultbeauty.co.uk"
       ]
@@ -1444,12 +1134,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1472,40 +1162,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::vieve::the-edit-brush-set-MUK200036204",
-      "domain": "spacenk.com",
-      "brand": "VIEVE",
-      "product_title": "The Edit Brush Set",
-      "variant_title": "Standard",
-      "normalized_product_key": "the_edit_brush_set",
-      "product_url": "https://www.spacenk.com/uk/accessories/makeup-brushes/brush-sets/the-edit-brush-set-MUK200036204.html",
-      "sku_code": "the-edit-brush-set-MUK200036204",
-      "current_price": 100.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 75.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
-      "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
-      "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1528,12 +1190,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Discounted -20% (was £49.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1556,12 +1218,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Discounted -50% (was £58.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1584,12 +1246,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1612,12 +1274,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-08T20:44:34+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:08:59+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 2h (since 2026-11-08 20:44 UTC)",
-      "days_oos": 30.1,
+      "duration_label": "34d 3h (since 2026-11-08 20:44 UTC)",
+      "days_oos": 34.2,
       "price_note": "Discounted -20% (was £49.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1640,12 +1302,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Discounted -50% (was £26.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1668,12 +1330,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Discounted -40% (was £33.00)",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 39.0,
@@ -1696,12 +1358,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 37.0,
@@ -1724,12 +1386,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1752,12 +1414,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1780,12 +1442,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1808,12 +1470,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-08T20:44:34+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:08:59+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 2h (since 2026-11-08 20:44 UTC)",
-      "days_oos": 30.1,
+      "duration_label": "34d 3h (since 2026-11-08 20:44 UTC)",
+      "days_oos": 34.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1836,12 +1498,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-14T11:41:54+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:52:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 12h (since 2026-11-14 11:41 UTC)",
-      "days_oos": 24.5,
+      "duration_label": "28d 12h (since 2026-11-14 11:41 UTC)",
+      "days_oos": 28.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1864,12 +1526,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1892,12 +1554,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1920,12 +1582,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-19T23:08:05+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:47:43+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-19 23:08 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "23d 1h (since 2026-11-19 23:08 UTC)",
+      "days_oos": 23.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1948,12 +1610,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-08T23:43:44+00:00",
       "last_seen_in_stock_at": "2026-12-05T17:28:44+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-08 23:43 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 0h (since 2026-12-08 23:43 UTC)",
+      "days_oos": 4.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1976,12 +1638,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2004,12 +1666,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2032,12 +1694,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-29T15:24:32+00:00",
       "last_seen_in_stock_at": "2026-10-27T14:37:50+00:00",
       "silent_removed_at": null,
-      "duration_label": "40d 8h (since 2026-10-29 15:24 UTC)",
-      "days_oos": 40.3,
+      "duration_label": "44d 8h (since 2026-10-29 15:24 UTC)",
+      "days_oos": 44.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2060,12 +1722,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2088,12 +1750,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-25T14:33:47+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:04:09+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:33 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:33 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2116,12 +1778,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-19T23:08:05+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:47:43+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-19 23:08 UTC)",
-      "days_oos": 19.0,
+      "duration_label": "23d 1h (since 2026-11-19 23:08 UTC)",
+      "days_oos": 23.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.0,
@@ -2144,12 +1806,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2172,12 +1834,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-12-01T22:50:27+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:04:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 0h (since 2026-12-01 22:50 UTC)",
-      "days_oos": 7.0,
+      "duration_label": "11d 1h (since 2026-12-01 22:50 UTC)",
+      "days_oos": 11.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2200,12 +1862,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-14T11:41:54+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:52:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 12h (since 2026-11-14 11:41 UTC)",
-      "days_oos": 24.5,
+      "duration_label": "28d 12h (since 2026-11-14 11:41 UTC)",
+      "days_oos": 28.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2228,12 +1890,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-11T22:52:56+00:00",
       "last_seen_in_stock_at": "2026-11-08T20:44:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 0h (since 2026-11-11 22:52 UTC)",
-      "days_oos": 27.0,
+      "duration_label": "31d 1h (since 2026-11-11 22:52 UTC)",
+      "days_oos": 31.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2256,12 +1918,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-11-14T11:41:54+00:00",
       "last_seen_in_stock_at": "2026-11-11T22:52:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 12h (since 2026-11-14 11:41 UTC)",
-      "days_oos": 24.5,
+      "duration_label": "28d 12h (since 2026-11-14 11:41 UTC)",
+      "days_oos": 28.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2284,12 +1946,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:37:50+00:00",
-      "last_seen_at": "2026-12-08T23:43:44+00:00",
+      "last_seen_at": "2026-12-13T00:23:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -2298,36 +1960,6 @@
     }
   ],
   "dtc_out_of_stock": [
-    {
-      "sku_key": "vieve.co.uk::vieve::302-double-ended-build-blend-brush::55757998457217",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "302 Double-Ended Build & Blend Brush",
-      "variant_title": "Standard",
-      "normalized_product_key": "302_double_ended_build_blend_brush",
-      "product_url": "https://www.vievebeauty.com/products/302-double-ended-build-blend-brush",
-      "sku_code": "TBRUXXX18R",
-      "current_price": 44.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 44.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-07T06:07:09+00:00",
-      "last_seen_in_stock_at": "2026-11-04T19:59:11+00:00",
-      "silent_removed_at": null,
-      "duration_label": "31d 17h (since 2026-11-07 06:07 UTC)",
-      "days_oos": 31.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 44.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "cultbeauty.co.uk"
-      ]
-    },
     {
       "sku_key": "vieve.co.uk::vieve::dimension-face-palette-dusk::45406648402215",
       "domain": "vieve.co.uk",
@@ -2344,12 +1976,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 49.0,
@@ -2357,258 +1989,6 @@
       "in_stock_elsewhere": [
         "spacenk.com"
       ]
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884522000769",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "XS",
-      "normalized_product_key": "hotlips_x_socialite_xs",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITEXS",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498637185",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "S",
-      "normalized_product_key": "hotlips_x_socialite_s",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITES",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.05,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-19T23:06:21+00:00",
-      "last_seen_in_stock_at": "2026-11-16T18:45:57+00:00",
-      "silent_removed_at": null,
-      "duration_label": "19d 0h (since 2026-11-19 23:06 UTC)",
-      "days_oos": 19.0,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498702721",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "L",
-      "normalized_product_key": "hotlips_x_socialite_l",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITEL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498735489",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Socialite",
-      "variant_title": "XL",
-      "normalized_product_key": "hotlips_x_socialite_xl",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
-      "sku_code": "HLSOCIALITEXL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638163329",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "XS",
-      "normalized_product_key": "hotlips_x_supermodel_xs",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELXS",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638196097",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "S",
-      "normalized_product_key": "hotlips_x_supermodel_s",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELS",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.16,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638228865",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "M",
-      "normalized_product_key": "hotlips_x_supermodel_m",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELM",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.16,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638261633",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "L",
-      "normalized_product_key": "hotlips_x_supermodel_l",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.16,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
-      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638294401",
-      "domain": "vieve.co.uk",
-      "brand": "VIEVE",
-      "product_title": "Hotlips x Supermodel",
-      "variant_title": "XL",
-      "normalized_product_key": "hotlips_x_supermodel_xl",
-      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
-      "sku_code": "HLSUPERMODELXL",
-      "current_price": 4.05,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 4.05,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-dew-mirror::48132868014375",
@@ -2626,12 +2006,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-11-25T14:31:55+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:02:17+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:31 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:31 UTC)",
+      "days_oos": 17.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 26.0,
@@ -2656,12 +2036,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-11-28 08:03 UTC)",
-      "days_oos": 10.7,
+      "duration_label": "14d 16h (since 2026-11-28 08:03 UTC)",
+      "days_oos": 14.7,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 44.0,
@@ -2684,12 +2064,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-11-25T14:31:55+00:00",
       "last_seen_in_stock_at": "2026-11-22T07:02:17+00:00",
       "silent_removed_at": null,
-      "duration_label": "13d 9h (since 2026-11-25 14:31 UTC)",
-      "days_oos": 13.4,
+      "duration_label": "17d 9h (since 2026-11-25 14:31 UTC)",
+      "days_oos": 17.4,
       "price_note": "Discounted -32% (was £44.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 30.0,
@@ -2714,12 +2094,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "last_seen_at": "2026-12-13T00:22:10+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "45d 8h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 45.4,
+      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 49.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 13.0,
@@ -2731,7 +2111,7 @@
     {
       "normalized_key": "302_double_ended_build_blend_brush",
       "product_family": "302 Double-Ended Build & Blend Brush",
-      "dtc_status": "OOS_ON_DTC",
+      "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 44.0,
       "stores_carrying": 2,
       "total_stores": 3,
@@ -2878,28 +2258,6 @@
       ]
     },
     {
-      "normalized_key": "the_little_heroes",
-      "product_family": "The Little Heroes",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 58.0,
-      "stores_carrying": 2,
-      "total_stores": 3,
-      "penetration_pct": 67,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "spacenk.com"
-      ],
-      "oos_in": [],
-      "missing_in": [
-        "hollandandbarrett.com"
-      ],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £49.00 (-16% vs RRP)",
-        "`spacenk.com` £49.00 (-16% vs RRP)"
-      ]
-    },
-    {
       "normalized_key": "the_ninetease_palette",
       "product_family": "VIEVE The Ninetease Palette",
       "dtc_status": "NOT_ON_DTC",
@@ -2961,7 +2319,7 @@
       "last_seen_at": "2026-11-08T20:43:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T20:43:12+00:00",
-      "silent_removed_at": "2026-12-08T23:42:22+00:00"
+      "silent_removed_at": "2026-12-13T00:22:30+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::vieve::p_vieve-glowbe-trotter-set_13978298",
@@ -2982,7 +2340,7 @@
       "last_seen_at": "2026-12-01T22:49:01+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:49:01+00:00",
-      "silent_removed_at": "2026-12-08T23:42:22+00:00"
+      "silent_removed_at": "2026-12-13T00:22:30+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::vieve::p_vieve-modern-powder-perfector-various-shades_13941294",
@@ -3003,28 +2361,28 @@
       "last_seen_at": "2026-11-16T18:46:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-16T18:46:17+00:00",
-      "silent_removed_at": "2026-12-08T23:42:22+00:00"
+      "silent_removed_at": "2026-12-13T00:22:30+00:00"
     },
     {
-      "sku_key": "cultbeauty.co.uk::vieve::p_vieve-super-skin-nova-travel-size-12g_17753052",
+      "sku_key": "cultbeauty.co.uk::vieve::p_vieve-the-little-heroes_17900767",
       "domain": "cultbeauty.co.uk",
       "brand": "VIEVE",
-      "product_title": "VIEVE Super Skin Nova Travel Size 12g",
-      "variant_title": "12g",
-      "normalized_product_key": "super_skin_nova_travel",
-      "product_url": "https://www.cultbeauty.co.uk/p/vieve-super-skin-nova-travel-size-12g/17753052/",
-      "sku_code": "p_vieve-super-skin-nova-travel-size-12g_17753052",
-      "current_price": 17.0,
+      "product_title": "Vieve The Little Heroes (Worth £72)",
+      "variant_title": "Standard",
+      "normalized_product_key": "the_little_heroes",
+      "product_url": "https://www.cultbeauty.co.uk/p/vieve-the-little-heroes/17900767/",
+      "sku_code": "p_vieve-the-little-heroes_17900767",
+      "current_price": 49.0,
       "compare_at_price": null,
-      "last_in_stock_price": 17.0,
+      "last_in_stock_price": 49.0,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-27T14:36:29+00:00",
-      "last_seen_at": "2026-10-27T14:36:29+00:00",
+      "last_seen_at": "2026-12-08T23:42:22+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-10-27T14:36:29+00:00",
-      "silent_removed_at": "2026-12-08T23:42:22+00:00"
+      "last_seen_in_stock_at": "2026-12-08T23:42:22+00:00",
+      "silent_removed_at": "2026-12-13T00:22:30+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::superself-organic-matcha-green-tea-powder-ceremonial-grade-120g-6100022705",
@@ -3045,7 +2403,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -3066,7 +2424,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -3087,7 +2445,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -3108,7 +2466,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -3129,7 +2487,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -3150,7 +2508,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
@@ -3171,7 +2529,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -3192,7 +2550,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-shake-strawberry-1-28-kg-6100025914",
@@ -3213,7 +2571,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -3234,7 +2592,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-fibre-complex-300-g-6100028186",
@@ -3255,7 +2613,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -3276,7 +2634,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -3297,7 +2655,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-banana-7-x-57-g-6100020843",
@@ -3318,7 +2676,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -3339,7 +2697,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -3360,7 +2718,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -3381,7 +2739,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -3402,7 +2760,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -3423,7 +2781,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -3444,7 +2802,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -3465,7 +2823,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -3486,7 +2844,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-slim-tea-60014637",
@@ -3507,7 +2865,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -3528,7 +2886,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -3549,7 +2907,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::spacegoods-rainbow-dust-chocolate-240g-6100002032",
@@ -3570,7 +2928,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::spacegoods-rainbow-dust-coffee-caramel-240g-6100017168",
@@ -3591,7 +2949,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::yfood-classic-choco-drink-6100152408",
@@ -3612,7 +2970,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::yfood-cold-brew-coffee-drink-6100150009",
@@ -3633,7 +2991,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::yfood-fresh-berry-drink-6100152405",
@@ -3654,7 +3012,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::yfood-happy-banana-drink-6100150014",
@@ -3675,7 +3033,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::yfood-smooth-vanilla-drink-6100147989",
@@ -3696,7 +3054,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::philip-kingsley-density-shampoo-200ml-6100007107",
@@ -3717,28 +3075,28 @@
       "last_seen_at": "2026-12-01T22:49:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:49:17+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::vieve::philip-kingsley-elasticizer-extreme-150ml-6100007358",
+      "sku_key": "hollandandbarrett.com::vieve::philip-kingsley-flaky-itchy-scalp-toner-250ml-6100007101",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
-      "product_title": "4.7 Philip Kingsley Elasticizer Extreme 150ml 10% Off",
-      "variant_title": "150ml",
-      "normalized_product_key": "4_7_philip_kingsley_elasticizer_extreme_10_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-elasticizer-extreme-150ml-6100007358",
-      "sku_code": "philip-kingsley-elasticizer-extreme-150ml-6100007358",
-      "current_price": 35.1,
-      "compare_at_price": 39.0,
-      "last_in_stock_price": 35.1,
+      "product_title": "4.75 Online only Philip Kingsley Flaky Itchy Scalp Toner 250ml",
+      "variant_title": "250ml",
+      "normalized_product_key": "4_75_online_only_philip_kingsley_flaky_itchy_scalp_toner",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-flaky-itchy-scalp-toner-250ml-6100007101",
+      "sku_code": "philip-kingsley-flaky-itchy-scalp-toner-250ml-6100007101",
+      "current_price": 26.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 26.0,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
-      "first_seen_at": "2026-10-29T15:23:25+00:00",
-      "last_seen_at": "2026-12-01T22:49:17+00:00",
+      "first_seen_at": "2026-11-07T06:07:44+00:00",
+      "last_seen_at": "2026-12-08T23:42:39+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-01T22:49:17+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "last_seen_in_stock_at": "2026-12-08T23:42:39+00:00",
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::philip-kingsley-moisture-extreme-shampoo-250ml-6100007112",
@@ -3759,7 +3117,7 @@
       "last_seen_at": "2026-11-16T18:46:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-16T18:46:33+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::philip-kingsley-moisture-extreme-conditioner-200ml-6100007110",
@@ -3780,7 +3138,7 @@
       "last_seen_at": "2026-11-11T22:51:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T22:51:51+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-hydration-mango-ginger-14-x-3-g-6100028188",
@@ -3801,7 +3159,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -3822,7 +3180,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-250-60039665",
@@ -3843,7 +3201,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-100-60039662",
@@ -3864,7 +3222,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-100-6100139844",
@@ -3885,7 +3243,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-250-6100283727",
@@ -3906,7 +3264,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-40-60039658",
@@ -3927,7 +3285,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-40-6100139839",
@@ -3948,7 +3306,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-550-60063617",
@@ -3969,7 +3327,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-70-60039660",
@@ -3990,7 +3348,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-70-6100141253",
@@ -4011,7 +3369,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-monofloral-manuka-honey-mgo-200-350g-6100006425",
@@ -4032,7 +3390,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-monofloral-manuka-honey-mgo-400-250g-6100006421",
@@ -4053,7 +3411,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -4074,7 +3432,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -4095,7 +3453,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -4116,7 +3474,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -4137,7 +3495,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -4158,7 +3516,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -4179,7 +3537,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -4200,7 +3558,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -4221,7 +3579,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -4242,7 +3600,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::green-origins-freeze-dried-blueberry-powder-100-g-6100025792",
@@ -4263,7 +3621,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -4284,7 +3642,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-super-seeds-tea-60013084",
@@ -4305,7 +3663,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-apple-cinnamon-tea-60014648",
@@ -4326,7 +3684,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-dandelion-burdock-hawthorn-tea-60014633",
@@ -4347,7 +3705,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-echinacea-cranberry-tea-60014636",
@@ -4368,7 +3726,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-morning-time-tea-60014638",
@@ -4389,7 +3747,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-oriental-chai-liquorice-tea-60014661",
@@ -4410,7 +3768,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-rosehip-tea-60014646",
@@ -4431,7 +3789,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-root-remedy-tea-60013083",
@@ -4452,7 +3810,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::holland-barrett-cranberry-blueberry-mix-420g-6100001535",
@@ -4473,7 +3831,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::fibre-seed-mix-500g-6100016879",
@@ -4494,7 +3852,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::holland-barrett-nut-mix-850g-6100001564",
@@ -4515,7 +3873,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::holland-barrett-pecan-halves-400g-6100001413",
@@ -4536,7 +3894,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::holland-barrett-pumpkin-seeds-1kg-6100001500",
@@ -4557,7 +3915,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::holland-barrett-soft-lerida-figs-700g-6100001360",
@@ -4578,7 +3936,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::holland-barrett-whole-brazil-nuts-420g-6101945893",
@@ -4599,7 +3957,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -4620,7 +3978,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -4641,7 +3999,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::ideal-health-energitee-10s-60007621",
@@ -4662,7 +4020,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::linwoods-fibre-boost-200-g-6100025794",
@@ -4683,7 +4041,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::linwoods-milled-organic-flaxseed-60083440",
@@ -4704,7 +4062,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::linwoods-protein-boost-200-g-6100025791",
@@ -4725,7 +4083,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::linwoods-psyllium-husk-powder-100-g-6100025783",
@@ -4746,7 +4104,28 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::vieve::philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
+      "domain": "hollandandbarrett.com",
+      "brand": "VIEVE",
+      "product_title": "Online only Philip Kingsley Elasticizer Effect Discovery Collection",
+      "variant_title": "Standard",
+      "normalized_product_key": "online_only_philip_kingsley_elasticizer_effect_discovery_collection",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
+      "sku_code": "philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
+      "current_price": 26.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 26.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-29T15:23:25+00:00",
+      "last_seen_at": "2026-12-08T23:42:39+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-08T23:42:39+00:00",
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::revibed-superfoods-ube-purple-yam-powder-120g-6100028211",
@@ -4767,7 +4146,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -4788,7 +4167,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::rosten-keto-high-protein-seed-snack-rosemary-70g-6100028248",
@@ -4809,7 +4188,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::vieve::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -4830,7 +4209,7 @@
       "last_seen_at": "2026-11-28T08:03:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:40+00:00",
-      "silent_removed_at": "2026-12-08T23:42:39+00:00"
+      "silent_removed_at": "2026-12-13T00:22:46+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::claw-clip-solid::47051772035367",
@@ -4851,7 +4230,7 @@
       "last_seen_at": "2026-11-11T22:51:17+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::claw-clip-twisted::47051782684967",
@@ -4872,7 +4251,7 @@
       "last_seen_at": "2026-11-11T22:51:17+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::claw-clip-black-marble::49301454946599",
@@ -4893,7 +4272,7 @@
       "last_seen_at": "2026-11-16T18:45:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-16T18:45:57+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::claw-clip-beige-marble::49305178210599",
@@ -4914,7 +4293,7 @@
       "last_seen_at": "2026-11-16T18:45:57+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::dimension-face-palette-solis::54336449872257",
@@ -4935,7 +4314,7 @@
       "last_seen_at": "2026-10-29T15:22:50+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::eye-wand-smoke::54477955629441",
@@ -4956,28 +4335,217 @@
       "last_seen_at": "2026-11-28T08:03:06+00:00",
       "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
       "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
-      "sku_key": "vieve.co.uk::vieve::jamies-tour-kit::55893196833153",
+      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884522000769",
       "domain": "vieve.co.uk",
       "brand": "VIEVE",
-      "product_title": "Jamie's Tour Kit",
-      "variant_title": "Standard",
-      "normalized_product_key": "jamie_s_tour_kit",
-      "product_url": "https://www.vievebeauty.com/products/jamies-tour-kit",
-      "sku_code": "JAMIES_TOUR_KIT_CONFIG",
-      "current_price": 89.0,
-      "compare_at_price": 130.0,
-      "last_in_stock_price": 89.0,
+      "product_title": "Hotlips x Socialite",
+      "variant_title": "XS",
+      "normalized_product_key": "hotlips_x_socialite_xs",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
+      "sku_code": "HLSOCIALITEXS",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498637185",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Socialite",
+      "variant_title": "S",
+      "normalized_product_key": "hotlips_x_socialite_s",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
+      "sku_code": "HLSOCIALITES",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": 4.05,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-11-19T23:06:21+00:00",
+      "last_seen_in_stock_at": "2026-11-16T18:45:57+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498669953",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Socialite",
+      "variant_title": "M",
+      "normalized_product_key": "hotlips_x_socialite_m",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
+      "sku_code": "HLSOCIALITEM",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": 4.05,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-27T14:36:09+00:00",
-      "last_seen_at": "2026-11-08T20:42:51+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-08T20:42:51+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "last_seen_in_stock_at": "2026-12-08T23:42:01+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498702721",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Socialite",
+      "variant_title": "L",
+      "normalized_product_key": "hotlips_x_socialite_l",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
+      "sku_code": "HLSOCIALITEL",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-socialite-lip-dew::54884498735489",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Socialite",
+      "variant_title": "XL",
+      "normalized_product_key": "hotlips_x_socialite_xl",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-socialite-lip-dew",
+      "sku_code": "HLSOCIALITEXL",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638163329",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Supermodel",
+      "variant_title": "XS",
+      "normalized_product_key": "hotlips_x_supermodel_xs",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
+      "sku_code": "HLSUPERMODELXS",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638196097",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Supermodel",
+      "variant_title": "S",
+      "normalized_product_key": "hotlips_x_supermodel_s",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
+      "sku_code": "HLSUPERMODELS",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": 3.16,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
+      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638228865",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Supermodel",
+      "variant_title": "M",
+      "normalized_product_key": "hotlips_x_supermodel_m",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
+      "sku_code": "HLSUPERMODELM",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": 3.16,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
+      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638261633",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Supermodel",
+      "variant_title": "L",
+      "normalized_product_key": "hotlips_x_supermodel_l",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
+      "sku_code": "HLSUPERMODELL",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": 3.16,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-11-28T08:03:06+00:00",
+      "last_seen_in_stock_at": "2026-11-25T14:31:55+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::hotlips-supermodel-lip-dew::54884638294401",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Hotlips x Supermodel",
+      "variant_title": "XL",
+      "normalized_product_key": "hotlips_x_supermodel_xl",
+      "product_url": "https://www.vievebeauty.com/products/hotlips-supermodel-lip-dew",
+      "sku_code": "HLSUPERMODELXL",
+      "current_price": 4.05,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-dew-cherub::45077387084071",
@@ -4998,7 +4566,7 @@
       "last_seen_at": "2026-12-01T22:48:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:48:41+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-dew-pesca::45077353759015",
@@ -5019,7 +4587,7 @@
       "last_seen_at": "2026-12-01T22:48:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:48:41+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-sync::46473560326439",
@@ -5040,7 +4608,7 @@
       "last_seen_at": "2026-12-01T22:48:41+00:00",
       "first_seen_oos_at": "2026-11-16T18:45:57+00:00",
       "last_seen_in_stock_at": "2026-11-14T11:40:08+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::modern-bronzer-refill-medium::45406648434983",
@@ -5061,7 +4629,7 @@
       "last_seen_at": "2026-11-22T07:02:17+00:00",
       "first_seen_oos_at": "2026-11-22T07:02:17+00:00",
       "last_seen_in_stock_at": "2026-11-19T23:06:21+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::modern-lip-definer-bewitched::45418539548967",
@@ -5082,7 +4650,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-29T15:22:50+00:00",
       "last_seen_in_stock_at": "2026-10-27T14:36:09+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::modern-lip-definer-tailored::45409653227815",
@@ -5103,7 +4671,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-31T14:46:21+00:00",
       "last_seen_in_stock_at": "2026-10-29T15:22:50+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::modern-matte-lipstick-muse::45409653391655",
@@ -5124,7 +4692,7 @@
       "last_seen_at": "2026-11-28T08:03:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:06+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::modern-matte-lipstick-pinch::45406627332391",
@@ -5145,7 +4713,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T14:46:21+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::power-ink-liner-black::45064646295847",
@@ -5166,7 +4734,49 @@
       "last_seen_at": "2026-12-01T22:48:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:48:41+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::skin-nova-makeup-primer::45109056405799",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Skin Nova",
+      "variant_title": "Standard",
+      "normalized_product_key": "skin_nova",
+      "product_url": "https://www.vievebeauty.com/products/skin-nova-makeup-primer",
+      "sku_code": "FSKNX30XXR",
+      "current_price": 42.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 42.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-08T23:42:01+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
+    },
+    {
+      "sku_key": "vieve.co.uk::vieve::skin-nova-mini-makeup-primer::45077978677543",
+      "domain": "vieve.co.uk",
+      "brand": "VIEVE",
+      "product_title": "Skin Nova Travel Size",
+      "variant_title": "Standard",
+      "normalized_product_key": "skin_nova_travel",
+      "product_url": "https://www.vievebeauty.com/products/skin-nova-mini-makeup-primer",
+      "sku_code": "FSKNX10XXR",
+      "current_price": 19.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 19.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:36:09+00:00",
+      "last_seen_at": "2026-12-08T23:42:01+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-08T23:42:01+00:00",
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::sunset-blush-malbec::45415569883431",
@@ -5187,7 +4797,7 @@
       "last_seen_at": "2026-11-16T18:45:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-16T18:45:57+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::sunset-blush-cherub::45406594793767",
@@ -5208,7 +4818,7 @@
       "last_seen_at": "2026-10-29T15:22:50+00:00",
       "first_seen_oos_at": "2026-10-29T15:22:50+00:00",
       "last_seen_in_stock_at": "2026-10-27T14:36:09+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-the-essentials-plus-makeup-bag::45406594629927",
@@ -5229,7 +4839,7 @@
       "last_seen_at": "2026-11-14T11:40:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T11:40:08+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::the-makeup-bag-trio::56533860712833",
@@ -5250,7 +4860,7 @@
       "last_seen_at": "2026-11-28T08:03:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:06+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::the-ninetease-sock::54638188724609",
@@ -5271,7 +4881,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-31T14:46:21+00:00",
       "last_seen_in_stock_at": "2026-10-29T15:22:50+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::the-out-of-office-set::55680556302721",
@@ -5292,7 +4902,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T14:46:21+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::the-vieve-society-cap::54240121225601",
@@ -5313,7 +4923,7 @@
       "last_seen_at": "2026-11-14T11:40:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T11:40:08+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::varsity-tote::49301454979367",
@@ -5334,7 +4944,7 @@
       "last_seen_at": "2026-11-22T07:02:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T07:02:17+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::the-varsity-tote-2-0::54638187774337",
@@ -5355,7 +4965,7 @@
       "last_seen_at": "2026-12-05T17:26:59+00:00",
       "first_seen_oos_at": "2026-12-01T22:48:41+00:00",
       "last_seen_in_stock_at": "2026-11-28T08:03:06+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-dark-grey::54058453827969",
@@ -5376,7 +4986,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-dark-grey::54058453860737",
@@ -5397,7 +5007,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-dark-grey::54058453893505",
@@ -5418,7 +5028,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-dark-grey::54058453926273",
@@ -5439,7 +5049,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-dark-grey::54058453959041",
@@ -5460,7 +5070,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-dark-grey::54058453991809",
@@ -5481,7 +5091,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-light-grey-marl::54058459857281",
@@ -5502,7 +5112,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-light-grey-marl::54058459890049",
@@ -5523,7 +5133,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-light-grey-marl::54058459922817",
@@ -5544,7 +5154,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-light-grey-marl::54058459955585",
@@ -5565,7 +5175,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-light-grey-marl::54058459988353",
@@ -5586,7 +5196,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::vieve-gratitude-attitude-hoodie-light-grey-marl::54058460021121",
@@ -5607,7 +5217,7 @@
       "last_seen_at": "2026-10-31T14:46:21+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-dew-mirror-sca_clone_freegift::56518202065281",
@@ -5628,7 +5238,7 @@
       "last_seen_at": "2026-11-28T08:03:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T08:03:06+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     },
     {
       "sku_key": "vieve.co.uk::vieve::lip-dew-mini-sca_clone_freegift::56375278764417",
@@ -5649,39 +5259,26 @@
       "last_seen_at": "2026-11-22T07:02:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T07:02:17+00:00",
-      "silent_removed_at": "2026-12-08T23:42:01+00:00"
+      "silent_removed_at": "2026-12-13T00:22:10+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 47773,
-      "occurred_at": "2026-12-08T23:43:44+00:00",
+      "id": 51511,
+      "occurred_at": "2026-12-13T00:23:55+00:00",
       "domain": "spacenk.com",
       "brand": "VIEVE",
-      "sku_key": "spacenk.com::vieve::302-double-ended-build-blend-brush-MUK200068228",
-      "product_title": "302 Double-Ended Build & Blend Brush",
+      "sku_key": "spacenk.com::vieve::the-edit-brush-set-MUK200036204",
+      "product_title": "The Edit Brush Set",
       "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 33.0,
-      "new_price": 33.0,
-      "details": "Transitioned from In Stock to OOS"
+      "event_type": "RESTOCKED",
+      "old_price": 100.0,
+      "new_price": 100.0,
+      "details": "Restocked (was OOS since 2026-12-01T22:50:27+00:00)"
     },
     {
-      "id": 47772,
-      "occurred_at": "2026-12-08T23:43:44+00:00",
-      "domain": "spacenk.com",
-      "brand": "VIEVE",
-      "sku_key": "spacenk.com::vieve::UK200036246",
-      "product_title": "VIEVE Modern Matte Lipstick Comin in haute",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 13.8,
-      "new_price": 13.8,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 47771,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51510,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -5693,8 +5290,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47770,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51509,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -5706,8 +5303,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47769,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51508,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -5719,8 +5316,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47768,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51507,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017267",
@@ -5732,8 +5329,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47767,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51506,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-ultra-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017272",
@@ -5745,8 +5342,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47766,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51505,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-400g-400g-6100017270",
@@ -5758,8 +5355,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47765,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51504,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::celtic-sea-salt-fine-dry-no-need-to-grind-organic-approved-200g-200g-6100017271",
@@ -5771,8 +5368,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47764,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51503,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-black-pepper-turmeric-80g-6100016973",
@@ -5784,8 +5381,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47763,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51502,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-hint-of-pepper-80g-6100016970",
@@ -5797,8 +5394,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47762,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51501,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-mushroom-herbs-80g-6100016968",
@@ -5810,8 +5407,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47761,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51500,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-cayenne-paprika-80g-6100016972",
@@ -5823,8 +5420,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47760,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51499,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::aura-sea-salt-organic-vitamin-d-celtic-salt-wild-garlic-80g-6100016963",
@@ -5836,8 +5433,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47759,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51498,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -5849,8 +5446,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47758,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51497,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -5862,8 +5459,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47757,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51496,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -5875,8 +5472,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47756,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51495,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::rosten-keto-seed-snack-garlic-chilli-70g-6100028256",
@@ -5888,8 +5485,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47755,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51494,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -5901,8 +5498,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47754,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51493,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-chocolate-sea-salt-bar-7-x-55-g-6100028183",
@@ -5914,8 +5511,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47753,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51492,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -5927,8 +5524,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47752,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51491,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-banana-7-x-57-g-6100020843",
@@ -5940,8 +5537,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47751,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51490,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -5953,8 +5550,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47750,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51489,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::ideal-health-energitee-10s-60007621",
@@ -5966,8 +5563,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47749,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51488,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -5979,8 +5576,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47748,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51487,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -5992,8 +5589,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47747,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51486,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -6005,8 +5602,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47746,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51485,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-chocolate-mint-bar-7-x-55-g-6100028182",
@@ -6018,8 +5615,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47745,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51484,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -6031,8 +5628,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47744,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51483,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -6044,8 +5641,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47743,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51482,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -6057,8 +5654,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47742,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51481,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -6070,8 +5667,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47741,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51480,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -6083,8 +5680,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47740,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51479,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -6096,8 +5693,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47739,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51478,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::green-origins-freeze-dried-cranberry-powder-100-g-6100025906",
@@ -6109,8 +5706,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47738,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51477,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -6122,8 +5719,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47737,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51476,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -6135,8 +5732,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47736,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51475,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-fibre-complex-300-g-6100028186",
@@ -6148,8 +5745,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47735,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51474,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-hydration-mango-ginger-14-x-3-g-6100028188",
@@ -6161,8 +5758,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47734,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51473,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-shake-strawberry-1-28-kg-6100025914",
@@ -6174,8 +5771,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47733,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51472,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -6187,8 +5784,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47732,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51471,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-monofloral-manuka-honey-mgo-200-350g-6100006425",
@@ -6200,8 +5797,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47731,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51470,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::rosten-keto-high-protein-seed-snack-rosemary-70g-6100028248",
@@ -6213,8 +5810,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47730,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51469,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::green-origins-freeze-dried-blueberry-powder-100-g-6100025792",
@@ -6226,8 +5823,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47729,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51468,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::revibed-superfoods-ube-purple-yam-powder-120g-6100028211",
@@ -6239,8 +5836,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47728,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51467,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-super-seeds-tea-60013084",
@@ -6252,8 +5849,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47727,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51466,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::egmont-honey-manuka-honey-mgo-40-60039658",
@@ -6265,8 +5862,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47726,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51465,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -6278,8 +5875,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47725,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51464,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-morning-time-tea-60014638",
@@ -6291,8 +5888,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     },
     {
-      "id": 47724,
-      "occurred_at": "2026-12-08T23:42:39+00:00",
+      "id": 51463,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "VIEVE",
       "sku_key": "hollandandbarrett.com::vieve::linwoods-fibre-boost-200-g-6100025794",
@@ -6300,6 +5897,19 @@
       "variant_title": "200 g",
       "event_type": "SILENT_REMOVED",
       "old_price": 3.75,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
+    },
+    {
+      "id": 51462,
+      "occurred_at": "2026-12-13T00:22:46+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "VIEVE",
+      "sku_key": "hollandandbarrett.com::vieve::heath-heather-organic-slim-tea-60014637",
+      "product_title": "18+ Heath & Heather Heath & Heather Organic Slim Tea 20 Tea Bags",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 2.28,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T08:03:40+00:00)"
     }
