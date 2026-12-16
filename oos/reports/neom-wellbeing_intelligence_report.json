@@ -1,19 +1,131 @@
 {
   "brand": "NEOM Wellbeing",
   "brand_slug": "neom-wellbeing",
-  "generated_at": "2026-12-13T00:13:00+00:00",
+  "generated_at": "2026-12-16T23:13:57+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 246,
-    "in_stock_skus_variants": 243,
-    "out_of_stock_skus_variants": 3,
-    "retail_out_of_stock_variants": 0,
+    "total_listed_skus_variants": 242,
+    "in_stock_skus_variants": 234,
+    "out_of_stock_skus_variants": 8,
+    "retail_out_of_stock_variants": 4,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 52
+    "silent_removed_skus": 59
   },
   "out_of_stock_alerts": [
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-exclusive-pod-mini-blue_15812113",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Exclusive Pod Mini Waterless Essential Oil Diffuser in Blue",
+      "variant_title": "Standard",
+      "normalized_product_key": "exclusive_pod_waterless_essential_oil_diffuser_in_blue_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-exclusive-pod-mini-blue/15812113/",
+      "sku_code": "p_neom-exclusive-pod-mini-blue_15812113",
+      "current_price": 44.0,
+      "compare_at_price": 55.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £55.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-travel-scented-candle_10970368",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Real Luxury De-Stress Travel Scented Candle",
+      "variant_title": "Standard",
+      "normalized_product_key": "real_luxury_de_stress_scented_candle_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-real-luxury-de-stress-travel-scented-candle/10970368/",
+      "sku_code": "p_neom-real-luxury-de-stress-travel-scented-candle_10970368",
+      "current_price": 16.0,
+      "compare_at_price": 20.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £20.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-travel-edit_17765813",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Travel Edit",
+      "variant_title": "Standard",
+      "normalized_product_key": "edit_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-wellbeing-travel-edit/17765813/",
+      "sku_code": "p_neom-wellbeing-travel-edit_17765813",
+      "current_price": 24.0,
+      "compare_at_price": 30.0,
+      "last_in_stock_price": 24.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-05T17:17:41+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": "2026-12-13T00:12:43+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £30.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white_16367115",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "Neom Wellbeing London Pod Mini+ Waterless Essential Oil Diffuser White",
+      "variant_title": "Standard",
+      "normalized_product_key": "london_pod_waterless_essential_oil_diffuser_white_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white/16367115/",
+      "sku_code": "p_neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white_16367115",
+      "current_price": 55.2,
+      "compare_at_price": 69.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £69.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::gift-tag::56298344481151",
       "domain": "neomwellbeing.com",
@@ -30,15 +142,43 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:18:54+00:00",
-      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 49.4,
+      "duration_label": "53d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 53.3,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 0.4,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "neomwellbeing.com::neom-wellbeing::the-wind-down-scented-candle-travel::58235756839295",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "The Wind Down Scented Candle (Travel)",
+      "variant_title": "Standard",
+      "normalized_product_key": "the_wind_down_scented_candle_travel",
+      "product_url": "https://neomwellbeing.com/products/the-wind-down-scented-candle-travel",
+      "sku_code": "1101482",
+      "current_price": 21.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 21.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T05:18:54+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
+      "first_seen_oos_at": "2026-12-16T23:12:44+00:00",
+      "last_seen_in_stock_at": "2026-12-13T00:11:50+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:12 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 21.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -58,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:18:54+00:00",
-      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
       "first_seen_oos_at": "2026-12-01T02:14:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 21h (since 2026-12-01 02:14 UTC)",
-      "days_oos": 11.9,
+      "duration_label": "15d 20h (since 2026-12-01 02:14 UTC)",
+      "days_oos": 15.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.0,
@@ -86,12 +226,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:18:54+00:00",
-      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
       "first_seen_oos_at": "2026-10-31T14:35:32+00:00",
       "last_seen_in_stock_at": "2026-10-29T05:58:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 9h (since 2026-10-31 14:35 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "46d 8h (since 2026-10-31 14:35 UTC)",
+      "days_oos": 46.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.0,
@@ -99,7 +239,120 @@
       "in_stock_elsewhere": []
     }
   ],
-  "retail_out_of_stock_alerts": [],
+  "retail_out_of_stock_alerts": [
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-exclusive-pod-mini-blue_15812113",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Exclusive Pod Mini Waterless Essential Oil Diffuser in Blue",
+      "variant_title": "Standard",
+      "normalized_product_key": "exclusive_pod_waterless_essential_oil_diffuser_in_blue_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-exclusive-pod-mini-blue/15812113/",
+      "sku_code": "p_neom-exclusive-pod-mini-blue_15812113",
+      "current_price": 44.0,
+      "compare_at_price": 55.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £55.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-travel-scented-candle_10970368",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Real Luxury De-Stress Travel Scented Candle",
+      "variant_title": "Standard",
+      "normalized_product_key": "real_luxury_de_stress_scented_candle_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-real-luxury-de-stress-travel-scented-candle/10970368/",
+      "sku_code": "p_neom-real-luxury-de-stress-travel-scented-candle_10970368",
+      "current_price": 16.0,
+      "compare_at_price": 20.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £20.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-travel-edit_17765813",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Travel Edit",
+      "variant_title": "Standard",
+      "normalized_product_key": "edit_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-wellbeing-travel-edit/17765813/",
+      "sku_code": "p_neom-wellbeing-travel-edit_17765813",
+      "current_price": 24.0,
+      "compare_at_price": 30.0,
+      "last_in_stock_price": 24.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-05T17:17:41+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": "2026-12-13T00:12:43+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £30.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white_16367115",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "Neom Wellbeing London Pod Mini+ Waterless Essential Oil Diffuser White",
+      "variant_title": "Standard",
+      "normalized_product_key": "london_pod_waterless_essential_oil_diffuser_white_travel",
+      "product_url": "https://www.lookfantastic.com/p/neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white/16367115/",
+      "sku_code": "p_neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white_16367115",
+      "current_price": 55.2,
+      "compare_at_price": 69.0,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_at": "2026-12-16T23:13:43+00:00",
+      "first_seen_oos_at": "2026-12-16T23:13:43+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:13 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -20% (was £69.00)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    }
+  ],
   "dtc_out_of_stock": [
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::gift-tag::56298344481151",
@@ -117,15 +370,43 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:18:54+00:00",
-      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "49d 9h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 49.4,
+      "duration_label": "53d 8h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 53.3,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 0.4,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "neomwellbeing.com::neom-wellbeing::the-wind-down-scented-candle-travel::58235756839295",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "The Wind Down Scented Candle (Travel)",
+      "variant_title": "Standard",
+      "normalized_product_key": "the_wind_down_scented_candle_travel",
+      "product_url": "https://neomwellbeing.com/products/the-wind-down-scented-candle-travel",
+      "sku_code": "1101482",
+      "current_price": 21.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 21.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-27T05:18:54+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
+      "first_seen_oos_at": "2026-12-16T23:12:44+00:00",
+      "last_seen_in_stock_at": "2026-12-13T00:11:50+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-16 23:12 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 21.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -145,12 +426,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:18:54+00:00",
-      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
       "first_seen_oos_at": "2026-12-01T02:14:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 21h (since 2026-12-01 02:14 UTC)",
-      "days_oos": 11.9,
+      "duration_label": "15d 20h (since 2026-12-01 02:14 UTC)",
+      "days_oos": 15.9,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.0,
@@ -173,12 +454,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T05:18:54+00:00",
-      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "last_seen_at": "2026-12-16T23:12:44+00:00",
       "first_seen_oos_at": "2026-10-31T14:35:32+00:00",
       "last_seen_in_stock_at": "2026-10-29T05:58:42+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 9h (since 2026-10-31 14:35 UTC)",
-      "days_oos": 42.4,
+      "duration_label": "46d 8h (since 2026-10-31 14:35 UTC)",
+      "days_oos": 46.4,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.0,
@@ -207,7 +488,49 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-grapefruit-mandarin-and-eucalyptus-essential-oil-blend-10ml_12936975",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Grapefruit, Mandarin and Eucalyptus Essential Oil Blend 10ml",
+      "variant_title": "10ml",
+      "normalized_product_key": "grapefruit_mandarin_eucalyptus_essential_oil_blend",
+      "product_url": "https://www.lookfantastic.com/p/neom-grapefruit-mandarin-and-eucalyptus-essential-oil-blend-10ml/12936975/",
+      "sku_code": "p_neom-grapefruit-mandarin-and-eucalyptus-essential-oil-blend-10ml_12936975",
+      "current_price": 24.0,
+      "compare_at_price": 30.0,
+      "last_in_stock_price": 24.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-13T00:12:43+00:00",
+      "last_seen_at": "2026-12-13T00:12:43+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:12:43+00:00",
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-happiness-essential-oil-blend-10ml_11862133",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Happiness Essential Oil Blend 10ml",
+      "variant_title": "10ml",
+      "normalized_product_key": "happiness_essential_oil_blend",
+      "product_url": "https://www.lookfantastic.com/p/neom-wellbeing-happiness-essential-oil-blend-10ml/11862133/",
+      "sku_code": "p_neom-wellbeing-happiness-essential-oil-blend-10ml_11862133",
+      "current_price": 17.25,
+      "compare_at_price": 23.0,
+      "last_in_stock_price": 17.25,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-05T17:17:41+00:00",
+      "last_seen_at": "2026-12-13T00:12:43+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:12:43+00:00",
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-pen-discovery-set_16988392",
@@ -228,7 +551,7 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-perfect-night-s-sleep-magnesium-bath-milk-300ml_14019900",
@@ -249,7 +572,28 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-organics-london-perfect-night-s-sleep-magnesium-body-butter-200g_12060189",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Perfect Night's Sleep Magnesium Body Butter 200g",
+      "variant_title": "200g",
+      "normalized_product_key": "perfect_night_s_sleep_magnesium_body_butter",
+      "product_url": "https://www.lookfantastic.com/p/neom-organics-london-perfect-night-s-sleep-magnesium-body-butter-200g/12060189/",
+      "sku_code": "p_neom-organics-london-perfect-night-s-sleep-magnesium-body-butter-200g_12060189",
+      "current_price": 35.1,
+      "compare_at_price": 39.0,
+      "last_in_stock_price": 35.1,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-05T17:17:41+00:00",
+      "last_seen_at": "2026-12-13T00:12:43+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:12:43+00:00",
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-perfect-nights-sleep-bath-foam-200ml_10970423",
@@ -270,7 +614,7 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-perfect-nights-sleep-scented-3-wick-candle_10970349",
@@ -291,7 +635,7 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-perfect-night-s-sleep-essential-oil-blend-10ml_11862132",
@@ -312,7 +656,28 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-perfect-night-s-sleep-reed-diffuser-100ml_16443807",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "NEOM Wellbeing Perfect Night’s Sleep Reed Diffuser 100ml",
+      "variant_title": "100ml",
+      "normalized_product_key": "perfect_night_s_sleep_reed_diffuser",
+      "product_url": "https://www.lookfantastic.com/p/neom-wellbeing-perfect-night-s-sleep-reed-diffuser-100ml/16443807/",
+      "sku_code": "p_neom-wellbeing-perfect-night-s-sleep-reed-diffuser-100ml_16443807",
+      "current_price": 49.5,
+      "compare_at_price": 55.0,
+      "last_in_stock_price": 49.5,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-05T17:17:41+00:00",
+      "last_seen_at": "2026-12-13T00:12:43+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:12:43+00:00",
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-bath-foam-200ml_10970424",
@@ -333,7 +698,7 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-scented-3-wick-candle_10970346",
@@ -354,7 +719,7 @@
       "last_seen_at": "2026-12-05T17:17:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T17:17:41+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-magnesium-bath-milk-300ml_14019901",
@@ -375,7 +740,7 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": "2026-12-05T17:17:41+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-real-luxury-reed-diffuser-100ml_16443811",
@@ -396,7 +761,7 @@
       "last_seen_at": "2026-12-08T11:06:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:06:31+00:00",
-      "silent_removed_at": "2026-12-13T00:12:43+00:00"
+      "silent_removed_at": "2026-12-16T23:13:43+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::24-days-of-wellbeing-advent-calendar::58067318538623",
@@ -417,7 +782,7 @@
       "last_seen_at": "2026-11-11T06:31:51+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::body-wash-discovery-set::58067186811263",
@@ -438,7 +803,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::car-scenting-set::58067189596543",
@@ -459,7 +824,7 @@
       "last_seen_at": "2026-11-22T06:52:04+00:00",
       "first_seen_oos_at": "2026-11-19T13:13:36+00:00",
       "last_seen_in_stock_at": "2026-11-16T18:35:12+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::christmas-exclusive-happiness-scented-candle-3-wick::58067190219135",
@@ -480,7 +845,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::cosy-nights-scented-candle-1-wick::58067099058559",
@@ -501,7 +866,7 @@
       "last_seen_at": "2026-12-01T02:14:24+00:00",
       "first_seen_oos_at": "2026-12-01T02:14:24+00:00",
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::cosy-nights-scented-candle-3-wick::58067099320703",
@@ -522,7 +887,70 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
+    },
+    {
+      "sku_key": "neomwellbeing.com::neom-wellbeing::feel-good-festive-collection::59328283705727",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "Feel-Good Festive Collection (Worth £108)",
+      "variant_title": "Standard",
+      "normalized_product_key": "feel_good_festive_collection",
+      "product_url": "https://neomwellbeing.com/products/feel-good-festive-collection",
+      "sku_code": "BUN-6926",
+      "current_price": 108.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 108.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-05T17:16:46+00:00",
+      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:11:50+00:00",
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
+    },
+    {
+      "sku_key": "neomwellbeing.com::neom-wellbeing::feel-good-festive-set::59328236552575",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "Feel-Good Festive Set (Worth £68)",
+      "variant_title": "Standard",
+      "normalized_product_key": "feel_good_festive_set",
+      "product_url": "https://neomwellbeing.com/products/feel-good-festive-set",
+      "sku_code": "BUN-6925",
+      "current_price": 68.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 68.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-05T17:16:46+00:00",
+      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:11:50+00:00",
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
+    },
+    {
+      "sku_key": "neomwellbeing.com::neom-wellbeing::feel-good-festive-trio::59319011737983",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "product_title": "Feel-Good Festive Trio (Worth £48)",
+      "variant_title": "Standard",
+      "normalized_product_key": "feel_good_festive_trio",
+      "product_url": "https://neomwellbeing.com/products/feel-good-festive-trio",
+      "sku_code": "BUN-6924",
+      "current_price": 48.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 48.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-05T17:16:46+00:00",
+      "last_seen_at": "2026-12-13T00:11:50+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T00:11:50+00:00",
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::grapefruit-mandarin-eucalyptus-essential-oil-blend-10ml::39282010783846",
@@ -543,7 +971,7 @@
       "last_seen_at": "2026-11-02T06:13:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-02T06:13:51+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::great-day-essential-oil-blend-10ml::57202166301055",
@@ -564,7 +992,7 @@
       "last_seen_at": "2026-11-08T20:32:16+00:00",
       "first_seen_oos_at": "2026-11-08T20:32:16+00:00",
       "last_seen_in_stock_at": "2026-11-06T21:39:17+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::happiness-reed-diffuser-set-of-10::58600313323903",
@@ -585,7 +1013,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::happiness-scented-1-wick-candle-set-of-10::58600857665919",
@@ -606,7 +1034,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::happiness-scented-3-wick-candle-set-of-10::58600733966719",
@@ -627,7 +1055,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::its-all-rosy-duo::56705300136319",
@@ -648,7 +1076,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::lemon-drop-wellbeing-pod::56225699398015",
@@ -669,7 +1097,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::lemon-drop-wellbeing-pod-with-christmas-discovery-kit::59479639294335",
@@ -690,7 +1118,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::christmas-exclusive-happiness-scented-candle-travel::58087825047935",
@@ -711,7 +1139,7 @@
       "last_seen_at": "2026-11-19T13:13:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:13:36+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::matcha-shot-wellbeing-pod::56225691992447",
@@ -732,7 +1160,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::matcha-shot-wellbeing-pod-with-christmas-discovery-kit::59479639228799",
@@ -753,7 +1181,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::mocha-shot-wellbeing-pod::56225693532543",
@@ -774,7 +1202,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::mocha-shot-wellbeing-pod-with-christmas-discovery-kit::59479639261567",
@@ -795,7 +1223,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-nights-sleep-body-duo::58067183993215",
@@ -816,7 +1244,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-nights-sleep-mist-100ml::41926266159206",
@@ -837,7 +1265,7 @@
       "last_seen_at": "2026-11-02T06:13:51+00:00",
       "first_seen_oos_at": "2026-11-02T06:13:51+00:00",
       "last_seen_in_stock_at": "2026-10-31T14:35:32+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-peace-home-fragrance-duo::58126027784575",
@@ -858,7 +1286,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-peace-reed-diffuser::58067188220287",
@@ -879,7 +1307,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::real-luxury-happiness-travel-candles-mixed-set-of-10::58601278538111",
@@ -900,7 +1328,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::real-luxury-reed-diffuser-set-of-10::58600428503423",
@@ -921,7 +1349,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::real-luxury-scented-1-wick-candle-set-of-10::58601189310847",
@@ -942,7 +1370,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::real-luxury-scented-3-wick-candle-set-of-10::58600463696255",
@@ -963,7 +1391,7 @@
       "last_seen_at": "2026-11-25T00:53:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::sherbet-wellbeing-pod::56225710670207",
@@ -984,7 +1412,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::sherbet-wellbeing-pod-with-christmas-discovery-kit::59479639359871",
@@ -1005,7 +1433,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::squeeze-the-day-scented-candle-1-wick::57203035537791",
@@ -1026,7 +1454,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::super-shower-power-body-polish-coffee-scrub::40144169271398",
@@ -1047,7 +1475,7 @@
       "last_seen_at": "2026-11-11T06:31:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T06:31:51+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::super-shower-power-body-polish-30ml::41796646371430",
@@ -1068,7 +1496,7 @@
       "last_seen_at": "2026-12-08T11:05:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T11:05:40+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::daily-de-stress-edit::58630024888703",
@@ -1089,7 +1517,7 @@
       "last_seen_at": "2026-11-19T13:13:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T13:13:36+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::happiness-home-edit::58641105224063",
@@ -1110,7 +1538,7 @@
       "last_seen_at": "2026-12-01T02:14:24+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T02:14:24+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-morning-feel-good-edit::58641606476159",
@@ -1131,7 +1559,7 @@
       "last_seen_at": "2026-11-11T06:31:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T06:31:51+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-scent-to-sleep-edit::58641673322879",
@@ -1152,7 +1580,7 @@
       "last_seen_at": "2026-11-11T06:31:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T06:31:51+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-ultimate-wind-down-routine::58244368171391",
@@ -1173,7 +1601,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": "2026-11-28T07:53:00+00:00",
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-wellbeing-pod-scent-discovery-starter-pack::56952334942591",
@@ -1194,7 +1622,7 @@
       "last_seen_at": "2026-11-14T01:03:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T01:03:32+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-wellbeing-scent-edit::58641791025535",
@@ -1215,7 +1643,7 @@
       "last_seen_at": "2026-11-11T06:31:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T06:31:51+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-wind-down-reed-diffuser::58235790492031",
@@ -1236,7 +1664,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": "2026-11-28T07:53:00+00:00",
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::wind-down-home-fragrance-duo::58244155867519",
@@ -1257,7 +1685,7 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": "2026-11-28T07:53:00+00:00",
       "last_seen_in_stock_at": "2026-11-25T00:53:34+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     },
     {
       "sku_key": "neomwellbeing.com::neom-wellbeing::winter-wellbeing-candle-trio::58067187499391",
@@ -1278,13 +1706,26 @@
       "last_seen_at": "2026-11-28T07:53:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T07:53:00+00:00",
-      "silent_removed_at": "2026-12-13T00:11:50+00:00"
+      "silent_removed_at": "2026-12-16T23:12:44+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 51138,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54756,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-grapefruit-mandarin-and-eucalyptus-essential-oil-blend-10ml_12936975",
+      "product_title": "NEOM Wellbeing Grapefruit, Mandarin and Eucalyptus Essential Oil Blend 10ml",
+      "variant_title": "10ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 24.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:12:43+00:00)"
+    },
+    {
+      "id": 54755,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-perfect-night-s-sleep-magnesium-bath-milk-300ml_14019900",
@@ -1296,8 +1737,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51137,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54754,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-bath-foam-200ml_10970424",
@@ -1309,8 +1750,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51136,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54753,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-magnesium-bath-milk-300ml_14019901",
@@ -1322,8 +1763,21 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51135,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54752,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-organics-london-perfect-night-s-sleep-magnesium-body-butter-200g_12060189",
+      "product_title": "NEOM Wellbeing Perfect Night's Sleep Magnesium Body Butter 200g",
+      "variant_title": "200g",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 35.1,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:12:43+00:00)"
+    },
+    {
+      "id": 54751,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-perfect-nights-sleep-bath-foam-200ml_10970423",
@@ -1335,8 +1789,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51134,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54750,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-perfect-nights-sleep-scented-3-wick-candle_10970349",
@@ -1348,8 +1802,21 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51133,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54749,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-happiness-essential-oil-blend-10ml_11862133",
+      "product_title": "NEOM Wellbeing Happiness Essential Oil Blend 10ml",
+      "variant_title": "10ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 17.25,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:12:43+00:00)"
+    },
+    {
+      "id": 54748,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-scented-3-wick-candle_10970346",
@@ -1361,8 +1828,8 @@
       "details": "Vanished from storefront (last seen 2026-12-05T17:17:41+00:00)"
     },
     {
-      "id": 51132,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54747,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-perfect-night-s-sleep-essential-oil-blend-10ml_11862132",
@@ -1374,8 +1841,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51131,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54746,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-real-luxury-reed-diffuser-100ml_16443811",
@@ -1387,8 +1854,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51130,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54745,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-feel-refreshed-reed-diffuser-100ml_16443797",
@@ -1400,8 +1867,21 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51129,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54744,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-perfect-night-s-sleep-reed-diffuser-100ml_16443807",
+      "product_title": "NEOM Wellbeing Perfect Night’s Sleep Reed Diffuser 100ml",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 49.5,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:12:43+00:00)"
+    },
+    {
+      "id": 54743,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-pen-discovery-set_16988392",
@@ -1413,99 +1893,60 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:06:31+00:00)"
     },
     {
-      "id": 51128,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54742,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-great-day-magnesium-body-butter-200ml_12595822",
-      "product_title": "NEOM Wellbeing Great Day Magnesium Body Butter 200ml",
-      "variant_title": "200ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 31.2,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 51127,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-super-shower-power-body-cleanser-50ml_13327404",
-      "product_title": "NEOM Wellbeing Super Shower Power Body Cleanser 50ml",
-      "variant_title": "50ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 7.2,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 51126,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-calming-hand-balm-30ml_12455613",
-      "product_title": "NEOM Wellbeing Calming Hand Balm 30ml",
-      "variant_title": "30ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 8.0,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 51125,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-grapefruit-mandarin-and-eucalyptus-essential-oil-blend-10ml_12936975",
-      "product_title": "NEOM Wellbeing Grapefruit, Mandarin and Eucalyptus Essential Oil Blend 10ml",
-      "variant_title": "10ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-travel-edit_17765813",
+      "product_title": "NEOM Wellbeing Travel Edit",
+      "variant_title": "Standard",
+      "event_type": "WENT_OOS",
+      "old_price": 24.0,
       "new_price": 24.0,
-      "details": "Initial discovery"
+      "details": "Transitioned from In Stock to OOS"
     },
     {
-      "id": 51124,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54741,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-sensuous-essential-oil-blend_12455612",
-      "product_title": "NEOM Wellbeing Sensuous Essential Oil Blend",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-wellbeing-london-pod-mini-waterless-essential-oil-diffuser-white_16367115",
+      "product_title": "Neom Wellbeing London Pod Mini+ Waterless Essential Oil Diffuser White",
       "variant_title": "Standard",
-      "event_type": "NEW_IN_STOCK",
+      "event_type": "NEW_OOS",
       "old_price": null,
-      "new_price": 18.4,
+      "new_price": 55.2,
       "details": "Initial discovery"
     },
     {
-      "id": 51123,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
+      "id": 54740,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-feel-good-vibes-essential-oil-blend-10ml_12540838",
-      "product_title": "NEOM Wellbeing Feel Good Vibes Essential Oil Blend 10ml",
-      "variant_title": "10ml",
-      "event_type": "NEW_IN_STOCK",
-      "old_price": null,
-      "new_price": 18.4,
-      "details": "Initial discovery"
-    },
-    {
-      "id": 51122,
-      "occurred_at": "2026-12-13T00:12:43+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-bedtime-hero-essential-oil-blend_12455616",
-      "product_title": "NEOM Wellbeing Bedtime Hero Essential Oil Blend",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-exclusive-pod-mini-blue_15812113",
+      "product_title": "NEOM Wellbeing Exclusive Pod Mini Waterless Essential Oil Diffuser in Blue",
       "variant_title": "Standard",
-      "event_type": "NEW_IN_STOCK",
+      "event_type": "NEW_OOS",
       "old_price": null,
-      "new_price": 18.4,
+      "new_price": 44.0,
       "details": "Initial discovery"
     },
     {
-      "id": 51121,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54739,
+      "occurred_at": "2026-12-16T23:13:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "lookfantastic.com::neom-wellbeing::p_neom-real-luxury-de-stress-travel-scented-candle_10970368",
+      "product_title": "NEOM Wellbeing Real Luxury De-Stress Travel Scented Candle",
+      "variant_title": "Standard",
+      "event_type": "NEW_OOS",
+      "old_price": null,
+      "new_price": 16.0,
+      "details": "Initial discovery"
+    },
+    {
+      "id": 54738,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::sherbet-wellbeing-pod-with-christmas-discovery-kit::59479639359871",
@@ -1517,8 +1958,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51120,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54737,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::lemon-drop-wellbeing-pod-with-christmas-discovery-kit::59479639294335",
@@ -1530,8 +1971,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51119,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54736,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::mocha-shot-wellbeing-pod-with-christmas-discovery-kit::59479639261567",
@@ -1543,8 +1984,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51118,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54735,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::matcha-shot-wellbeing-pod-with-christmas-discovery-kit::59479639228799",
@@ -1556,8 +1997,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51117,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54734,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::matcha-shot-wellbeing-pod::56225691992447",
@@ -1569,8 +2010,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51116,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54733,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::sherbet-wellbeing-pod::56225710670207",
@@ -1582,8 +2023,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51115,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54732,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::mocha-shot-wellbeing-pod::56225693532543",
@@ -1595,8 +2036,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51114,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54731,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::lemon-drop-wellbeing-pod::56225699398015",
@@ -1608,8 +2049,47 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51113,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54730,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "neomwellbeing.com::neom-wellbeing::feel-good-festive-set::59328236552575",
+      "product_title": "Feel-Good Festive Set (Worth £68)",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 68.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:11:50+00:00)"
+    },
+    {
+      "id": 54729,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "neomwellbeing.com::neom-wellbeing::feel-good-festive-collection::59328283705727",
+      "product_title": "Feel-Good Festive Collection (Worth £108)",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 108.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:11:50+00:00)"
+    },
+    {
+      "id": 54728,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
+      "domain": "neomwellbeing.com",
+      "brand": "NEOM Wellbeing",
+      "sku_key": "neomwellbeing.com::neom-wellbeing::feel-good-festive-trio::59319011737983",
+      "product_title": "Feel-Good Festive Trio (Worth £48)",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 48.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T00:11:50+00:00)"
+    },
+    {
+      "id": 54727,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-wellbeing-scent-edit::58641791025535",
@@ -1621,8 +2101,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T06:31:51+00:00)"
     },
     {
-      "id": 51112,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54726,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-morning-feel-good-edit::58641606476159",
@@ -1634,8 +2114,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T06:31:51+00:00)"
     },
     {
-      "id": 51111,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54725,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::the-scent-to-sleep-edit::58641673322879",
@@ -1647,8 +2127,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T06:31:51+00:00)"
     },
     {
-      "id": 51110,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54724,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::happiness-home-edit::58641105224063",
@@ -1660,8 +2140,8 @@
       "details": "Vanished from storefront (last seen 2026-12-01T02:14:24+00:00)"
     },
     {
-      "id": 51109,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54723,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::christmas-exclusive-happiness-scented-candle-travel::58087825047935",
@@ -1673,8 +2153,8 @@
       "details": "Vanished from storefront (last seen 2026-11-19T13:13:36+00:00)"
     },
     {
-      "id": 51108,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54722,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::grapefruit-mandarin-eucalyptus-essential-oil-blend-10ml::39282010783846",
@@ -1686,8 +2166,8 @@
       "details": "Vanished from storefront (last seen 2026-11-02T06:13:51+00:00)"
     },
     {
-      "id": 51107,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54721,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::super-shower-power-body-polish-coffee-scrub::40144169271398",
@@ -1699,8 +2179,8 @@
       "details": "Vanished from storefront (last seen 2026-11-11T06:31:51+00:00)"
     },
     {
-      "id": 51106,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54720,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::super-shower-power-body-polish-30ml::41796646371430",
@@ -1712,8 +2192,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51105,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54719,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-nights-sleep-mist-100ml::41926266159206",
@@ -1725,8 +2205,8 @@
       "details": "Vanished from storefront (last seen 2026-11-02T06:13:51+00:00)"
     },
     {
-      "id": 51104,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54718,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::its-all-rosy-duo::56705300136319",
@@ -1738,8 +2218,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
     },
     {
-      "id": 51103,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54717,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::squeeze-the-day-scented-candle-1-wick::57203035537791",
@@ -1751,8 +2231,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
     },
     {
-      "id": 51102,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54716,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::great-day-essential-oil-blend-10ml::57202166301055",
@@ -1764,8 +2244,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T20:32:16+00:00)"
     },
     {
-      "id": 51101,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54715,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::cosy-nights-scented-candle-1-wick::58067099058559",
@@ -1777,8 +2257,8 @@
       "details": "Vanished from storefront (last seen 2026-12-01T02:14:24+00:00)"
     },
     {
-      "id": 51100,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54714,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::cosy-nights-scented-candle-3-wick::58067099320703",
@@ -1790,8 +2270,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
     },
     {
-      "id": 51099,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54713,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-nights-sleep-body-duo::58067183993215",
@@ -1803,8 +2283,8 @@
       "details": "Vanished from storefront (last seen 2026-11-25T00:53:34+00:00)"
     },
     {
-      "id": 51098,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54712,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::body-wash-discovery-set::58067186811263",
@@ -1816,8 +2296,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
     },
     {
-      "id": 51097,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54711,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::winter-wellbeing-candle-trio::58067187499391",
@@ -1829,8 +2309,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
     },
     {
-      "id": 51096,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54710,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-peace-reed-diffuser::58067188220287",
@@ -1842,8 +2322,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51095,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54709,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::car-scenting-set::58067189596543",
@@ -1855,8 +2335,8 @@
       "details": "Vanished from storefront (last seen 2026-11-22T06:52:04+00:00)"
     },
     {
-      "id": 51094,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54708,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::perfect-peace-home-fragrance-duo::58126027784575",
@@ -1868,8 +2348,8 @@
       "details": "Vanished from storefront (last seen 2026-12-08T11:05:40+00:00)"
     },
     {
-      "id": 51093,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
+      "id": 54707,
+      "occurred_at": "2026-12-16T23:12:44+00:00",
       "domain": "neomwellbeing.com",
       "brand": "NEOM Wellbeing",
       "sku_key": "neomwellbeing.com::neom-wellbeing::christmas-exclusive-happiness-scented-candle-3-wick::58067190219135",
@@ -1877,58 +2357,6 @@
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 40.6,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
-    },
-    {
-      "id": 51092,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
-      "domain": "neomwellbeing.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "neomwellbeing.com::neom-wellbeing::24-days-of-wellbeing-advent-calendar::58067318538623",
-      "product_title": "24 Days Of Wellbeing Advent Calendar (Worth £399)",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 199.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-11T06:31:51+00:00)"
-    },
-    {
-      "id": 51091,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
-      "domain": "neomwellbeing.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "neomwellbeing.com::neom-wellbeing::the-wind-down-reed-diffuser::58235790492031",
-      "product_title": "The Wind Down Reed Diffuser",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 38.5,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
-    },
-    {
-      "id": 51090,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
-      "domain": "neomwellbeing.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "neomwellbeing.com::neom-wellbeing::wind-down-home-fragrance-duo::58244155867519",
-      "product_title": "Wind Down Home Fragrance Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 67.9,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
-    },
-    {
-      "id": 51089,
-      "occurred_at": "2026-12-13T00:11:50+00:00",
-      "domain": "neomwellbeing.com",
-      "brand": "NEOM Wellbeing",
-      "sku_key": "neomwellbeing.com::neom-wellbeing::the-ultimate-wind-down-routine::58244368171391",
-      "product_title": "The Ultimate Wind Down Routine",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 162.4,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T07:53:00+00:00)"
     }
