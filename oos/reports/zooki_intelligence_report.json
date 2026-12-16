@@ -1,17 +1,17 @@
 {
   "brand": "Zooki",
   "brand_slug": "zooki",
-  "generated_at": "2026-12-10T19:51:56+00:00",
+  "generated_at": "2026-12-16T03:49:12+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 424,
-    "in_stock_skus_variants": 405,
+    "total_listed_skus_variants": 427,
+    "in_stock_skus_variants": 408,
     "out_of_stock_skus_variants": 19,
     "retail_out_of_stock_variants": 1,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 121
+    "silent_removed_skus": 122
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:08+00:00",
-      "last_seen_at": "2026-12-10T19:51:56+00:00",
+      "last_seen_at": "2026-12-16T03:49:11+00:00",
       "first_seen_oos_at": "2026-11-29T22:45:51+00:00",
       "last_seen_in_stock_at": "2026-11-27T00:45:11+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 21h (since 2026-11-29 22:45 UTC)",
-      "days_oos": 10.9,
+      "duration_label": "16d 5h (since 2026-11-29 22:45 UTC)",
+      "days_oos": 16.2,
       "price_note": "Discounted -30% (was £59.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -58,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
@@ -86,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -114,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 173.49,
@@ -142,12 +142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 2.89,
@@ -170,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.15,
@@ -198,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "11d 13h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 11.6,
       "price_note": "Discounted -68% (was £149.93)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 47.99,
@@ -226,12 +226,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 12.99,
@@ -254,12 +254,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 39.99,
@@ -282,12 +282,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 113.57,
@@ -310,12 +310,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 213.78,
@@ -338,12 +338,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 4.01,
@@ -366,12 +366,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 49.8,
@@ -394,12 +394,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 24.99,
@@ -422,12 +422,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.59,
@@ -450,12 +450,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 240.98,
@@ -478,12 +478,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 4.31,
@@ -506,12 +506,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "11d 13h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 11.6,
       "price_note": "Discounted -62% (was £169.93)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 63.99,
@@ -534,12 +534,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": "2026-11-29T22:44:49+00:00",
       "silent_removed_at": null,
-      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "11d 13h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 11.6,
       "price_note": "Discounted -25% (was £79.99)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
@@ -564,12 +564,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:12:08+00:00",
-      "last_seen_at": "2026-12-10T19:51:56+00:00",
+      "last_seen_at": "2026-12-16T03:49:11+00:00",
       "first_seen_oos_at": "2026-11-29T22:45:51+00:00",
       "last_seen_in_stock_at": "2026-11-27T00:45:11+00:00",
       "silent_removed_at": null,
-      "duration_label": "10d 21h (since 2026-11-29 22:45 UTC)",
-      "days_oos": 10.9,
+      "duration_label": "16d 5h (since 2026-11-29 22:45 UTC)",
+      "days_oos": 16.2,
       "price_note": "Discounted -30% (was £59.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -594,12 +594,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
@@ -622,12 +622,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -650,12 +650,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 173.49,
@@ -678,12 +678,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 2.89,
@@ -706,12 +706,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.15,
@@ -734,12 +734,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "11d 13h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 11.6,
       "price_note": "Discounted -68% (was £149.93)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 47.99,
@@ -762,12 +762,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 12.99,
@@ -790,12 +790,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 39.99,
@@ -818,12 +818,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 113.57,
@@ -846,12 +846,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 213.78,
@@ -874,12 +874,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 4.01,
@@ -902,12 +902,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 49.8,
@@ -930,12 +930,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 24.99,
@@ -958,12 +958,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 144.59,
@@ -986,12 +986,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 240.98,
@@ -1014,12 +1014,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 4h (since 2026-10-28 15:10 UTC)",
-      "days_oos": 43.2,
+      "duration_label": "48d 12h (since 2026-10-28 15:10 UTC)",
+      "days_oos": 48.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 4.31,
@@ -1042,12 +1042,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-04T14:01:53+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "11d 13h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 11.6,
       "price_note": "Discounted -62% (was £169.93)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 63.99,
@@ -1070,12 +1070,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:10:38+00:00",
-      "last_seen_at": "2026-12-10T19:50:58+00:00",
+      "last_seen_at": "2026-12-16T03:48:14+00:00",
       "first_seen_oos_at": "2026-12-04T14:01:53+00:00",
       "last_seen_in_stock_at": "2026-11-29T22:44:49+00:00",
       "silent_removed_at": null,
-      "duration_label": "6d 5h (since 2026-12-04 14:01 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "11d 13h (since 2026-12-04 14:01 UTC)",
+      "days_oos": 11.6,
       "price_note": "Discounted -25% (was £79.99)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 59.99,
@@ -1387,7 +1387,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -1408,7 +1408,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -1429,7 +1429,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-creatine-monohydrate-strawberry-raspberry-250g-6100002251",
@@ -1450,7 +1450,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -1471,7 +1471,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -1492,7 +1492,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -1513,7 +1513,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -1534,7 +1534,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-training-fuel-tropical-180g-6100023589",
@@ -1555,7 +1555,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -1576,7 +1576,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -1597,7 +1597,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -1618,7 +1618,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -1639,7 +1639,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
@@ -1660,7 +1660,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -1681,7 +1681,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -1702,7 +1702,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -1723,7 +1723,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::berry-flavour-effervescent-tablets-with-added-vitamins-minerals-and-sweetener-6100007151",
@@ -1744,7 +1744,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -1765,7 +1765,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -1786,28 +1786,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-creatine-for-men-powder-wild-berry-flavour-30-sachets-6100014347",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "18+ Zooki Creatine+ For Men Powder Wild Berry Flavour 30 Sachets",
-      "variant_title": "30 Sachets",
-      "normalized_product_key": "18_creatine_men_powder_wild_berry_flavour",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-creatine-for-men-powder-wild-berry-flavour-30-sachets-6100014347",
-      "sku_code": "zooki-creatine-for-men-powder-wild-berry-flavour-30-sachets-6100014347",
-      "current_price": 39.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 39.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-30T15:13:17+00:00",
-      "last_seen_at": "2026-12-04T14:02:36+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-creatine-for-men-powder-wild-berry-flavour-7-sachets-6100014345",
@@ -1828,7 +1807,49 @@
       "last_seen_at": "2026-11-24T02:58:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T02:58:39+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "18+ Zooki Creatine+ For Women Powder Summer Fruits Flavour 7 Sachets",
+      "variant_title": "7 Sachets",
+      "normalized_product_key": "18_creatine_women_powder_summer_fruits_flavour",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
+      "sku_code": "zooki-creatine-for-women-powder-summer-fruits-flavour-7-sachets-6100014343",
+      "current_price": 12.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T15:11:53+00:00",
+      "last_seen_at": "2026-12-10T19:51:39+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-10T19:51:39+00:00",
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::energy-focus-peach-flavour-7-sachets-6100006280",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "18+ Zooki Electrolytes+ Energy & Focus, Peach Flavour 7 Sachets",
+      "variant_title": "7 Sachets",
+      "normalized_product_key": "18_electrolytes_energy_focus_peach_flavour",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/energy-focus-peach-flavour-7-sachets-6100006280",
+      "sku_code": "energy-focus-peach-flavour-7-sachets-6100006280",
+      "current_price": 12.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-03T19:39:23+00:00",
+      "last_seen_at": "2026-12-10T19:51:39+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-10T19:51:39+00:00",
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -1849,7 +1870,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014383",
@@ -1870,7 +1891,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014384",
@@ -1891,7 +1912,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-critical-whey-protein-powder-caramel-latte-825g-6100022608",
@@ -1912,7 +1933,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -1933,7 +1954,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -1954,7 +1975,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -1975,7 +1996,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -1996,7 +2017,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::balmonds-skin-salvation-6100138428",
@@ -2017,7 +2038,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -2038,7 +2059,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-daily-defence-cream-spf-50-50g-6100006479",
@@ -2059,7 +2080,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-gentle-clear-triple-action-blemish-face-serum-30ml-6100007342",
@@ -2080,7 +2101,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-gentle-exfoliating-sa-cleanser-236ml-6100006323",
@@ -2101,7 +2122,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-gentle-skin-cleanser-face-body-wash-refill-pouch-710ml-6100007336",
@@ -2122,7 +2143,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-healthy-radiance-brightening-day-protection-face-cream-50g-6100007370",
@@ -2143,7 +2164,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-healthy-radiance-brightness-refresh-facial-toner-150ml-6100007346",
@@ -2164,7 +2185,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-hydrating-foaming-cream-cleanser-face-wash-473ml-6100007337",
@@ -2185,7 +2206,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-moisturising-face-body-lotion-1l-6100007334",
@@ -2206,7 +2227,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-pro-redness-tinted-day-cream-spf-30-50ml-6100006486",
@@ -2227,7 +2248,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::cetaphil-daily-defence-cream-spf-30-50g-6100006480",
@@ -2248,7 +2269,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-boost-exfoliating-hydra-bha-serum-30-ml-6100024163",
@@ -2269,7 +2290,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-boost-smoothing-phyto-retinol-serum-30-ml-6100024191",
@@ -2290,7 +2311,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-manuka-honey-face-scrub-60092577",
@@ -2311,7 +2332,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-day-cream-60086399",
@@ -2332,7 +2353,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-eye-serum-60086404",
@@ -2353,7 +2374,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-facial-serum-60086409",
@@ -2374,7 +2395,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::dr-organic-rose-otto-hand-nail-cream-60086405",
@@ -2395,7 +2416,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::free-soul-hair-skin-and-nails-gummies-blueberry-60-gummies-6100023919",
@@ -2416,7 +2437,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::grenade-black-ops-capsules-60032287",
@@ -2437,7 +2458,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::grenade-thermo-detonator-capsules-6100152711",
@@ -2458,7 +2479,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hairburst-conditioner-for-curly-wavy-hair-350ml-6100009685",
@@ -2479,7 +2500,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hairburst-volume-growth-elixir-spray-60049075",
@@ -2500,7 +2521,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -2521,7 +2542,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-powder-chocolate-900-g-6100029146",
@@ -2542,7 +2563,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-powder-vanilla-900-g-6100028644",
@@ -2563,7 +2584,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2584,7 +2605,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2605,7 +2626,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::nature-spell-dandruff-complex-conditioner-300ml-6100021146",
@@ -2626,7 +2647,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::nature-spell-dandruff-complex-hair-mask-400-ml-6100021137",
@@ -2647,7 +2668,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::noughty-back-to-balance-oil-controlling-shampoo-250ml-6100006359",
@@ -2668,7 +2689,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::noughty-let-s-bond-shampoo-250ml-6100006150",
@@ -2689,7 +2710,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -2710,7 +2731,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -2731,7 +2752,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::phd-smart-protein-plant-salted-caramel-60043263",
@@ -2752,7 +2773,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -2773,7 +2794,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -2794,7 +2815,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::multivitamin-120serving-6100016511",
@@ -2815,7 +2836,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hydrate90-tablets-20serving-6100016709",
@@ -2836,7 +2857,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::pro-grade-collagen-shot-12serving-6100018193",
@@ -2857,7 +2878,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vitamin-d3-120serving-6100016491",
@@ -2878,7 +2899,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-biotin-5000g-vegi-capsules-6100126954",
@@ -2899,7 +2920,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-biotin-5000g-vegi-capsules-60001379",
@@ -2920,7 +2941,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-skin-nails-and-hair-formula-tablets-6100155256",
@@ -2941,7 +2962,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::solgar-skin-nails-and-hair-formula-tablets-60001411",
@@ -2962,7 +2983,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-2-in-1-exfoliator-50ml-6100009734",
@@ -2983,7 +3004,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-boost-cream-50ml-6100009016",
@@ -3004,7 +3025,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-brightening-mist-125ml-6100009302",
@@ -3025,7 +3046,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::sukin-glowactive-c-vitamin-c-dark-spot-corrector-15ml-6100009036",
@@ -3046,7 +3067,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -3067,7 +3088,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -3088,7 +3109,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -3109,7 +3130,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -3130,7 +3151,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-superblend-berry-500-g-6100023912",
@@ -3151,7 +3172,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::trilogy-ultra-hydrating-face-cream-60038110",
@@ -3172,7 +3193,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::usn-creatine-hydrator-6100014389",
@@ -3193,7 +3214,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -3214,7 +3235,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -3235,7 +3256,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -3256,7 +3277,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::hair-lush-locks-gummies-60s-6100009895",
@@ -3277,7 +3298,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::weleda-calendula-face-cream-60098251",
@@ -3298,7 +3319,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::weleda-skin-food-light-60032997",
@@ -3319,28 +3340,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-biotics-brain-clarity-dual-capsule-30-capsules-6100012365",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "Zooki Biotics+ Brain Clarity Dual Capsule 30 Capsules",
-      "variant_title": "30 Capsules",
-      "normalized_product_key": "biotics_brain_clarity_dual_capsule",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-biotics-brain-clarity-dual-capsule-30-capsules-6100012365",
-      "sku_code": "zooki-biotics-brain-clarity-dual-capsule-30-capsules-6100012365",
-      "current_price": 39.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 39.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-18T07:37:35+00:00",
-      "last_seen_at": "2026-12-07T08:17:57+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::exercise-recover-cherry-flavour-30-sachets-6100006272",
@@ -3361,7 +3361,7 @@
       "last_seen_at": "2026-11-18T07:37:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T07:37:35+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::exercise-recover-cherry-flavour-7-sachets-6100006271",
@@ -3382,7 +3382,28 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::skin-radiance-pomegranate-flavour-7-sachets-6100006234",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "Zooki Electrolytes+ Skin Radiance, Pomegranate Flavour 7 Sachets",
+      "variant_title": "7 Sachets",
+      "normalized_product_key": "electrolytes_skin_radiance_pomegranate_flavour",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/skin-radiance-pomegranate-flavour-7-sachets-6100006234",
+      "sku_code": "skin-radiance-pomegranate-flavour-7-sachets-6100006234",
+      "current_price": 12.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 12.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T15:11:53+00:00",
+      "last_seen_at": "2026-12-10T19:51:39+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-10T19:51:39+00:00",
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-frosted-glass-bottle-750ml-1-each-6102117623",
@@ -3403,7 +3424,7 @@
       "last_seen_at": "2026-11-18T07:37:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T07:37:35+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::liver-health-lemon-ginger-flavour-7-sachets-6100006268",
@@ -3424,7 +3445,7 @@
       "last_seen_at": "2026-11-24T02:58:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T02:58:39+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-kids-immune-support-liquid-sachets-vitamin-c-vitamin-d3-k2-berry-30-sachets-6101975009",
@@ -3445,7 +3466,7 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-hyaluronic-acid-200mg-capsules-30-day-supply-6102138241",
@@ -3466,7 +3487,7 @@
       "last_seen_at": "2026-11-13T12:16:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-13T12:16:25+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-lions-mane-mushroom-600mg-capsules-30-day-supply-6102138308",
@@ -3487,7 +3508,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-mens-multivitamin-daily-nutrient-complex-capsules-30-day-supply-60-capsules-6100025561",
@@ -3508,7 +3529,28 @@
       "last_seen_at": "2026-12-07T08:17:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-turmeric-curcumin-tangerine-flavour-750mg-14-sachets-6100025719",
+      "domain": "hollandandbarrett.com",
+      "brand": "Zooki",
+      "product_title": "Zooki Liposomal Turmeric Curcumin Tangerine Flavour 750mg 14 Sachets",
+      "variant_title": "14 Sachets",
+      "normalized_product_key": "liposomal_turmeric_curcumin_tangerine_flavour_750mg",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-turmeric-curcumin-tangerine-flavour-750mg-14-sachets-6100025719",
+      "sku_code": "zooki-liposomal-turmeric-curcumin-tangerine-flavour-750mg-14-sachets-6100025719",
+      "current_price": 29.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 29.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-03T19:39:23+00:00",
+      "last_seen_at": "2026-12-10T19:51:39+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-10T19:51:39+00:00",
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-vitamin-c-1000mg-30-sachets-6100019288",
@@ -3529,28 +3571,28 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-14x15ml-liquid-sachets-6102196903",
+      "sku_key": "hollandandbarrett.com::zooki::zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-30x15ml-liquid-sachets-6102196904",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
-      "product_title": "Zooki Liposomal Vitamin C 1,000mg, Watermelon Flavour - 14x15ml Liquid Sachets 20% Off",
+      "product_title": "Zooki Liposomal Vitamin C 1,000mg, Watermelon Flavour - 30x15ml Liquid Sachets",
       "variant_title": "15ml",
-      "normalized_product_key": "liposomal_vitamin_c_1_000mg_watermelon_flavour_14x15ml_liquid_sachets_20_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-14x15ml-liquid-sachets-6102196903",
-      "sku_code": "zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-14x15ml-liquid-sachets-6102196903",
-      "current_price": 19.99,
-      "compare_at_price": 24.99,
-      "last_in_stock_price": 19.99,
+      "normalized_product_key": "liposomal_vitamin_c_1_000mg_watermelon_flavour_30x15ml_liquid_sachets",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-30x15ml-liquid-sachets-6102196904",
+      "sku_code": "zooki-liposomal-vitamin-c-1000mg-watermelon-flavour-30x15ml-liquid-sachets-6102196904",
+      "current_price": 35.99,
+      "compare_at_price": 44.99,
+      "last_in_stock_price": 35.99,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-11-06T06:51:58+00:00",
-      "last_seen_at": "2026-11-13T12:16:25+00:00",
+      "last_seen_at": "2026-12-10T19:51:39+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-13T12:16:25+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "last_seen_in_stock_at": "2026-12-10T19:51:39+00:00",
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -3571,17 +3613,17 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
+      "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
-      "product_title": "Zooki Marine Collagen 5,000mg Berry Flavour 30 Sachets",
+      "product_title": "Zooki Marine Collagen 5,000mg Variety Pack 30 Sachets",
       "variant_title": "30 Sachets",
-      "normalized_product_key": "marine_collagen_5_000mg_berry_flavour",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
-      "sku_code": "zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
+      "normalized_product_key": "marine_collagen_5_000mg_variety_pack",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
+      "sku_code": "zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
       "current_price": 59.99,
       "compare_at_price": null,
       "last_in_stock_price": 59.99,
@@ -3589,31 +3631,10 @@
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-12-07T08:17:57+00:00",
+      "last_seen_at": "2026-12-10T19:51:39+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::zooki::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
-      "domain": "hollandandbarrett.com",
-      "brand": "Zooki",
-      "product_title": "Zooki Marine Collagen 5,000mg Variety Pack 14 Sachets",
-      "variant_title": "14 Sachets",
-      "normalized_product_key": "marine_collagen_5_000mg_variety_pack",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
-      "sku_code": "zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
-      "current_price": 29.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 29.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T15:11:53+00:00",
-      "last_seen_at": "2026-12-07T08:17:57+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-07T08:17:57+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "last_seen_in_stock_at": "2026-12-10T19:51:39+00:00",
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-super-strength-collagen-advent-calendar-limited-edition-flavour-hotel-6102138302",
@@ -3634,7 +3655,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -3655,7 +3676,7 @@
       "last_seen_at": "2026-12-04T14:02:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T14:02:36+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -3676,7 +3697,7 @@
       "last_seen_at": "2026-11-29T22:45:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:45:33+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::careleaf-beauty-electrolyte-gummies-peach-flavor-60-gummies-6102138283",
@@ -3697,7 +3718,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::zooki::careleaf-sugar-free-women-s-carepack-4-in-1-mixed-flavors-4-gummies-15-packs-6100028712",
@@ -3718,7 +3739,7 @@
       "last_seen_at": "2026-11-27T00:44:55+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T00:44:55+00:00",
-      "silent_removed_at": "2026-12-10T19:51:39+00:00"
+      "silent_removed_at": "2026-12-16T03:48:55+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660460729",
@@ -3739,7 +3760,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660493497",
@@ -3760,7 +3781,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660526265",
@@ -3781,7 +3802,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49118660559033",
@@ -3802,7 +3823,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-11-07T23:49:13+00:00",
       "last_seen_in_stock_at": "2026-11-06T06:50:44+00:00",
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269722297",
@@ -3823,7 +3844,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269755065",
@@ -3844,7 +3865,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269787833",
@@ -3865,7 +3886,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269820601",
@@ -3886,7 +3907,7 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     },
     {
       "sku_key": "yourzooki.com::zooki::marine-collagen-liquid-11000mg-super-strength::49155269853369",
@@ -3907,13 +3928,13 @@
       "last_seen_at": "2026-11-29T22:44:49+00:00",
       "first_seen_oos_at": "2026-10-28T15:10:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-10T19:50:58+00:00"
+      "silent_removed_at": "2026-12-16T03:48:14+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 49738,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53131,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -3925,8 +3946,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49737,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53130,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -3938,8 +3959,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49736,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53129,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -3951,8 +3972,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49735,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53128,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -3964,8 +3985,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49734,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53127,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -3977,8 +3998,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49733,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53126,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::multivitamin-120serving-6100016511",
@@ -3990,8 +4011,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49732,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53125,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vitamin-d3-120serving-6100016491",
@@ -4003,8 +4024,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49731,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53124,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::hydrate90-tablets-20serving-6100016709",
@@ -4016,8 +4037,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49730,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53123,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::pro-grade-collagen-shot-12serving-6100018193",
@@ -4029,8 +4050,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49729,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53122,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -4042,8 +4063,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49728,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53121,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -4055,8 +4076,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49727,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53120,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -4068,8 +4089,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49726,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53119,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014384",
@@ -4081,8 +4102,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49725,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53118,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::usn-creatine-hydrator-6100014389",
@@ -4094,8 +4115,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49724,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53117,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -4107,8 +4128,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49723,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53116,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -4120,8 +4141,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49722,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53115,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -4133,8 +4154,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49721,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53114,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -4146,8 +4167,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49720,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53113,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -4159,8 +4180,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49719,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53112,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -4172,8 +4193,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49718,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53111,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -4185,8 +4206,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49717,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53110,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-protein-superblend-berry-500-g-6100023912",
@@ -4198,8 +4219,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49716,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53109,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-training-fuel-tropical-180g-6100023589",
@@ -4211,8 +4232,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49715,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53108,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-clear-protein-6100014383",
@@ -4224,8 +4245,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49714,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53107,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -4237,8 +4258,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49713,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53106,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -4250,8 +4271,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49712,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53105,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -4263,8 +4284,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49711,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53104,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -4276,8 +4297,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49710,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53103,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -4289,8 +4310,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49709,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53102,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -4302,8 +4323,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49708,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53101,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -4315,8 +4336,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49707,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53100,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -4328,8 +4349,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49706,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53099,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -4341,8 +4362,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49705,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53098,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -4354,8 +4375,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49704,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53097,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::grenade-black-ops-capsules-60032287",
@@ -4367,8 +4388,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49703,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53096,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -4380,8 +4401,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49702,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53095,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::grenade-thermo-detonator-capsules-6100152711",
@@ -4393,8 +4414,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49701,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53094,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -4406,8 +4427,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49700,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53093,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -4419,8 +4440,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49699,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53092,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -4432,8 +4453,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49698,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53091,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -4445,8 +4466,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49697,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53090,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -4458,8 +4479,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49696,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53089,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -4471,8 +4492,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49695,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53088,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -4484,8 +4505,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49694,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53087,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -4497,8 +4518,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49693,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53086,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -4510,8 +4531,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49692,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53085,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -4523,8 +4544,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49691,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53084,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
@@ -4536,8 +4557,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49690,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53083,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::applied-nutrition-critical-whey-protein-powder-caramel-latte-825g-6100022608",
@@ -4549,8 +4570,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:45:33+00:00)"
     },
     {
-      "id": 49689,
-      "occurred_at": "2026-12-10T19:51:39+00:00",
+      "id": 53082,
+      "occurred_at": "2026-12-16T03:48:55+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Zooki",
       "sku_key": "hollandandbarrett.com::zooki::berry-flavour-effervescent-tablets-with-added-vitamins-minerals-and-sweetener-6100007151",
