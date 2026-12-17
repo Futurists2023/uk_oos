@@ -1,17 +1,17 @@
 {
   "brand": "Nursem",
   "brand_slug": "nursem",
-  "generated_at": "2026-12-15T05:11:10+00:00",
+  "generated_at": "2026-12-17T20:40:46+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 56,
-    "in_stock_skus_variants": 36,
+    "total_listed_skus_variants": 62,
+    "in_stock_skus_variants": 42,
     "out_of_stock_skus_variants": 20,
     "retail_out_of_stock_variants": 17,
     "unforced_retail_outages": 6,
     "factory_shortages_on_dtc": 2,
-    "silent_removed_skus": 65
+    "silent_removed_skus": 61
   },
   "out_of_stock_alerts": [
     {
@@ -34,8 +34,8 @@
       "first_seen_oos_at": "2026-11-05T22:01:06+00:00",
       "last_seen_in_stock_at": "2026-11-01T06:07:50+00:00",
       "silent_removed_at": null,
-      "duration_label": "39d 7h (since 2026-11-05 22:01 UTC)",
-      "days_oos": 39.3,
+      "duration_label": "41d 22h (since 2026-11-05 22:01 UTC)",
+      "days_oos": 41.9,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 9.99,
@@ -62,8 +62,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -90,8 +90,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -118,8 +118,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -146,8 +146,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -170,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-12-06T22:49:09+00:00",
       "last_seen_in_stock_at": "2026-12-04T01:12:15+00:00",
       "silent_removed_at": null,
-      "duration_label": "8d 6h (since 2026-12-06 22:49 UTC)",
-      "days_oos": 8.3,
+      "duration_label": "10d 21h (since 2026-12-06 22:49 UTC)",
+      "days_oos": 10.9,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 9.99,
@@ -198,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 9.99,
@@ -228,12 +228,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-11-26T14:00:39+00:00",
       "last_seen_in_stock_at": "2026-11-23T14:41:14+00:00",
       "silent_removed_at": null,
-      "duration_label": "18d 15h (since 2026-11-26 14:00 UTC)",
-      "days_oos": 18.6,
+      "duration_label": "21d 6h (since 2026-11-26 14:00 UTC)",
+      "days_oos": 21.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.99,
@@ -256,12 +256,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-10-28T05:45:59+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:45 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:45 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -284,12 +284,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-11-29T13:26:16+00:00",
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 15h (since 2026-11-29 13:26 UTC)",
-      "days_oos": 15.7,
+      "duration_label": "18d 7h (since 2026-11-29 13:26 UTC)",
+      "days_oos": 18.3,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -312,12 +312,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-11-29T13:26:16+00:00",
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 15h (since 2026-11-29 13:26 UTC)",
-      "days_oos": 15.7,
+      "duration_label": "18d 7h (since 2026-11-29 13:26 UTC)",
+      "days_oos": 18.3,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -340,12 +340,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:18+00:00",
-      "last_seen_at": "2026-12-15T05:10:10+00:00",
+      "last_seen_at": "2026-12-17T20:39:52+00:00",
       "first_seen_oos_at": "2026-12-04T01:11:34+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:25:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:11 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:11 UTC)",
+      "days_oos": 13.8,
       "price_note": "Discounted -10% (was £70.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 63.0,
@@ -368,12 +368,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:18+00:00",
-      "last_seen_at": "2026-12-15T05:10:10+00:00",
+      "last_seen_at": "2026-12-17T20:39:52+00:00",
       "first_seen_oos_at": "2026-10-28T05:45:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:45 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:45 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -396,12 +396,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:18+00:00",
-      "last_seen_at": "2026-12-15T05:10:10+00:00",
+      "last_seen_at": "2026-12-17T20:39:52+00:00",
       "first_seen_oos_at": "2026-10-28T05:45:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:45 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:45 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 11.99,
@@ -424,12 +424,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:31+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 19.99,
@@ -452,12 +452,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-11-29T13:26:35+00:00",
       "last_seen_in_stock_at": "2026-11-26T14:00:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 15h (since 2026-11-29 13:26 UTC)",
-      "days_oos": 15.7,
+      "duration_label": "18d 7h (since 2026-11-29 13:26 UTC)",
+      "days_oos": 18.3,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -480,12 +480,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-15T05:11:09+00:00",
       "last_seen_in_stock_at": "2026-12-10T03:09:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-15 05:11 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 15h (since 2026-12-15 05:11 UTC)",
+      "days_oos": 2.6,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.99,
@@ -508,12 +508,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:31+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -536,12 +536,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:31+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -564,12 +564,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-10-28T05:46:17+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:46 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:46 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -598,8 +598,8 @@
       "first_seen_oos_at": "2026-11-05T22:01:06+00:00",
       "last_seen_in_stock_at": "2026-11-01T06:07:50+00:00",
       "silent_removed_at": null,
-      "duration_label": "39d 7h (since 2026-11-05 22:01 UTC)",
-      "days_oos": 39.3,
+      "duration_label": "41d 22h (since 2026-11-05 22:01 UTC)",
+      "days_oos": 41.9,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 9.99,
@@ -626,8 +626,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -654,8 +654,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -682,8 +682,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -710,8 +710,8 @@
       "first_seen_oos_at": "2026-11-01T06:07:50+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "43d 23h (since 2026-11-01 06:07 UTC)",
-      "days_oos": 44.0,
+      "duration_label": "46d 14h (since 2026-11-01 06:07 UTC)",
+      "days_oos": 46.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -734,12 +734,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-12-06T22:49:09+00:00",
       "last_seen_in_stock_at": "2026-12-04T01:12:15+00:00",
       "silent_removed_at": null,
-      "duration_label": "8d 6h (since 2026-12-06 22:49 UTC)",
-      "days_oos": 8.3,
+      "duration_label": "10d 21h (since 2026-12-06 22:49 UTC)",
+      "days_oos": 10.9,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 9.99,
@@ -762,12 +762,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:15+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 9.99,
@@ -792,12 +792,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-11-26T14:00:39+00:00",
       "last_seen_in_stock_at": "2026-11-23T14:41:14+00:00",
       "silent_removed_at": null,
-      "duration_label": "18d 15h (since 2026-11-26 14:00 UTC)",
-      "days_oos": 18.6,
+      "duration_label": "21d 6h (since 2026-11-26 14:00 UTC)",
+      "days_oos": 21.3,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.99,
@@ -820,12 +820,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-10-28T05:45:59+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:45 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:45 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -848,12 +848,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-11-29T13:26:16+00:00",
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 15h (since 2026-11-29 13:26 UTC)",
-      "days_oos": 15.7,
+      "duration_label": "18d 7h (since 2026-11-29 13:26 UTC)",
+      "days_oos": 18.3,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -876,12 +876,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-15T05:10:50+00:00",
+      "last_seen_at": "2026-12-17T20:40:31+00:00",
       "first_seen_oos_at": "2026-11-29T13:26:16+00:00",
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 15h (since 2026-11-29 13:26 UTC)",
-      "days_oos": 15.7,
+      "duration_label": "18d 7h (since 2026-11-29 13:26 UTC)",
+      "days_oos": 18.3,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -904,12 +904,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:31+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 19.99,
@@ -932,12 +932,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-11-29T13:26:35+00:00",
       "last_seen_in_stock_at": "2026-11-26T14:00:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "15d 15h (since 2026-11-29 13:26 UTC)",
-      "days_oos": 15.7,
+      "duration_label": "18d 7h (since 2026-11-29 13:26 UTC)",
+      "days_oos": 18.3,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -960,12 +960,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-15T05:11:09+00:00",
       "last_seen_in_stock_at": "2026-12-10T03:09:34+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-15 05:11 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 15h (since 2026-12-15 05:11 UTC)",
+      "days_oos": 2.6,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 14.99,
@@ -988,12 +988,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:31+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1016,12 +1016,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-12-04T01:12:31+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:26:35+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:12 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:12 UTC)",
+      "days_oos": 13.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1044,12 +1044,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:46:17+00:00",
-      "last_seen_at": "2026-12-15T05:11:09+00:00",
+      "last_seen_at": "2026-12-17T20:40:46+00:00",
       "first_seen_oos_at": "2026-10-28T05:46:17+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:46 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:46 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -1074,12 +1074,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:18+00:00",
-      "last_seen_at": "2026-12-15T05:10:10+00:00",
+      "last_seen_at": "2026-12-17T20:39:52+00:00",
       "first_seen_oos_at": "2026-12-04T01:11:34+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:25:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "11d 3h (since 2026-12-04 01:11 UTC)",
-      "days_oos": 11.2,
+      "duration_label": "13d 19h (since 2026-12-04 01:11 UTC)",
+      "days_oos": 13.8,
       "price_note": "Discounted -10% (was £70.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 63.0,
@@ -1102,12 +1102,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:18+00:00",
-      "last_seen_at": "2026-12-15T05:10:10+00:00",
+      "last_seen_at": "2026-12-17T20:39:52+00:00",
       "first_seen_oos_at": "2026-10-28T05:45:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:45 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:45 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 29.99,
@@ -1130,12 +1130,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:45:18+00:00",
-      "last_seen_at": "2026-12-15T05:10:10+00:00",
+      "last_seen_at": "2026-12-17T20:39:52+00:00",
       "first_seen_oos_at": "2026-10-28T05:45:18+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "47d 23h (since 2026-10-28 05:45 UTC)",
-      "days_oos": 48.0,
+      "duration_label": "50d 14h (since 2026-10-28 05:45 UTC)",
+      "days_oos": 50.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 11.99,
@@ -1223,7 +1223,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -1244,7 +1244,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::foot-peel-socks-1pair-6100016931",
@@ -1265,28 +1265,7 @@
       "last_seen_at": "2026-11-03T12:03:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T12:03:41+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::nursem::pure-nail-strengthening-treatment-9ml-6100020351",
-      "domain": "hollandandbarrett.com",
-      "brand": "Nursem",
-      "product_title": "4.36 Online only Margaret Dabbs London PURE Nail Strengthening Treatment 9ml",
-      "variant_title": "9ml",
-      "normalized_product_key": "4_36_online_only_margaret_dabbs_london_pure_nail_strengthening_treatment",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/pure-nail-strengthening-treatment-9ml-6100020351",
-      "sku_code": "pure-nail-strengthening-treatment-9ml-6100020351",
-      "current_price": 16.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 16.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-20T17:04:59+00:00",
-      "last_seen_at": "2026-12-10T03:09:17+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::nature-spell-hair-body-oil-pumpkin-150ml-6100009739",
@@ -1307,28 +1286,7 @@
       "last_seen_at": "2026-11-26T14:00:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::nursem::noughty-get-set-grow-thickening-shampoo-250ml-6100006148",
-      "domain": "hollandandbarrett.com",
-      "brand": "Nursem",
-      "product_title": "4.47 Noughty Get Set Grow Thickening Shampoo 250ml Buy 1 Get 1 Free",
-      "variant_title": "250ml",
-      "normalized_product_key": "4_47_noughty_get_set_grow_thickening_shampoo_buy_1_get_1_free",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-get-set-grow-thickening-shampoo-250ml-6100006148",
-      "sku_code": "noughty-get-set-grow-thickening-shampoo-250ml-6100006148",
-      "current_price": 8.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 8.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-28T05:45:59+00:00",
-      "last_seen_at": "2026-12-10T03:09:17+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-hello-curls-define-and-reshape-curl-primer-200ml-6100006156",
@@ -1349,7 +1307,7 @@
       "last_seen_at": "2026-11-26T14:00:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-get-set-grow-thickening-conditioner-250ml-6100006146",
@@ -1370,7 +1328,7 @@
       "last_seen_at": "2026-11-17T23:34:22+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T23:34:22+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
@@ -1391,7 +1349,7 @@
       "last_seen_at": "2026-10-28T05:45:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T05:45:59+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-unflavoured-6100148487",
@@ -1412,7 +1370,7 @@
       "last_seen_at": "2026-12-10T03:09:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::the-humble-co-stainless-steel-tongue-scraper-6100004232",
@@ -1433,7 +1391,7 @@
       "last_seen_at": "2026-11-17T23:34:22+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T23:34:22+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
@@ -1454,7 +1412,7 @@
       "last_seen_at": "2026-11-17T23:34:22+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-17T23:34:22+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-detox-dynamo-clarifying-shampoo-250ml-6100006151",
@@ -1475,7 +1433,7 @@
       "last_seen_at": "2026-10-28T05:45:59+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T05:45:59+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::nature-spell-rosemary-oil-for-hair-skin-150ml-6100002158",
@@ -1496,7 +1454,7 @@
       "last_seen_at": "2026-11-26T14:00:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::beauty-advent-calendar-2026-6101407249",
@@ -1517,7 +1475,7 @@
       "last_seen_at": "2026-11-03T12:03:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T12:03:41+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
@@ -1538,7 +1496,7 @@
       "last_seen_at": "2026-12-04T01:12:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-04T01:12:15+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::noughty-microfibre-hair-towel-wrap-the-purple-one-6100011491",
@@ -1559,7 +1517,7 @@
       "last_seen_at": "2026-11-26T14:00:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::crystal-nail-file-cover-1each-6100020739",
@@ -1580,7 +1538,7 @@
       "last_seen_at": "2026-11-12T16:56:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-12T16:56:30+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::luxury-hemp-socks-1each-6100020736",
@@ -1601,7 +1559,7 @@
       "last_seen_at": "2026-11-26T14:00:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T14:00:39+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::nourishing-nail-cuticle-serum-pen-15ml-6100020347",
@@ -1622,7 +1580,7 @@
       "last_seen_at": "2026-11-07T20:21:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-07T20:21:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::nature-spell-growth-complex-holiday-gift-set-1-each-6102123629",
@@ -1643,7 +1601,7 @@
       "last_seen_at": "2026-11-15T00:04:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T00:04:31+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::iodine-tablets-180-tablets-6100009124",
@@ -1664,28 +1622,7 @@
       "last_seen_at": "2026-11-15T00:04:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T00:04:31+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::nursem::babyliss-styling-collection-gift-set-6100023360",
-      "domain": "hollandandbarrett.com",
-      "brand": "Nursem",
-      "product_title": "5 Online only BABYLISS BaByliss Styling Collection Gift Set 61% Off",
-      "variant_title": "Standard",
-      "normalized_product_key": "5_online_only_babyliss_babyliss_styling_collection_gift_set_61_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/babyliss-styling-collection-gift-set-6100023360",
-      "sku_code": "babyliss-styling-collection-gift-set-6100023360",
-      "current_price": 13.49,
-      "compare_at_price": 35.0,
-      "last_in_stock_price": 13.49,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-12-04T01:12:15+00:00",
-      "last_seen_at": "2026-12-10T03:09:17+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::pure-repairing-hand-cream-75ml-6100020348",
@@ -1706,7 +1643,7 @@
       "last_seen_at": "2026-12-10T03:09:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -1727,7 +1664,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::dose-co-marine-collagen-221g-60061950",
@@ -1748,7 +1685,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -1769,7 +1706,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -1790,7 +1727,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -1811,7 +1748,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -1832,7 +1769,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::new-nordic-collagen-shot-sachets-60051907",
@@ -1853,7 +1790,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -1874,7 +1811,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::lyfefocus-acupressure-mat-pillow-black-6102096082",
@@ -1895,28 +1832,7 @@
       "last_seen_at": "2026-12-10T03:09:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::nursem::pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "domain": "hollandandbarrett.com",
-      "brand": "Nursem",
-      "product_title": "Online only Margaret Dabbs London PURE Cracked Heel Treatment Balm 45ml",
-      "variant_title": "45ml",
-      "normalized_product_key": "online_only_margaret_dabbs_london_pure_cracked_heel_treatment_balm",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "sku_code": "pure-cracked-heel-treatment-balm-45ml-6100020438",
-      "current_price": 18.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 18.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-30T05:57:27+00:00",
-      "last_seen_at": "2026-12-10T03:09:17+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-10T03:09:17+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-body-butter-200ml-6100005117",
@@ -1937,7 +1853,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-body-oil-150ml-6100017125",
@@ -1958,7 +1874,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -1979,7 +1895,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-face-cream-60040664",
@@ -2000,7 +1916,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-facial-serum-30-ml-6100024195",
@@ -2021,7 +1937,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-lip-balm-10-ml-6100021689",
@@ -2042,7 +1958,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::sixways-wild-marine-collagen-196g-6100003663",
@@ -2063,7 +1979,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -2084,7 +2000,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -2105,7 +2021,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -2126,7 +2042,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -2147,7 +2063,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -2168,7 +2084,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -2189,7 +2105,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::collagen-vitamin-c-gummies-50s-6100009848",
@@ -2210,7 +2126,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vow-nutrition-collagen-chews-6100014386",
@@ -2231,7 +2147,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::vow-nutrition-collagen-chews-6100014387",
@@ -2252,7 +2168,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -2273,7 +2189,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -2294,7 +2210,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -2315,7 +2231,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -2336,7 +2252,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -2357,7 +2273,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -2378,7 +2294,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -2399,7 +2315,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -2420,7 +2336,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -2441,7 +2357,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-collagen-x14-sachets-6100004523",
@@ -2462,7 +2378,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -2483,7 +2399,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -2504,7 +2420,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::nursem::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -2525,7 +2441,7 @@
       "last_seen_at": "2026-11-29T13:26:16+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:26:16+00:00",
-      "silent_removed_at": "2026-12-15T05:10:50+00:00"
+      "silent_removed_at": "2026-12-17T20:40:31+00:00"
     },
     {
       "sku_key": "nursem.co.uk::nursem::hand-cream-cracker-duo-gift-set::56556069028214",
@@ -2546,7 +2462,7 @@
       "last_seen_at": "2026-12-10T03:08:37+00:00",
       "first_seen_oos_at": "2026-12-04T01:11:34+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:25:37+00:00",
-      "silent_removed_at": "2026-12-15T05:10:10+00:00"
+      "silent_removed_at": "2026-12-17T20:39:52+00:00"
     },
     {
       "sku_key": "nursem.co.uk::nursem::hand-cream-cracker-gift-set::56119784374646",
@@ -2567,39 +2483,13 @@
       "last_seen_at": "2026-12-10T03:08:37+00:00",
       "first_seen_oos_at": "2026-12-04T01:11:34+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:25:37+00:00",
-      "silent_removed_at": "2026-12-15T05:10:10+00:00"
+      "silent_removed_at": "2026-12-17T20:39:52+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 52614,
-      "occurred_at": "2026-12-15T05:11:09+00:00",
-      "domain": "spacenk.com",
-      "brand": "Nursem",
-      "sku_key": "spacenk.com::nursem::caring-skin-fix-MUK200027156",
-      "product_title": "Caring Skin Fix",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 15.0,
-      "new_price": 15.0,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 52613,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Nursem",
-      "sku_key": "hollandandbarrett.com::nursem::babyliss-styling-collection-gift-set-6100023360",
-      "product_title": "5 Online only BABYLISS BaByliss Styling Collection Gift Set 61% Off",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 13.49,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-10T03:09:17+00:00)"
-    },
-    {
-      "id": 52612,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56241,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::collagen-vitamin-c-gummies-50s-6100009848",
@@ -2611,8 +2501,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52611,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56240,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vow-nutrition-collagen-chews-6100014386",
@@ -2624,8 +2514,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52610,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56239,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -2637,8 +2527,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52609,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56238,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vow-nutrition-collagen-chews-6100014387",
@@ -2650,8 +2540,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52608,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56237,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -2663,8 +2553,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52607,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56236,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -2676,8 +2566,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52606,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56235,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -2689,8 +2579,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52605,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56234,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -2702,8 +2592,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52604,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56233,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::sixways-wild-marine-collagen-196g-6100003663",
@@ -2715,8 +2605,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52603,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56232,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -2728,8 +2618,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52602,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56231,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -2741,8 +2631,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52601,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56230,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -2754,8 +2644,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52600,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56229,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -2767,8 +2657,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52599,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56228,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -2780,8 +2670,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52598,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56227,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -2793,8 +2683,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52597,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56226,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -2806,8 +2696,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52596,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56225,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -2819,8 +2709,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52595,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56224,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-body-butter-200ml-6100005117",
@@ -2832,8 +2722,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52594,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56223,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -2845,8 +2735,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52593,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56222,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-lip-balm-10-ml-6100021689",
@@ -2858,8 +2748,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52592,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56221,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -2871,8 +2761,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52591,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56220,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-body-oil-150ml-6100017125",
@@ -2884,8 +2774,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52590,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56219,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -2897,8 +2787,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52589,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56218,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -2910,8 +2800,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52588,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56217,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -2923,8 +2813,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52587,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56216,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::dr-organic-pro-collagen-plus-bakuchiol-moisturiser-60043578",
@@ -2936,8 +2826,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52586,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56215,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -2949,8 +2839,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52585,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56214,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -2962,8 +2852,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52584,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56213,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::dose-co-marine-collagen-221g-60061950",
@@ -2975,8 +2865,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52583,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56212,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -2988,8 +2878,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52582,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56211,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -3001,8 +2891,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52581,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56210,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-face-cream-60040664",
@@ -3014,8 +2904,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52580,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56209,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::qa-collagen-facial-serum-30-ml-6100024195",
@@ -3027,8 +2917,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52579,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56208,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -3040,8 +2930,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52578,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56207,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::new-nordic-collagen-shot-sachets-60051907",
@@ -3053,8 +2943,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52577,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56206,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-collagen-x14-sachets-6100004523",
@@ -3066,8 +2956,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52576,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56205,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -3079,8 +2969,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52575,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56204,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -3092,8 +2982,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52574,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56203,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -3105,8 +2995,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T13:26:16+00:00)"
     },
     {
-      "id": 52573,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56202,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::nature-spell-hair-body-oil-pumpkin-150ml-6100009739",
@@ -3118,8 +3008,8 @@
       "details": "Vanished from storefront (last seen 2026-11-26T14:00:39+00:00)"
     },
     {
-      "id": 52572,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56201,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::lyfefocus-acupressure-mat-pillow-black-6102096082",
@@ -3131,21 +3021,8 @@
       "details": "Vanished from storefront (last seen 2026-12-10T03:09:17+00:00)"
     },
     {
-      "id": 52571,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Nursem",
-      "sku_key": "hollandandbarrett.com::nursem::pure-nail-strengthening-treatment-9ml-6100020351",
-      "product_title": "4.36 Online only Margaret Dabbs London PURE Nail Strengthening Treatment 9ml",
-      "variant_title": "9ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 16.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-10T03:09:17+00:00)"
-    },
-    {
-      "id": 52570,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56200,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
@@ -3157,8 +3034,8 @@
       "details": "Vanished from storefront (last seen 2026-12-04T01:12:15+00:00)"
     },
     {
-      "id": 52569,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56199,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::nature-spell-growth-complex-holiday-gift-set-1-each-6102123629",
@@ -3170,8 +3047,8 @@
       "details": "Vanished from storefront (last seen 2026-11-15T00:04:31+00:00)"
     },
     {
-      "id": 52568,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56198,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::luxury-hemp-socks-1each-6100020736",
@@ -3183,8 +3060,8 @@
       "details": "Vanished from storefront (last seen 2026-11-26T14:00:39+00:00)"
     },
     {
-      "id": 52567,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56197,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::noughty-microfibre-hair-towel-wrap-the-purple-one-6100011491",
@@ -3196,8 +3073,8 @@
       "details": "Vanished from storefront (last seen 2026-11-26T14:00:39+00:00)"
     },
     {
-      "id": 52566,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56196,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::iodine-tablets-180-tablets-6100009124",
@@ -3209,8 +3086,8 @@
       "details": "Vanished from storefront (last seen 2026-11-15T00:04:31+00:00)"
     },
     {
-      "id": 52565,
-      "occurred_at": "2026-12-15T05:10:50+00:00",
+      "id": 56195,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Nursem",
       "sku_key": "hollandandbarrett.com::nursem::foot-peel-socks-1pair-6100016931",
@@ -3218,6 +3095,45 @@
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 3.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-03T12:03:41+00:00)"
+    },
+    {
+      "id": 56194,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Nursem",
+      "sku_key": "hollandandbarrett.com::nursem::nourishing-nail-cuticle-serum-pen-15ml-6100020347",
+      "product_title": "5 Margaret Dabbs London Nourishing Nail & Cuticle Serum Pen 15ml",
+      "variant_title": "15ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 15.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-07T20:21:17+00:00)"
+    },
+    {
+      "id": 56193,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Nursem",
+      "sku_key": "hollandandbarrett.com::nursem::crystal-nail-file-cover-1each-6100020739",
+      "product_title": "5 Margaret Dabbs London Crystal Nail File & Cover",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 20.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-12T16:56:30+00:00)"
+    },
+    {
+      "id": 56192,
+      "occurred_at": "2026-12-17T20:40:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Nursem",
+      "sku_key": "hollandandbarrett.com::nursem::beauty-advent-calendar-2026-6101407249",
+      "product_title": "4.79 Holland & Barrett Beauty Advent Calendar 2026 Limited Stock",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 60.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-03T12:03:41+00:00)"
     }
