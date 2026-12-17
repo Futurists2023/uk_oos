@@ -1,17 +1,17 @@
 {
   "brand": "BEAUTYPRO",
   "brand_slug": "beautypro",
-  "generated_at": "2026-12-13T13:33:07+00:00",
+  "generated_at": "2026-12-17T06:08:19+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 65,
-    "in_stock_skus_variants": 61,
+    "total_listed_skus_variants": 73,
+    "in_stock_skus_variants": 69,
     "out_of_stock_skus_variants": 4,
     "retail_out_of_stock_variants": 2,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 81
+    "silent_removed_skus": 74
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:04+00:00",
-      "last_seen_at": "2026-12-13T13:32:10+00:00",
+      "last_seen_at": "2026-12-17T06:07:23+00:00",
       "first_seen_oos_at": "2026-12-08T23:46:01+00:00",
       "last_seen_in_stock_at": "2026-12-06T01:44:36+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 13h (since 2026-12-08 23:46 UTC)",
-      "days_oos": 4.6,
+      "duration_label": "8d 6h (since 2026-12-08 23:46 UTC)",
+      "days_oos": 8.3,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 95.0,
@@ -58,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:04+00:00",
-      "last_seen_at": "2026-12-13T13:32:10+00:00",
+      "last_seen_at": "2026-12-17T06:07:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "49d 22h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 49.9,
+      "duration_label": "53d 15h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 53.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 95.0,
@@ -86,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:47+00:00",
-      "last_seen_at": "2026-12-13T13:32:49+00:00",
+      "last_seen_at": "2026-12-17T06:08:02+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "49d 22h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 49.9,
+      "duration_label": "53d 15h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 53.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -114,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:47+00:00",
-      "last_seen_at": "2026-12-13T13:32:49+00:00",
+      "last_seen_at": "2026-12-17T06:08:02+00:00",
       "first_seen_oos_at": "2026-11-05T00:58:15+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:37:05+00:00",
       "silent_removed_at": null,
-      "duration_label": "38d 12h (since 2026-11-05 00:58 UTC)",
-      "days_oos": 38.5,
+      "duration_label": "42d 5h (since 2026-11-05 00:58 UTC)",
+      "days_oos": 42.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -144,12 +144,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:47+00:00",
-      "last_seen_at": "2026-12-13T13:32:49+00:00",
+      "last_seen_at": "2026-12-17T06:08:02+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "49d 22h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 49.9,
+      "duration_label": "53d 15h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 53.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -172,12 +172,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:47+00:00",
-      "last_seen_at": "2026-12-13T13:32:49+00:00",
+      "last_seen_at": "2026-12-17T06:08:02+00:00",
       "first_seen_oos_at": "2026-11-05T00:58:15+00:00",
       "last_seen_in_stock_at": "2026-11-02T18:37:05+00:00",
       "silent_removed_at": null,
-      "duration_label": "38d 12h (since 2026-11-05 00:58 UTC)",
-      "days_oos": 38.5,
+      "duration_label": "42d 5h (since 2026-11-05 00:58 UTC)",
+      "days_oos": 42.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -202,12 +202,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:04+00:00",
-      "last_seen_at": "2026-12-13T13:32:10+00:00",
+      "last_seen_at": "2026-12-17T06:07:23+00:00",
       "first_seen_oos_at": "2026-12-08T23:46:01+00:00",
       "last_seen_in_stock_at": "2026-12-06T01:44:36+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 13h (since 2026-12-08 23:46 UTC)",
-      "days_oos": 4.6,
+      "duration_label": "8d 6h (since 2026-12-08 23:46 UTC)",
+      "days_oos": 8.3,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 95.0,
@@ -230,12 +230,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T14:40:04+00:00",
-      "last_seen_at": "2026-12-13T13:32:10+00:00",
+      "last_seen_at": "2026-12-17T06:07:23+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "49d 22h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 49.9,
+      "duration_label": "53d 15h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 53.6,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 95.0,
@@ -264,7 +264,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -285,7 +285,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -306,7 +306,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -327,7 +327,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -348,7 +348,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -369,7 +369,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::trip-mindful-blend-120mg-magnesium-wild-strawberry-drink-250ml-6100011544",
@@ -390,28 +390,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-density-scalp-drops-85ml-6100007106",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "3.59 Philip Kingsley Density Scalp Drops 85ml",
-      "variant_title": "85ml",
-      "normalized_product_key": "3_59_philip_kingsley_density_scalp_drops",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-density-scalp-drops-85ml-6100007106",
-      "sku_code": "philip-kingsley-density-scalp-drops-85ml-6100007106",
-      "current_price": 55.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 55.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T15:27:25+00:00",
-      "last_seen_at": "2026-11-11T22:55:56+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-11T22:55:56+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::vieve-protein-water-6100014447",
@@ -432,49 +411,7 @@
       "last_seen_at": "2026-11-19T23:10:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T23:10:58+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.36 Vieve Strawberry & Rhubarb Protein Water 500ml",
-      "variant_title": "500ml",
-      "normalized_product_key": "4_36_vieve_strawberry_rhubarb_protein_water_500ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
-      "sku_code": "vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
-      "current_price": 2.59,
-      "compare_at_price": null,
-      "last_in_stock_price": 2.59,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T15:27:25+00:00",
-      "last_seen_at": "2026-12-08T23:46:41+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.36 Vieve Strawberry & Rhubarb Protein Water Drinks 6x 500ml",
-      "variant_title": "500ml",
-      "normalized_product_key": "4_36_vieve_strawberry_rhubarb_protein_water_drinks_6x_500ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
-      "sku_code": "vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
-      "current_price": 13.45,
-      "compare_at_price": null,
-      "last_in_stock_price": 13.45,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-27T14:40:47+00:00",
-      "last_seen_at": "2026-12-08T23:46:41+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::trip-elderflower-mint-cbd-drink-6100155493",
@@ -495,7 +432,7 @@
       "last_seen_at": "2026-11-19T23:10:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T23:10:58+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-density-shampoo-200ml-6100007107",
@@ -516,7 +453,7 @@
       "last_seen_at": "2026-12-01T22:53:23+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-01T22:53:23+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::grounded-protein-chocolate-mlkshake-60061218",
@@ -537,7 +474,7 @@
       "last_seen_at": "2026-11-19T23:10:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T23:10:58+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::kelly-love-aloe-vera-drink-500ml-6100001956",
@@ -558,7 +495,7 @@
       "last_seen_at": "2026-10-27T14:40:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:40:47+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::optimum-nutrition-high-protein-shake-chocolate-500ml-6100005889",
@@ -579,7 +516,7 @@
       "last_seen_at": "2026-10-27T14:40:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:40:47+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-density-conditioner-170ml-6100007108",
@@ -600,7 +537,7 @@
       "last_seen_at": "2026-11-14T11:44:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T11:44:54+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::green-sugar-free-cola-6100000071",
@@ -621,28 +558,7 @@
       "last_seen_at": "2026-11-19T23:10:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T23:10:58+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::vieve-watermelon-protein-water-500ml-6100004106",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.61 Vieve Watermelon Protein Water 500ml",
-      "variant_title": "500ml",
-      "normalized_product_key": "4_61_vieve_watermelon_protein_water_500ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/vieve-watermelon-protein-water-500ml-6100004106",
-      "sku_code": "vieve-watermelon-protein-water-500ml-6100004106",
-      "current_price": 2.59,
-      "compare_at_price": null,
-      "last_in_stock_price": 2.59,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-27T14:40:47+00:00",
-      "last_seen_at": "2026-12-08T23:46:41+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -663,7 +579,7 @@
       "last_seen_at": "2026-11-25T14:36:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-25T14:36:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::fiji-water-6100144724",
@@ -684,28 +600,7 @@
       "last_seen_at": "2026-10-27T14:40:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T14:40:47+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-flaky-itchy-scalp-conditioner-200ml-6100007111",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.74 Online only Philip Kingsley Flaky Itchy Scalp Conditioner 200ml",
-      "variant_title": "200ml",
-      "normalized_product_key": "4_74_online_only_philip_kingsley_flaky_itchy_scalp_conditioner",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-flaky-itchy-scalp-conditioner-200ml-6100007111",
-      "sku_code": "philip-kingsley-flaky-itchy-scalp-conditioner-200ml-6100007111",
-      "current_price": 32.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 32.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-12-08T23:46:41+00:00",
-      "last_seen_at": "2026-12-08T23:46:41+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::actiph-alkaline-ionised-water-6100140314",
@@ -726,28 +621,7 @@
       "last_seen_at": "2026-11-19T23:10:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T23:10:58+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-flaky-itchy-scalp-shampoo-250ml-6100007119",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.75 Online only Philip Kingsley Flaky Itchy Scalp Shampoo 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "4_75_online_only_philip_kingsley_flaky_itchy_scalp_shampoo",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-flaky-itchy-scalp-shampoo-250ml-6100007119",
-      "sku_code": "philip-kingsley-flaky-itchy-scalp-shampoo-250ml-6100007119",
-      "current_price": 32.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 32.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-25T14:36:41+00:00",
-      "last_seen_at": "2026-12-08T23:46:41+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-flaky-itchy-scalp-toner-250ml-6100007101",
@@ -768,7 +642,7 @@
       "last_seen_at": "2026-12-08T23:46:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::voss-plus-still-water-500ml-6100001874",
@@ -789,7 +663,7 @@
       "last_seen_at": "2026-11-19T23:10:58+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-19T23:10:58+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-elasticizer-150ml-6100007087",
@@ -810,49 +684,7 @@
       "last_seen_at": "2026-12-08T23:46:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-elasticizer-40ml-6100007086",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.78 Philip Kingsley Elasticizer 40ml 10% Off",
-      "variant_title": "40ml",
-      "normalized_product_key": "4_78_philip_kingsley_elasticizer_10_off_40ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-elasticizer-40ml-6100007086",
-      "sku_code": "philip-kingsley-elasticizer-40ml-6100007086",
-      "current_price": 11.25,
-      "compare_at_price": 12.5,
-      "last_in_stock_price": 11.25,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T15:27:25+00:00",
-      "last_seen_at": "2026-12-01T22:53:23+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-01T22:53:23+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-swimcap-water-resistant-mask-100ml-6100007092",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "4.81 Online only Philip Kingsley Swimcap Water Resistant Mask 100ml",
-      "variant_title": "100ml",
-      "normalized_product_key": "4_81_online_only_philip_kingsley_swimcap_water_resistant_mask",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/philip-kingsley-swimcap-water-resistant-mask-100ml-6100007092",
-      "sku_code": "philip-kingsley-swimcap-water-resistant-mask-100ml-6100007092",
-      "current_price": 26.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 26.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T15:27:25+00:00",
-      "last_seen_at": "2026-12-08T23:46:41+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-moisture-extreme-conditioner-200ml-6100007110",
@@ -873,7 +705,7 @@
       "last_seen_at": "2026-11-11T22:55:56+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-11T22:55:56+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-moisture-extreme-shampoo-250ml-6100007112",
@@ -894,7 +726,7 @@
       "last_seen_at": "2026-11-02T18:37:05+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-02T18:37:05+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::beautypro-eye-therapy-under-eye-mask-3-pairs-6100011925",
@@ -915,7 +747,7 @@
       "last_seen_at": "2026-11-17T03:00:28+00:00",
       "first_seen_oos_at": "2026-11-09T06:35:28+00:00",
       "last_seen_in_stock_at": "2026-11-07T06:12:03+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -936,7 +768,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -957,7 +789,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -978,7 +810,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -999,7 +831,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -1020,7 +852,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-lavender-pure-oil-10ml-6100006073",
@@ -1041,7 +873,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -1062,7 +894,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::feel-complete-magnesium-glycinate-high-strength-1364mg-100-clean-90-capsules-6102139549",
@@ -1083,7 +915,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::adaptocalm-56-capsules-6102146179",
@@ -1104,7 +936,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::heath-heather-organic-camomile-spearmint-tea-60014639",
@@ -1125,7 +957,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
@@ -1146,7 +978,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::heath-heather-organic-night-time-tea-60014634",
@@ -1167,7 +999,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -1188,7 +1020,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::calm-magnesium-glycinate-6100023424",
@@ -1209,7 +1041,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -1230,7 +1062,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::new-nordic-melissa-dream-tablets-60020977",
@@ -1251,7 +1083,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::novomins-night-time-60-gummies-6100004214",
@@ -1272,7 +1104,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-elasticizer-effect-discovery-collection-6100007114",
@@ -1293,7 +1125,7 @@
       "last_seen_at": "2026-12-08T23:46:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T23:46:41+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::pukka-organic-peace-tea-60038850",
@@ -1314,7 +1146,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::qa-magnesium-body-butter-200-ml-6100021686",
@@ -1335,7 +1167,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -1356,7 +1188,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
@@ -1377,7 +1209,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -1398,7 +1230,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -1419,7 +1251,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::solaray-magnesium-glycinate-350mg-high-strength-magnesium-bisglycinate-120-capsules-6100024876",
@@ -1440,7 +1272,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::spacegoods-astro-dust-chai-240g-6100013497",
@@ -1461,7 +1293,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -1482,7 +1314,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -1503,7 +1335,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -1524,7 +1356,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-aroma-spa-diffuser-60007139",
@@ -1545,7 +1377,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -1566,7 +1398,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
@@ -1587,7 +1419,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-little-box-of-de-stress-3x10ml-60049511",
@@ -1608,7 +1440,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-bath-oil-60051384",
@@ -1629,7 +1461,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-body-and-massage-oil-60006625",
@@ -1650,7 +1482,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-diffuser-oil-60049329",
@@ -1671,7 +1503,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-pillow-mist-60049319",
@@ -1692,7 +1524,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-roller-ball-60099166",
@@ -1713,7 +1545,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -1734,7 +1566,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::relax-gummies-50s-6100009890",
@@ -1755,7 +1587,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::weleda-lavender-body-oil-60053692",
@@ -1776,7 +1608,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::westlab-sleep-bathing-salts-60034073",
@@ -1797,7 +1629,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -1818,7 +1650,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::beautypro::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -1839,7 +1671,7 @@
       "last_seen_at": "2026-11-28T16:57:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T16:57:31+00:00",
-      "silent_removed_at": "2026-12-13T13:32:49+00:00"
+      "silent_removed_at": "2026-12-17T06:08:02+00:00"
     },
     {
       "sku_key": "lookfantastic.com::beautypro::p_beautypro-cica-and-niacinamide-face-mask-22ml_13884310",
@@ -1860,7 +1692,7 @@
       "last_seen_at": "2026-12-08T23:46:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T23:46:57+00:00",
-      "silent_removed_at": "2026-12-13T13:33:06+00:00"
+      "silent_removed_at": "2026-12-17T06:08:17+00:00"
     },
     {
       "sku_key": "lookfantastic.com::beautypro::p_beautypro-hand-therapy-collagen-infused-glove-with-removable-finger-tips-1-pair_11432739",
@@ -1881,7 +1713,7 @@
       "last_seen_at": "2026-12-08T23:46:57+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-08T23:46:57+00:00",
-      "silent_removed_at": "2026-12-13T13:33:06+00:00"
+      "silent_removed_at": "2026-12-17T06:08:17+00:00"
     },
     {
       "sku_key": "lookfantastic.com::beautypro::p_beautypro-hyaluronic-acid-hydrating-daily-serum-30ml_13116532",
@@ -1902,55 +1734,89 @@
       "last_seen_at": "2026-11-25T14:36:56+00:00",
       "first_seen_oos_at": "2026-11-19T23:11:13+00:00",
       "last_seen_in_stock_at": "2026-11-14T11:45:11+00:00",
-      "silent_removed_at": "2026-12-13T13:33:06+00:00"
+      "silent_removed_at": "2026-12-17T06:08:17+00:00"
     },
     {
-      "sku_key": "lookfantastic.com::beautypro::p_beautypro-warming-eye-mask-16g_13645993",
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-hyaluronic-acid-hydrating-facial-sheet-mask_11855347",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
-      "product_title": "BEAUTYPRO Warming Eye Mask 16g",
-      "variant_title": "16g",
-      "normalized_product_key": "warming_eye_mask",
-      "product_url": "https://www.lookfantastic.com/p/beautypro-warming-eye-mask-16g/13645993/",
-      "sku_code": "p_beautypro-warming-eye-mask-16g_13645993",
-      "current_price": 2.07,
-      "compare_at_price": 2.95,
-      "last_in_stock_price": 2.07,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-28T16:57:47+00:00",
-      "last_seen_at": "2026-11-28T16:57:47+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-28T16:57:47+00:00",
-      "silent_removed_at": "2026-12-13T13:33:06+00:00"
-    },
-    {
-      "sku_key": "lookfantastic.com::beautypro::p_beautypro-spa-at-home-the-glow-edit_12243817",
-      "domain": "lookfantastic.com",
-      "brand": "BEAUTYPRO",
-      "product_title": "BeautyPro SPA at Home: The Glow Edit (Worth £12.85)",
+      "product_title": "BEAUTYPRO Hyaluronic Acid Hydrating Facial Sheet Mask",
       "variant_title": "Standard",
-      "normalized_product_key": "spa_at_home_the_glow_edit",
-      "product_url": "https://www.lookfantastic.com/p/beautypro-spa-at-home-the-glow-edit/12243817/",
-      "sku_code": "p_beautypro-spa-at-home-the-glow-edit_12243817",
-      "current_price": 10.0,
+      "normalized_product_key": "hyaluronic_acid_hydrating_facial_sheet_mask",
+      "product_url": "https://www.lookfantastic.com/p/beautypro-hyaluronic-acid-hydrating-facial-sheet-mask/11855347/",
+      "sku_code": "p_beautypro-hyaluronic-acid-hydrating-facial-sheet-mask_11855347",
+      "current_price": 6.0,
       "compare_at_price": null,
-      "last_in_stock_price": 10.0,
+      "last_in_stock_price": 6.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T14:41:05+00:00",
+      "last_seen_at": "2026-12-13T13:33:06+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:33:06+00:00",
+      "silent_removed_at": "2026-12-17T06:08:17+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-super-hydrating-hyaluronic-acid-travel-face-sheet-mask_14364091",
+      "domain": "lookfantastic.com",
+      "brand": "BEAUTYPRO",
+      "product_title": "BEAUTYPRO Super Hydrating Hyaluronic Acid Travel Face Sheet Mask",
+      "variant_title": "Standard",
+      "normalized_product_key": "super_hydrating_hyaluronic_acid_face_sheet_mask_travel",
+      "product_url": "https://www.lookfantastic.com/p/beautypro-super-hydrating-hyaluronic-acid-travel-face-sheet-mask/14364091/",
+      "sku_code": "p_beautypro-super-hydrating-hyaluronic-acid-travel-face-sheet-mask_14364091",
+      "current_price": 5.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 5.0,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-11-28T16:57:47+00:00",
-      "last_seen_at": "2026-12-06T01:45:32+00:00",
+      "last_seen_at": "2026-12-13T13:33:06+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-06T01:45:32+00:00",
-      "silent_removed_at": "2026-12-13T13:33:06+00:00"
+      "last_seen_in_stock_at": "2026-12-13T13:33:06+00:00",
+      "silent_removed_at": "2026-12-17T06:08:17+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-t-bar-device_14848110",
+      "domain": "lookfantastic.com",
+      "brand": "BEAUTYPRO",
+      "product_title": "BEAUTYPRO T-Bar Device",
+      "variant_title": "Standard",
+      "normalized_product_key": "t_bar_device",
+      "product_url": "https://www.lookfantastic.com/p/beautypro-t-bar-device/14848110/",
+      "sku_code": "p_beautypro-t-bar-device_14848110",
+      "current_price": 23.2,
+      "compare_at_price": 29.0,
+      "last_in_stock_price": 23.2,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-13T13:33:06+00:00",
+      "last_seen_at": "2026-12-13T13:33:06+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:33:06+00:00",
+      "silent_removed_at": "2026-12-17T06:08:17+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 51660,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
+      "id": 55295,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "BEAUTYPRO",
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-t-bar-device_14848110",
+      "product_title": "BEAUTYPRO T-Bar Device",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 23.2,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:33:06+00:00)"
+    },
+    {
+      "id": 55294,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
       "sku_key": "lookfantastic.com::beautypro::p_beautypro-cica-and-niacinamide-face-mask-22ml_13884310",
@@ -1962,8 +1828,21 @@
       "details": "Vanished from storefront (last seen 2026-12-08T23:46:57+00:00)"
     },
     {
-      "id": 51659,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
+      "id": 55293,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "BEAUTYPRO",
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-super-hydrating-hyaluronic-acid-travel-face-sheet-mask_14364091",
+      "product_title": "BEAUTYPRO Super Hydrating Hyaluronic Acid Travel Face Sheet Mask",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 5.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:33:06+00:00)"
+    },
+    {
+      "id": 55292,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
       "sku_key": "lookfantastic.com::beautypro::p_beautypro-hand-therapy-collagen-infused-glove-with-removable-finger-tips-1-pair_11432739",
@@ -1975,34 +1854,21 @@
       "details": "Vanished from storefront (last seen 2026-12-08T23:46:57+00:00)"
     },
     {
-      "id": 51658,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
+      "id": 55291,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
-      "sku_key": "lookfantastic.com::beautypro::p_beautypro-warming-eye-mask-16g_13645993",
-      "product_title": "BEAUTYPRO Warming Eye Mask 16g",
-      "variant_title": "16g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 2.07,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T16:57:47+00:00)"
-    },
-    {
-      "id": 51657,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "BEAUTYPRO",
-      "sku_key": "lookfantastic.com::beautypro::p_beautypro-spa-at-home-the-glow-edit_12243817",
-      "product_title": "BeautyPro SPA at Home: The Glow Edit (Worth £12.85)",
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-hyaluronic-acid-hydrating-facial-sheet-mask_11855347",
+      "product_title": "BEAUTYPRO Hyaluronic Acid Hydrating Facial Sheet Mask",
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
-      "old_price": 10.0,
+      "old_price": 6.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-06T01:45:32+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-13T13:33:06+00:00)"
     },
     {
-      "id": 51656,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
+      "id": 55290,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
       "sku_key": "lookfantastic.com::beautypro::p_beautypro-hyaluronic-acid-hydrating-daily-serum-30ml_13116532",
@@ -2014,47 +1880,34 @@
       "details": "Vanished from storefront (last seen 2026-11-25T14:36:56+00:00)"
     },
     {
-      "id": 51655,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
+      "id": 55289,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
-      "sku_key": "lookfantastic.com::beautypro::p_beautypro-t-bar-device_14848110",
-      "product_title": "BEAUTYPRO T-Bar Device",
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-led-wand-device_14848109",
+      "product_title": "BeautyPro LED Wand Device",
       "variant_title": "Standard",
       "event_type": "NEW_IN_STOCK",
       "old_price": null,
-      "new_price": 23.2,
+      "new_price": 52.0,
       "details": "Initial discovery"
     },
     {
-      "id": 51654,
-      "occurred_at": "2026-12-13T13:33:06+00:00",
+      "id": 55288,
+      "occurred_at": "2026-12-17T06:08:17+00:00",
       "domain": "lookfantastic.com",
       "brand": "BEAUTYPRO",
-      "sku_key": "lookfantastic.com::beautypro::p_beautypro-led-mask-device_14848108",
-      "product_title": "BEAUTYPRO LED Mask Device",
-      "variant_title": "Standard",
+      "sku_key": "lookfantastic.com::beautypro::p_beautypro-warming-eye-mask-16g_13645993",
+      "product_title": "BEAUTYPRO Warming Eye Mask 16g",
+      "variant_title": "16g",
       "event_type": "PRICE_CHANGED",
-      "old_price": 71.25,
-      "new_price": 76.0,
-      "details": "Price changed 71.25 -> 76"
+      "old_price": 2.07,
+      "new_price": 2.95,
+      "details": "Price changed 2.07 -> 2.95"
     },
     {
-      "id": 51653,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "BEAUTYPRO",
-      "sku_key": "hollandandbarrett.com::beautypro::philip-kingsley-flaky-itchy-scalp-conditioner-200ml-6100007111",
-      "product_title": "4.74 Online only Philip Kingsley Flaky Itchy Scalp Conditioner 200ml",
-      "variant_title": "200ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 32.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-08T23:46:41+00:00)"
-    },
-    {
-      "id": 51652,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55287,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -2066,8 +1919,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51651,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55286,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::relax-gummies-50s-6100009890",
@@ -2079,8 +1932,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51650,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55285,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -2092,8 +1945,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51649,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55284,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::adaptocalm-56-capsules-6102146179",
@@ -2105,8 +1958,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51648,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55283,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -2118,8 +1971,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51647,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55282,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -2131,8 +1984,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51646,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55281,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -2144,8 +1997,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51645,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55280,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::calm-magnesium-glycinate-6100023424",
@@ -2157,8 +2010,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51644,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55279,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -2170,8 +2023,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51643,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55278,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -2183,8 +2036,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51642,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55277,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -2196,8 +2049,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51641,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55276,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -2209,8 +2062,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51640,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55275,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-diffuser-oil-60049329",
@@ -2222,8 +2075,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51639,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55274,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::new-nordic-melissa-dream-tablets-60020977",
@@ -2235,8 +2088,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51638,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55273,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -2248,8 +2101,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51637,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55272,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::spacegoods-astro-dust-chai-240g-6100013497",
@@ -2261,8 +2114,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51636,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55271,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -2274,8 +2127,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51635,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55270,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -2287,8 +2140,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51634,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55269,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -2300,8 +2153,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51633,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55268,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
@@ -2313,8 +2166,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51632,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55267,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -2326,8 +2179,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51631,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55266,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -2339,8 +2192,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51630,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55265,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -2352,8 +2205,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51629,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55264,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -2365,8 +2218,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51628,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55263,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -2378,8 +2231,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51627,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55262,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-bath-oil-60051384",
@@ -2391,8 +2244,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51626,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55261,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -2404,8 +2257,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51625,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55260,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-roller-ball-60099166",
@@ -2417,8 +2270,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51624,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55259,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -2430,8 +2283,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51623,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55258,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -2443,8 +2296,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51622,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55257,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -2456,8 +2309,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51621,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55256,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -2469,8 +2322,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51620,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55255,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::weleda-lavender-body-oil-60053692",
@@ -2482,8 +2335,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51619,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55254,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
@@ -2495,8 +2348,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51618,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55253,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-body-and-massage-oil-60006625",
@@ -2508,8 +2361,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51617,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55252,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-aroma-spa-diffuser-60007139",
@@ -2521,8 +2374,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51616,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55251,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
@@ -2534,8 +2387,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51615,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55250,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::heath-heather-organic-night-time-tea-60014634",
@@ -2547,8 +2400,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51614,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55249,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
@@ -2560,8 +2413,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51613,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55248,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-sleep-better-pillow-mist-60049319",
@@ -2573,8 +2426,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51612,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55247,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::qa-magnesium-body-butter-200-ml-6100021686",
@@ -2586,8 +2439,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T16:57:31+00:00)"
     },
     {
-      "id": 51611,
-      "occurred_at": "2026-12-13T13:32:49+00:00",
+      "id": 55246,
+      "occurred_at": "2026-12-17T06:08:02+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "BEAUTYPRO",
       "sku_key": "hollandandbarrett.com::beautypro::tisserand-little-box-of-de-stress-3x10ml-60049511",
