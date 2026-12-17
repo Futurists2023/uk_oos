@@ -1,17 +1,17 @@
 {
   "brand": "Hairburst",
   "brand_slug": "hairburst",
-  "generated_at": "2026-12-13T13:41:37+00:00",
+  "generated_at": "2026-12-17T15:12:57+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 166,
-    "in_stock_skus_variants": 161,
+    "total_listed_skus_variants": 162,
+    "in_stock_skus_variants": 157,
     "out_of_stock_skus_variants": 5,
     "retail_out_of_stock_variants": 1,
     "unforced_retail_outages": 1,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 86
+    "silent_removed_skus": 90
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-12-13T13:40:23+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:29:13+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:40 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:40 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 37.99,
@@ -58,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-12-13T13:40:23+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:29:13+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:40 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:40 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 8.99,
@@ -86,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-10-27T20:44:45+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:44 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:44 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 9.99,
@@ -114,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-10-27T20:44:45+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:44 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:44 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 12.99,
@@ -142,12 +142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:45:27+00:00",
-      "last_seen_at": "2026-12-13T13:41:04+00:00",
+      "last_seen_at": "2026-12-17T15:12:24+00:00",
       "first_seen_oos_at": "2026-12-06T01:53:12+00:00",
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 11h (since 2026-12-06 01:53 UTC)",
-      "days_oos": 7.5,
+      "duration_label": "11d 13h (since 2026-12-06 01:53 UTC)",
+      "days_oos": 11.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -175,12 +175,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:45:27+00:00",
-      "last_seen_at": "2026-12-13T13:41:04+00:00",
+      "last_seen_at": "2026-12-17T15:12:24+00:00",
       "first_seen_oos_at": "2026-12-06T01:53:12+00:00",
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
       "silent_removed_at": null,
-      "duration_label": "7d 11h (since 2026-12-06 01:53 UTC)",
-      "days_oos": 7.5,
+      "duration_label": "11d 13h (since 2026-12-06 01:53 UTC)",
+      "days_oos": 11.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -208,12 +208,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-12-13T13:40:23+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:29:13+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:40 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:40 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 37.99,
@@ -236,12 +236,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-12-13T13:40:23+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:29:13+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:40 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:40 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 8.99,
@@ -264,12 +264,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-10-27T20:44:45+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:44 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:44 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 9.99,
@@ -292,12 +292,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:45+00:00",
-      "last_seen_at": "2026-12-13T13:40:23+00:00",
+      "last_seen_at": "2026-12-17T15:11:45+00:00",
       "first_seen_oos_at": "2026-10-27T20:44:45+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:44 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:44 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 12.99,
@@ -487,7 +487,7 @@
       "last_seen_at": "2026-11-26T00:26:44+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:26:44+00:00",
-      "silent_removed_at": "2026-12-13T13:40:23+00:00"
+      "silent_removed_at": "2026-12-17T15:11:45+00:00"
     },
     {
       "sku_key": "hairburst.com::hairburst::volume-refresh-dry-shampoo-free-gift::58464150290814",
@@ -508,7 +508,7 @@
       "last_seen_at": "2026-11-14T18:11:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T18:11:17+00:00",
-      "silent_removed_at": "2026-12-13T13:40:23+00:00"
+      "silent_removed_at": "2026-12-17T15:11:45+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
@@ -529,7 +529,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -550,7 +550,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -571,7 +571,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -592,7 +592,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -613,7 +613,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -634,7 +634,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::trip-mindful-blend-120mg-magnesium-wild-strawberry-drink-250ml-6100011544",
@@ -655,7 +655,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::beyond-blend-usb-rechargeable-powerful-portable-blender-bbbl02-60063643",
@@ -676,7 +676,28 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hairburst::beautypro-photon-led-light-therapy-mask-6100011946",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hairburst",
+      "product_title": "3.93 Online only BEAUTYPRO Beautypro Photon Led Light Therapy Mask",
+      "variant_title": "Standard",
+      "normalized_product_key": "3_93_online_only_beautypro_beautypro_photon_led_light_therapy_mask",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-photon-led-light-therapy-mask-6100011946",
+      "sku_code": "beautypro-photon-led-light-therapy-mask-6100011946",
+      "current_price": 95.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 95.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-22T16:28:59+00:00",
+      "last_seen_at": "2026-12-13T13:41:04+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:41:04+00:00",
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::dirtea-matcha-2500mg-180g-6100013871",
@@ -697,7 +718,7 @@
       "last_seen_at": "2026-11-26T00:27:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:27:21+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::cacao-blend-with-mushroom-extracts-and-added-vitamins-6100010419",
@@ -718,7 +739,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::miaderma-fungal-nail-treatment-60040078",
@@ -739,7 +760,7 @@
       "last_seen_at": "2026-12-02T21:43:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
@@ -760,7 +781,7 @@
       "last_seen_at": "2026-12-06T01:53:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T01:53:12+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::matcha-blend-with-mushroom-extracts-and-added-vitamins-6100010421",
@@ -781,28 +802,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hairburst::vital-proteins-collagen-peptides-unflavoured-6100148487",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hairburst",
-      "product_title": "4.61 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off",
-      "variant_title": "567g",
-      "normalized_product_key": "4_61_vital_proteins_collagen_peptides_unflavoured_powder_25_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/vital-proteins-collagen-peptides-unflavoured-6100148487",
-      "sku_code": "vital-proteins-collagen-peptides-unflavoured-6100148487",
-      "current_price": 37.49,
-      "compare_at_price": 49.99,
-      "last_in_stock_price": 37.49,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-27T20:45:27+00:00",
-      "last_seen_at": "2026-12-09T11:29:50+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:29:50+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::the-humble-co-stainless-steel-tongue-scraper-6100004232",
@@ -823,7 +823,28 @@
       "last_seen_at": "2026-10-27T20:45:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:45:27+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::hairburst::sea-magik-black-clay-sos-60038004",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hairburst",
+      "product_title": "4.64 Sea Magik - Black Clay SOS",
+      "variant_title": "Standard",
+      "normalized_product_key": "4_64_sea_magik_black_clay_sos",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/sea-magik-black-clay-sos-60038004",
+      "sku_code": "sea-magik-black-clay-sos-60038004",
+      "current_price": 13.75,
+      "compare_at_price": null,
+      "last_in_stock_price": 13.75,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-13T13:41:04+00:00",
+      "last_seen_at": "2026-12-13T13:41:04+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:41:04+00:00",
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::panda-all-natural-liquorice-bar-raspberry-6100150670",
@@ -844,7 +865,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::oliva-pure-olive-oil-soap-60038772",
@@ -865,7 +886,7 @@
       "last_seen_at": "2026-11-26T00:27:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:27:21+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::heath-heather-organic-nettle-60042633",
@@ -886,7 +907,7 @@
       "last_seen_at": "2026-10-29T21:15:18+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-29T21:15:18+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::holland-barrett-turmeric-ginger-and-lemon-tea-30g-6100005719",
@@ -907,28 +928,7 @@
       "last_seen_at": "2026-11-20T07:22:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-20T07:22:40+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::hairburst::miaroma-organic-castor-base-oil-100ml-6100003505",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hairburst",
-      "product_title": "4.75 Miaroma Organic Castor Base Oil 100ml Buy 1 Get 1 Half Price",
-      "variant_title": "100ml",
-      "normalized_product_key": "4_75_miaroma_castor_base_oil_buy_1_get_1_half_price",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/miaroma-organic-castor-base-oil-100ml-6100003505",
-      "sku_code": "miaroma-organic-castor-base-oil-100ml-6100003505",
-      "current_price": 7.4,
-      "compare_at_price": null,
-      "last_in_stock_price": 7.4,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-12-06T01:53:12+00:00",
-      "last_seen_at": "2026-12-09T11:29:50+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:29:50+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-natural-deodorant-refill-coconut-milk-40g-6100006483",
@@ -949,7 +949,7 @@
       "last_seen_at": "2026-11-26T00:27:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:27:21+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::beauty-advent-calendar-2026-6101407249",
@@ -970,7 +970,7 @@
       "last_seen_at": "2026-10-27T20:45:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-27T20:45:27+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-refillable-natural-hand-wash-coconut-milk-starter-pack-240ml-6100022366",
@@ -991,7 +991,7 @@
       "last_seen_at": "2026-12-02T21:43:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::faith-in-nature-aloe-vera-with-ylang-ylang-soap-60028641",
@@ -1012,7 +1012,7 @@
       "last_seen_at": "2026-11-20T07:22:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-20T07:22:40+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-natural-deodorant-refill-lavender-fields-40g-6100009751",
@@ -1033,7 +1033,7 @@
       "last_seen_at": "2026-12-09T11:29:50+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-09T11:29:50+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-natural-body-wash-refill-wide-eyed-320ml-6100021144",
@@ -1054,7 +1054,7 @@
       "last_seen_at": "2026-12-02T21:43:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-natural-deodorant-refill-jasmine-bloom-40g-6100021699",
@@ -1075,7 +1075,7 @@
       "last_seen_at": "2026-12-02T21:43:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-natural-deodorant-refill-wilderness-40g-6100019385",
@@ -1096,7 +1096,7 @@
       "last_seen_at": "2026-11-20T07:22:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-20T07:22:40+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::fussy-refillable-natural-body-wash-wide-eyed-starter-pack-320ml-6100019386",
@@ -1117,7 +1117,7 @@
       "last_seen_at": "2026-12-02T21:43:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:43:41+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::hand-wash-refreshing-lime-basil-5l-refill-6102056312",
@@ -1138,7 +1138,7 @@
       "last_seen_at": "2026-11-20T07:22:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-20T07:22:40+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-aromatherapy-routine-kit-sleep-better-6100009316",
@@ -1159,7 +1159,7 @@
       "last_seen_at": "2026-12-06T01:53:12+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T01:53:12+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -1180,7 +1180,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -1201,7 +1201,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -1222,7 +1222,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -1243,7 +1243,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -1264,7 +1264,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::dr-organic-lavender-pure-oil-10ml-6100006073",
@@ -1285,7 +1285,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -1306,7 +1306,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::feel-complete-magnesium-glycinate-high-strength-1364mg-100-clean-90-capsules-6102139549",
@@ -1327,7 +1327,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::adaptocalm-56-capsules-6102146179",
@@ -1348,7 +1348,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::heath-heather-organic-camomile-spearmint-tea-60014639",
@@ -1369,7 +1369,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
@@ -1390,7 +1390,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::heath-heather-organic-night-time-tea-60014634",
@@ -1411,7 +1411,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -1432,7 +1432,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::calm-magnesium-glycinate-6100023424",
@@ -1453,7 +1453,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -1474,7 +1474,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::new-nordic-melissa-dream-tablets-60020977",
@@ -1495,7 +1495,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::novomins-night-time-60-gummies-6100004214",
@@ -1516,7 +1516,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::pukka-organic-peace-tea-60038850",
@@ -1537,7 +1537,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::qa-magnesium-body-butter-200-ml-6100021686",
@@ -1558,7 +1558,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -1579,7 +1579,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
@@ -1600,7 +1600,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -1621,7 +1621,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -1642,7 +1642,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::solaray-magnesium-glycinate-350mg-high-strength-magnesium-bisglycinate-120-capsules-6100024876",
@@ -1663,7 +1663,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::spacegoods-astro-dust-chai-240g-6100013497",
@@ -1684,7 +1684,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -1705,7 +1705,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -1726,7 +1726,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -1747,7 +1747,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-aroma-spa-diffuser-60007139",
@@ -1768,7 +1768,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -1789,7 +1789,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
@@ -1810,7 +1810,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-little-box-of-de-stress-3x10ml-60049511",
@@ -1831,7 +1831,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-bath-oil-60051384",
@@ -1852,7 +1852,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-body-and-massage-oil-60006625",
@@ -1873,7 +1873,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-diffuser-oil-60049329",
@@ -1894,7 +1894,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-pillow-mist-60049319",
@@ -1915,7 +1915,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-roller-ball-60099166",
@@ -1936,7 +1936,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -1957,7 +1957,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::relax-gummies-50s-6100009890",
@@ -1978,7 +1978,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::weleda-lavender-body-oil-60053692",
@@ -1999,7 +1999,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::westlab-sleep-bathing-salts-60034073",
@@ -2020,7 +2020,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -2041,7 +2041,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::hairburst::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -2062,7 +2062,7 @@
       "last_seen_at": "2026-11-28T17:05:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:05:49+00:00",
-      "silent_removed_at": "2026-12-13T13:41:04+00:00"
+      "silent_removed_at": "2026-12-17T15:12:24+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-3-piece-mini-care-bundle_15245033",
@@ -2083,7 +2083,28 @@
       "last_seen_at": "2026-11-28T17:06:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:06:07+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-best-seller-bundle_13974154",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "product_title": "Hairburst Best Seller Bundle",
+      "variant_title": "Standard",
+      "normalized_product_key": "best_seller_bundle",
+      "product_url": "https://www.lookfantastic.com/p/hairburst-best-seller-bundle/13974154/",
+      "sku_code": "p_hairburst-best-seller-bundle_13974154",
+      "current_price": 49.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 49.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-17T13:30:25+00:00",
+      "last_seen_at": "2026-12-13T13:41:24+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:41:24+00:00",
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-conditioner-for-curly-wavy-hair-350ml_13324466",
@@ -2104,7 +2125,28 @@
       "last_seen_at": "2026-12-06T01:53:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T01:53:31+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-conditioner-for-longer-stronger-hair-350ml_13103749",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "product_title": "Hairburst Conditioner for Longer Stronger Hair 350ml",
+      "variant_title": "350ml",
+      "normalized_product_key": "conditioner_longer_stronger_hair",
+      "product_url": "https://www.lookfantastic.com/p/hairburst-conditioner-for-longer-stronger-hair-350ml/13103749/",
+      "sku_code": "p_hairburst-conditioner-for-longer-stronger-hair-350ml_13103749",
+      "current_price": 12.82,
+      "compare_at_price": 13.5,
+      "last_in_stock_price": 12.82,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T20:45:48+00:00",
+      "last_seen_at": "2026-12-13T13:41:24+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:41:24+00:00",
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-conditioner-for-oily-roots-and-scalp-350ml_13324464",
@@ -2125,7 +2167,7 @@
       "last_seen_at": "2026-12-02T21:44:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:44:02+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-curly-shampoo-and-conditioner-set_13658292",
@@ -2146,7 +2188,7 @@
       "last_seen_at": "2026-12-06T01:53:31+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T01:53:31+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-his-hers-hair-vitamin-bundle_12447061",
@@ -2167,7 +2209,7 @@
       "last_seen_at": "2026-12-09T11:30:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-09T11:30:08+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-men-s-vitamins-78g_11959295",
@@ -2188,7 +2230,7 @@
       "last_seen_at": "2026-12-09T11:30:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-09T11:30:08+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-mini-conditioner-60ml_12877402",
@@ -2209,7 +2251,7 @@
       "last_seen_at": "2026-11-28T17:06:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:06:07+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-mini-hair-mask-30ml_13811876",
@@ -2230,7 +2272,7 @@
       "last_seen_at": "2026-11-28T17:06:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:06:07+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-multi-active-scalp-serum-60ml_13765111",
@@ -2251,7 +2293,7 @@
       "last_seen_at": "2026-12-09T11:30:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-09T11:30:08+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-oily-shampoo-and-conditioner-set_13658291",
@@ -2272,13 +2314,55 @@
       "last_seen_at": "2026-12-02T21:44:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:44:02+00:00",
-      "silent_removed_at": "2026-12-13T13:41:24+00:00"
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-original-shampoo-and-conditioner-bundle_13974155",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "product_title": "Hairburst Original Shampoo and Conditioner Bundle",
+      "variant_title": "Standard",
+      "normalized_product_key": "original_shampoo_conditioner_bundle",
+      "product_url": "https://www.lookfantastic.com/p/hairburst-original-shampoo-and-conditioner-bundle/13974155/",
+      "sku_code": "p_hairburst-original-shampoo-and-conditioner-bundle_13974155",
+      "current_price": 27.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 27.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T20:45:48+00:00",
+      "last_seen_at": "2026-12-13T13:41:24+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:41:24+00:00",
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-shampoo-for-oily-roots-and-scalp-350ml_13324463",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "product_title": "Hairburst Shampoo for Oily Roots and Scalp 350ml",
+      "variant_title": "350ml",
+      "normalized_product_key": "shampoo_oily_roots_scalp",
+      "product_url": "https://www.lookfantastic.com/p/hairburst-shampoo-for-oily-roots-and-scalp-350ml/13324463/",
+      "sku_code": "p_hairburst-shampoo-for-oily-roots-and-scalp-350ml_13324463",
+      "current_price": 15.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 15.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-27T20:45:48+00:00",
+      "last_seen_at": "2026-12-13T13:41:24+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:41:24+00:00",
+      "silent_removed_at": "2026-12-17T15:12:43+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 52204,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55837,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-his-hers-hair-vitamin-bundle_12447061",
@@ -2290,8 +2374,21 @@
       "details": "Vanished from storefront (last seen 2026-12-09T11:30:08+00:00)"
     },
     {
-      "id": 52203,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55836,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-best-seller-bundle_13974154",
+      "product_title": "Hairburst Best Seller Bundle",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 49.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:41:24+00:00)"
+    },
+    {
+      "id": 55835,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-conditioner-for-oily-roots-and-scalp-350ml_13324464",
@@ -2303,8 +2400,8 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:44:02+00:00)"
     },
     {
-      "id": 52202,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55834,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-oily-shampoo-and-conditioner-set_13658291",
@@ -2316,8 +2413,8 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:44:02+00:00)"
     },
     {
-      "id": 52201,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55833,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-conditioner-for-curly-wavy-hair-350ml_13324466",
@@ -2329,8 +2426,8 @@
       "details": "Vanished from storefront (last seen 2026-12-06T01:53:31+00:00)"
     },
     {
-      "id": 52200,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55832,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-mini-hair-mask-30ml_13811876",
@@ -2342,8 +2439,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:06:07+00:00)"
     },
     {
-      "id": 52199,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55831,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-3-piece-mini-care-bundle_15245033",
@@ -2355,8 +2452,21 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:06:07+00:00)"
     },
     {
-      "id": 52198,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55830,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-shampoo-for-oily-roots-and-scalp-350ml_13324463",
+      "product_title": "Hairburst Shampoo for Oily Roots and Scalp 350ml",
+      "variant_title": "350ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 15.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:41:24+00:00)"
+    },
+    {
+      "id": 55829,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-men-s-vitamins-78g_11959295",
@@ -2368,8 +2478,8 @@
       "details": "Vanished from storefront (last seen 2026-12-09T11:30:08+00:00)"
     },
     {
-      "id": 52197,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55828,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-curly-shampoo-and-conditioner-set_13658292",
@@ -2381,8 +2491,8 @@
       "details": "Vanished from storefront (last seen 2026-12-06T01:53:31+00:00)"
     },
     {
-      "id": 52196,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55827,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-multi-active-scalp-serum-60ml_13765111",
@@ -2394,8 +2504,8 @@
       "details": "Vanished from storefront (last seen 2026-12-09T11:30:08+00:00)"
     },
     {
-      "id": 52195,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55826,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-mini-conditioner-60ml_12877402",
@@ -2407,47 +2517,73 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:06:07+00:00)"
     },
     {
-      "id": 52194,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55825,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
-      "sku_key": "lookfantastic.com::hairburst::p_hairburst-hydrating-hair-smoothing-balm-100ml_13811874",
-      "product_title": "Hairburst Hydrating Hair Smoothing Balm 100ml",
-      "variant_title": "100ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 23.85,
-      "new_price": 26.5,
-      "details": "Price changed 23.85 -> 26.5"
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-conditioner-for-longer-stronger-hair-350ml_13103749",
+      "product_title": "Hairburst Conditioner for Longer Stronger Hair 350ml",
+      "variant_title": "350ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 12.82,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:41:24+00:00)"
     },
     {
-      "id": 52193,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55824,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Hairburst",
+      "sku_key": "lookfantastic.com::hairburst::p_hairburst-original-shampoo-and-conditioner-bundle_13974155",
+      "product_title": "Hairburst Original Shampoo and Conditioner Bundle",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 27.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:41:24+00:00)"
+    },
+    {
+      "id": 55823,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-volume-and-refresh-dry-shampoo-200ml_13111857",
       "product_title": "Hairburst Volume and Refresh Dry Shampoo 200ml",
       "variant_title": "200ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 14.85,
-      "new_price": 15.18,
-      "details": "Price changed 14.85 -> 15.18"
+      "old_price": 15.18,
+      "new_price": 14.25,
+      "details": "Price changed 15.18 -> 14.25"
     },
     {
-      "id": 52192,
-      "occurred_at": "2026-12-13T13:41:24+00:00",
+      "id": 55822,
+      "occurred_at": "2026-12-17T15:12:43+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hairburst",
       "sku_key": "lookfantastic.com::hairburst::p_hairburst-volume-and-growth-elixir-125ml_11959296",
       "product_title": "Hairburst Volume and Growth Elixir 125ml",
       "variant_title": "125ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 25.17,
-      "new_price": 24.79,
-      "details": "Price changed 25.17 -> 24.79"
+      "old_price": 24.79,
+      "new_price": 26.5,
+      "details": "Price changed 24.79 -> 26.5"
     },
     {
-      "id": 52191,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55821,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Hairburst",
+      "sku_key": "hollandandbarrett.com::hairburst::sea-magik-black-clay-sos-60038004",
+      "product_title": "4.64 Sea Magik - Black Clay SOS",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 13.75,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:41:04+00:00)"
+    },
+    {
+      "id": 55820,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-aromatherapy-routine-kit-sleep-better-6100009316",
@@ -2459,8 +2595,8 @@
       "details": "Vanished from storefront (last seen 2026-12-06T01:53:12+00:00)"
     },
     {
-      "id": 52190,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55819,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
@@ -2472,21 +2608,8 @@
       "details": "Vanished from storefront (last seen 2026-12-06T01:53:12+00:00)"
     },
     {
-      "id": 52189,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hairburst",
-      "sku_key": "hollandandbarrett.com::hairburst::miaroma-organic-castor-base-oil-100ml-6100003505",
-      "product_title": "4.75 Miaroma Organic Castor Base Oil 100ml Buy 1 Get 1 Half Price",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 7.4,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-09T11:29:50+00:00)"
-    },
-    {
-      "id": 52188,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55818,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::miaderma-fungal-nail-treatment-60040078",
@@ -2498,8 +2621,8 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:43:41+00:00)"
     },
     {
-      "id": 52187,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55817,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::fussy-refillable-natural-hand-wash-coconut-milk-starter-pack-240ml-6100022366",
@@ -2511,8 +2634,8 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:43:41+00:00)"
     },
     {
-      "id": 52186,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55816,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::fussy-natural-deodorant-refill-jasmine-bloom-40g-6100021699",
@@ -2524,8 +2647,8 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:43:41+00:00)"
     },
     {
-      "id": 52185,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55815,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::beyond-blend-usb-rechargeable-powerful-portable-blender-bbbl02-60063643",
@@ -2537,8 +2660,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52184,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55814,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -2550,8 +2673,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52183,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55813,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::relax-gummies-50s-6100009890",
@@ -2563,8 +2686,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52182,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55812,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -2576,8 +2699,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52181,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55811,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::adaptocalm-56-capsules-6102146179",
@@ -2589,8 +2712,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52180,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55810,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -2602,8 +2725,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52179,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55809,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -2615,8 +2738,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52178,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55808,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -2628,8 +2751,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52177,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55807,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::calm-magnesium-glycinate-6100023424",
@@ -2641,8 +2764,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52176,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55806,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -2654,8 +2777,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52175,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55805,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -2667,8 +2790,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52174,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55804,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -2680,8 +2803,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52173,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55803,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -2693,8 +2816,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52172,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55802,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-diffuser-oil-60049329",
@@ -2706,8 +2829,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52171,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55801,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::new-nordic-melissa-dream-tablets-60020977",
@@ -2719,8 +2842,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52170,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55800,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -2732,8 +2855,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52169,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55799,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::spacegoods-astro-dust-chai-240g-6100013497",
@@ -2745,8 +2868,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52168,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55798,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -2758,8 +2881,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52167,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55797,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -2771,8 +2894,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52166,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55796,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -2784,8 +2907,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52165,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55795,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
@@ -2797,8 +2920,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52164,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55794,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -2810,8 +2933,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52163,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55793,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -2823,8 +2946,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52162,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55792,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -2836,8 +2959,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52161,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55791,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -2849,8 +2972,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52160,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55790,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -2862,8 +2985,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52159,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55789,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-bath-oil-60051384",
@@ -2875,8 +2998,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     },
     {
-      "id": 52158,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
+      "id": 55788,
+      "occurred_at": "2026-12-17T15:12:24+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Hairburst",
       "sku_key": "hollandandbarrett.com::hairburst::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -2884,45 +3007,6 @@
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 2.92,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
-    },
-    {
-      "id": 52157,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hairburst",
-      "sku_key": "hollandandbarrett.com::hairburst::tisserand-sleep-better-roller-ball-60099166",
-      "product_title": "Tisserand Tisserand Sleep Better Roller Ball 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 6.18,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
-    },
-    {
-      "id": 52156,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hairburst",
-      "sku_key": "hollandandbarrett.com::hairburst::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
-      "product_title": "Spacegoods Spacegoods Astro Dust Chocolate Superfood Powder 240g",
-      "variant_title": "240g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 21.45,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
-    },
-    {
-      "id": 52155,
-      "occurred_at": "2026-12-13T13:41:04+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Hairburst",
-      "sku_key": "hollandandbarrett.com::hairburst::dr-organic-bergamot-pure-oil-10ml-6100005936",
-      "product_title": "Dr Organic Dr Organic Bergamot Pure Essential Oil 10ml",
-      "variant_title": "10ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 6.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T17:05:49+00:00)"
     }

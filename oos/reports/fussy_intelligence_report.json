@@ -1,17 +1,17 @@
 {
   "brand": "Fussy",
   "brand_slug": "fussy",
-  "generated_at": "2026-12-13T13:40:06+00:00",
+  "generated_at": "2026-12-17T15:11:27+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 535,
-    "in_stock_skus_variants": 512,
-    "out_of_stock_skus_variants": 23,
-    "retail_out_of_stock_variants": 21,
-    "unforced_retail_outages": 12,
+    "total_listed_skus_variants": 536,
+    "in_stock_skus_variants": 518,
+    "out_of_stock_skus_variants": 18,
+    "retail_out_of_stock_variants": 16,
+    "unforced_retail_outages": 7,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 76
+    "silent_removed_skus": 77
   },
   "out_of_stock_alerts": [
     {
@@ -34,8 +34,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -62,8 +62,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -90,8 +90,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -118,8 +118,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -146,8 +146,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -177,8 +177,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -205,8 +205,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -233,14 +233,15 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
       "in_stock_elsewhere": [
-        "hollandandbarrett.com"
+        "hollandandbarrett.com",
+        "lookfantastic.com"
       ]
     },
     {
@@ -263,14 +264,15 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
       "in_stock_elsewhere": [
-        "hollandandbarrett.com"
+        "hollandandbarrett.com",
+        "lookfantastic.com"
       ]
     },
     {
@@ -293,8 +295,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -324,8 +326,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -352,8 +354,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -380,8 +382,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -411,8 +413,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -441,8 +443,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:25+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Discounted -20% (was £12.50)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.0,
@@ -469,8 +471,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:25+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Discounted -20% (was £12.50)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.0,
@@ -493,167 +495,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:06+00:00",
-      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "last_seen_at": "2026-12-17T15:11:08+00:00",
       "first_seen_oos_at": "2026-12-13T13:39:48+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:39 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:39 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-cloud-nine-40g_16432856",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Natural Deodorant Refill Cloud Nine 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "deodorant_cloud_nine_refill",
-      "product_url": "https://www.lookfantastic.com/p/fussy-natural-deodorant-refill-cloud-nine-40g/16432856/",
-      "sku_code": "p_fussy-natural-deodorant-refill-cloud-nine-40g_16432856",
-      "current_price": 6.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.8,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-28T17:04:48+00:00",
-      "last_seen_in_stock_at": "2026-11-26T00:26:25+00:00",
-      "silent_removed_at": null,
-      "duration_label": "14d 20h (since 2026-11-28 17:04 UTC)",
-      "days_oos": 14.9,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "hollandandbarrett.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-coconut-milk-40g_16432860",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Natural Deodorant Refill Coconut Milk 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "deodorant_coconut_milk_refill",
-      "product_url": "https://www.lookfantastic.com/p/fussy-natural-deodorant-refill-coconut-milk-40g/16432860/",
-      "sku_code": "p_fussy-natural-deodorant-refill-coconut-milk-40g_16432860",
-      "current_price": 6.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.2,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-12-02T21:42:46+00:00",
-      "last_seen_in_stock_at": "2026-11-28T17:04:48+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-12-02 21:42 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "hollandandbarrett.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-wilderness-40g_17698237",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Natural Deodorant Refill Wilderness 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "deodorant_wilderness_refill",
-      "product_url": "https://www.lookfantastic.com/p/fussy-natural-deodorant-refill-wilderness-40g/17698237/",
-      "sku_code": "p_fussy-natural-deodorant-refill-wilderness-40g_17698237",
-      "current_price": 6.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.8,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-28T17:04:48+00:00",
-      "last_seen_in_stock_at": "2026-11-26T00:26:25+00:00",
-      "silent_removed_at": null,
-      "duration_label": "14d 20h (since 2026-11-28 17:04 UTC)",
-      "days_oos": 14.9,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "hollandandbarrett.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-body-wash-coconut-milk-320ml_17721132",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Refillable Natural Body Wash Coconut Milk 320ml",
-      "variant_title": "320ml",
-      "normalized_product_key": "refillable_body_wash_coconut_milk",
-      "product_url": "https://www.lookfantastic.com/p/fussy-refillable-natural-body-wash-coconut-milk-320ml/17721132/",
-      "sku_code": "p_fussy-refillable-natural-body-wash-coconut-milk-320ml_17721132",
-      "current_price": 15.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 15.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-17T03:08:08+00:00",
-      "last_seen_in_stock_at": "2026-11-14T18:10:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "26d 10h (since 2026-11-17 03:08 UTC)",
-      "days_oos": 26.4,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "boots.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-deodorant-coconut-milk-40g_16432864",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Refillable Natural Deodorant Coconut Milk 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "refillable_deodorant_coconut_milk",
-      "product_url": "https://www.lookfantastic.com/p/fussy-refillable-natural-deodorant-coconut-milk-40g/16432864/",
-      "sku_code": "p_fussy-refillable-natural-deodorant-coconut-milk-40g_16432864",
-      "current_price": 13.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 13.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-17T03:08:08+00:00",
-      "last_seen_in_stock_at": "2026-11-14T18:10:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "26d 10h (since 2026-11-17 03:08 UTC)",
-      "days_oos": 26.4,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "boots.com"
-      ]
     },
     {
       "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-deodorant-wilderness-40g_17785497",
@@ -671,12 +523,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
+      "last_seen_at": "2026-12-17T15:11:25+00:00",
       "first_seen_oos_at": "2026-12-13T13:40:05+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:28:54+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:40 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:40 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -708,8 +560,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -736,8 +588,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -764,8 +616,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -792,8 +644,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -820,8 +672,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -851,8 +703,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -879,8 +731,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -907,14 +759,15 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
       "in_stock_elsewhere": [
-        "hollandandbarrett.com"
+        "hollandandbarrett.com",
+        "lookfantastic.com"
       ]
     },
     {
@@ -937,14 +790,15 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
+      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
       "in_stock_elsewhere": [
-        "hollandandbarrett.com"
+        "hollandandbarrett.com",
+        "lookfantastic.com"
       ]
     },
     {
@@ -967,8 +821,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -998,8 +852,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1026,8 +880,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1054,8 +908,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1085,8 +939,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:51+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1111,167 +965,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:06+00:00",
-      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "last_seen_at": "2026-12-17T15:11:08+00:00",
       "first_seen_oos_at": "2026-12-13T13:39:48+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:39 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:39 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-cloud-nine-40g_16432856",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Natural Deodorant Refill Cloud Nine 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "deodorant_cloud_nine_refill",
-      "product_url": "https://www.lookfantastic.com/p/fussy-natural-deodorant-refill-cloud-nine-40g/16432856/",
-      "sku_code": "p_fussy-natural-deodorant-refill-cloud-nine-40g_16432856",
-      "current_price": 6.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.8,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-28T17:04:48+00:00",
-      "last_seen_in_stock_at": "2026-11-26T00:26:25+00:00",
-      "silent_removed_at": null,
-      "duration_label": "14d 20h (since 2026-11-28 17:04 UTC)",
-      "days_oos": 14.9,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "hollandandbarrett.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-coconut-milk-40g_16432860",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Natural Deodorant Refill Coconut Milk 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "deodorant_coconut_milk_refill",
-      "product_url": "https://www.lookfantastic.com/p/fussy-natural-deodorant-refill-coconut-milk-40g/16432860/",
-      "sku_code": "p_fussy-natural-deodorant-refill-coconut-milk-40g_16432860",
-      "current_price": 6.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.2,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-12-02T21:42:46+00:00",
-      "last_seen_in_stock_at": "2026-11-28T17:04:48+00:00",
-      "silent_removed_at": null,
-      "duration_label": "10d 15h (since 2026-12-02 21:42 UTC)",
-      "days_oos": 10.7,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "hollandandbarrett.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-wilderness-40g_17698237",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Natural Deodorant Refill Wilderness 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "deodorant_wilderness_refill",
-      "product_url": "https://www.lookfantastic.com/p/fussy-natural-deodorant-refill-wilderness-40g/17698237/",
-      "sku_code": "p_fussy-natural-deodorant-refill-wilderness-40g_17698237",
-      "current_price": 6.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 4.8,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-28T17:04:48+00:00",
-      "last_seen_in_stock_at": "2026-11-26T00:26:25+00:00",
-      "silent_removed_at": null,
-      "duration_label": "14d 20h (since 2026-11-28 17:04 UTC)",
-      "days_oos": 14.9,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "hollandandbarrett.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-body-wash-coconut-milk-320ml_17721132",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Refillable Natural Body Wash Coconut Milk 320ml",
-      "variant_title": "320ml",
-      "normalized_product_key": "refillable_body_wash_coconut_milk",
-      "product_url": "https://www.lookfantastic.com/p/fussy-refillable-natural-body-wash-coconut-milk-320ml/17721132/",
-      "sku_code": "p_fussy-refillable-natural-body-wash-coconut-milk-320ml_17721132",
-      "current_price": 15.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 15.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-17T03:08:08+00:00",
-      "last_seen_in_stock_at": "2026-11-14T18:10:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "26d 10h (since 2026-11-17 03:08 UTC)",
-      "days_oos": 26.4,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "boots.com"
-      ]
-    },
-    {
-      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-deodorant-coconut-milk-40g_16432864",
-      "domain": "lookfantastic.com",
-      "brand": "Fussy",
-      "product_title": "Fussy Refillable Natural Deodorant Coconut Milk 40g",
-      "variant_title": "40g",
-      "normalized_product_key": "refillable_deodorant_coconut_milk",
-      "product_url": "https://www.lookfantastic.com/p/fussy-refillable-natural-deodorant-coconut-milk-40g/16432864/",
-      "sku_code": "p_fussy-refillable-natural-deodorant-coconut-milk-40g_16432864",
-      "current_price": 13.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 13.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
-      "first_seen_oos_at": "2026-11-17T03:08:08+00:00",
-      "last_seen_in_stock_at": "2026-11-14T18:10:55+00:00",
-      "silent_removed_at": null,
-      "duration_label": "26d 10h (since 2026-11-17 03:08 UTC)",
-      "days_oos": 26.4,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 1 other retailers)",
-      "in_stock_elsewhere": [
-        "boots.com"
-      ]
     },
     {
       "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-deodorant-wilderness-40g_17785497",
@@ -1289,12 +993,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:44:25+00:00",
-      "last_seen_at": "2026-12-13T13:40:05+00:00",
+      "last_seen_at": "2026-12-17T15:11:25+00:00",
       "first_seen_oos_at": "2026-12-13T13:40:05+00:00",
       "last_seen_in_stock_at": "2026-12-09T11:28:54+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-13 13:40 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "4d 1h (since 2026-12-13 13:40 UTC)",
+      "days_oos": 4.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -1326,8 +1030,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:25+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Discounted -20% (was £12.50)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.0,
@@ -1354,8 +1058,8 @@
       "first_seen_oos_at": "2026-10-27T20:43:25+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "46d 16h (since 2026-10-27 20:43 UTC)",
-      "days_oos": 46.7,
+      "duration_label": "50d 18h (since 2026-10-27 20:43 UTC)",
+      "days_oos": 50.8,
       "price_note": "Discounted -20% (was £12.50)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.0,
@@ -1393,11 +1097,11 @@
       "penetration_pct": 100,
       "is_hero": true,
       "in_stock_in": [
-        "hollandandbarrett.com"
+        "hollandandbarrett.com",
+        "lookfantastic.com"
       ],
       "oos_in": [
-        "boots.com",
-        "lookfantastic.com"
+        "boots.com"
       ],
       "missing_in": [],
       "undercut_alerts": []
@@ -1412,11 +1116,11 @@
       "penetration_pct": 100,
       "is_hero": true,
       "in_stock_in": [
-        "hollandandbarrett.com"
+        "hollandandbarrett.com",
+        "lookfantastic.com"
       ],
       "oos_in": [
-        "boots.com",
-        "lookfantastic.com"
+        "boots.com"
       ],
       "missing_in": [],
       "undercut_alerts": []
@@ -1525,11 +1229,10 @@
       "penetration_pct": 67,
       "is_hero": true,
       "in_stock_in": [
-        "hollandandbarrett.com"
-      ],
-      "oos_in": [
+        "hollandandbarrett.com",
         "lookfantastic.com"
       ],
+      "oos_in": [],
       "missing_in": [
         "boots.com"
       ],
@@ -1564,11 +1267,10 @@
       "penetration_pct": 67,
       "is_hero": true,
       "in_stock_in": [
-        "boots.com"
-      ],
-      "oos_in": [
+        "boots.com",
         "lookfantastic.com"
       ],
+      "oos_in": [],
       "missing_in": [
         "hollandandbarrett.com"
       ],
@@ -1603,11 +1305,10 @@
       "penetration_pct": 67,
       "is_hero": true,
       "in_stock_in": [
-        "boots.com"
-      ],
-      "oos_in": [
+        "boots.com",
         "lookfantastic.com"
       ],
+      "oos_in": [],
       "missing_in": [
         "hollandandbarrett.com"
       ],
@@ -1711,7 +1412,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -1732,7 +1433,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -1753,7 +1454,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -1774,7 +1475,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -1795,7 +1496,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -1816,7 +1517,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::trip-mindful-blend-120mg-magnesium-wild-strawberry-drink-250ml-6100011544",
@@ -1837,28 +1538,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::fussy::dirtea-matcha-2500mg-180g-6100013871",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "product_title": "3.69 Short Dated Dec 2026 DIRTEA Dirtea Matcha Mushroom Superblend 2500mg 180g 70% Off",
-      "variant_title": "180g",
-      "normalized_product_key": "3_69_short_dated_dec_2026_dirtea_dirtea_matcha_mushroom_superblend_2500mg_70_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/dirtea-matcha-2500mg-180g-6100013871",
-      "sku_code": "dirtea-matcha-2500mg-180g-6100013871",
-      "current_price": 14.4,
-      "compare_at_price": 48.0,
-      "last_in_stock_price": 14.4,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T21:14:00+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::beyond-blend-usb-rechargeable-powerful-portable-blender-bbbl02-60063643",
@@ -1879,7 +1559,28 @@
       "last_seen_at": "2026-12-02T21:42:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:42:29+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::fussy::beautypro-photon-led-light-therapy-mask-6100011946",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "product_title": "3.93 Online only BEAUTYPRO Beautypro Photon Led Light Therapy Mask",
+      "variant_title": "Standard",
+      "normalized_product_key": "3_93_online_only_beautypro_beautypro_photon_led_light_therapy_mask",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-photon-led-light-therapy-mask-6100011946",
+      "sku_code": "beautypro-photon-led-light-therapy-mask-6100011946",
+      "current_price": 95.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 95.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-31T20:11:06+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::cacao-blend-with-mushroom-extracts-and-added-vitamins-6100010419",
@@ -1900,7 +1601,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::miaderma-fungal-nail-treatment-60040078",
@@ -1921,7 +1622,28 @@
       "last_seen_at": "2026-12-06T01:52:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T01:52:02+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::fussy::holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "product_title": "4.31 Free Gift Holland & Barrett Skin, Hair & Nails Formula 180 Tablets Buy 1 Get 1 Free",
+      "variant_title": "180 Tablets",
+      "normalized_product_key": "4_31_free_gift_holland_barrett_skin_hair_nails_formula_buy_1_get_1_free",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
+      "sku_code": "holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
+      "current_price": 25.49,
+      "compare_at_price": null,
+      "last_in_stock_price": 25.49,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-06T01:52:02+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::pukka-vanilla-chai-60076707",
@@ -1942,7 +1664,7 @@
       "last_seen_at": "2026-11-26T00:26:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:26:10+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::coffee-blend-with-mushroom-extract-and-added-vitamins-6100010420",
@@ -1963,49 +1685,7 @@
       "last_seen_at": "2026-11-14T18:10:38+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-14T18:10:38+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::fussy::matcha-blend-with-mushroom-extracts-and-added-vitamins-6100010421",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "product_title": "4.43 Clearance DIRTEA Matcha Mushroom Super Blend 7x Sachets 70% Off",
-      "variant_title": "Standard",
-      "normalized_product_key": "4_43_clearance_dirtea_matcha_mushroom_super_blend_7x_sachets_70_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/matcha-blend-with-mushroom-extracts-and-added-vitamins-6100010421",
-      "sku_code": "matcha-blend-with-mushroom-extracts-and-added-vitamins-6100010421",
-      "current_price": 5.69,
-      "compare_at_price": 18.99,
-      "last_in_stock_price": 5.69,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-29T21:14:00+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::fussy::spacegoods-rainbow-dust-coffee-flavour-food-supplement-240g-6100006762",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "product_title": "4.44 18+ Spacegoods Rainbow Dust Coffee Superfood Powder 240g",
-      "variant_title": "240g",
-      "normalized_product_key": "4_44_18_spacegoods_rainbow_dust_coffee_superfood_powder",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/spacegoods-rainbow-dust-coffee-flavour-food-supplement-240g-6100006762",
-      "sku_code": "spacegoods-rainbow-dust-coffee-flavour-food-supplement-240g-6100006762",
-      "current_price": 39.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 39.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-12-02T21:42:29+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::itsu-sea-salt-crispy-seaweed-thins-5g-6100003896",
@@ -2026,28 +1706,7 @@
       "last_seen_at": "2026-11-26T00:26:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:26:10+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::fussy::thompsons-unmalted-slippery-elm-food-60097916",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "product_title": "4.56 Thompsons Unmalted Slippery Elm Food 454g",
-      "variant_title": "454g",
-      "normalized_product_key": "4_56_thompsons_unmalted_slippery_elm_food",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/thompsons-unmalted-slippery-elm-food-60097916",
-      "sku_code": "thompsons-unmalted-slippery-elm-food-60097916",
-      "current_price": 7.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 7.99,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-12-09T11:28:37+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::mission-recover-rooibos-tea-with-berry-ashwagandha-15-tea-bags-6100011880",
@@ -2068,7 +1727,7 @@
       "last_seen_at": "2026-11-26T00:26:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:26:10+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::beautypro-eye-therapy-under-eye-mask-3-pairs-6100011925",
@@ -2089,7 +1748,28 @@
       "last_seen_at": "2026-11-05T01:06:24+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T01:06:24+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::fussy::vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "product_title": "4.63 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off",
+      "variant_title": "567g",
+      "normalized_product_key": "4_63_vital_proteins_collagen_peptides_unflavoured_powder_25_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "sku_code": "vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "current_price": 37.49,
+      "compare_at_price": 49.99,
+      "last_in_stock_price": 37.49,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-06T01:52:02+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::panda-all-natural-liquorice-bar-raspberry-6100150670",
@@ -2110,7 +1790,7 @@
       "last_seen_at": "2026-12-02T21:42:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:42:29+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::chicorycup-instant-chicory-beverage-60033558",
@@ -2131,70 +1811,49 @@
       "last_seen_at": "2026-12-02T21:42:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-02T21:42:29+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::fussy::holland-barrett-turmeric-ginger-and-lemon-tea-30g-6100005719",
+      "sku_key": "hollandandbarrett.com::fussy::miaroma-organic-castor-base-oil-100ml-6100003505",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
-      "product_title": "4.74 Holland & Barrett Turmeric, Ginger & Lemon Tea 15 Tea Bags 3 for 2 Mix & Match",
-      "variant_title": "Standard",
-      "normalized_product_key": "4_74_holland_barrett_turmeric_ginger_lemon_tea_15_tea_bags_3_2_mix_match",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/holland-barrett-turmeric-ginger-and-lemon-tea-30g-6100005719",
-      "sku_code": "holland-barrett-turmeric-ginger-and-lemon-tea-30g-6100005719",
-      "current_price": 3.49,
+      "product_title": "4.75 Free Gift Miaroma Organic Castor Base Oil 100ml Buy 1 Get 1 Half Price",
+      "variant_title": "100ml",
+      "normalized_product_key": "4_75_free_gift_miaroma_castor_base_oil_buy_1_get_1_half_price",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/miaroma-organic-castor-base-oil-100ml-6100003505",
+      "sku_code": "miaroma-organic-castor-base-oil-100ml-6100003505",
+      "current_price": 7.4,
       "compare_at_price": null,
-      "last_in_stock_price": 3.49,
+      "last_in_stock_price": 7.4,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
-      "first_seen_at": "2026-11-07T15:00:22+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
+      "first_seen_at": "2026-12-06T01:52:02+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::fussy::prewetts-roasted-chicory-drink-60009371",
+      "sku_key": "hollandandbarrett.com::fussy::beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
-      "product_title": "4.78 Prewetts Roasted Chicory Coffee Alternative Drink 100g",
-      "variant_title": "100g",
-      "normalized_product_key": "4_78_prewetts_roasted_chicory_coffee_alternative_drink",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/prewetts-roasted-chicory-drink-60009371",
-      "sku_code": "prewetts-roasted-chicory-drink-60009371",
-      "current_price": 3.99,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.99,
+      "product_title": "4.84 New In BEAUTYPRO Beautypro Hyaluronic Acid Hydrating Sheet Mask 22ml 15% Off",
+      "variant_title": "22ml",
+      "normalized_product_key": "4_84_in_beautypro_beautypro_hyaluronic_acid_hydrating_sheet_mask_15_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
+      "sku_code": "beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
+      "current_price": 5.1,
+      "compare_at_price": 6.0,
+      "last_in_stock_price": 5.1,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
-      "first_seen_at": "2026-12-02T21:42:29+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
+      "first_seen_at": "2026-12-13T13:39:48+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
-    },
-    {
-      "sku_key": "hollandandbarrett.com::fussy::twinings-superblends-wind-down-tea-collection-20-tea-bags-6100003529",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "product_title": "4.82 Twinings Superblends Wind Down Tea Collection 20 Tea Bags",
-      "variant_title": "Standard",
-      "normalized_product_key": "4_82_twinings_superblends_wind_down_tea_collection_20_tea_bags",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/twinings-superblends-wind-down-tea-collection-20-tea-bags-6100003529",
-      "sku_code": "twinings-superblends-wind-down-tea-collection-20-tea-bags-6100003529",
-      "current_price": 3.79,
-      "compare_at_price": null,
-      "last_in_stock_price": 3.79,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-11-28T17:04:30+00:00",
-      "last_seen_at": "2026-12-09T11:28:37+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::naturya-single-origin-cacao-powder-250g-6100020881",
@@ -2215,7 +1874,7 @@
       "last_seen_at": "2026-11-22T16:27:44+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-22T16:27:44+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::beautypro-warming-eye-mask-box-of-5-6100011926",
@@ -2236,7 +1895,28 @@
       "last_seen_at": "2026-10-31T20:11:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T20:11:06+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::fussy::beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "product_title": "4.9 New In BEAUTYPRO Beautypro Retinol Anti-Ageing Sheet Mask 10% Off",
+      "variant_title": "Standard",
+      "normalized_product_key": "4_9_in_beautypro_beautypro_retinol_anti_ageing_sheet_mask_10_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "sku_code": "beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "current_price": 5.4,
+      "compare_at_price": 6.0,
+      "last_in_stock_price": 5.4,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-28T17:04:30+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::dirtea-mushroom-superblend-cacao-180g-6100013490",
@@ -2257,7 +1937,7 @@
       "last_seen_at": "2026-11-26T00:26:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:26:10+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::dirtea-mushroom-superblend-coffee-150g-6100013489",
@@ -2278,7 +1958,49 @@
       "last_seen_at": "2026-11-26T00:26:10+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T00:26:10+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::fussy::clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "product_title": "5 New In Miniml Clarifying Shampoo for Oily Hair Refreshing Tea Tree & Mint 400ml 10% Off",
+      "variant_title": "400ml",
+      "normalized_product_key": "5_in_miniml_clarifying_shampoo_oily_hair_refreshing_tea_tree_mint_10_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "sku_code": "clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "current_price": 4.04,
+      "compare_at_price": 4.49,
+      "last_in_stock_price": 4.04,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-06T01:52:02+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::fussy::parla-paste-press-1-each-6102138883",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "product_title": "5 New In Parla PÄRLA Paste Press 1 Each",
+      "variant_title": "Standard",
+      "normalized_product_key": "5_in_parla_p_rla_paste_press_1_each",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/parla-paste-press-1-each-6102138883",
+      "sku_code": "parla-paste-press-1-each-6102138883",
+      "current_price": 9.95,
+      "compare_at_price": null,
+      "last_in_stock_price": 9.95,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-13T13:39:48+00:00",
+      "last_seen_at": "2026-12-13T13:39:48+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-13T13:39:48+00:00",
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::nutraboost-herbal-tea-20-tea-bags-20sachet-6100020435",
@@ -2299,7 +2021,7 @@
       "last_seen_at": "2026-10-29T21:14:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-29T21:14:00+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::nutrajoint-herbal-tea-20-tea-bags-20sachet-6100018186",
@@ -2320,7 +2042,7 @@
       "last_seen_at": "2026-10-29T21:14:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-29T21:14:00+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::surreal-bowl-spoon-6100025072",
@@ -2341,7 +2063,7 @@
       "last_seen_at": "2026-12-09T11:28:37+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-09T11:28:37+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-aromatherapy-routine-kit-sleep-better-6100009316",
@@ -2362,7 +2084,7 @@
       "last_seen_at": "2026-12-06T01:52:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T01:52:02+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -2383,7 +2105,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -2404,7 +2126,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -2425,7 +2147,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -2446,7 +2168,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -2467,7 +2189,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-lavender-pure-oil-10ml-6100006073",
@@ -2488,7 +2210,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -2509,7 +2231,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::feel-complete-magnesium-glycinate-high-strength-1364mg-100-clean-90-capsules-6102139549",
@@ -2530,7 +2252,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::fussy-coconut-milk-hand-body-wash-bundle-6102196897",
@@ -2551,7 +2273,7 @@
       "last_seen_at": "2026-11-22T16:27:44+00:00",
       "first_seen_oos_at": "2026-10-27T20:44:06+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::adaptocalm-56-capsules-6102146179",
@@ -2572,7 +2294,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::heath-heather-organic-camomile-spearmint-tea-60014639",
@@ -2593,7 +2315,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
@@ -2614,7 +2336,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::heath-heather-organic-night-time-tea-60014634",
@@ -2635,7 +2357,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -2656,7 +2378,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::calm-magnesium-glycinate-6100023424",
@@ -2677,7 +2399,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -2698,7 +2420,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::new-nordic-melissa-dream-tablets-60020977",
@@ -2719,7 +2441,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::novomins-night-time-60-gummies-6100004214",
@@ -2740,7 +2462,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::pukka-organic-peace-tea-60038850",
@@ -2761,7 +2483,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::qa-magnesium-body-butter-200-ml-6100021686",
@@ -2782,7 +2504,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -2803,7 +2525,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
@@ -2824,7 +2546,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -2845,7 +2567,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -2866,7 +2588,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::solaray-magnesium-glycinate-350mg-high-strength-magnesium-bisglycinate-120-capsules-6100024876",
@@ -2887,7 +2609,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::spacegoods-astro-dust-chai-240g-6100013497",
@@ -2908,7 +2630,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -2929,7 +2651,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -2950,7 +2672,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -2971,7 +2693,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-aroma-spa-diffuser-60007139",
@@ -2992,7 +2714,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -3013,7 +2735,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
@@ -3034,7 +2756,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-little-box-of-de-stress-3x10ml-60049511",
@@ -3055,7 +2777,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-bath-oil-60051384",
@@ -3076,7 +2798,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-body-and-massage-oil-60006625",
@@ -3097,7 +2819,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-diffuser-oil-60049329",
@@ -3118,7 +2840,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-pillow-mist-60049319",
@@ -3139,7 +2861,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-roller-ball-60099166",
@@ -3160,7 +2882,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -3181,7 +2903,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::relax-gummies-50s-6100009890",
@@ -3202,7 +2924,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::weleda-lavender-body-oil-60053692",
@@ -3223,7 +2945,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::westlab-sleep-bathing-salts-60034073",
@@ -3244,7 +2966,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -3265,7 +2987,7 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::fussy::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -3286,26 +3008,104 @@
       "last_seen_at": "2026-11-28T17:04:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T17:04:30+00:00",
-      "silent_removed_at": "2026-12-13T13:39:48+00:00"
+      "silent_removed_at": "2026-12-17T15:11:08+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 52108,
-      "occurred_at": "2026-12-13T13:40:05+00:00",
+      "id": 55734,
+      "occurred_at": "2026-12-17T15:11:25+00:00",
       "domain": "lookfantastic.com",
       "brand": "Fussy",
-      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-deodorant-wilderness-40g_17785497",
-      "product_title": "Fussy Refillable Natural Deodorant Wilderness 40g",
-      "variant_title": "40g",
-      "event_type": "WENT_OOS",
-      "old_price": 13.0,
-      "new_price": 13.0,
-      "details": "Transitioned from In Stock to OOS"
+      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-body-wash-coconut-milk-320ml_17721132",
+      "product_title": "Fussy Refillable Natural Body Wash Coconut Milk 320ml",
+      "variant_title": "320ml",
+      "event_type": "RESTOCKED",
+      "old_price": 15.0,
+      "new_price": 15.0,
+      "details": "Restocked (was OOS since 2026-11-17T03:08:08+00:00)"
     },
     {
-      "id": 52107,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55733,
+      "occurred_at": "2026-12-17T15:11:25+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Fussy",
+      "sku_key": "lookfantastic.com::fussy::p_fussy-refillable-natural-deodorant-coconut-milk-40g_16432864",
+      "product_title": "Fussy Refillable Natural Deodorant Coconut Milk 40g",
+      "variant_title": "40g",
+      "event_type": "RESTOCKED",
+      "old_price": 13.0,
+      "new_price": 13.0,
+      "details": "Restocked (was OOS since 2026-11-17T03:08:08+00:00)"
+    },
+    {
+      "id": 55732,
+      "occurred_at": "2026-12-17T15:11:25+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Fussy",
+      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-wilderness-40g_17698237",
+      "product_title": "Fussy Natural Deodorant Refill Wilderness 40g",
+      "variant_title": "40g",
+      "event_type": "RESTOCKED",
+      "old_price": 6.0,
+      "new_price": 6.0,
+      "details": "Restocked (was OOS since 2026-11-28T17:04:48+00:00)"
+    },
+    {
+      "id": 55731,
+      "occurred_at": "2026-12-17T15:11:25+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Fussy",
+      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-cloud-nine-40g_16432856",
+      "product_title": "Fussy Natural Deodorant Refill Cloud Nine 40g",
+      "variant_title": "40g",
+      "event_type": "RESTOCKED",
+      "old_price": 6.0,
+      "new_price": 6.0,
+      "details": "Restocked (was OOS since 2026-11-28T17:04:48+00:00)"
+    },
+    {
+      "id": 55730,
+      "occurred_at": "2026-12-17T15:11:25+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Fussy",
+      "sku_key": "lookfantastic.com::fussy::p_fussy-natural-deodorant-refill-coconut-milk-40g_16432860",
+      "product_title": "Fussy Natural Deodorant Refill Coconut Milk 40g",
+      "variant_title": "40g",
+      "event_type": "RESTOCKED",
+      "old_price": 6.0,
+      "new_price": 6.0,
+      "details": "Restocked (was OOS since 2026-12-02T21:42:46+00:00)"
+    },
+    {
+      "id": 55729,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "sku_key": "hollandandbarrett.com::fussy::parla-paste-press-1-each-6102138883",
+      "product_title": "5 New In Parla PÄRLA Paste Press 1 Each",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 9.95,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
+    },
+    {
+      "id": 55728,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "sku_key": "hollandandbarrett.com::fussy::beautypro-hyaluronic-acid-hydrating-sheet-mask-6100011481",
+      "product_title": "4.84 New In BEAUTYPRO Beautypro Hyaluronic Acid Hydrating Sheet Mask 22ml 15% Off",
+      "variant_title": "22ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 5.1,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
+    },
+    {
+      "id": 55727,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::surreal-bowl-spoon-6100025072",
@@ -3317,21 +3117,8 @@
       "details": "Vanished from storefront (last seen 2026-12-09T11:28:37+00:00)"
     },
     {
-      "id": 52106,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::thompsons-unmalted-slippery-elm-food-60097916",
-      "product_title": "4.56 Thompsons Unmalted Slippery Elm Food 454g",
-      "variant_title": "454g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 7.99,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-09T11:28:37+00:00)"
-    },
-    {
-      "id": 52105,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55726,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::miaderma-fungal-nail-treatment-60040078",
@@ -3343,8 +3130,8 @@
       "details": "Vanished from storefront (last seen 2026-12-06T01:52:02+00:00)"
     },
     {
-      "id": 52104,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55725,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tisserand-aromatherapy-routine-kit-sleep-better-6100009316",
@@ -3356,8 +3143,60 @@
       "details": "Vanished from storefront (last seen 2026-12-06T01:52:02+00:00)"
     },
     {
-      "id": 52103,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55724,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "sku_key": "hollandandbarrett.com::fussy::holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
+      "product_title": "4.31 Free Gift Holland & Barrett Skin, Hair & Nails Formula 180 Tablets Buy 1 Get 1 Free",
+      "variant_title": "180 Tablets",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 25.49,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
+    },
+    {
+      "id": 55723,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "sku_key": "hollandandbarrett.com::fussy::miaroma-organic-castor-base-oil-100ml-6100003505",
+      "product_title": "4.75 Free Gift Miaroma Organic Castor Base Oil 100ml Buy 1 Get 1 Half Price",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 7.4,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
+    },
+    {
+      "id": 55722,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "sku_key": "hollandandbarrett.com::fussy::clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "product_title": "5 New In Miniml Clarifying Shampoo for Oily Hair Refreshing Tea Tree & Mint 400ml 10% Off",
+      "variant_title": "400ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 4.04,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
+    },
+    {
+      "id": 55721,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Fussy",
+      "sku_key": "hollandandbarrett.com::fussy::vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "product_title": "4.63 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off",
+      "variant_title": "567g",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 37.49,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
+    },
+    {
+      "id": 55720,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::beyond-blend-usb-rechargeable-powerful-portable-blender-bbbl02-60063643",
@@ -3369,8 +3208,8 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:42:29+00:00)"
     },
     {
-      "id": 52102,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55719,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::chicorycup-instant-chicory-beverage-60033558",
@@ -3382,47 +3221,21 @@
       "details": "Vanished from storefront (last seen 2026-12-02T21:42:29+00:00)"
     },
     {
-      "id": 52101,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55718,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::spacegoods-rainbow-dust-coffee-flavour-food-supplement-240g-6100006762",
-      "product_title": "4.44 18+ Spacegoods Rainbow Dust Coffee Superfood Powder 240g",
-      "variant_title": "240g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 39.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-09T11:28:37+00:00)"
-    },
-    {
-      "id": 52100,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::prewetts-roasted-chicory-drink-60009371",
-      "product_title": "4.78 Prewetts Roasted Chicory Coffee Alternative Drink 100g",
-      "variant_title": "100g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 3.99,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-09T11:28:37+00:00)"
-    },
-    {
-      "id": 52099,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::twinings-superblends-wind-down-tea-collection-20-tea-bags-6100003529",
-      "product_title": "4.82 Twinings Superblends Wind Down Tea Collection 20 Tea Bags",
+      "sku_key": "hollandandbarrett.com::fussy::beautypro-retinol-anti-ageing-sheet-mask-6100011496",
+      "product_title": "4.9 New In BEAUTYPRO Beautypro Retinol Anti-Ageing Sheet Mask 10% Off",
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
-      "old_price": 3.79,
+      "old_price": 5.4,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-09T11:28:37+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-13T13:39:48+00:00)"
     },
     {
-      "id": 52098,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55717,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::night-sweet-dreams-gummies-60s-food-supplement-6100009921",
@@ -3434,8 +3247,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52097,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55716,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::relax-gummies-50s-6100009890",
@@ -3447,8 +3260,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52096,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55715,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::cannaray-calm-wellness-powder-lemon-150g-30-servings-6102016818",
@@ -3460,8 +3273,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52095,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55714,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::adaptocalm-56-capsules-6102146179",
@@ -3473,8 +3286,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52094,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55713,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::calm-relaxing-drink-mix-raspberry-lemon-flavour-400-g-6100023548",
@@ -3486,8 +3299,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52093,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55712,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::calm-relaxing-drink-mix-original-unflavoured-200g-6100023422",
@@ -3499,8 +3312,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52092,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55711,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::calm-relaxing-drink-mix-raspberry-lemon-flavour-200g-6100023423",
@@ -3512,8 +3325,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52091,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55710,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::calm-magnesium-glycinate-6100023424",
@@ -3525,8 +3338,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52090,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55709,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::calm-magnesium-180mg-60-vegan-gummies-6100023549",
@@ -3538,8 +3351,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52089,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55708,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::careleaf-magnesium-complex-powder-passionfruit-flavor-15-satches-6102120416",
@@ -3551,8 +3364,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52088,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55707,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::sea-magik-salted-magnesium-spa-flakes-60033645",
@@ -3564,8 +3377,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52087,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55706,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::careleaf-good-sleep-gummies-cherry-flavor-60-gummies-6100028708",
@@ -3577,8 +3390,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52086,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55705,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-diffuser-oil-60049329",
@@ -3590,8 +3403,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52085,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55704,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::new-nordic-melissa-dream-tablets-60020977",
@@ -3603,8 +3416,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52084,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55703,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-cinnamon-pure-oil-10ml-6100005935",
@@ -3616,8 +3429,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52083,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55702,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::spacegoods-astro-dust-chai-240g-6100013497",
@@ -3629,8 +3442,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52082,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55701,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::calm-kids-magnesium-90mg-60-vegan-gummies-6100023550",
@@ -3642,8 +3455,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52081,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55700,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-14-days-supply-6100001696",
@@ -3655,8 +3468,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52080,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55699,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::cetaphil-hydrating-night-cream-48g-6100007357",
@@ -3668,8 +3481,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52079,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55698,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::applied-nutrition-x-coleen-rooney-sleep-relax-and-unwind-sticks-lemon-honey-14-x-9g-sachets-6100006179",
@@ -3681,8 +3494,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52078,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55697,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tipson-organic-ashwagandha-ginger-and-peach-60061490",
@@ -3694,8 +3507,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52077,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55696,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-peppermint-pure-oil-10ml-6100006074",
@@ -3707,8 +3520,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52076,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55695,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tisserand-aromatherapy-routine-kit-total-de-stress-6100009733",
@@ -3720,8 +3533,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52075,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55694,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::cetaphil-pro-redness-moisturising-night-cream-50ml-6100006328",
@@ -3733,8 +3546,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52074,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55693,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tipson-organic-infusion-ashwagandha-mango-60061638",
@@ -3746,8 +3559,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52073,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55692,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-bath-oil-60051384",
@@ -3759,8 +3572,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52072,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55691,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::sea-magik-salted-magnesium-spa-flakes-60048707",
@@ -3772,8 +3585,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52071,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55690,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-roller-ball-60099166",
@@ -3785,8 +3598,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52070,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55689,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::spacegoods-astro-dust-chocolate-powder-240g-6100004617",
@@ -3798,8 +3611,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52069,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55688,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::dr-organic-bergamot-pure-oil-10ml-6100005936",
@@ -3811,8 +3624,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52068,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55687,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::revive-collagen-sleep-inner-calm-28-sachet-x-22g-6100006093",
@@ -3824,8 +3637,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52067,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55686,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::cetaphil-healthy-radiance-brightening-comfort-night-50g-6100007376",
@@ -3837,8 +3650,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     },
     {
-      "id": 52066,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
+      "id": 55685,
+      "occurred_at": "2026-12-17T15:11:08+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Fussy",
       "sku_key": "hollandandbarrett.com::fussy::weleda-lavender-body-oil-60053692",
@@ -3846,97 +3659,6 @@
       "variant_title": "100ml",
       "event_type": "SILENT_REMOVED",
       "old_price": 13.96,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52065,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::revive-collagen-menopause-beauty-sleep-hydrolysed-marine-collagen-7500mgs-28-days-supply-6100002426",
-      "product_title": "Revive Collagen Revive Collagen Menopause Beauty Sleep Hydrolysed Marine Collagen 7,500mgs 28 days Supply",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 46.79,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52064,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-body-and-massage-oil-60006625",
-      "product_title": "Tisserand Tisserand Sleep Better Body and Massage Oil 100ml",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.1,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52063,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::tisserand-aroma-spa-diffuser-60007139",
-      "product_title": "Tisserand Tisserand Aroma Spa Diffuser",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 27.95,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52062,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::heath-heather-organic-camomile-with-manuka-honey-tea-60014651",
-      "product_title": "Heath & Heather Heath & Heather Organic Camomile with Manuka Honey 20 Tea Bags",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 2.28,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52061,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::heath-heather-organic-night-time-tea-60014634",
-      "product_title": "Heath & Heather Heath & Heather Organic Night Time 20 Tea Bags",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 2.28,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52060,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::tisserand-lavender-organic-pure-essential-oil-9ml-60049232",
-      "product_title": "Tisserand Tisserand Lavender Organic Pure Essential Oil 9ml",
-      "variant_title": "9ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 7.48,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
-    },
-    {
-      "id": 52059,
-      "occurred_at": "2026-12-13T13:39:48+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Fussy",
-      "sku_key": "hollandandbarrett.com::fussy::tisserand-sleep-better-pillow-mist-60049319",
-      "product_title": "Tisserand Tisserand Sleep Better Pillow Mist 100ml",
-      "variant_title": "100ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 8.45,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-28T17:04:30+00:00)"
     }
