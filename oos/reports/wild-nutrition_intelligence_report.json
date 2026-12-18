@@ -1,19 +1,75 @@
 {
   "brand": "Wild Nutrition",
   "brand_slug": "wild-nutrition",
-  "generated_at": "2026-12-16T03:52:58+00:00",
+  "generated_at": "2026-12-18T15:04:44+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 280,
-    "in_stock_skus_variants": 271,
-    "out_of_stock_skus_variants": 9,
-    "retail_out_of_stock_variants": 1,
+    "total_listed_skus_variants": 461,
+    "in_stock_skus_variants": 450,
+    "out_of_stock_skus_variants": 11,
+    "retail_out_of_stock_variants": 3,
     "unforced_retail_outages": 0,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 120
+    "silent_removed_skus": 129
   },
   "out_of_stock_alerts": [
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Wild Nutrition Food-Grown Pure Strength Omega 3 120 Capsules 3 for 2 Mix & Match",
+      "variant_title": "120 Capsules",
+      "normalized_product_key": "food_grown_pure_strength_omega_3_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "sku_code": "wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "current_price": 38.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 38.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:39+00:00",
+      "last_seen_at": "2026-12-18T15:04:31+00:00",
+      "first_seen_oos_at": "2026-12-18T15:04:31+00:00",
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-18 15:04 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Wild Nutrition Food-Grown Vitamin D 30 Capsules",
+      "variant_title": "30 Capsules",
+      "normalized_product_key": "food_grown_vitamin_d",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
+      "sku_code": "wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
+      "current_price": 18.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 18.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:39+00:00",
+      "last_seen_at": "2026-12-18T15:04:31+00:00",
+      "first_seen_oos_at": "2026-12-18T15:04:31+00:00",
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-18 15:04 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "ohmycream.co.uk::wild-nutrition::wild-nutrition-food-grown-multi-strain-biotic::55084799066492",
       "domain": "ohmycream.co.uk",
@@ -30,16 +86,72 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:51+00:00",
-      "last_seen_at": "2026-12-16T03:52:57+00:00",
+      "last_seen_at": "2026-12-18T15:04:43+00:00",
       "first_seen_oos_at": "2026-11-18T17:22:22+00:00",
       "last_seen_in_stock_at": "2026-11-15T15:48:45+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 10h (since 2026-11-18 17:22 UTC)",
-      "days_oos": 27.4,
+      "duration_label": "29d 21h (since 2026-11-18 17:22 UTC)",
+      "days_oos": 29.9,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-45-for-men-3-months-supply::43933034512573",
+      "domain": "wildnutrition.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Daily Multi Nutrient 45+ for Men - 3 Months Supply",
+      "variant_title": "Standard",
+      "normalized_product_key": "daily_multi_nutrient_45_men_3_months_supply",
+      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-45-for-men-3-months-supply",
+      "sku_code": "70000159",
+      "current_price": 153.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
+      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 153.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply::43933044441277",
+      "domain": "wildnutrition.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Daily Multi Nutrient for Teen Boys - 3 Months Supply",
+      "variant_title": "Standard",
+      "normalized_product_key": "daily_multi_nutrient_teen_boys_3_months_supply",
+      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply",
+      "sku_code": "70000164",
+      "current_price": 122.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
+      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 122.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
     {
@@ -58,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.5,
@@ -71,68 +183,12 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-45-for-men-3-months-supply::43933034512573",
-      "domain": "wildnutrition.com",
-      "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Daily Multi Nutrient 45+ for Men (3 Months Supply)",
-      "variant_title": "Standard",
-      "normalized_product_key": "food_grown_daily_multi_nutrient_45_men_3_months_supply",
-      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-45-for-men-3-months-supply",
-      "sku_code": "70000159",
-      "current_price": 154.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
-      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 154.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply::43933044441277",
-      "domain": "wildnutrition.com",
-      "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Daily Multi Nutrient for Teen Boys (3 Months Supply)",
-      "variant_title": "Standard",
-      "normalized_product_key": "food_grown_daily_multi_nutrient_teen_boys_3_months_supply",
-      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply",
-      "sku_code": "70000164",
-      "current_price": 122.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
-      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 122.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
       "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-fertility-support-for-women-3-months-supply::43933101850813",
       "domain": "wildnutrition.com",
       "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Fertility Support for Women (3 Months Supply)",
+      "product_title": "Fertility Support for Women - 3 Month Supply",
       "variant_title": "Standard",
-      "normalized_product_key": "food_grown_fertility_support_women_3_months_supply",
+      "normalized_product_key": "fertility_support_women_3_month_supply",
       "product_url": "https://www.wildnutrition.com/products/food-grown®-fertility-support-for-women-3-months-supply",
       "sku_code": "70000141",
       "current_price": 165.0,
@@ -142,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 165.0,
@@ -158,7 +214,7 @@
       "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-organic-turmaforte™-turmeric-3-months-supply::43933150249149",
       "domain": "wildnutrition.com",
       "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Organic Turmaforte™ Turmeric (3 Months Supply)",
+      "product_title": "Food-Grown® Organic Turmaforte™ Turmeric - 3 Months Supply",
       "variant_title": "Standard",
       "normalized_product_key": "food_grown_turmaforte_turmeric_3_months_supply",
       "product_url": "https://www.wildnutrition.com/products/food-grown®-organic-turmaforte™-turmeric-3-months-supply",
@@ -170,43 +226,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 54.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-perimenopause-complex-3-months-supply::43933157753021",
-      "domain": "wildnutrition.com",
-      "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Perimenopause Complex (3 Months Supply)",
-      "variant_title": "Standard",
-      "normalized_product_key": "food_grown_perimenopause_complex_3_months_supply",
-      "product_url": "https://www.wildnutrition.com/products/food-grown®-perimenopause-complex-3-months-supply",
-      "sku_code": "70000169",
-      "current_price": 146.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
-      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 146.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -226,12 +254,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 104.0,
@@ -254,20 +282,104 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 47.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-perimenopause-complex-3-months-supply::43933157753021",
+      "domain": "wildnutrition.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Perimenopause Complex - 3 Month Supply",
+      "variant_title": "Standard",
+      "normalized_product_key": "perimenopause_complex_3_month_supply",
+      "product_url": "https://www.wildnutrition.com/products/food-grown®-perimenopause-complex-3-months-supply",
+      "sku_code": "70000169",
+      "current_price": 145.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
+      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 145.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
     }
   ],
   "retail_out_of_stock_alerts": [
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Wild Nutrition Food-Grown Pure Strength Omega 3 120 Capsules 3 for 2 Mix & Match",
+      "variant_title": "120 Capsules",
+      "normalized_product_key": "food_grown_pure_strength_omega_3_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "sku_code": "wild-nutrition-food-grown-pure-strength-omega-3-120-capsules-6102172384",
+      "current_price": 38.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 38.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:39+00:00",
+      "last_seen_at": "2026-12-18T15:04:31+00:00",
+      "first_seen_oos_at": "2026-12-18T15:04:31+00:00",
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-18 15:04 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Wild Nutrition Food-Grown Vitamin D 30 Capsules",
+      "variant_title": "30 Capsules",
+      "normalized_product_key": "food_grown_vitamin_d",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
+      "sku_code": "wild-nutrition-food-grown-vitamin-d-30-capsules-6102172340",
+      "current_price": 18.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 18.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:39+00:00",
+      "last_seen_at": "2026-12-18T15:04:31+00:00",
+      "first_seen_oos_at": "2026-12-18T15:04:31+00:00",
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-18 15:04 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "ohmycream.co.uk::wild-nutrition::wild-nutrition-food-grown-multi-strain-biotic::55084799066492",
       "domain": "ohmycream.co.uk",
@@ -284,12 +396,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:51+00:00",
-      "last_seen_at": "2026-12-16T03:52:57+00:00",
+      "last_seen_at": "2026-12-18T15:04:43+00:00",
       "first_seen_oos_at": "2026-11-18T17:22:22+00:00",
       "last_seen_in_stock_at": "2026-11-15T15:48:45+00:00",
       "silent_removed_at": null,
-      "duration_label": "27d 10h (since 2026-11-18 17:22 UTC)",
-      "days_oos": 27.4,
+      "duration_label": "29d 21h (since 2026-11-18 17:22 UTC)",
+      "days_oos": 29.9,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -299,6 +411,62 @@
   ],
   "dtc_out_of_stock": [
     {
+      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-45-for-men-3-months-supply::43933034512573",
+      "domain": "wildnutrition.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Daily Multi Nutrient 45+ for Men - 3 Months Supply",
+      "variant_title": "Standard",
+      "normalized_product_key": "daily_multi_nutrient_45_men_3_months_supply",
+      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-45-for-men-3-months-supply",
+      "sku_code": "70000159",
+      "current_price": 153.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
+      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 153.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply::43933044441277",
+      "domain": "wildnutrition.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Daily Multi Nutrient for Teen Boys - 3 Months Supply",
+      "variant_title": "Standard",
+      "normalized_product_key": "daily_multi_nutrient_teen_boys_3_months_supply",
+      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply",
+      "sku_code": "70000164",
+      "current_price": 122.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
+      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 122.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
       "sku_key": "wildnutrition.com::wild-nutrition::energy-trial-pack::43032407310525",
       "domain": "wildnutrition.com",
       "brand": "Wild Nutrition",
@@ -314,12 +482,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 5.5,
@@ -327,68 +495,12 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-45-for-men-3-months-supply::43933034512573",
-      "domain": "wildnutrition.com",
-      "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Daily Multi Nutrient 45+ for Men (3 Months Supply)",
-      "variant_title": "Standard",
-      "normalized_product_key": "food_grown_daily_multi_nutrient_45_men_3_months_supply",
-      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-45-for-men-3-months-supply",
-      "sku_code": "70000159",
-      "current_price": 154.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
-      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 154.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply::43933044441277",
-      "domain": "wildnutrition.com",
-      "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Daily Multi Nutrient for Teen Boys (3 Months Supply)",
-      "variant_title": "Standard",
-      "normalized_product_key": "food_grown_daily_multi_nutrient_teen_boys_3_months_supply",
-      "product_url": "https://www.wildnutrition.com/products/food-grown®-daily-multi-nutrient-for-teen-boys-3-months-supply",
-      "sku_code": "70000164",
-      "current_price": 122.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
-      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 122.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
       "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-fertility-support-for-women-3-months-supply::43933101850813",
       "domain": "wildnutrition.com",
       "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Fertility Support for Women (3 Months Supply)",
+      "product_title": "Fertility Support for Women - 3 Month Supply",
       "variant_title": "Standard",
-      "normalized_product_key": "food_grown_fertility_support_women_3_months_supply",
+      "normalized_product_key": "fertility_support_women_3_month_supply",
       "product_url": "https://www.wildnutrition.com/products/food-grown®-fertility-support-for-women-3-months-supply",
       "sku_code": "70000141",
       "current_price": 165.0,
@@ -398,12 +510,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 165.0,
@@ -414,7 +526,7 @@
       "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-organic-turmaforte™-turmeric-3-months-supply::43933150249149",
       "domain": "wildnutrition.com",
       "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Organic Turmaforte™ Turmeric (3 Months Supply)",
+      "product_title": "Food-Grown® Organic Turmaforte™ Turmeric - 3 Months Supply",
       "variant_title": "Standard",
       "normalized_product_key": "food_grown_turmaforte_turmeric_3_months_supply",
       "product_url": "https://www.wildnutrition.com/products/food-grown®-organic-turmaforte™-turmeric-3-months-supply",
@@ -426,43 +538,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 54.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-perimenopause-complex-3-months-supply::43933157753021",
-      "domain": "wildnutrition.com",
-      "brand": "Wild Nutrition",
-      "product_title": "Food-Grown® Perimenopause Complex (3 Months Supply)",
-      "variant_title": "Standard",
-      "normalized_product_key": "food_grown_perimenopause_complex_3_months_supply",
-      "product_url": "https://www.wildnutrition.com/products/food-grown®-perimenopause-complex-3-months-supply",
-      "sku_code": "70000169",
-      "current_price": 146.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
-      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 146.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -482,12 +566,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 104.0,
@@ -510,15 +594,43 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T15:16:00+00:00",
-      "last_seen_at": "2026-12-16T03:52:04+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "48d 12h (since 2026-10-28 15:16 UTC)",
-      "days_oos": 48.5,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 47.0,
+      "diagnosis": "Brand DTC Warehouse OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "wildnutrition.com::wild-nutrition::food-grown®-perimenopause-complex-3-months-supply::43933157753021",
+      "domain": "wildnutrition.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Perimenopause Complex - 3 Month Supply",
+      "variant_title": "Standard",
+      "normalized_product_key": "perimenopause_complex_3_month_supply",
+      "product_url": "https://www.wildnutrition.com/products/food-grown®-perimenopause-complex-3-months-supply",
+      "sku_code": "70000169",
+      "current_price": 145.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_at": "2026-12-18T15:03:52+00:00",
+      "first_seen_oos_at": "2026-10-28T15:16:00+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": null,
+      "duration_label": "50d 23h (since 2026-10-28 15:16 UTC)",
+      "days_oos": 51.0,
+      "price_note": "Full Price",
+      "dtc_status": "OOS_ON_DTC",
+      "dtc_rrp": 145.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     }
@@ -544,7 +656,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -565,7 +677,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -586,7 +698,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-creatine-monohydrate-strawberry-raspberry-250g-6100002251",
@@ -607,7 +719,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
@@ -628,7 +740,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-creatine-monohydrate-mango-240g-6100023921",
@@ -649,7 +761,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -670,7 +782,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
@@ -691,7 +803,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-training-fuel-tropical-180g-6100023589",
@@ -712,7 +824,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -733,7 +845,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -754,7 +866,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -775,7 +887,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -796,7 +908,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-fruit-punch-60047140",
@@ -817,7 +929,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -838,7 +950,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -859,7 +971,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -880,7 +992,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::berry-flavour-effervescent-tablets-with-added-vitamins-minerals-and-sweetener-6100007151",
@@ -901,7 +1013,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -922,7 +1034,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -943,7 +1055,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::energy-focus-peach-flavour-30-sachets-6100006281",
@@ -964,7 +1076,7 @@
       "last_seen_at": "2026-10-28T15:16:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:16:39+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::energy-focus-peach-flavour-7-sachets-6100006280",
@@ -985,7 +1097,7 @@
       "last_seen_at": "2026-11-06T06:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-06T06:55:47+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::skin-radiance-pomegranate-flavour-7-sachets-6100006234",
@@ -1006,7 +1118,7 @@
       "last_seen_at": "2026-11-24T03:02:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T03:02:32+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-conditioner-creme-with-rosemary-oil-bamboo-extract-vitamin-e-100ml-6100008146",
@@ -1027,7 +1139,7 @@
       "last_seen_at": "2026-11-01T15:19:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T15:19:34+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::novomins-kids-night-time-30-gummies-6100004528",
@@ -1048,7 +1160,7 @@
       "last_seen_at": "2026-11-01T15:19:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-01T15:19:34+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::bioglan-smartminds-magnesium-night-time-60-gummies-6100006091",
@@ -1069,7 +1181,7 @@
       "last_seen_at": "2026-10-28T15:16:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:16:39+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-eye-cream-with-cucumber-hyaluronic-acid-coffee-60062671",
@@ -1090,7 +1202,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-shampoo-creme-with-coconut-and-rosemary-oil-100ml-6100007878",
@@ -1111,7 +1223,7 @@
       "last_seen_at": "2026-10-28T15:16:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:16:39+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vitabiotics-wellwoman-capsules-60088966",
@@ -1132,7 +1244,28 @@
       "last_seen_at": "2026-10-28T15:16:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:16:39+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.63 Vital Proteins Collagen Peptides Unflavoured Powder 567g 25% Off",
+      "variant_title": "567g",
+      "normalized_product_key": "4_63_vital_proteins_collagen_peptides_unflavoured_powder_25_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "sku_code": "vital-proteins-collagen-peptides-unflavoured-6100148487",
+      "current_price": 37.49,
+      "compare_at_price": 49.99,
+      "last_in_stock_price": 37.49,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-10T12:49:59+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vitabiotics-wellkid-marvel-multi-vitamin-7-14-years-vegan-soft-jellies-60045349",
@@ -1153,28 +1286,49 @@
       "last_seen_at": "2026-11-24T03:02:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T03:02:32+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
-      "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-peptide-serum-with-upcycled-custard-apple-blood-orange-30ml-6100009043",
+      "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomal-vitamin-c-1000mg-capsules-60-capsules-6100004524",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
-      "product_title": "4.7 UpCircle Upcircle Peptide Serum With Upcycled Custard Apple + Blood Orange 30ml 25% Off",
-      "variant_title": "30ml",
-      "normalized_product_key": "4_7_upcircle_upcircle_peptide_serum_upcycled_custard_apple_blood_orange_25_off",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/upcircle-peptide-serum-with-upcycled-custard-apple-blood-orange-30ml-6100009043",
-      "sku_code": "upcircle-peptide-serum-with-upcycled-custard-apple-blood-orange-30ml-6100009043",
-      "current_price": 18.74,
-      "compare_at_price": 24.99,
-      "last_in_stock_price": 18.74,
+      "product_title": "4.65 Zooki Liposomal Vitamin C 1000mg Capsules 30 Servings 60 Capsules 3 for 2 Mix & Match",
+      "variant_title": "60 Capsules",
+      "normalized_product_key": "4_65_zooki_liposomal_vitamin_c_1000mg_capsules_30_servings_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-vitamin-c-1000mg-capsules-60-capsules-6100004524",
+      "sku_code": "zooki-liposomal-vitamin-c-1000mg-capsules-60-capsules-6100004524",
+      "current_price": 24.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 24.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-01T15:19:34+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::magnesium-complex-4in1-glycinate-citrate-malate-oxide-120-capsules-6100025544",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.69 Online Exclusive New Leaf Products Magnesium Complex 4in1 Glycinate Citrate, Malate, Oxide 120 Capsules 7% Off",
+      "variant_title": "120 Capsules",
+      "normalized_product_key": "4_69_online_exclusive_leaf_products_magnesium_complex_4in1_glycinate_citrate_malate_oxide_7_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/magnesium-complex-4in1-glycinate-citrate-malate-oxide-120-capsules-6100025544",
+      "sku_code": "magnesium-complex-4in1-glycinate-citrate-malate-oxide-120-capsules-6100025544",
+      "current_price": 13.95,
+      "compare_at_price": 14.95,
+      "last_in_stock_price": 13.95,
       "currency": "GBP",
       "is_available": 1,
       "is_listed": 0,
       "first_seen_at": "2026-10-28T15:16:39+00:00",
-      "last_seen_at": "2026-11-24T03:02:32+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
       "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-11-24T03:02:32+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::betteryou-vitamin-d-k2-spray-12ml-60017826",
@@ -1195,7 +1349,7 @@
       "last_seen_at": "2026-11-15T15:48:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T15:48:33+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -1216,7 +1370,7 @@
       "last_seen_at": "2026-11-15T15:48:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T15:48:33+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vitabiotics-wellwoman-max-60014246",
@@ -1237,7 +1391,28 @@
       "last_seen_at": "2026-11-06T06:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-06T06:55:47+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::miaroma-organic-castor-base-oil-100ml-6100003505",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.75 Free Gift Miaroma Organic Castor Base Oil 100ml Buy 1 Get 1 Half Price",
+      "variant_title": "100ml",
+      "normalized_product_key": "4_75_free_gift_miaroma_castor_base_oil_buy_1_get_1_half_price",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/miaroma-organic-castor-base-oil-100ml-6100003505",
+      "sku_code": "miaroma-organic-castor-base-oil-100ml-6100003505",
+      "current_price": 7.4,
+      "compare_at_price": null,
+      "last_in_stock_price": 7.4,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-07T08:21:52+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-super-collagen-x14-sachets-6100004523",
@@ -1258,7 +1433,28 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::h-b-abc-to-z-multi-effervesce-20-6100005256",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.77 Free Gift Holland & Barrett Multivitamin Effervescent 20 Tablets 3 for 2 Mix & Match",
+      "variant_title": "20 Tablets",
+      "normalized_product_key": "4_77_free_gift_holland_barrett_multivitamin_effervescent_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/h-b-abc-to-z-multi-effervesce-20-6100005256",
+      "sku_code": "h-b-abc-to-z-multi-effervesce-20-6100005256",
+      "current_price": 2.69,
+      "compare_at_price": null,
+      "last_in_stock_price": 2.69,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-10T12:49:59+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::beauty-advent-calendar-2026-6101407249",
@@ -1279,7 +1475,28 @@
       "last_seen_at": "2026-10-28T15:16:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:16:39+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.79 UpCircle Cleansing Face Milk with Aloe Vera + upcycled Oat Powder 120ml 25% Off",
+      "variant_title": "120ml",
+      "normalized_product_key": "4_79_upcircle_cleansing_face_milk_aloe_vera_upcycled_oat_powder_25_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
+      "sku_code": "upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
+      "current_price": 14.99,
+      "compare_at_price": 19.99,
+      "last_in_stock_price": 14.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-16T03:52:45+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomal-vitamin-b12-2500mcg-strawberry-flavour-14-x-10ml-liquid-sachets-6100006660",
@@ -1300,7 +1517,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::spatone-apple-liquid-iron-supplement-60007026",
@@ -1321,7 +1538,7 @@
       "last_seen_at": "2026-11-06T06:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-06T06:55:47+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomaal-vitamin-c-1000-mg-6100004522",
@@ -1342,7 +1559,70 @@
       "last_seen_at": "2026-10-28T15:16:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T15:16:39+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomal-vitamin-d3-k2-3000iu-mixed-berry-14-sachets-6100025563",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.86 Zooki Liposomal Vitamin D3 + K2 3,000iu Mixed Berry 14 Sachets 3 for 2 Mix & Match",
+      "variant_title": "14 Sachets",
+      "normalized_product_key": "4_86_zooki_liposomal_vitamin_d3_k2_3_000iu_mixed_berry_3_2_mix_match",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/zooki-liposomal-vitamin-d3-k2-3000iu-mixed-berry-14-sachets-6100025563",
+      "sku_code": "zooki-liposomal-vitamin-d3-k2-3000iu-mixed-berry-14-sachets-6100025563",
+      "current_price": 24.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 24.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-29T22:49:30+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::chlorophyll-liquid-drops-100ml-6100009145",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "4.9 Online Exclusive New Leaf Products Chlorophyll Liquid Drops - Natural Mint Flavour 100ml 19% Off",
+      "variant_title": "100ml",
+      "normalized_product_key": "4_9_online_exclusive_leaf_products_chlorophyll_liquid_drops_mint_flavour_19_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/chlorophyll-liquid-drops-100ml-6100009145",
+      "sku_code": "chlorophyll-liquid-drops-100ml-6100009145",
+      "current_price": 12.95,
+      "compare_at_price": 15.95,
+      "last_in_stock_price": 12.95,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-10T12:49:59+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "5 New In Miniml Clarifying Shampoo for Oily Hair Refreshing Tea Tree & Mint 400ml",
+      "variant_title": "400ml",
+      "normalized_product_key": "5_in_miniml_clarifying_shampoo_oily_hair_refreshing_tea_tree_mint",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "sku_code": "clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "current_price": 4.49,
+      "compare_at_price": null,
+      "last_in_stock_price": 4.49,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-29T22:49:30+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vitamin-d3-k2-tablets-6100017116",
@@ -1363,7 +1643,7 @@
       "last_seen_at": "2026-11-06T06:55:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-06T06:55:47+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomal-hair-max-raspberry-14-sachets-6102209429",
@@ -1384,7 +1664,7 @@
       "last_seen_at": "2026-11-24T03:02:32+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T03:02:32+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -1405,7 +1685,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-clear-protein-6100014383",
@@ -1426,7 +1706,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-clear-protein-6100014384",
@@ -1447,7 +1727,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-critical-whey-protein-powder-caramel-latte-825g-6100022608",
@@ -1468,7 +1748,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
@@ -1489,7 +1769,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -1510,7 +1790,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-protein-wafer-milk-chocolate-peanut-39-g-6100028881",
@@ -1531,7 +1811,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -1552,7 +1832,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::balmonds-skin-salvation-6100138428",
@@ -1573,7 +1853,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -1594,7 +1874,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-daily-defence-cream-spf-50-50g-6100006479",
@@ -1615,7 +1895,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-gentle-clear-triple-action-blemish-face-serum-30ml-6100007342",
@@ -1636,7 +1916,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-gentle-exfoliating-sa-cleanser-236ml-6100006323",
@@ -1657,7 +1937,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-gentle-skin-cleanser-face-body-wash-refill-pouch-710ml-6100007336",
@@ -1678,7 +1958,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-healthy-radiance-brightening-day-protection-face-cream-50g-6100007370",
@@ -1699,7 +1979,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-healthy-radiance-brightness-refresh-facial-toner-150ml-6100007346",
@@ -1720,7 +2000,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-hydrating-foaming-cream-cleanser-face-wash-473ml-6100007337",
@@ -1741,7 +2021,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-moisturising-face-body-lotion-1l-6100007334",
@@ -1762,7 +2042,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-pro-redness-tinted-day-cream-spf-30-50ml-6100006486",
@@ -1783,7 +2063,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::cetaphil-daily-defence-cream-spf-30-50g-6100006480",
@@ -1804,7 +2084,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-boost-exfoliating-hydra-bha-serum-30-ml-6100024163",
@@ -1825,7 +2105,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-boost-smoothing-phyto-retinol-serum-30-ml-6100024191",
@@ -1846,7 +2126,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-manuka-honey-face-scrub-60092577",
@@ -1867,7 +2147,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-rose-otto-day-cream-60086399",
@@ -1888,7 +2168,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-rose-otto-eye-serum-60086404",
@@ -1909,7 +2189,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-rose-otto-facial-serum-60086409",
@@ -1930,7 +2210,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::dr-organic-rose-otto-hand-nail-cream-60086405",
@@ -1951,7 +2231,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-hair-skin-and-nails-gummies-blueberry-60-gummies-6100023919",
@@ -1972,7 +2252,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::grenade-black-ops-capsules-60032287",
@@ -1993,7 +2273,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::grenade-thermo-detonator-capsules-6100152711",
@@ -2014,7 +2294,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::hairburst-conditioner-for-curly-wavy-hair-350ml-6100009685",
@@ -2035,7 +2315,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::hairburst-volume-growth-elixir-spray-60049075",
@@ -2056,7 +2336,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -2077,7 +2357,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-powder-chocolate-900-g-6100029146",
@@ -2098,7 +2378,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-powder-vanilla-900-g-6100028644",
@@ -2119,7 +2399,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -2140,7 +2420,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -2161,7 +2441,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::nature-spell-dandruff-complex-conditioner-300ml-6100021146",
@@ -2182,7 +2462,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::nature-spell-dandruff-complex-hair-mask-400-ml-6100021137",
@@ -2203,7 +2483,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::noughty-back-to-balance-oil-controlling-shampoo-250ml-6100006359",
@@ -2224,7 +2504,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::noughty-let-s-bond-shampoo-250ml-6100006150",
@@ -2245,7 +2525,28 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
+    },
+    {
+      "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-hand-body-wash-with-kiwi-water-250ml-6100013103",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "product_title": "Online only UpCircle Hand + Body Wash With Kiwi Water 250ml 20% Off",
+      "variant_title": "250ml",
+      "normalized_product_key": "online_only_upcircle_hand_body_wash_kiwi_water_20_off",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/upcircle-hand-body-wash-with-kiwi-water-250ml-6100013103",
+      "sku_code": "upcircle-hand-body-wash-with-kiwi-water-250ml-6100013103",
+      "current_price": 10.39,
+      "compare_at_price": 12.99,
+      "last_in_stock_price": 10.39,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-24T03:02:32+00:00",
+      "last_seen_at": "2026-12-16T03:52:45+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-16T03:52:45+00:00",
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -2266,7 +2567,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::perfectted-x-freesoul-vanilla-matcha-protein-vanilla-250-g-6100024325",
@@ -2287,7 +2588,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::phd-smart-protein-plant-salted-caramel-60043263",
@@ -2308,7 +2609,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -2329,7 +2630,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -2350,7 +2651,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::multivitamin-120serving-6100016511",
@@ -2371,7 +2672,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::hydrate90-tablets-20serving-6100016709",
@@ -2392,7 +2693,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::pro-grade-collagen-shot-12serving-6100018193",
@@ -2413,7 +2714,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vitamin-d3-120serving-6100016491",
@@ -2434,7 +2735,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::solgar-biotin-5000g-vegi-capsules-6100126954",
@@ -2455,7 +2756,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::solgar-biotin-5000g-vegi-capsules-60001379",
@@ -2476,7 +2777,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::solgar-skin-nails-and-hair-formula-tablets-60001411",
@@ -2497,7 +2798,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::solgar-skin-nails-and-hair-with-biotin-tablets-6100155256",
@@ -2518,7 +2819,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::sukin-glowactive-c-vitamin-c-2-in-1-exfoliator-50ml-6100009734",
@@ -2539,7 +2840,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::sukin-glowactive-c-vitamin-c-boost-cream-50ml-6100009016",
@@ -2560,7 +2861,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::sukin-glowactive-c-vitamin-c-brightening-mist-125ml-6100009302",
@@ -2581,7 +2882,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::sukin-glowactive-c-vitamin-c-dark-spot-corrector-15ml-6100009036",
@@ -2602,7 +2903,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -2623,7 +2924,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -2644,7 +2945,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -2665,7 +2966,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -2686,7 +2987,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-protein-superblend-berry-500-g-6100023912",
@@ -2707,7 +3008,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::trilogy-ultra-hydrating-face-cream-60038110",
@@ -2728,7 +3029,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::usn-creatine-hydrator-6100014389",
@@ -2749,7 +3050,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-overnight-eye-treatment-with-retinol-exosomes-6102216834",
@@ -2770,7 +3071,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -2791,7 +3092,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -2812,7 +3113,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -2833,7 +3134,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::hair-lush-locks-gummies-60s-6100009895",
@@ -2854,7 +3155,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::weleda-calendula-face-cream-60098251",
@@ -2875,7 +3176,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::weleda-skin-food-light-60032997",
@@ -2896,7 +3197,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-super-strength-collagen-advent-calendar-limited-edition-flavour-hotel-6102138302",
@@ -2917,7 +3218,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -2938,7 +3239,7 @@
       "last_seen_at": "2026-11-29T22:49:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T22:49:30+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::careleaf-beauty-electrolyte-gummies-peach-flavor-60-gummies-6102138283",
@@ -2959,7 +3260,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::wild-nutrition::careleaf-sugar-free-women-s-carepack-4-in-1-mixed-flavors-4-gummies-15-packs-6100028712",
@@ -2980,7 +3281,7 @@
       "last_seen_at": "2026-11-27T13:56:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-27T13:56:00+00:00",
-      "silent_removed_at": "2026-12-16T03:52:45+00:00"
+      "silent_removed_at": "2026-12-18T15:04:31+00:00"
     },
     {
       "sku_key": "ohmycream.co.uk::wild-nutrition::wild-nutrition-food-grown-vitamin-d::55084716589436",
@@ -3001,7 +3302,7 @@
       "last_seen_at": "2026-11-04T00:41:09+00:00",
       "first_seen_oos_at": "2026-10-28T15:16:51+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-16T03:52:57+00:00"
+      "silent_removed_at": "2026-12-18T15:04:43+00:00"
     },
     {
       "sku_key": "ohmycream.co.uk::wild-nutrition::wild-nutrition-food-grown-organic-protein-superfood-powder::55084798771580",
@@ -3022,7 +3323,7 @@
       "last_seen_at": "2026-11-15T15:48:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T15:48:45+00:00",
-      "silent_removed_at": "2026-12-16T03:52:57+00:00"
+      "silent_removed_at": "2026-12-18T15:04:43+00:00"
     },
     {
       "sku_key": "wildnutrition.com::wild-nutrition::beauty-biome-duo-pouch-refill::46858935140541",
@@ -3043,13 +3344,13 @@
       "last_seen_at": "2026-11-24T03:01:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T03:01:53+00:00",
-      "silent_removed_at": "2026-12-16T03:52:04+00:00"
+      "silent_removed_at": "2026-12-18T15:03:52+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 53606,
-      "occurred_at": "2026-12-16T03:52:57+00:00",
+      "id": 57223,
+      "occurred_at": "2026-12-18T15:04:43+00:00",
       "domain": "ohmycream.co.uk",
       "brand": "Wild Nutrition",
       "sku_key": "ohmycream.co.uk::wild-nutrition::wild-nutrition-food-grown-vitamin-d::55084716589436",
@@ -3061,8 +3362,8 @@
       "details": "Vanished from storefront (last seen 2026-11-04T00:41:09+00:00)"
     },
     {
-      "id": 53605,
-      "occurred_at": "2026-12-16T03:52:57+00:00",
+      "id": 57222,
+      "occurred_at": "2026-12-18T15:04:43+00:00",
       "domain": "ohmycream.co.uk",
       "brand": "Wild Nutrition",
       "sku_key": "ohmycream.co.uk::wild-nutrition::wild-nutrition-food-grown-organic-protein-superfood-powder::55084798771580",
@@ -3074,8 +3375,47 @@
       "details": "Vanished from storefront (last seen 2026-11-15T15:48:45+00:00)"
     },
     {
-      "id": 53604,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57221,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-cleansing-face-milk-with-aloe-vera-upcycled-oat-powder-120ml-6100008014",
+      "product_title": "4.79 UpCircle Cleansing Face Milk with Aloe Vera + upcycled Oat Powder 120ml 25% Off",
+      "variant_title": "120ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 14.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-16T03:52:45+00:00)"
+    },
+    {
+      "id": 57220,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "sku_key": "hollandandbarrett.com::wild-nutrition::miaroma-organic-castor-base-oil-100ml-6100003505",
+      "product_title": "4.75 Free Gift Miaroma Organic Castor Base Oil 100ml Buy 1 Get 1 Half Price",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 7.4,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-16T03:52:45+00:00)"
+    },
+    {
+      "id": 57219,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "sku_key": "hollandandbarrett.com::wild-nutrition::clarifying-shampoo-for-oily-hair-refreshing-tea-tree-mint-400ml-6100028919",
+      "product_title": "5 New In Miniml Clarifying Shampoo for Oily Hair Refreshing Tea Tree & Mint 400ml",
+      "variant_title": "400ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 4.49,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-16T03:52:45+00:00)"
+    },
+    {
+      "id": 57218,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomal-vitamin-b12-2500mcg-strawberry-flavour-14-x-10ml-liquid-sachets-6100006660",
@@ -3087,8 +3427,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53603,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57217,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-super-strength-collagen-advent-calendar-limited-edition-flavour-hotel-6102138302",
@@ -3100,8 +3440,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53602,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57216,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::upcircle-overnight-eye-treatment-with-retinol-exosomes-6102216834",
@@ -3113,8 +3453,21 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53601,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57215,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
+      "domain": "hollandandbarrett.com",
+      "brand": "Wild Nutrition",
+      "sku_key": "hollandandbarrett.com::wild-nutrition::zooki-liposomal-vitamin-d3-k2-3000iu-mixed-berry-14-sachets-6100025563",
+      "product_title": "4.86 Zooki Liposomal Vitamin D3 + K2 3,000iu Mixed Berry 14 Sachets 3 for 2 Mix & Match",
+      "variant_title": "14 Sachets",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 24.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-16T03:52:45+00:00)"
+    },
+    {
+      "id": 57214,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::surreal-high-protein-granola-variety-bundle-3-x-300g-6100023526",
@@ -3126,8 +3479,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53600,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57213,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-nutritionally-complete-food-variety-pack-chocolate-banana-vanilla-strawberries-cream-8x-500ml-6100021799",
@@ -3139,8 +3492,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53599,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57212,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-nutritionally-complete-food-variety-pack-chocolate-vanilla-iced-latte-strawberry-banana-8x-500ml-6100021798",
@@ -3152,8 +3505,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53598,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57211,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-lite-nutritionally-complete-meal-variety-pack-6x-500ml-6100021797",
@@ -3165,8 +3518,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53597,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57210,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::superself-creatine-monohydrate-3000mg-120-capsules-6100022311",
@@ -3178,8 +3531,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53596,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57209,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::multivitamin-120serving-6100016511",
@@ -3191,8 +3544,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53595,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57208,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::vitamin-d3-120serving-6100016491",
@@ -3204,8 +3557,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53594,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57207,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::hydrate90-tablets-20serving-6100016709",
@@ -3217,8 +3570,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53593,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57206,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::pro-grade-collagen-shot-12serving-6100018193",
@@ -3230,8 +3583,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53592,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57205,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-100-nutritionally-complete-meal-chocolate-500ml-6100004261",
@@ -3243,8 +3596,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53591,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57204,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::huel-black-edition-100-nutritionally-complete-meal-strawberry-banana-6-x-500ml-6100007124",
@@ -3256,8 +3609,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53590,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57203,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::vieve-strawberry-rhubarb-protein-water-drinks-6x-500ml-6100006047",
@@ -3269,8 +3622,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53589,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57202,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-clear-protein-6100014384",
@@ -3282,8 +3635,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53588,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57201,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::usn-creatine-hydrator-6100014389",
@@ -3295,8 +3648,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53587,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57200,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::bloom-pre-workout-raspberry-lemonade-186g-6100012823",
@@ -3308,8 +3661,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53586,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57199,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::vieve-watermelon-protein-waters-6x-500ml-6100006046",
@@ -3321,8 +3674,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53585,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57198,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-protein-focus-bar-12-x-60-g-6100024866",
@@ -3334,8 +3687,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53584,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57197,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::high5-zero-electrolytes-and-creatine-citrus-7-sachets-6100028869",
@@ -3347,8 +3700,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53583,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57196,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-plant-protein-superblend-vanilla-500g-6100023911",
@@ -3360,8 +3713,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53582,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57195,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::oxyshred-juicy-clear-protein-peach-280-g-6100028874",
@@ -3373,8 +3726,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53581,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57194,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-abe-ultimate-pre-workout-gel-cherry-cola-60g-6100002230",
@@ -3386,8 +3739,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53580,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57193,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-protein-superblend-berry-500-g-6100023912",
@@ -3399,8 +3752,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53579,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57192,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-training-fuel-tropical-180g-6100023589",
@@ -3412,8 +3765,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53578,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57191,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-clear-protein-6100014383",
@@ -3425,8 +3778,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53577,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57190,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::vieve-strawberry-rhubarb-protein-water-500ml-6100004105",
@@ -3438,8 +3791,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53576,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57189,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-green-apple-60047080",
@@ -3451,8 +3804,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53575,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57188,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-hydracreatine-strawberry-mango-270g-6100023909",
@@ -3464,8 +3817,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53574,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57187,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::lemon-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007144",
@@ -3477,8 +3830,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53573,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57186,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-abe-shaker-400ml-6100007163",
@@ -3490,8 +3843,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53572,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57185,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::orange-and-mango-flavour-vitamin-and-mineral-food-supplement-powder-with-sweetener-6100007145",
@@ -3503,8 +3856,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53571,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57184,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::careleaf-sugar-free-3000mg-creatine-monohydrate-gummies-orangelemon-flavor-60-gummies-6102138284",
@@ -3516,8 +3869,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53570,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57183,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::bodie-z-protein-water-unflavoured-230g-6100016743",
@@ -3529,8 +3882,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53569,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57182,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::tribe-plant-protein-superblend-chocolate-500g-6100023910",
@@ -3542,8 +3895,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53568,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57181,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::oxyshred-gummies-strawberry-80-gummies-6100028877",
@@ -3555,8 +3908,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53567,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57180,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::grenade-black-ops-capsules-60032287",
@@ -3568,8 +3921,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53566,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57179,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-blue-raz-60046336",
@@ -3581,8 +3934,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53565,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57178,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::grenade-thermo-detonator-capsules-6100152711",
@@ -3594,8 +3947,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53564,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57177,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::optimum-nutrition-gold-standard-pre-workout-watermelon-60047099",
@@ -3607,8 +3960,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53563,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57176,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-creatine-monohydrate-1kg-6100023593",
@@ -3620,8 +3973,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53562,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57175,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-millions-clear-protein-cola-450g-6100023619",
@@ -3633,8 +3986,8 @@
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     },
     {
-      "id": 53561,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
+      "id": 57174,
+      "occurred_at": "2026-12-18T15:04:31+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Wild Nutrition",
       "sku_key": "hollandandbarrett.com::wild-nutrition::usn-diet-fuel-meal-replacement-shake-vanilla-60084295",
@@ -3642,58 +3995,6 @@
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
       "old_price": 20.25,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
-    },
-    {
-      "id": 53560,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Wild Nutrition",
-      "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-sculpt-hybrid-protein-chocolate-250-g-6100023922",
-      "product_title": "18+ Free Soul Free Soul Sculpt Hybrid Protein Chocolate 250 g",
-      "variant_title": "250 g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 13.99,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
-    },
-    {
-      "id": 53559,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Wild Nutrition",
-      "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-creatine-monohydrate-7x5g-sachets-6100023905",
-      "product_title": "18+ Free Soul Free Soul Creatine Monohydrate 7x5g Sachets",
-      "variant_title": "5g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 4.89,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
-    },
-    {
-      "id": 53558,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Wild Nutrition",
-      "sku_key": "hollandandbarrett.com::wild-nutrition::applied-nutrition-isotonic-energy-gel-fruit-burst-60g-6100002244",
-      "product_title": "Applied Nutrition Applied Nutrition Isotonic Energy Gel Fruit Burst 60g",
-      "variant_title": "60g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 0.94,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
-    },
-    {
-      "id": 53557,
-      "occurred_at": "2026-12-16T03:52:45+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Wild Nutrition",
-      "sku_key": "hollandandbarrett.com::wild-nutrition::free-soul-creatine-monohydrate-mango-240g-6100023921",
-      "product_title": "18+ Free Soul Free Soul Creatine Monohydrate Mango 240g",
-      "variant_title": "240g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 10.49,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-29T22:49:30+00:00)"
     }
