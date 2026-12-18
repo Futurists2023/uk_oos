@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Joonbyrd
 
-- **Generated:** 2026-12-16 23:09 UTC
+- **Generated:** 2026-12-18 20:44 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 180 (173 In Stock | **7 OOS**)
+- **Total Tracked Variants:** 179 (173 In Stock | **6 OOS**)
 - **Retailer Out-of-Stock Alerts:** **5** (**3 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **28**
+- **Removed / Delisted Variants:** **29**
 
 ---
 
@@ -12,18 +12,17 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Joonbyrd Better Together Body Essentials Kit | Standard | £82.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `spacenk.com` | **0h (first detected 2026-12-16 23:08 UTC)** |
-| `lookfantastic.com` | Joonbyrd Body Language Set (Worth £94) | Standard | £60.00 (Discounted -25% (was £80.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `spacenk.com` | **8d 12h (since 2026-12-08 11:01 UTC)** |
-| `lookfantastic.com` | Joonbyrd Young At Heart Set (Worth £101) | Standard | £72.25 (Discounted -15% (was £85.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-16 23:08 UTC)** |
-| `spacenk.com` | 3 Little Byrds Mini Trio | Standard | - (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **53d 8h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Joonbyrd X Space NK Lovebyrds Mini Duo | Standard | £10.40 (Discounted -60% (was £26.00)) | - | **Retail Exclusive OOS** | _None_ | **18d 22h (since 2026-11-28 00:15 UTC)** |
+| `lookfantastic.com` | Joonbyrd Better Together Body Essentials Kit | Standard | £82.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `spacenk.com` | **1d 21h (since 2026-12-16 23:08 UTC)** |
+| `lookfantastic.com` | Joonbyrd Body Language Set (Worth £94) | Standard | £60.00 (Discounted -25% (was £80.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `spacenk.com` | **10d 9h (since 2026-12-08 11:01 UTC)** |
+| `lookfantastic.com` | Joonbyrd Young At Heart Set (Worth £101) | Standard | £72.25 (Discounted -15% (was £85.00)) | - | **Retail Exclusive OOS** | _None_ | **1d 21h (since 2026-12-16 23:08 UTC)** |
+| `spacenk.com` | 3 Little Byrds Mini Trio | Standard | - (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **55d 5h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Joonbyrd X Space NK Lovebyrds Mini Duo | Standard | £10.40 (Discounted -60% (was £26.00)) | - | **Retail Exclusive OOS** | _None_ | **20d 20h (since 2026-11-28 00:15 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
 | Official DTC Store | Product | Size / Variant | DTC RRP | First Seen OOS |
 |---|---|---|---|---|
 | `joonbyrd.com` | Bright Side | Purple | £25.00 | 2026-10-24T15:04:38+00:00 |
-| `joonbyrd.com` | Wonder·Land | Standard | £14.00 | 2026-11-25T00:48:32+00:00 |
 
 ---
 
@@ -43,10 +42,10 @@
 | **Joonbyrd 3 Little Byrds Mini Trio** | Retail Only | **2/3** (67%) | `lookfantastic.com` | **`spacenk.com`** | At RRP | `cultbeauty.co.uk` |
 | **Joonbyrd Better Together Body Essentials Kit** | Retail Only | **2/3** (67%) | `spacenk.com` | **`lookfantastic.com`** | At RRP | `cultbeauty.co.uk` |
 | **Joonbyrd Big Time Longevity Body Wash** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
+| **Bliss Mood Jelly** | ✅ £28.00 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `lookfantastic.com` |
 | **Joonbyrd Body Language Set (Worth £94)** | Retail Only | **2/3** (67%) | `spacenk.com` | **`lookfantastic.com`** | At RRP | `cultbeauty.co.uk` |
 | **Confidence Mood Jelly** | ✅ £28.00 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `lookfantastic.com` |
 | **Joonbyrd Daydreamer Body Serum 100ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
-| **Joonbyrd Daydreamer Body Serum Mini 15ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **Joonbyrd Future Romance Body Glaze Mini 30ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **Joonbyrd Heartwarmer Body Gua Sha** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **Joonbyrd Kaleidoscope Body Serum Mini 15ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
@@ -55,8 +54,8 @@
 | **Joonbyrd Moon Swim Body Wash Refill 500ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `lookfantastic.com` |
 | **Joonbyrd Moon Swim Body Wash Mini 50ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 | **Joonbyrd Palm Wild Hand Wash Mini 50ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
+| **Peace Mood Jelly** | ✅ £28.00 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `lookfantastic.com` |
 | **Joonbyrd Sunday Sofa Body Butter Mini 30ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
-| **Joonbyrd Violet Haze Body Scrub Mini 30ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `spacenk.com` |
 
 ---
 
@@ -64,34 +63,35 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Joonbyrd Better Together Body Essentials Kit | Standard | £82.00 | 2026-12-16T23:08:01+00:00 |
-| `cultbeauty.co.uk` | Joonbyrd Bliss Mood Jelly | Standard | £19.60 | 2026-12-16T23:08:01+00:00 |
-| `cultbeauty.co.uk` | Joonbyrd Functional Fragrance Trio | Standard | £75.00 | 2026-12-16T23:08:01+00:00 |
-| `cultbeauty.co.uk` | Joonbyrd Peace Mood Jelly | Standard | £28.00 | 2026-12-16T23:08:01+00:00 |
-| `cultbeauty.co.uk` | Joonbyrd Ultimate Pro-Aging Duo - Daydreamer & Future Romance Longevity Body Serum Duo | Standard | £30.00 | 2026-12-16T23:08:01+00:00 |
-| `cultbeauty.co.uk` | Joonbyrd Wonder.Land Hand Lotion Mini 50ml | 50ml | £14.00 | 2026-12-16T23:08:01+00:00 |
-| `joonbyrd.com` | Future Romance | Standard | £50.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | Kaleidoscope | Travel Size (15ml) | £18.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | Little Love | Travel Size (50ml) | £14.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | Natural Marine Collagen - Original | Standard | £16.50 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | Natural Marine Collagen - Original | Standard | £10.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | Sunday Sofa | Travel Size (30ml) | £14.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | €25 | £25.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | €50 | £50.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | €100 | £100.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | €150 | £150.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | €200 | £200.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | €250 | £250.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | $25 | £25.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | $50 | £50.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | $100 | £100.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | $150 | £150.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | $200 | £200.00 | 2026-12-16T23:07:41+00:00 |
-| `joonbyrd.com` | The Gift of Joy | $250 | £250.00 | 2026-12-16T23:07:41+00:00 |
-| `lookfantastic.com` | Joonbyrd We Belong Together Hand & Body Essentials Kit | Standard | £32.00 | 2026-12-16T23:08:19+00:00 |
-| `lookfantastic.com` | Joonbyrd Wonder.Land Hand Lotion Mini 50ml | 50ml | £14.00 | 2026-12-16T23:08:19+00:00 |
-| `spacenk.com` | Future Romance Body Glaze | Standard | £62.00 | 2026-12-16T23:09:14+00:00 |
-| `spacenk.com` | Joonbyrd Daydreamer Body Serum 100ml | 100ML | £78.00 | 2026-12-16T23:09:14+00:00 |
+| `cultbeauty.co.uk` | Joonbyrd Better Together Body Essentials Kit | Standard | £82.00 | 2026-12-18T20:43:10+00:00 |
+| `cultbeauty.co.uk` | Joonbyrd Daydreamer Body Serum Mini 15ml | 15ml | £18.00 | 2026-12-18T20:43:10+00:00 |
+| `cultbeauty.co.uk` | Joonbyrd Polish & Hydrate Duo - Violet Haze Body Scrub & Sunday Sofa Body Butter Minis | Standard | - | 2026-12-18T20:43:10+00:00 |
+| `cultbeauty.co.uk` | Joonbyrd Ultimate Pro-Aging Duo - Daydreamer & Future Romance Longevity Body Serum Duo | Standard | £30.00 | 2026-12-18T20:43:10+00:00 |
+| `cultbeauty.co.uk` | Joonbyrd Violet Haze Body Scrub Mini 30ml | 30ml | £12.00 | 2026-12-18T20:43:10+00:00 |
+| `cultbeauty.co.uk` | Joonbyrd Wonder.Land Hand Lotion Mini 50ml | 50ml | £14.00 | 2026-12-18T20:43:10+00:00 |
+| `joonbyrd.com` | Future Romance | Standard | £50.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | Kaleidoscope | Travel Size (15ml) | £18.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | Little Love | Travel Size (50ml) | £14.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | Natural Marine Collagen - Original | Standard | £16.50 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | Natural Marine Collagen - Original | Standard | £10.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | Sunday Sofa | Travel Size (30ml) | £14.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | €25 | £25.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | €50 | £50.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | €100 | £100.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | €150 | £150.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | €200 | £200.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | €250 | £250.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | $25 | £25.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | $50 | £50.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | $100 | £100.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | $150 | £150.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | $200 | £200.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | The Gift of Joy | $250 | £250.00 | 2026-12-18T20:42:50+00:00 |
+| `joonbyrd.com` | Wonder·Land | Standard | £14.00 | 2026-12-18T20:42:50+00:00 |
+| `lookfantastic.com` | Joonbyrd We Belong Together Hand & Body Essentials Kit | Standard | £32.00 | 2026-12-18T20:43:28+00:00 |
+| `lookfantastic.com` | Joonbyrd Wonder.Land Hand Lotion Mini 50ml | 50ml | £14.00 | 2026-12-18T20:43:28+00:00 |
+| `spacenk.com` | Future Romance Body Glaze | Standard | £62.00 | 2026-12-18T20:44:28+00:00 |
+| `spacenk.com` | Joonbyrd Daydreamer Body Serum 100ml | 100ML | £78.00 | 2026-12-18T20:44:28+00:00 |
 
 ---
 
@@ -100,6 +100,6 @@
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 32 | 32 | **0** | https://www.cultbeauty.co.uk/c/brands/joonbyrd/ |
-| `joonbyrd.com` | Official Brand DTC (Master Catalog) | Shopify | 89 | 87 | **2** | https://joonbyrd.com |
+| `joonbyrd.com` | Official Brand DTC (Master Catalog) | Shopify | 88 | 87 | **1** | https://joonbyrd.com |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 25 | 22 | **3** | https://www.lookfantastic.com/c/brands/joonbyrd/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 34 | 32 | **2** | https://www.spacenk.com/uk/brands/j/joonbyrd |

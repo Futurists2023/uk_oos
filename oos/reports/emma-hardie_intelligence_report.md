@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Emma Hardie
 
-- **Generated:** 2026-12-16 15:35 UTC
+- **Generated:** 2026-12-18 20:34 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
 - **Total Tracked Variants:** 125 (115 In Stock | **10 OOS**)
 - **Retailer Out-of-Stock Alerts:** **6** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,12 +12,12 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Emma Hardie Moringa Luxury Hand and Nail Treatment 50ml | 50ml | £12.80 (Discounted -20% (was £16.00)) | - | **Retail Exclusive OOS** | _None_ | **27d 13h (since 2026-11-19 01:55 UTC)** |
-| `spacenk.com` | Hydrating Balm Kit | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **53d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Iconic Duo | Standard | - (Full Price) | £53.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **53d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Lift & Sculpt, Firming Neck Treatment | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **53d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | The Vit C Brilliance Edit | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **48d 18h (since 2026-10-28 21:16 UTC)** |
-| `spacenk.com` | Ultimate Hydrate & Glow Hydrogel Masks | Standard | £24.00 (Discounted -40% (was £40.00)) | - | **Retail Exclusive OOS** | _None_ | **53d 0h (since 2026-10-24 15:04 UTC)** |
+| `lookfantastic.com` | Emma Hardie Moringa Luxury Hand and Nail Treatment 50ml | 50ml | £12.80 (Discounted -20% (was £16.00)) | - | **Retail Exclusive OOS** | _None_ | **29d 18h (since 2026-11-19 01:55 UTC)** |
+| `spacenk.com` | Hydrating Balm Kit | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 5h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Iconic Duo | Standard | - (Full Price) | £52.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **55d 5h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Lift & Sculpt, Firming Neck Treatment | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 5h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | The Vit C Brilliance Edit | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-28 21:16 UTC)** |
+| `spacenk.com` | Ultimate Hydrate & Glow Hydrogel Masks | Standard | £24.00 (Discounted -40% (was £40.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 5h (since 2026-10-24 15:04 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -34,7 +34,7 @@
 
 | Core Product Family | DTC Status & RRP | UK Stockists Carrying | Stockists In Stock | Stockists OOS | Price Undercutting / RRP Alerts | Missing From Stockists (Assortment Gap) |
 |---|---|---|---|---|---|---|
-| **Brilliance Facial Oil** | ✅ £66.00 | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `cultbeauty.co.uk` £43.00 (-35% vs RRP); `lookfantastic.com` £34.40 (-48% vs RRP); `spacenk.com` £43.00 (-35% vs RRP) | `boots.com` |
+| **Brilliance Facial Oil** | ✅ £65.00 | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `cultbeauty.co.uk` £43.00 (-34% vs RRP); `lookfantastic.com` £34.40 (-47% vs RRP); `spacenk.com` £43.00 (-34% vs RRP) | `boots.com` |
 | **Midas Touch Revitalising Cream** | ✅ £80.00 | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `cultbeauty.co.uk` £50.00 (-38% vs RRP); `lookfantastic.com` £40.00 (-50% vs RRP); `spacenk.com` £50.00 (-38% vs RRP) | `boots.com` |
 | **Midas Touch Revitalising Eye Serum** | ✅ £80.00 | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `cultbeauty.co.uk` £55.00 (-31% vs RRP); `lookfantastic.com` £44.00 (-45% vs RRP); `spacenk.com` £55.00 (-31% vs RRP) | `boots.com` |
 | **Moringa Light Cleansing Gel** | ✅ £58.00 | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `cultbeauty.co.uk` £37.00 (-36% vs RRP); `lookfantastic.com` £29.60 (-49% vs RRP); `spacenk.com` £37.00 (-36% vs RRP) | `boots.com` |
@@ -45,7 +45,7 @@
 | **Emma Hardie Professional Cleansing Cloths (3 Pack)** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Emma Hardie Protect and Prime Moisturiser SPF 30 50ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Vit C Brilliance Cleansing Balm with Dual Action Cleansing Cloth** | ✅ £80.00 | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | `cultbeauty.co.uk` £52.00 (-35% vs RRP); `lookfantastic.com` £41.60 (-48% vs RRP) | `boots.com`, `spacenk.com` |
-| **Vit C Radiant Renewal Serum** | ✅ £95.00 | **2/4** (50%) | `lookfantastic.com`, `spacenk.com` | - | `lookfantastic.com` £52.00 (-45% vs RRP); `spacenk.com` £65.00 (-32% vs RRP) | `boots.com`, `cultbeauty.co.uk` |
+| **Vit C Radiant Renewal Serum** | ✅ £94.00 | **2/4** (50%) | `lookfantastic.com`, `spacenk.com` | - | `lookfantastic.com` £52.00 (-45% vs RRP); `spacenk.com` £65.00 (-31% vs RRP) | `boots.com`, `cultbeauty.co.uk` |
 | **Vitamin C Radiance Gel Moisturiser** | ✅ £80.00 | **2/4** (50%) | `lookfantastic.com`, `spacenk.com` | - | `lookfantastic.com` £42.40 (-47% vs RRP); `spacenk.com` £53.00 (-34% vs RRP) | `boots.com`, `cultbeauty.co.uk` |
 
 ---
@@ -54,9 +54,9 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `emmahardie.com` | Luxury Spa Collection | Standard | £59.00 | 2026-12-16T15:33:42+00:00 |
-| `lookfantastic.com` | Emma Hardie Moringa Luxury Body Butter 50ml | 50ml | £12.75 | 2026-12-16T15:34:42+00:00 |
-| `spacenk.com` | The Ultimate Moringa Body Duo | Standard | £40.00 | 2026-12-16T15:35:10+00:00 |
+| `emmahardie.com` | Luxury Spa Collection | Standard | £59.00 | 2026-12-18T20:32:59+00:00 |
+| `lookfantastic.com` | Emma Hardie Moringa Luxury Body Butter 50ml | 50ml | £12.75 | 2026-12-18T20:34:00+00:00 |
+| `spacenk.com` | The Ultimate Moringa Body Duo | Standard | £40.00 | 2026-12-18T20:34:32+00:00 |
 
 ---
 
