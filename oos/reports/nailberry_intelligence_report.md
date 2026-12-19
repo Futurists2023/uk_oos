@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Nailberry
 
-- **Generated:** 2026-12-17 20:38 UTC
+- **Generated:** 2026-12-19 19:59 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 231 (207 In Stock | **24 OOS**)
 - **Retailer Out-of-Stock Alerts:** **11** (**2 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,17 +12,17 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | Cosmic | Standard | £17.00 (Below DTC RRP -11% (DTC £19.00)) | £19.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Fuchsia In Love Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Galactic | Standard | £17.00 (Below DTC RRP -11% (DTC £19.00)) | £19.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **21d 6h (since 2026-11-26 13:58 UTC)** |
-| `spacenk.com` | Harmony Oxygenated Nail Lacquer by Nailberry | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Imperial Blush | Standard | £18.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Joyful Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | L'Oxygéné - Folie Douce | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Orage | Standard | £17.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Peace Oxygenated Nail Lacquer by Nailberry | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Peony Blush Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
-| `spacenk.com` | Spontaneous Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Cosmic | Standard | £17.00 (Below DTC RRP -11% (DTC £19.00)) | £19.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Fuchsia In Love Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Galactic | Standard | £17.00 (Below DTC RRP -11% (DTC £19.00)) | £19.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **23d 6h (since 2026-11-26 13:58 UTC)** |
+| `spacenk.com` | Harmony Oxygenated Nail Lacquer by Nailberry | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Imperial Blush | Standard | £18.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Joyful Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | L'Oxygéné - Folie Douce | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Orage | Standard | £17.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Peace Oxygenated Nail Lacquer by Nailberry | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Peony Blush Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
+| `spacenk.com` | Spontaneous Oxygenated Nail Lacquer | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **52d 23h (since 2026-10-27 20:52 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -58,13 +58,13 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Nailberry Fast Dry Gloss | Standard | £19.00 | 2026-12-17T20:37:42+00:00 |
-| `lookfantastic.com` | Nailberry Inner Glow Nail Polish Inner Glow 14ml | 14ml | £14.40 | 2026-12-17T20:37:42+00:00 |
-| `lookfantastic.com` | Nailberry Inner Glow Nail Polish On Cloud Nine 14ml | 14ml | £14.40 | 2026-12-17T20:37:42+00:00 |
-| `lookfantastic.com` | Nailberry L'Oxygene Nail Lacquer - Simplicity | Standard | £11.90 | 2026-12-17T20:37:42+00:00 |
-| `lookfantastic.com` | Nailberry L'Oxygene Nail Lacquer A Touch Of Powder | Standard | £17.00 | 2026-12-17T20:37:42+00:00 |
-| `nailberry.co.uk` | Peace | 15ml | £12.00 | 2026-12-17T20:37:26+00:00 |
-| `nailberry.co.uk` | Spiritual | 14ml | £12.00 | 2026-12-17T20:37:26+00:00 |
+| `lookfantastic.com` | Nailberry Fast Dry Gloss | Standard | £19.00 | 2026-12-19T19:58:45+00:00 |
+| `lookfantastic.com` | Nailberry Inner Glow Nail Polish Inner Glow 14ml | 14ml | £14.40 | 2026-12-19T19:58:45+00:00 |
+| `lookfantastic.com` | Nailberry Inner Glow Nail Polish On Cloud Nine 14ml | 14ml | £14.40 | 2026-12-19T19:58:45+00:00 |
+| `lookfantastic.com` | Nailberry L'Oxygene Nail Lacquer - Simplicity | Standard | £11.90 | 2026-12-19T19:58:45+00:00 |
+| `lookfantastic.com` | Nailberry L'Oxygene Nail Lacquer A Touch Of Powder | Standard | £17.00 | 2026-12-19T19:58:45+00:00 |
+| `nailberry.co.uk` | Peace | 15ml | £12.00 | 2026-12-19T19:58:30+00:00 |
+| `nailberry.co.uk` | Spiritual | 14ml | £12.00 | 2026-12-19T19:58:30+00:00 |
 
 ---
 

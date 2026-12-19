@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Laboratory Perfumes
 
-- **Generated:** 2026-12-17 15:17 UTC
+- **Generated:** 2026-12-19 19:56 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 43 (41 In Stock | **2 OOS**)
 - **Retailer Out-of-Stock Alerts:** **2** (**2 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,8 +12,8 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **14d 17h (since 2026-12-02 21:48 UTC)** |
-| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Soap 150g | 150g | £17.00 (Full Price) | £16.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **18d 13h (since 2026-11-29 01:21 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **16d 22h (since 2026-12-02 21:48 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Gorse Soap 150g | 150g | £17.00 (Full Price) | £16.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **20d 18h (since 2026-11-29 01:21 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -37,8 +37,8 @@ _100% of active products on the official Brand DTC storefront are currently In S
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Laboratory Perfumes Amber Soap 150g | 150g | £12.75 | 2026-12-17T15:16:45+00:00 |
-| `lookfantastic.com` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £63.00 | 2026-12-17T15:17:05+00:00 |
+| `cultbeauty.co.uk` | Laboratory Perfumes Amber Soap 150g | 150g | £12.75 | 2026-12-19T19:55:42+00:00 |
+| `lookfantastic.com` | Laboratory Perfumes Gorse Eau de Toilette 100ml | 100ml | £63.00 | 2026-12-19T19:56:02+00:00 |
 
 ---
 
