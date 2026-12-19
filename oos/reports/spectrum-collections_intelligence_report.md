@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Spectrum Collections
 
-- **Generated:** 2026-12-18 05:28 UTC
+- **Generated:** 2026-12-19 23:10 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 96 (88 In Stock | **8 OOS**)
 - **Retailer Out-of-Stock Alerts:** **3** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,9 +12,9 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £24.99 (Full Price) | £24.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **7d 9h (since 2026-12-10 19:45 UTC)** |
-| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **13d 15h (since 2026-12-04 13:56 UTC)** |
-| `cultbeauty.co.uk` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **13d 15h (since 2026-12-04 13:56 UTC)** |
+| `cultbeauty.co.uk` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £24.99 (Full Price) | £24.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **9d 3h (since 2026-12-10 19:45 UTC)** |
+| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **15d 9h (since 2026-12-04 13:56 UTC)** |
+| `cultbeauty.co.uk` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **15d 9h (since 2026-12-04 13:56 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -53,11 +53,11 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £19.99 | 2026-12-18T05:28:14+00:00 |
-| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-18T05:28:14+00:00 |
-| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-18T05:28:14+00:00 |
-| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-18T05:28:14+00:00 |
-| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-18T05:28:14+00:00 |
+| `lookfantastic.com` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £19.99 | 2026-12-19T23:10:00+00:00 |
+| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-19T23:10:00+00:00 |
+| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-19T23:10:00+00:00 |
+| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-19T23:10:00+00:00 |
+| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-19T23:10:00+00:00 |
 
 ---
 
