@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: BYOMA
 
-- **Generated:** 2026-12-17 15:08 UTC
+- **Generated:** 2026-12-19 14:20 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 155 (148 In Stock | **7 OOS**)
-- **Retailer Out-of-Stock Alerts:** **3** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 155 (147 In Stock | **8 OOS**)
+- **Retailer Out-of-Stock Alerts:** **4** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **14**
 
 ---
@@ -12,9 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | BYOMA Double Cleansing Duo With Face Pad (Worth £27.98) | Standard | £22.40 (Discounted -20% (was £28.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-17 15:08 UTC)** |
-| `cultbeauty.co.uk` | BYOMA Hydrating Starter Kit | Standard | £16.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **18d 22h (since 2026-11-28 17:01 UTC)** |
-| `spacenk.com` | Hydrating Starter Kit | Standard | £16.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **8d 3h (since 2026-12-09 11:26 UTC)** |
+| `cultbeauty.co.uk` | BYOMA Double Cleansing Duo With Face Pad (Worth £27.98) | Standard | £22.40 (Discounted -20% (was £28.00)) | - | **Retail Exclusive OOS** | _None_ | **1d 23h (since 2026-12-17 15:08 UTC)** |
+| `cultbeauty.co.uk` | BYOMA Hydrating Starter Kit | Standard | £16.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **20d 21h (since 2026-11-28 17:01 UTC)** |
+| `cultbeauty.co.uk` | BYOMA Melting Balm Cleanser 60g | 60g | £14.99 (Full Price) | £14.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `spacenk.com` | **16d 16h (since 2026-12-02 21:39 UTC)** |
+| `spacenk.com` | Hydrating Starter Kit | Standard | £16.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **10d 2h (since 2026-12-09 11:26 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -33,7 +34,6 @@
 |---|---|---|---|---|---|---|
 | **Balancing Face Mist** | ✅ £13.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £11.99 (-14% vs RRP); `spacenk.com` £12.00 (-14% vs RRP) | `boots.com` |
 | **Barrier Repair Eye Cream** | ✅ £13.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `boots.com` |
-| **Brightening Body Lotion** | ⚠️ OOS (£12.99) | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `boots.com` |
 | **Brightening Serum** | ✅ £15.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £12.99 (-19% vs RRP); `spacenk.com` £13.00 (-19% vs RRP) | `boots.com` |
 | **BYOMA Brightening Starter Kit** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `boots.com` |
 | **Brightening Toner** | ✅ £14.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £11.99 (-20% vs RRP); `spacenk.com` £12.00 (-20% vs RRP) | `boots.com` |
@@ -47,8 +47,9 @@
 | **Liptide Lip Mask** | ✅ £11.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `spacenk.com` £10.00 (-17% vs RRP) | `boots.com` |
 | **Liptide Lip Oil** | ✅ £11.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £9.99 (-17% vs RRP); `spacenk.com` £10.00 (-17% vs RRP) | `boots.com` |
 | **Liptide PH Lip Oil** | ✅ £11.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £9.99 (-17% vs RRP); `spacenk.com` £10.00 (-17% vs RRP) | `boots.com` |
+| **Melting Balm Cleanser** | ✅ £14.99 | **2/3** (67%) | `spacenk.com` | **`cultbeauty.co.uk`** | At RRP | `boots.com` |
 | **Moisturising Rich Cream** | ✅ £15.99 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | At RRP | `boots.com` |
-| **The Hydrated + Bright Lab Kit** | ✅ £15.00 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £10.00 (-33% vs RRP); `spacenk.com` £10.00 (-33% vs RRP) | `boots.com` |
+| **The Hydrated + Bright Lab Kit** | ✅ £15.00 | **2/3** (67%) | `cultbeauty.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £7.00 (-53% vs RRP); `spacenk.com` £10.00 (-33% vs RRP) | `boots.com` |
 
 ---
 
@@ -56,20 +57,20 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `byoma.com` | Clarifying Serum Refill | Standard | £14.99 | 2026-12-17T15:07:23+00:00 |
-| `byoma.com` | Hydrating Serum | Standard | £15.99 | 2026-12-17T15:07:23+00:00 |
-| `cultbeauty.co.uk` | BYOMA Barrier+ Treatment 50ml | 50ml | £16.99 | 2026-12-17T15:08:08+00:00 |
-| `cultbeauty.co.uk` | BYOMA Brightening Body Wash 400ml | 400ml | £11.99 | 2026-12-17T15:08:08+00:00 |
-| `cultbeauty.co.uk` | BYOMA Melting Balm Cleanser 60g | 60g | £14.99 | 2026-12-17T15:08:08+00:00 |
-| `cultbeauty.co.uk` | BYOMA The Barrier Boosting Lab Kit (Worth £42) | Standard | £22.00 | 2026-12-17T15:08:08+00:00 |
-| `cultbeauty.co.uk` | BYOMA The Hydrating Heroes Lab Kit (Worth £15) | Standard | £8.40 | 2026-12-17T15:08:08+00:00 |
-| `cultbeauty.co.uk` | BYOMA The Luminosity Lab (Worth £23) | Standard | £10.50 | 2026-12-17T15:08:08+00:00 |
-| `spacenk.com` | Best Sellers Collection Kit | Standard | £25.00 | 2026-12-17T15:08:48+00:00 |
-| `spacenk.com` | Cosmic Glow Treat Trio | Standard | £10.50 | 2026-12-17T15:08:48+00:00 |
-| `spacenk.com` | Moisturising Gel Sunscreen | Standard | £7.50 | 2026-12-17T15:08:48+00:00 |
-| `spacenk.com` | Star Power Brightening Trio | Standard | £8.40 | 2026-12-17T15:08:48+00:00 |
-| `spacenk.com` | Stellar Skin + Bodycare Set | Standard | £8.40 | 2026-12-17T15:08:48+00:00 |
-| `spacenk.com` | Universal Starter Kit | Standard | £15.40 | 2026-12-17T15:08:48+00:00 |
+| `byoma.com` | Clarifying Serum Refill | Standard | £14.99 | 2026-12-19T14:19:00+00:00 |
+| `byoma.com` | Hydrating Serum | Standard | £15.99 | 2026-12-19T14:19:00+00:00 |
+| `cultbeauty.co.uk` | BYOMA Barrier+ Treatment 50ml | 50ml | £16.99 | 2026-12-19T14:19:44+00:00 |
+| `cultbeauty.co.uk` | BYOMA Brightening Body Lotion 400ml | 400ml | £12.99 | 2026-12-19T14:19:44+00:00 |
+| `cultbeauty.co.uk` | BYOMA Brightening Body Wash 400ml | 400ml | £11.99 | 2026-12-19T14:19:44+00:00 |
+| `cultbeauty.co.uk` | BYOMA The Barrier Boosting Lab Kit (Worth £42) | Standard | £22.00 | 2026-12-19T14:19:44+00:00 |
+| `cultbeauty.co.uk` | BYOMA The Hydrating Heroes Lab Kit (Worth £15) | Standard | £8.40 | 2026-12-19T14:19:44+00:00 |
+| `cultbeauty.co.uk` | BYOMA The Luminosity Lab (Worth £23) | Standard | £10.50 | 2026-12-19T14:19:44+00:00 |
+| `spacenk.com` | Best Sellers Collection Kit | Standard | £25.00 | 2026-12-19T14:20:23+00:00 |
+| `spacenk.com` | Cosmic Glow Treat Trio | Standard | £10.50 | 2026-12-19T14:20:23+00:00 |
+| `spacenk.com` | Moisturising Gel Sunscreen | Standard | £7.50 | 2026-12-19T14:20:23+00:00 |
+| `spacenk.com` | Star Power Brightening Trio | Standard | £8.40 | 2026-12-19T14:20:23+00:00 |
+| `spacenk.com` | Stellar Skin + Bodycare Set | Standard | £8.40 | 2026-12-19T14:20:23+00:00 |
+| `spacenk.com` | Universal Starter Kit | Standard | £15.40 | 2026-12-19T14:20:23+00:00 |
 
 ---
 
@@ -79,5 +80,5 @@
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/byoma |
 | `byoma.com` | Official Brand DTC (Master Catalog) | Shopify | 70 | 66 | **4** | https://byoma.com |
-| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 32 | 30 | **2** | https://www.cultbeauty.co.uk/c/brands/byoma/ |
+| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 32 | 29 | **3** | https://www.cultbeauty.co.uk/c/brands/byoma/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 53 | 52 | **1** | https://www.spacenk.com/uk/brands/b/byoma |
