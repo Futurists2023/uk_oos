@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: MZ SKIN
 
-- **Generated:** 2026-12-19 05:16 UTC
+- **Generated:** 2026-12-20 20:14 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 169 (137 In Stock | **32 OOS**)
 - **Retailer Out-of-Stock Alerts:** **6** (**5 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,12 +12,12 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | MZ Skin Hydra-Bright Golden Eye Treatment Mask (Pack of 5) | Standard | £80.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **6d 5h (since 2026-12-13 00:10 UTC)** |
-| `spacenk.com` | Bio-Placenta Hyaluronic Acid Serum | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **18d 3h (since 2026-12-01 02:13 UTC)** |
-| `spacenk.com` | Brighten & Perfect 10% Vitamin C Corrective Serum | Standard | £265.00 (Below DTC RRP -25% (DTC £352.00)) | £352.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `lookfantastic.com` | **2d 6h (since 2026-12-16 23:12 UTC)** |
-| `spacenk.com` | Gua Sha | Standard | £45.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **18d 3h (since 2026-12-01 02:13 UTC)** |
-| `spacenk.com` | Microtox Tightening Eye Serum | Standard | £155.00 (Below DTC RRP -26% (DTC £210.00)) | £210.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **6d 5h (since 2026-12-13 00:11 UTC)** |
-| `spacenk.com` | Radiance & Renewal Instant Clarity Refining Mask | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **35d 4h (since 2026-11-14 01:02 UTC)** |
+| `cultbeauty.co.uk` | MZ Skin Hydra-Bright Golden Eye Treatment Mask (Pack of 5) | Standard | £80.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **7d 20h (since 2026-12-13 00:10 UTC)** |
+| `spacenk.com` | Bio-Placenta Hyaluronic Acid Serum | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **19d 18h (since 2026-12-01 02:13 UTC)** |
+| `spacenk.com` | Brighten & Perfect 10% Vitamin C Corrective Serum | Standard | £265.00 (Below DTC RRP -25% (DTC £352.00)) | £352.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `lookfantastic.com` | **3d 21h (since 2026-12-16 23:12 UTC)** |
+| `spacenk.com` | Gua Sha | Standard | £45.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **19d 18h (since 2026-12-01 02:13 UTC)** |
+| `spacenk.com` | Microtox Tightening Eye Serum | Standard | £155.00 (Below DTC RRP -26% (DTC £210.00)) | £210.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **7d 20h (since 2026-12-13 00:11 UTC)** |
+| `spacenk.com` | Radiance & Renewal Instant Clarity Refining Mask | Standard | £138.00 (Below DTC RRP -28% (DTC £193.00)) | £193.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **36d 19h (since 2026-11-14 01:02 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -86,15 +86,15 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | MZ Skin Anti-Pollution Illuminating Eye Masks (5 Pack) | Standard | £32.00 | 2026-12-19T05:15:51+00:00 |
-| `lookfantastic.com` | MZ Skin Hyaluronic Acid Hydrating Serum 30ml | 30ml | £125.00 | 2026-12-19T05:15:51+00:00 |
-| `lookfantastic.com` | MZ Skin Hydra-Bright Golden Eye Treatment Mask | Standard | £22.00 | 2026-12-19T05:15:51+00:00 |
-| `lookfantastic.com` | MZ Skin Hydra-Bright Golden Eye Treatment Mask (Pack of 5) | Standard | £80.00 | 2026-12-19T05:15:51+00:00 |
-| `lookfantastic.com` | MZ Skin Reviving Antioxidant Facial Oil 30ml | 30ml | £112.00 | 2026-12-19T05:15:51+00:00 |
-| `spacenk.com` | Hyaluronic Acid Hydrating Serum | Standard | £62.50 | 2026-12-19T05:16:19+00:00 |
-| `spacenk.com` | Hydrate & Nourish Age Defence Retinol Day Moisturiser SPF 30 | Standard | £110.00 | 2026-12-19T05:16:19+00:00 |
-| `spacenk.com` | LightMAX Hydracolloidal Patch | Standard | £28.00 | 2026-12-19T05:16:19+00:00 |
-| `spacenk.com` | The Icons Edit | Standard | £125.00 | 2026-12-19T05:16:19+00:00 |
+| `lookfantastic.com` | MZ Skin Anti-Pollution Illuminating Eye Masks (5 Pack) | Standard | £32.00 | 2026-12-20T20:14:17+00:00 |
+| `lookfantastic.com` | MZ Skin Hyaluronic Acid Hydrating Serum 30ml | 30ml | £125.00 | 2026-12-20T20:14:17+00:00 |
+| `lookfantastic.com` | MZ Skin Hydra-Bright Golden Eye Treatment Mask | Standard | £22.00 | 2026-12-20T20:14:17+00:00 |
+| `lookfantastic.com` | MZ Skin Hydra-Bright Golden Eye Treatment Mask (Pack of 5) | Standard | £80.00 | 2026-12-20T20:14:17+00:00 |
+| `lookfantastic.com` | MZ Skin Reviving Antioxidant Facial Oil 30ml | 30ml | £112.00 | 2026-12-20T20:14:17+00:00 |
+| `spacenk.com` | Hyaluronic Acid Hydrating Serum | Standard | £62.50 | 2026-12-20T20:14:44+00:00 |
+| `spacenk.com` | Hydrate & Nourish Age Defence Retinol Day Moisturiser SPF 30 | Standard | £110.00 | 2026-12-20T20:14:44+00:00 |
+| `spacenk.com` | LightMAX Hydracolloidal Patch | Standard | £28.00 | 2026-12-20T20:14:44+00:00 |
+| `spacenk.com` | The Icons Edit | Standard | £125.00 | 2026-12-20T20:14:44+00:00 |
 
 ---
 
