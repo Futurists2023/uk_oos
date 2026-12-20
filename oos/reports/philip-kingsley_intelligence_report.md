@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Philip Kingsley
 
-- **Generated:** 2026-12-19 05:24 UTC
+- **Generated:** 2026-12-20 23:39 UTC
 - **Monitored Storefronts:** 10 (1 Official DTC Master Catalog + 9 Major UK Stockists)
-- **Total Tracked Variants:** 737 (686 In Stock | **51 OOS**)
-- **Retailer Out-of-Stock Alerts:** **50** (**29 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **112**
+- **Total Tracked Variants:** 729 (674 In Stock | **55 OOS**)
+- **Retailer Out-of-Stock Alerts:** **54** (**31 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Removed / Delisted Variants:** **121**
 
 ---
 
@@ -12,56 +12,60 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `escentual.com` | Philip Kingsley Body Building Maximizer Root Boosting Spray | 125ml | £20.50 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **10d 5h (since 2026-12-08 23:36 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Body Building Conditioner 75ml | 75ml | £18.00 (Full Price) | £13.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `selfridges.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Body Building Shampoo 250ml | 250ml | £38.00 (Full Price) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com` | **41d 23h (since 2026-11-07 06:02 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Body Building Shampoo 75ml | 75ml | £17.00 (Full Price) | £12.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `selfridges.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Bond Builder Split End Remedy 50ml | 50ml | £42.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `selfridges.com` | **6d 5h (since 2026-12-13 00:17 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Daily Damage Defence Leave-In Conditioner 250ml | 250ml | £42.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk` | **41d 23h (since 2026-11-07 06:02 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Daily Damage Defence Leave-In Conditioner 60ml | 60ml | £15.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **34d 17h (since 2026-11-14 11:35 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Elasticizer Deep-Conditioning Treatment Eco Refill Pouch 1000ml | 1000ml | £133.00 (Full Price) | £102.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com` | **44d 9h (since 2026-11-04 19:54 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Elasticizer Extreme Rich Deep-Conditioning Treatment 500ml | 500ml | £105.00 (Full Price) | £80.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `lookfantastic.com`, `spacenk.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Flaky Itchy Scalp Conditioner 75ml | 75ml | £21.00 (Full Price) | £15.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `fenwick.co.uk`, `selfridges.com` | **13d 12h (since 2026-12-05 17:22 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 1000ml | 1000ml | £110.00 (Full Price) | £84.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **41d 23h (since 2026-11-07 06:02 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 75ml | 75ml | £19.00 (Full Price) | £14.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Flaky/Itchy Shampoo 250ml & Conditioner 200ml Duo (worth £60) | Flaky/Itchy | £59.00 (Discounted -25% (was £79.00)) | - | **Retail Exclusive OOS** | _None_ | **6d 5h (since 2026-12-13 00:17 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Hair Goal: Defined Curls Gift Set (Worth £50) | Standard | £30.00 (Discounted -25% (was £40.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Hair Goal: No More Frizz Gift Set (Worth £37.50) | Standard | £27.00 (Discounted -45% (was £49.00)) | - | **Retail Exclusive OOS** | _None_ | **17d 6h (since 2026-12-01 22:43 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Maximizer (Root Boosting) Spray 125ml | 125ml | £28.00 (Full Price) | £21.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `fenwick.co.uk`, `selfridges.com` | **13d 12h (since 2026-12-05 17:22 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Moisture Balancing Conditioner 500ml | 500ml | £68.00 (Full Price) | £52.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `fenwick.co.uk`, `selfridges.com` | **17d 6h (since 2026-12-01 22:43 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Pure Blonde/Silver Shampoo 250ml & Conditioner 200ml Duo | Pure Blonde/Silver | £68.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **41d 23h (since 2026-11-07 06:02 UTC)** |
-| `facethefuture.co.uk` | Philip Kingsley Swimcap Water Resistant Hair Mask 200ml | 200ml | £53.00 (Full Price) | £40.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Body Building Weightless Shampoo 75 ml | 75 ml | £9.50 (Below DTC RRP -24% (DTC £12.50)) | £12.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `selfridges.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Curl Activator Curl Defining Cream 100 ml | 100 ml | £26.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **48d 14h (since 2026-10-31 14:41 UTC)** |
-| `fenwick.co.uk` | Daily Damage Defence Leave in Conditioner 250 ml | 250 ml | £32.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk` | **44d 9h (since 2026-11-04 19:54 UTC)** |
-| `fenwick.co.uk` | Density Amino Acid Protein Booster 120 Capsules | 120 Capsules | £15.00 (Discounted -50% (was £30.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `escentual.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Elasticizer Bluebell Woods Hair Treatment 75ml | 75ml | £11.50 (Discounted -50% (was £23.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Elasticizer Booster 150 ml | 150 ml | £15.00 (Discounted -50% (was £30.00)) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `facethefuture.co.uk`, `selfridges.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Finishing Touch Flexible Hold Mist 200ml | 200ml | £25.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Finishing Touch Frizz Fighting Gloss 50ml | 50ml | £26.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 4 other retailers)** | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com` | **23d 14h (since 2026-11-25 14:27 UTC)** |
-| `fenwick.co.uk` | Flaky Itchy Scalp Anti-Dandruff Scalp Toner 75 ml | 75 ml | £12.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 2 other retailers)** | `cultbeauty.co.uk`, `escentual.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Flaky Itchy Scalp Anti-Dandruff Shampoo 75 ml | 75 ml | £11.50 (Below DTC RRP -21% (DTC £14.50)) | £14.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Flaky Itchy Scalp Soothing Dry Shampoo 200ml | 200ml | £12.00 (Discounted -61% (was £31.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Hair Goal No More Frizz Gift Set | Standard | £12.50 (Discounted -50% (was £25.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Honey Nectar and Peach Elasticizer Deep Conditioning Treatment 150ml | 150ml | £41.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Maximizer Root Volumising Spray | Standard | £8.00 (Discounted -62% (was £21.00)) | £21.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `selfridges.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | No Scent No Colour Conditioner 1000ml | 1000ml | £30.00 (Discounted -61% (was £76.00)) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | No Scent No Colour Gentle Shampoo 250 ml | 250 ml | £29.00 (Full Price) | £12.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `facethefuture.co.uk` | **17d 6h (since 2026-12-01 22:43 UTC)** |
-| `fenwick.co.uk` | One More Day Dry Shampoo 200ml | 200ml | £12.00 (Discounted -59% (was £29.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | One More Day Refreshing Dry Shampoo | Standard | £9.50 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Pure BlondeSilver Daily Shampoo 1000ml | 1000ml | £37.00 (Discounted -50% (was £74.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Pure Colour Anti Fade Shampoo 250ml | 250ml | £12.00 (Discounted -61% (was £31.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Pure Colour Reviving Conditioner 200ml | 200ml | £12.00 (Discounted -61% (was £31.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Re-Moisturizing Smoothing Conditioner 75 ml | 75 ml | £10.50 (Below DTC RRP -22% (DTC £13.50)) | £13.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk` | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | Stocking Filler Strength Superstars Gift Set | Standard | £9.00 (Discounted -25% (was £12.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `fenwick.co.uk` | The Hair Icons Gift Set | Standard | £27.30 (Discounted -30% (was £39.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
-| `hollandandbarrett.com` | Philip Kingsley Elasticizer Effect Discovery Collection | Standard | £26.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `facethefuture.co.uk` | **6d 5h (since 2026-12-13 00:17 UTC)** |
-| `hollandandbarrett.com` | Philip Kingsley Moisture Extreme Conditioner 200ml | 200ml | £29.00 (Full Price) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | **6d 5h (since 2026-12-13 00:17 UTC)** |
-| `lookfantastic.com` | Philip Kingsley Daily Damage Defence Leave-In Conditioner 250ml | 250ml | £32.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | **17d 6h (since 2026-12-01 22:44 UTC)** |
-| `lookfantastic.com` | Philip Kingsley Maximizer Plumping Cream 75ml | 75ml | £25.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `fenwick.co.uk` | **17d 6h (since 2026-12-01 22:44 UTC)** |
-| `lookfantastic.com` | Philip Kingsley Styling Trio | Standard | £62.50 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **17d 6h (since 2026-12-01 22:44 UTC)** |
-| `spacenk.com` | philip kingsley Daily Damage Defence Leave-In Conditioner 250ml | 250ML | £32.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | **50d 14h (since 2026-10-29 15:19 UTC)** |
-| `spacenk.com` | philip kingsley Daily Damage Defence Leave-In Conditioner 60ml | 60ML | £12.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 14h (since 2026-10-24 15:04 UTC)** |
+| `escentual.com` | Philip Kingsley Body Building Maximizer Root Boosting Spray | 125ml | £20.50 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **12d 0h (since 2026-12-08 23:36 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Body Building Conditioner 75ml | 75ml | £18.00 (Full Price) | £13.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `selfridges.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Body Building Shampoo 250ml | 250ml | £38.00 (Full Price) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com` | **43d 17h (since 2026-11-07 06:02 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Body Building Shampoo 250ml & Conditioner 200ml Duo | Body Building | £55.00 (Discounted -19% (was £68.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-20 23:38 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Body Building Shampoo 75ml | 75ml | £17.00 (Full Price) | £12.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `selfridges.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Bond Builder Split End Remedy 50ml | 50ml | £42.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `selfridges.com` | **7d 23h (since 2026-12-13 00:17 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Daily Damage Defence Leave-In Conditioner 250ml | 250ml | £42.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk` | **43d 17h (since 2026-11-07 06:02 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Daily Damage Defence Leave-In Conditioner 60ml | 60ml | £15.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **36d 12h (since 2026-11-14 11:35 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Daily Damage Defence Protecting Priming Mist 200ml | 200ml | £30.00 (Discounted -29% (was £42.00)) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk` | **0h (first detected 2026-12-20 23:38 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Elasticizer Deep-Conditioning Treatment Eco Refill Pouch 1000ml | 1000ml | £133.00 (Full Price) | £102.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com` | **46d 3h (since 2026-11-04 19:54 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Elasticizer Extreme Rich Deep-Conditioning Treatment 500ml | 500ml | £105.00 (Full Price) | £80.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `lookfantastic.com`, `spacenk.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Flaky Itchy Scalp Conditioner 75ml | 75ml | £21.00 (Full Price) | £15.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `fenwick.co.uk`, `selfridges.com` | **15d 6h (since 2026-12-05 17:22 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Flaky Itchy Scalp Shampoo 500ml | 500ml | £51.00 (Discounted -29% (was £72.00)) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-20 23:38 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 1000ml | 1000ml | £110.00 (Full Price) | £84.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **43d 17h (since 2026-11-07 06:02 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 75ml | 75ml | £19.00 (Full Price) | £14.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Flaky/Itchy Shampoo 250ml & Conditioner 200ml Duo (worth £60) | Flaky/Itchy | £59.00 (Discounted -25% (was £79.00)) | - | **Retail Exclusive OOS** | _None_ | **7d 23h (since 2026-12-13 00:17 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Hair Goal: Defined Curls Gift Set (Worth £50) | Standard | £30.00 (Discounted -25% (was £40.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Hair Goal: No More Frizz Gift Set (Worth £37.50) | Standard | £27.00 (Discounted -45% (was £49.00)) | - | **Retail Exclusive OOS** | _None_ | **19d 0h (since 2026-12-01 22:43 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Maximizer (Root Boosting) Spray 125ml | 125ml | £28.00 (Full Price) | £21.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `fenwick.co.uk`, `selfridges.com` | **15d 6h (since 2026-12-05 17:22 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Moisture Balancing Conditioner 500ml | 500ml | £68.00 (Full Price) | £52.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `fenwick.co.uk` | **19d 0h (since 2026-12-01 22:43 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Pure Blonde/Silver Shampoo 250ml & Conditioner 200ml Duo | Pure Blonde/Silver | £68.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **43d 17h (since 2026-11-07 06:02 UTC)** |
+| `facethefuture.co.uk` | Philip Kingsley Swimcap Water Resistant Hair Mask 200ml | 200ml | £53.00 (Full Price) | £40.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Body Building Weightless Shampoo 75 ml | 75 ml | £9.50 (Below DTC RRP -24% (DTC £12.50)) | £12.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `selfridges.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Curl Activator Curl Defining Cream 100 ml | 100 ml | £26.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **50d 8h (since 2026-10-31 14:41 UTC)** |
+| `fenwick.co.uk` | Daily Damage Defence Leave in Conditioner 250 ml | 250 ml | £32.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com` | **46d 3h (since 2026-11-04 19:54 UTC)** |
+| `fenwick.co.uk` | Density Amino Acid Protein Booster 120 Capsules | 120 Capsules | £15.00 (Discounted -50% (was £30.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `escentual.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Elasticizer Bluebell Woods Hair Treatment 75ml | 75ml | £11.50 (Discounted -50% (was £23.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Elasticizer Booster 150 ml | 150 ml | £15.00 (Discounted -50% (was £30.00)) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `facethefuture.co.uk`, `selfridges.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Finishing Touch Flexible Hold Mist 200ml | 200ml | £25.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Finishing Touch Frizz Fighting Gloss 50ml | 50ml | £26.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 4 other retailers)** | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com` | **25d 9h (since 2026-11-25 14:27 UTC)** |
+| `fenwick.co.uk` | Flaky Itchy Scalp Anti-Dandruff Scalp Toner 75 ml | 75 ml | £12.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 2 other retailers)** | `cultbeauty.co.uk`, `escentual.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Flaky Itchy Scalp Anti-Dandruff Shampoo 75 ml | 75 ml | £11.50 (Below DTC RRP -21% (DTC £14.50)) | £14.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Flaky Itchy Scalp Soothing Dry Shampoo 200ml | 200ml | £12.00 (Discounted -61% (was £31.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Hair Goal No More Frizz Gift Set | Standard | £12.50 (Discounted -50% (was £25.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Honey Nectar and Peach Elasticizer Deep Conditioning Treatment 150ml | 150ml | £41.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Maximizer Root Volumising Spray | Standard | £8.00 (Discounted -62% (was £21.00)) | £21.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `selfridges.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | No Scent No Colour Conditioner 1000ml | 1000ml | £30.00 (Discounted -61% (was £76.00)) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | No Scent No Colour Gentle Shampoo 250 ml | 250 ml | £29.00 (Full Price) | £12.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `escentual.com`, `facethefuture.co.uk` | **19d 0h (since 2026-12-01 22:43 UTC)** |
+| `fenwick.co.uk` | One More Day Dry Shampoo 200ml | 200ml | £12.00 (Discounted -59% (was £29.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | One More Day Refreshing Dry Shampoo | Standard | £9.50 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Pure BlondeSilver Daily Shampoo 1000ml | 1000ml | £37.00 (Discounted -50% (was £74.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Pure Colour Anti Fade Shampoo 250ml | 250ml | £12.00 (Discounted -61% (was £31.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Pure Colour Reviving Conditioner 200ml | 200ml | £12.00 (Discounted -61% (was £31.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Re-Moisturizing Smoothing Conditioner 75 ml | 75 ml | £10.50 (Below DTC RRP -22% (DTC £13.50)) | £13.50 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk` | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | Stocking Filler Strength Superstars Gift Set | Standard | £9.00 (Discounted -25% (was £12.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `fenwick.co.uk` | The Hair Icons Gift Set | Standard | £27.30 (Discounted -30% (was £39.00)) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
+| `hollandandbarrett.com` | Philip Kingsley Elasticizer Effect Discovery Collection | Standard | £26.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `facethefuture.co.uk` | **7d 23h (since 2026-12-13 00:17 UTC)** |
+| `hollandandbarrett.com` | Philip Kingsley Moisture Extreme Conditioner 200ml | 200ml | £29.00 (Full Price) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | **7d 23h (since 2026-12-13 00:17 UTC)** |
+| `hollandandbarrett.com` | Philip Kingsley Moisture Extreme Shampoo 250ml | 250ml | £29.00 (Full Price) | £29.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `fenwick.co.uk` | **0h (first detected 2026-12-20 23:38 UTC)** |
+| `lookfantastic.com` | Philip Kingsley Daily Damage Defence Leave-In Conditioner 250ml | 250ml | £32.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk` | **19d 0h (since 2026-12-01 22:44 UTC)** |
+| `lookfantastic.com` | Philip Kingsley Maximizer Plumping Cream 75ml | 75ml | £25.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `fenwick.co.uk` | **19d 0h (since 2026-12-01 22:44 UTC)** |
+| `lookfantastic.com` | Philip Kingsley Styling Trio | Standard | £62.50 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **19d 0h (since 2026-12-01 22:44 UTC)** |
+| `spacenk.com` | philip kingsley Daily Damage Defence Leave-In Conditioner 250ml | 250ML | £32.00 (Full Price) | £32.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk` | **52d 8h (since 2026-10-29 15:19 UTC)** |
+| `spacenk.com` | philip kingsley Daily Damage Defence Leave-In Conditioner 60ml | 60ML | £12.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **57d 8h (since 2026-10-24 15:04 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -81,8 +85,7 @@
 | **Body Building Weightless Shampoo 250ml** | ✅ £29.00 | **7/9** (78%) | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com`, `spacenk.com` | **`facethefuture.co.uk`** | At RRP | `boots.com`, `lookfantastic.com` |
 | **Density Hair Thickening Shampoo 200ml** | ✅ £32.00 | **7/9** (78%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `lookfantastic.com` |
 | **Swimcap Chlorine Hair Protection Water Resistant Mask 100ml** | ✅ £40.00 | **7/9** (78%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com`, `spacenk.com` | - | `fenwick.co.uk` £26.00 (-35% vs RRP); `hollandandbarrett.com` £26.00 (-35% vs RRP); `selfridges.com` £26.00 (-35% vs RRP); `spacenk.com` £26.00 (-35% vs RRP) | `boots.com`, `lookfantastic.com` |
-| **Daily Damage Defence Protective Priming Mist 200ml** | ✅ £32.00 | **6/9** (67%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | **`lookfantastic.com`**, **`spacenk.com`** | At RRP | `boots.com`, `hollandandbarrett.com`, `selfridges.com` |
-| **Density Thickening Conditioner 170ml** | ✅ £32.00 | **6/9** (67%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `lookfantastic.com` |
+| **Daily Damage Defence Protective Priming Mist 200ml** | ✅ £32.00 | **6/9** (67%) | `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk` | **`facethefuture.co.uk`**, **`lookfantastic.com`**, **`spacenk.com`** | At RRP | `boots.com`, `hollandandbarrett.com`, `selfridges.com` |
 | **Philip Kingsley Density Preserving Scalp Drops** | Retail Only | **6/9** (67%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `lookfantastic.com` |
 | **Elasti-Styler 5-in-1 Treatment** | ✅ £32.00 | **6/9** (67%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `lookfantastic.com`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `hollandandbarrett.com` |
 | **Elasti-Styler Extreme Curl Cream** | ✅ £32.00 | **6/9** (67%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `lookfantastic.com`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `hollandandbarrett.com` |
@@ -92,9 +95,9 @@
 | **Moisture Balancing Combination Conditioner 200ml** | ✅ £29.00 | **6/9** (67%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` |
 | **Moisture Balancing Combination Shampoo 250ml** | ✅ £29.00 | **6/9** (67%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com` |
 | **Body Building Weightless Shampoo 75ml** | ✅ £12.50 | **5/9** (56%) | `cultbeauty.co.uk`, `escentual.com`, `selfridges.com` | **`facethefuture.co.uk`**, **`fenwick.co.uk`** | `fenwick.co.uk` £9.50 (-24% vs RRP) | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com`, `spacenk.com` |
+| **Density Thickening Conditioner 170ml** | ✅ £32.00 | **5/9** (56%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `lookfantastic.com`, `selfridges.com` |
 | **Philip Kingsley Finishing Touch Frizz Fighting Gloss 50ml** | Retail Only | **5/9** (56%) | `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com` | **`fenwick.co.uk`** | At RRP | `boots.com`, `escentual.com`, `facethefuture.co.uk`, `spacenk.com` |
 | **Moisture Extreme Enriching Conditioner 200ml** | ✅ £29.00 | **5/9** (56%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | **`hollandandbarrett.com`** | At RRP | `boots.com`, `lookfantastic.com`, `selfridges.com`, `spacenk.com` |
-| **Body Building Discovery Collection Worth £44** | ✅ £30.00 | **4/9** (44%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com`, `spacenk.com` |
 | **Philip Kingsley Bond Builder Restructuring Treatment** | Retail Only | **4/9** (44%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `hollandandbarrett.com`, `selfridges.com`, `spacenk.com` |
 | **Density Thickening Protein Spray 120ml** | ✅ £42.00 | **4/9** (44%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com`, `spacenk.com` |
 | **Density Hair Thickening Shampoo 500ml** | ✅ £58.00 | **4/9** (44%) | `escentual.com`, `fenwick.co.uk`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` |
@@ -107,6 +110,7 @@
 | **No Scent No Colour Gentle Conditioner 200ml** | ✅ £13.50 | **4/9** (44%) | `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk` | - | At RRP | `boots.com`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com`, `spacenk.com` |
 | **Re-Moisturizing Smoothing Conditioner 200ml** | ✅ £29.00 | **4/9** (44%) | `escentual.com`, `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com`, `spacenk.com` |
 | **Body Building Weightless Conditioner 75ml** | ✅ £13.50 | **3/9** (33%) | `escentual.com`, `selfridges.com` | **`facethefuture.co.uk`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
+| **Body Building Discovery Collection Worth £44** | ✅ £30.00 | **3/9** (33%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk` | - | At RRP | `boots.com`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com` (+1 more) |
 | **Body Building Weightless Shampoo 500ml** | ✅ £46.00 | **3/9** (33%) | `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
 | **Density Thickening Conditioner 500ml** | ✅ £62.00 | **3/9** (33%) | `escentual.com`, `fenwick.co.uk`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
 | **Density Discovery Collection Worth £58** | ✅ £47.24 | **3/9** (33%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk` | - | At RRP | `boots.com`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com` (+1 more) |
@@ -118,10 +122,9 @@
 | **Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 250ml** | ✅ £32.00 | **3/9** (33%) | `facethefuture.co.uk`, `selfridges.com`, `spacenk.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com` (+1 more) |
 | **Philip Kingsley Flaky Itchy Scalp Shampoo 250ml** | Retail Only | **3/9** (33%) | `facethefuture.co.uk`, `hollandandbarrett.com`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `lookfantastic.com` (+1 more) |
 | **Maximizer Root Boosting Spray 250ml** | ✅ £21.00 | **3/9** (33%) | `facethefuture.co.uk`, `fenwick.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
-| **Moisture Balancing Combination Conditioner 500ml** | ✅ £52.00 | **3/9** (33%) | `fenwick.co.uk`, `selfridges.com` | **`facethefuture.co.uk`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
 | **Moisture Balancing Combination Conditioner 75ml** | ✅ £13.50 | **3/9** (33%) | `escentual.com`, `facethefuture.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
 | **Moisture Balancing Combination Shampoo 75ml** | ✅ £12.50 | **3/9** (33%) | `escentual.com`, `facethefuture.co.uk`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+1 more) |
-| **Moisture Extreme Enriching Shampoo 250ml** | ✅ £29.00 | **3/9** (33%) | `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `lookfantastic.com`, `selfridges.com` (+1 more) |
+| **Moisture Extreme Enriching Shampoo 250ml** | ✅ £29.00 | **3/9** (33%) | `facethefuture.co.uk`, `fenwick.co.uk` | **`hollandandbarrett.com`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `lookfantastic.com`, `selfridges.com` (+1 more) |
 | **No Scent No Colour Gentle Shampoo 250ml** | ✅ £12.50 | **3/9** (33%) | `escentual.com`, `facethefuture.co.uk` | **`fenwick.co.uk`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `hollandandbarrett.com`, `lookfantastic.com`, `selfridges.com` (+1 more) |
 | **Body Building Weightless Conditioner 1000ml** | ✅ £80.00 | **2/9** (22%) | `escentual.com`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
 | **Philip Kingsley Body & Volume Jet Set (worth £48)** | Retail Only | **2/9** (22%) | `facethefuture.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
@@ -142,6 +145,7 @@
 | **Philip Kingsley Hair Goal: No More Frizz Gift Set (Worth £37.50)** | Retail Only | **2/9** (22%) | - | **`facethefuture.co.uk`**, **`fenwick.co.uk`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com` (+2 more) |
 | **Maximizer Plumping Cream 75ml** | Retail Only | **2/9** (22%) | `fenwick.co.uk` | **`lookfantastic.com`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `hollandandbarrett.com` (+2 more) |
 | **Maximizer Strand Plumping Cream 75ml** | ✅ £22.50 | **2/9** (22%) | `escentual.com`, `lookfantastic.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
+| **Moisture Balancing Combination Conditioner 500ml** | ✅ £52.00 | **2/9** (22%) | `fenwick.co.uk` | **`facethefuture.co.uk`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com` (+2 more) |
 | **Moisture Extreme Enriching Shampoo 75ml** | ✅ £12.50 | **2/9** (22%) | `escentual.com`, `facethefuture.co.uk` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+2 more) |
 | **No Scent No Colour Gentle Conditioner 1000ml** | ✅ £29.00 | **2/9** (22%) | `escentual.com` | **`fenwick.co.uk`** | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+2 more) |
 | **Philip Kingsley Overnight Scalp Barrier Serum** | Retail Only | **2/9** (22%) | `escentual.com`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
@@ -149,7 +153,6 @@
 | **Pure Blonde/Silver Brightening Daily Conditioner 200ml** | ✅ £29.00 | **2/9** (22%) | `escentual.com`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
 | **Pure Blonde/Silver Brightening Daily Shampoo 250ml** | ✅ £29.00 | **2/9** (22%) | `escentual.com`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
 | **Re-Moisturizing Smoothing Conditioner 75ml** | ✅ £13.50 | **2/9** (22%) | `facethefuture.co.uk` | **`fenwick.co.uk`** | `fenwick.co.uk` £10.50 (-22% vs RRP) | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `hollandandbarrett.com`, `lookfantastic.com` (+2 more) |
-| **Re-Moisturizing Smoothing Shampoo 250ml** | ✅ £29.00 | **2/9** (22%) | `escentual.com`, `selfridges.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
 | **Re-Moisturizing Smoothing Shampoo 75ml** | ✅ £12.50 | **2/9** (22%) | `escentual.com`, `facethefuture.co.uk` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `fenwick.co.uk`, `hollandandbarrett.com`, `lookfantastic.com` (+2 more) |
 | **Philip Kingsley Smooth & Shiny Jet Set (worth £48)** | Retail Only | **2/9** (22%) | `facethefuture.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `fenwick.co.uk`, `hollandandbarrett.com` (+2 more) |
 | **VENTED PADDLE BRUSH** | Retail Only | **2/9** (22%) | `fenwick.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `cultbeauty.co.uk`, `escentual.com`, `facethefuture.co.uk`, `hollandandbarrett.com` (+2 more) |
@@ -160,118 +163,127 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Philip Kingsley Body Building Weightless Conditioner 75ml | 75ml | £10.13 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Bond Builder Restructuring Treatment 150ml | 150ml | £32.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Density Amino Acid Protein Booster Supplement | Standard | £25.50 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Density Preserving Scalp Drops 85ml | 85ml | £55.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Elasti-Styler 5-in-1 Treatment 100ml | 100ml | £32.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Elasti-Styler Extreme Curl Cream 150ml | 150ml | £32.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Elasticizer (1000ml) (Worth £200) | 1000ml | £82.50 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Elasticizer Booster Restoring Conditioner 150ml | 150ml | £32.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Elasticizer Deep-Conditioning Treatment Eco Refill Pouch 1000ml | 1000ml | £76.50 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Elasticizer Effects Discovery Collection (Worth £43.50) | Standard | £30.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Flaky Itchy Scalp Mask 2 x 20mls | Standard | £22.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Flaky/Itchy Scalp 8-Day Kit (Worth £44) | Standard | £36.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Flaky/Itchy Scalp Conditioner 75ml | 75ml | £11.63 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 250ml | 250ml | £32.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Hair Mail - Little Luxuries Stocking Filler (Worth £26) | Standard | £10.50 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Hair Mail - The Icons (Worth £67) | Standard | £40.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Moisture Balancing Combination Conditioner 75ml | 75ml | £13.50 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Moisture Balancing Combination Shampoo 75ml | 75ml | £9.38 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Moisture Extreme Enriching Conditioner 75ml | 75ml | £10.13 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Moisture Extreme Shampoo (250ml) | 250ml | £29.00 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Moisture Extreme Shampoo 75ml | 75ml | £12.50 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley No Scent No Colour Gentle Shampoo 250ml | 250ml | £21.75 | 2026-12-19T05:21:54+00:00 |
-| `cultbeauty.co.uk` | Philip Kingsley Pure Blonde/Silver Brightening Daily Shampoo 8.45 fl. oz. | Standard | £29.00 | 2026-12-19T05:21:54+00:00 |
-| `escentual.com` | Philip Kingsley Moisture Extreme Enriching Conditioner | 75ml | £13.50 | 2026-12-19T05:22:09+00:00 |
-| `escentual.com` | Philip Kingsley Moisture Extreme Enriching Shampoo | 250ml | £29.00 | 2026-12-19T05:22:09+00:00 |
-| `facethefuture.co.uk` | Philip Kingsley Nourish & Volume Jet Set (worth £48) | Standard | £20.00 | 2026-12-19T05:22:22+00:00 |
-| `facethefuture.co.uk` | Philip Kingsley Pure Blonde/Silver Shampoo | Standard | £26.00 | 2026-12-19T05:22:22+00:00 |
-| `hollandandbarrett.com` | 16+ SuperSelf SuperSelf Organic Matcha Green Tea Powder Ceremonial Grade 120g | 120g | £11.74 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Adday Adday Chocolate & Mint Bar 7 x 55 g | 55 g | £9.34 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Adday Adday Chocolate & Sea Salt Bar 7 x 55 g 45% Off | 55 g | £9.34 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Adday Adday Complete+ Shake Strawberry 1.28 Kg 45% Off | Standard | £30.24 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Heath & Heather Heath & Heather Organic Slim Tea 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Huel Huel Black Edition 100% Nutritionally Complete Meal Chocolate x 6 500ml | 500ml | £18.24 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Huel Huel Black Edition Nutritionally Complete Food Variety Pack (Chocolate, Vanilla, Iced Latte & Strawberry Banana) 8x 500ml | 500ml | £24.32 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Spacegoods Spacegoods Rainbow Dust Chocolate Superfood Powder 240g | 240g | £21.45 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Spacegoods Spacegoods Rainbow Dust Coffee Caramel Superfood Powder 240g | 240g | £21.45 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Classic Choco Drink 6x500ml | 500ml | £16.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Cold Brew Coffee Drink 6x500ml | 500ml | £16.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Fresh Berry Drink 6x500ml | 500ml | £16.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Happy Banana Drink 6x500ml | 500ml | £16.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Smooth Vanilla Drink 6x500ml | 500ml | £16.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.53 Luna Daily The Everywhere Wash Fragrance Free 400ml | 400ml | £19.00 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.7 Oliva Pure Olive Oil Soap 125g Buy 1 Get 1 Half Price | 125g | £2.99 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.71 Faith in Nature Faith In Nature Soap Bar Tea Tree 100g | 100g | £3.49 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.72 Dr Organic Tea Tree Body Wash 250ml 25% Off | 250ml | £4.86 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.74 Faith in Nature Faith In Nature Soap Bar Coconut 100g 25% Off | 100g | £2.61 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.78 Faith in Nature Faith In Nature Body Wash Lavender & Geranium 400ml 25% Off | 400ml | £5.24 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.8 Faith in Nature Faith In Nature Soap Bar Aloe Vera 100g 25% Off | 100g | £2.61 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | 4.81 Wild Coconut & Vanilla Body Wash Refill 300ml 20% Off | 300ml | £4.40 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Adday Adday Complete+ Hydration Mango & Ginger 14 x 3 g | 3 g | £7.69 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 100+ 250g | 250g | £11.90 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 40+ 250g | 250g | £8.05 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 40+ 500g | 500g | £14.00 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 550+ 250g | 250g | £19.60 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 70+ 250g | 250g | £9.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 70+ 500g | 500g | £17.85 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Monofloral Manuka Honey MGO 200+ 350g | 350g | £16.10 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Egmont Honey Egmont Honey Monofloral Manuka Honey MGO 400+ 250g | 250g | £17.50 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Black Pepper & Turmeric - 80g | 80g | £3.50 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Cayenne & Paprika - 80g | 80g | £3.47 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Hint of Pepper - 80g | 80g | £2.99 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Mushroom & Herbs - 80g | 80g | £3.47 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Wild Garlic - 80g | 80g | £3.47 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (Fine & Dry) No Need To Grind - Organic Approved - 200g | 200g | £4.00 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (Fine & Dry) No Need To Grind - Organic Approved - 400g | 400g | £5.00 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (ULTRA Fine & Dry) No Need To Grind - Organic Approved - 200g | 200g | £4.00 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (ULTRA Fine & Dry) No Need To Grind - Organic Approved - 400g | 400g | £5.00 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Green Origins Green Origins Freeze Dried Blueberry Powder 100 g | 100 g | £11.89 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Green Origins Green Origins Freeze Dried Cranberry Powder 100 g | 100 g | £11.89 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic After Dinner Super Seeds 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Apple & Cinnamon 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Dandelion, Burdock & Hawthorn 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Echinacea & Cranberry 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Morning Time 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Oriental Chai & Liquorice 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Rosehip 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Turmeric Root Brew 20 Tea Bags | Standard | £2.28 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Cranberry & Blueberry Mix 420g | 420g | £5.94 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett High Fibre Boost Seed Mix 500g | 500g | £3.50 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Nut Mix 850g | 850g | £11.54 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Pecan Halves 400g | 400g | £8.74 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Pumpkin Seeds 1kg | Standard | £5.75 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Soft Lerida Figs 700g | 700g | £8.04 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Huel Huel Lite Nutritionally Complete Meal Variety Pack 6x 500ml | 500ml | £16.80 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Huel Huel Nutritionally Complete Food Variety Pack (Chocolate, Banana, Vanilla & Strawberries & Cream) 8x 500ml | 500ml | £22.40 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Ideal Health Ideal Health Energitee 10 Tea Bags | Standard | £1.74 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Linwoods Linwoods Milled Organic Flaxseed 425g | 425g | £4.94 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Rosten Rosten KETO Seed Snack Garlic & Chilli 70g | 70g | £1.87 | 2026-12-19T05:22:50+00:00 |
-| `hollandandbarrett.com` | Rosten Rosten Keto High Protein Seed Snack Rosemary 70g | 70g | £1.87 | 2026-12-19T05:22:50+00:00 |
-| `lookfantastic.com` | Moisture Extreme Shampoo 250ml & Conditioner 200ml Duo (Worth £54.00) | 250ml | £36.40 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Body Building Shampoo 250ml and Conditioner 200ml Duo (Worth £54.00) | 250ml | £36.40 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Body Building Shampoo 250ml and Moisture Balancing Conditioner 200ml Duo | 250ml | £52.00 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Bond Builder Restructuring Treatment 40ml | 40ml | £9.24 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Density Preserving Scalp Drops 85ml | 85ml | £38.50 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Density Regime: Thicken & Preserve Trio | Standard | £59.85 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Elasticizer Deep-Conditioning Treatment Eco Refill Pouch 1000ml | 1000ml | £71.40 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Flaky Itchy Shampoo and Conditioner 1000ml Duo | 1000ml | £165.00 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Flaky/Itchy Scalp Shampoo 250ml and Conditioner 200ml Duo (Worth £60.00) | 250ml | £40.60 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Pure Colour Shampoo 250ml & Conditioner 200ml Duo (Worth £62.00) | 250ml | £58.00 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Rose & Lychee Moisture Balancing Conditioner 500ml (Worth £52) | 500ml | £36.40 | 2026-12-19T05:23:08+00:00 |
-| `lookfantastic.com` | Philip Kingsley Swimcap Water-Resistant Mask 100ml | 100ml | £18.20 | 2026-12-19T05:23:08+00:00 |
-| `philipkingsley.co.uk` | Density Amino Acid Protein Booster Supplement | Standard | - | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | Density Hair Thickening Shampoo Refill 1000ml | 1000ml | £78.00 | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | Density Preserving Scalp Foam 120ml | 120ml | £26.10 | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | Frizz-Fighting Gloss Smoothing Serum | Standard | £26.00 | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | Maximizer Root Boosting Spray 125ml | 125ml | £21.00 | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | Maximizer Root Boosting Spray 200ml | 200ml | £22.40 | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | No Scent No Colour Gentle Conditioner 1000ml | 1000ml | £29.00 | 2026-12-19T05:21:12+00:00 |
-| `philipkingsley.co.uk` | No Scent No Colour Gentle Conditioner 200ml | 200ml | £13.50 | 2026-12-19T05:21:12+00:00 |
-| `selfridges.com` | Daily Damage Defence Leave-In Conditioner 250ml | 250ml | £32.00 | 2026-12-19T05:23:28+00:00 |
-| `selfridges.com` | Flaky Itchy Scalp Toner 250ml | 250ml | £26.00 | 2026-12-19T05:23:28+00:00 |
-| `selfridges.com` | Flaky/Itchy Scalp Hydrating conditioner 200ml | 200ml | £31.00 | 2026-12-19T05:23:28+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Body Building Weightless Conditioner 75ml | 75ml | £10.13 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Bond Builder Restructuring Treatment 150ml | 150ml | £32.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Density Amino Acid Protein Booster Supplement | Standard | £25.50 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Density Preserving Scalp Drops 85ml | 85ml | £55.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Elasti-Styler 5-in-1 Treatment 100ml | 100ml | £32.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Elasti-Styler Extreme Curl Cream 150ml | 150ml | £32.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Elasticizer (1000ml) (Worth £200) | 1000ml | £82.50 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Elasticizer Booster Restoring Conditioner 150ml | 150ml | £32.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Elasticizer Deep-Conditioning Treatment Eco Refill Pouch 1000ml | 1000ml | £76.50 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Elasticizer Effects Discovery Collection (Worth £43.50) | Standard | £30.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Flaky Itchy Scalp Mask 2 x 20mls | Standard | £22.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Flaky/Itchy Scalp 8-Day Kit (Worth £44) | Standard | £36.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Flaky/Itchy Scalp Conditioner 75ml | 75ml | £11.63 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Flaky/Itchy Scalp Hydrating Curl Anti-Dandruff Shampoo 250ml | 250ml | £32.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Hair Mail - Little Luxuries Stocking Filler (Worth £26) | Standard | £10.50 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Hair Mail - The Icons (Worth £67) | Standard | £40.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Moisture Balancing Combination Conditioner 75ml | 75ml | £13.50 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Moisture Balancing Combination Shampoo 75ml | 75ml | £9.38 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Moisture Extreme Enriching Conditioner 75ml | 75ml | £10.13 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Moisture Extreme Shampoo (250ml) | 250ml | £29.00 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Moisture Extreme Shampoo 75ml | 75ml | £12.50 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley No Scent No Colour Gentle Shampoo 250ml | 250ml | £21.75 | 2026-12-20T23:37:40+00:00 |
+| `cultbeauty.co.uk` | Philip Kingsley Pure Blonde/Silver Brightening Daily Shampoo 8.45 fl. oz. | Standard | £29.00 | 2026-12-20T23:37:40+00:00 |
+| `escentual.com` | Philip Kingsley Moisture Extreme Enriching Conditioner | 75ml | £13.50 | 2026-12-20T23:37:53+00:00 |
+| `escentual.com` | Philip Kingsley Moisture Extreme Enriching Shampoo | 250ml | £29.00 | 2026-12-20T23:37:53+00:00 |
+| `escentual.com` | Philip Kingsley Re-Moisturizing Smoothing Shampoo | 250ml | £29.00 | 2026-12-20T23:37:53+00:00 |
+| `facethefuture.co.uk` | Philip Kingsley Nourish & Volume Jet Set (worth £48) | Standard | £20.00 | 2026-12-20T23:38:04+00:00 |
+| `facethefuture.co.uk` | Philip Kingsley Pure Blonde/Silver Shampoo | Standard | £26.00 | 2026-12-20T23:38:04+00:00 |
+| `hollandandbarrett.com` | 16+ SuperSelf SuperSelf Organic Matcha Green Tea Powder Ceremonial Grade 120g | 120g | £11.74 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 16+ TRIP TRIP CBD Mixed Pack Elderflower Mint, Peach Ginger, Raspberry Orange 12x250ml | 250ml | £15.30 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Adday Adday Chocolate & Mint Bar 7 x 55 g | 55 g | £9.34 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Adday Adday Chocolate & Sea Salt Bar 7 x 55 g 45% Off | 55 g | £9.34 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Adday Adday Complete+ Shake Strawberry 1.28 Kg 45% Off | Standard | £30.24 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Heath & Heather Heath & Heather Organic Slim Tea 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Huel Huel Black Edition 100% Nutritionally Complete Meal Chocolate x 6 500ml | 500ml | £18.24 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Huel Huel Black Edition Nutritionally Complete Food Variety Pack (Chocolate, Vanilla, Iced Latte & Strawberry Banana) 8x 500ml | 500ml | £24.32 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Spacegoods Spacegoods Rainbow Dust Chocolate Superfood Powder 240g | 240g | £21.45 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Spacegoods Spacegoods Rainbow Dust Coffee Caramel Superfood Powder 240g | 240g | £21.45 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Classic Choco Drink 6x500ml | 500ml | £16.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Cold Brew Coffee Drink 6x500ml | 500ml | £16.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Fresh Berry Drink 6x500ml | 500ml | £16.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Happy Banana Drink 6x500ml | 500ml | £16.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 18+ Yfood Yfood Ready to Drink Complete Meal Smooth Vanilla Drink 6x500ml | 500ml | £16.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.53 Luna Daily The Everywhere Wash Fragrance Free 400ml | 400ml | £19.00 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.7 Oliva Pure Olive Oil Soap 125g Buy 1 Get 1 Half Price | 125g | £2.99 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.71 Faith in Nature Faith In Nature Soap Bar Tea Tree 100g | 100g | £3.49 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.72 Dr Organic Tea Tree Body Wash 250ml 25% Off | 250ml | £4.86 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.74 Faith in Nature Faith In Nature Soap Bar Coconut 100g 25% Off | 100g | £2.61 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.78 Faith in Nature Faith In Nature Body Wash Lavender & Geranium 400ml 25% Off | 400ml | £5.24 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.8 Faith in Nature Faith In Nature Soap Bar Aloe Vera 100g 25% Off | 100g | £2.61 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | 4.81 Wild Coconut & Vanilla Body Wash Refill 300ml 20% Off | 300ml | £4.40 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Adday Adday Complete+ Hydration Mango & Ginger 14 x 3 g | 3 g | £7.69 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 100+ 250g | 250g | £11.90 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 40+ 250g | 250g | £8.05 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 40+ 500g | 500g | £14.00 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 550+ 250g | 250g | £19.60 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 70+ 250g | 250g | £9.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Manuka Honey MGO 70+ 500g | 500g | £17.85 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Monofloral Manuka Honey MGO 200+ 350g | 350g | £16.10 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Egmont Honey Egmont Honey Monofloral Manuka Honey MGO 400+ 250g | 250g | £17.50 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Black Pepper & Turmeric - 80g | 80g | £3.50 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Cayenne & Paprika - 80g | 80g | £3.47 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Hint of Pepper - 80g | 80g | £2.99 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Mushroom & Herbs - 80g | 80g | £3.47 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Aura Sea Salt - Organic Vitamin D Celtic Salt - Wild Garlic - 80g | 80g | £3.47 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (Fine & Dry) No Need To Grind - Organic Approved - 200g | 200g | £4.00 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (Fine & Dry) No Need To Grind - Organic Approved - 400g | 400g | £5.00 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (ULTRA Fine & Dry) No Need To Grind - Organic Approved - 200g | 200g | £4.00 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Feel Complete Feel Complete Celtic Sea Salt (ULTRA Fine & Dry) No Need To Grind - Organic Approved - 400g | 400g | £5.00 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Fix8 Fix8 Kombucha Sicilian Citrus 4x 250ml | 250ml | £4.87 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Fix8 Fix8 Kombucha Turmeric & Ginger 4 x 250 ml | 250 ml | £4.87 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Green Origins Green Origins Freeze Dried Blueberry Powder 100 g | 100 g | £11.89 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Green Origins Green Origins Freeze Dried Cranberry Powder 100 g | 100 g | £11.89 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic After Dinner Super Seeds 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Apple & Cinnamon 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Dandelion, Burdock & Hawthorn 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Echinacea & Cranberry 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Morning Time 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Oriental Chai & Liquorice 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Rosehip 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Heath & Heather Heath & Heather Organic Turmeric Root Brew 20 Tea Bags | Standard | £2.28 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Cranberry & Blueberry Mix 420g | 420g | £5.94 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett High Fibre Boost Seed Mix 500g | 500g | £3.50 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Nut Mix 850g | 850g | £11.54 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Pecan Halves 400g | 400g | £8.74 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Pumpkin Seeds 1kg | Standard | £5.75 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Holland & Barrett Holland & Barrett Soft Lerida Figs 700g | 700g | £8.04 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Huel Huel Lite Nutritionally Complete Meal Variety Pack 6x 500ml | 500ml | £16.80 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Huel Huel Nutritionally Complete Food Variety Pack (Chocolate, Banana, Vanilla & Strawberries & Cream) 8x 500ml | 500ml | £22.40 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Ideal Health Ideal Health Energitee 10 Tea Bags | Standard | £1.74 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Linwoods Linwoods Milled Organic Flaxseed 425g | 425g | £4.94 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Pukka Pukka Digest Organic Three Mint Tea 40 Sachets | 40 Sachets | £5.62 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Pukka Pukka Orchard Warmer Wild Apple & Cinnamon Tea 20 Sachets | 20 Sachets | £3.74 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Rosten Rosten KETO Seed Snack Garlic & Chilli 70g | 70g | £1.87 | 2026-12-20T23:38:34+00:00 |
+| `hollandandbarrett.com` | Rosten Rosten Keto High Protein Seed Snack Rosemary 70g | 70g | £1.87 | 2026-12-20T23:38:34+00:00 |
+| `lookfantastic.com` | Moisture Extreme Shampoo 250ml & Conditioner 200ml Duo (Worth £54.00) | 250ml | £36.40 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Body Building Shampoo 250ml and Conditioner 200ml Duo (Worth £54.00) | 250ml | £36.40 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Body Building Shampoo 250ml and Moisture Balancing Conditioner 200ml Duo | 250ml | £52.00 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Bond Builder Restructuring Treatment 40ml | 40ml | £9.24 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Density Preserving Scalp Drops 85ml | 85ml | £38.50 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Density Regime: Thicken & Preserve Trio | Standard | £59.85 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Elasticizer Deep-Conditioning Treatment Eco Refill Pouch 1000ml | 1000ml | £71.40 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Flaky Itchy Shampoo and Conditioner 1000ml Duo | 1000ml | £165.00 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Flaky/Itchy Scalp Shampoo 250ml and Conditioner 200ml Duo (Worth £60.00) | 250ml | £40.60 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Pure Colour Shampoo 250ml & Conditioner 200ml Duo (Worth £62.00) | 250ml | £58.00 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Rose & Lychee Moisture Balancing Conditioner 500ml (Worth £52) | 500ml | £36.40 | 2026-12-20T23:38:53+00:00 |
+| `lookfantastic.com` | Philip Kingsley Swimcap Water-Resistant Mask 100ml | 100ml | £18.20 | 2026-12-20T23:38:53+00:00 |
+| `philipkingsley.co.uk` | Density Amino Acid Protein Booster Supplement | Standard | - | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | Density Hair Thickening Shampoo Refill 1000ml | 1000ml | £78.00 | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | Density Preserving Scalp Foam 120ml | 120ml | £26.10 | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | Frizz-Fighting Gloss Smoothing Serum | Standard | £26.00 | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | Maximizer Root Boosting Spray 125ml | 125ml | £21.00 | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | Maximizer Root Boosting Spray 200ml | 200ml | £22.40 | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | No Scent No Colour Gentle Conditioner 1000ml | 1000ml | £29.00 | 2026-12-20T23:36:55+00:00 |
+| `philipkingsley.co.uk` | No Scent No Colour Gentle Conditioner 200ml | 200ml | £13.50 | 2026-12-20T23:36:55+00:00 |
+| `selfridges.com` | Body Building Discovery Collection Worth £44 | Standard | £30.00 | 2026-12-20T23:39:14+00:00 |
+| `selfridges.com` | Daily Damage Defence Leave-In Conditioner 250ml | 250ml | £32.00 | 2026-12-20T23:39:14+00:00 |
+| `selfridges.com` | Density Thickening Conditioner 170ml | 170ml | £32.00 | 2026-12-20T23:39:14+00:00 |
+| `selfridges.com` | Flaky Itchy Scalp Toner 250ml | 250ml | £26.00 | 2026-12-20T23:39:14+00:00 |
+| `selfridges.com` | Flaky/Itchy Scalp Hydrating conditioner 200ml | 200ml | £31.00 | 2026-12-20T23:39:14+00:00 |
+| `selfridges.com` | Moisture Balancing Conditioner 500ml | 500ml | £52.00 | 2026-12-20T23:39:14+00:00 |
 
 ---
 
@@ -281,11 +293,11 @@
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Magento | 0 | 0 | **0** | https://www.boots.com/philip-kingsley |
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | Magento | 32 | 32 | **0** | https://www.cultbeauty.co.uk/c/brands/philip-kingsley/ |
-| `escentual.com` | Tier 1 (Major UK Retailer) | Shopify | 79 | 78 | **1** | https://escentual.com/collections/philip-kingsley |
-| `facethefuture.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 86 | 68 | **18** | https://row.facethefuture.store/collections/philip-kingsley |
+| `escentual.com` | Tier 1 (Major UK Retailer) | Shopify | 78 | 77 | **1** | https://escentual.com/collections/philip-kingsley |
+| `facethefuture.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 86 | 65 | **21** | https://row.facethefuture.store/collections/philip-kingsley |
 | `fenwick.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 78 | 54 | **24** | https://fenwick.co.uk/collections/philip-kingsley |
-| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | Magento | 226 | 224 | **2** | https://www.hollandandbarrett.com/shop/brands/philip-kingsley/ |
+| `hollandandbarrett.com` | Tier 1 (Major UK Retailer) | Magento | 222 | 219 | **3** | https://www.hollandandbarrett.com/shop/brands/philip-kingsley/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | Magento | 29 | 26 | **3** | https://www.lookfantastic.com/c/brands/philip-kingsley/ |
 | `philipkingsley.co.uk` | Official Brand DTC (Master Catalog) | Magento | 139 | 138 | **1** | https://www.philipkingsley.co.uk/product-type/shop-all-haircare-products.html?product_list_limit=all |
-| `selfridges.com` | Tier 1 (Major UK Retailer) | Magento | 43 | 43 | **0** | https://www.selfridges.com/GB/en/cat/philip-kingsley/ |
+| `selfridges.com` | Tier 1 (Major UK Retailer) | Magento | 40 | 40 | **0** | https://www.selfridges.com/GB/en/cat/philip-kingsley/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | Salesforce Commerce Cloud | 25 | 23 | **2** | https://www.spacenk.com/uk/brands/p/philip-kingsley |
