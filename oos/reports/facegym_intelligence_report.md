@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: FACEGYM
 
-- **Generated:** 2026-12-18 20:35 UTC
+- **Generated:** 2026-12-20 14:44 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 73 (71 In Stock | **2 OOS**)
 - **Retailer Out-of-Stock Alerts:** **2** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,8 +12,8 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | FaceGym Signature Skin Mini Kit (Worth £82.00) | Standard | £55.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **55d 5h (since 2026-10-24 15:04 UTC)** |
-| `lookfantastic.com` | FaceGym Youth Reformer Firming Vitamin C and Nootropic Oil-in-Serum 30ml | 30ml | £73.60 (Discounted -20% (was £92.00)) | - | **Retail Exclusive OOS** | _None_ | **32d 23h (since 2026-11-15 21:16 UTC)** |
+| `cultbeauty.co.uk` | FaceGym Signature Skin Mini Kit (Worth £82.00) | Standard | £55.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `lookfantastic.com` | FaceGym Youth Reformer Firming Vitamin C and Nootropic Oil-in-Serum 30ml | 30ml | £73.60 (Discounted -20% (was £92.00)) | - | **Retail Exclusive OOS** | _None_ | **34d 17h (since 2026-11-15 21:16 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -50,8 +50,8 @@ _100% of active products on the official Brand DTC storefront are currently In S
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £460.00 | 2026-12-18T20:34:58+00:00 |
-| `lookfantastic.com` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £345.00 | 2026-12-18T20:35:14+00:00 |
+| `cultbeauty.co.uk` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £460.00 | 2026-12-20T14:43:31+00:00 |
+| `lookfantastic.com` | FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask | Standard | £345.00 | 2026-12-20T14:43:47+00:00 |
 
 ---
 

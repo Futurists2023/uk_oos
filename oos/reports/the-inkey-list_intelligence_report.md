@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: The INKEY List
 
-- **Generated:** 2026-12-18 15:10 UTC
+- **Generated:** 2026-12-20 14:37 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
 - **Total Tracked Variants:** 227 (212 In Stock | **15 OOS**)
 - **Retailer Out-of-Stock Alerts:** **4** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,10 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | Clearer Skin Starts Here Set | Standard | £20.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **13d 15h (since 2026-12-04 23:25 UTC)** |
-| `spacenk.com` | PHA Toner | Standard | £14.00 (Full Price) | £14.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `lookfantastic.com` | **27d 2h (since 2026-11-21 12:48 UTC)** |
-| `spacenk.com` | Retinol Serum | Standard | £9.80 (Discounted -30% (was £14.00)) | - | **Retail Exclusive OOS** | _None_ | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | You Need to Build Barriers | Standard | £30.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **29d 21h (since 2026-11-18 17:28 UTC)** |
+| `spacenk.com` | Clearer Skin Starts Here Set | Standard | £20.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **15d 15h (since 2026-12-04 23:25 UTC)** |
+| `spacenk.com` | PHA Toner | Standard | £14.00 (Full Price) | £14.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `lookfantastic.com` | **29d 1h (since 2026-11-21 12:48 UTC)** |
+| `spacenk.com` | Retinol Serum | Standard | £9.80 (Discounted -30% (was £14.00)) | - | **Retail Exclusive OOS** | _None_ | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | You Need to Build Barriers | Standard | £30.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **31d 21h (since 2026-11-18 17:28 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -75,51 +75,51 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | The INKEY List 360 Skin Clearing Serum 30ml | 30ml | £12.00 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Beta Hydroxy Acid Serum 30ml | 30ml | £10.00 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Bio-active Ceramide Neck Stick 20g | 20g | £28.00 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Retinol Eye Cream 15ml | 15ml | £9.75 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Supersize Hyaluronic Acid Serum 100ml | 100ml | £28.00 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Tranexamic Acid Serum 30ml | 30ml | £12.75 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Tripeptide Plumping Lip Balm - Clear | Standard | £11.00 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The INKEY List Vitamin B, C and E Moisturizer 50ml | 50ml | £12.00 | 2026-12-18T15:09:23+00:00 |
-| `cultbeauty.co.uk` | The Inkey List Glycerin Gentle Purifying Cleanser 180ml | 180ml | £14.00 | 2026-12-18T15:09:23+00:00 |
-| `lookfantastic.com` | Discover | Standard | - | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List 360 Skin Clearing Serum 30ml | 30ml | £16.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Beta Hydroxy Acid Serum 30ml | 30ml | £12.99 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Fulvic Acid Cleanser 150ml | 150ml | £12.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Glycolic Acid Toner 100ml | 100ml | £14.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Oat Makeup Removing Cleansing Balm 50ml | 50ml | £8.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List PHA Exfoliating and Hydrating Body Water Cream 150ml | 150ml | £13.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Polyglutamic Acid Serum 30ml | 30ml | £11.25 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Retinol Eye Cream 15ml | 15ml | £9.75 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Salicylic Acid Cleanser 60ml | 60ml | £8.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Supersize Hyaluronic Acid Serum 100ml (Worth £26.63) | 100ml | £28.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Tripeptide Plumping Lip Balm - Clear | Standard | £11.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The INKEY List Vitamin B, C and E Moisturizer 50ml | 50ml | £12.00 | 2026-12-18T15:09:42+00:00 |
-| `lookfantastic.com` | The Inkey List Glycerin Gentle Purifying Cleanser 180ml | 180ml | £14.00 | 2026-12-18T15:09:42+00:00 |
-| `spacenk.com` | Collagen Peptide Serum | Standard | £10.50 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | Glow Hard Or Go Home | Standard | £32.50 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | Hyaluronic Acid Cleanser | Standard | £8.40 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | Hyaluronic Acid Serum | Standard | £21.00 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | It's Giving Hydration | Standard | £10.00 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | Milk Cleanser | Standard | £15.00 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | Oat Balm Cleanser | Standard | £15.00 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | Renewed Skin Starts Here Set | Standard | £18.55 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | SuperSolutions 10% Urea Moisturiser | Standard | £13.30 | 2026-12-18T15:10:22+00:00 |
-| `spacenk.com` | SuperSolutions 2% Novoretin™ Blemish Clearing Moisturiser | Standard | £13.30 | 2026-12-18T15:10:22+00:00 |
-| `uk.theinkeylist.com` | Beginners Retinol Duo | Standard | £24.70 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Black Friday Bestsellers Skincare Set | Standard | £52.00 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Black Friday Breakout Skincare Set | Standard | £37.00 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Black Friday Glow Skincare Set | Standard | £37.00 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Black Friday Stronger Skin Set | Standard | £49.00 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Black Friday Winter Skin Barrier Repair Set | Standard | £41.00 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Caffeine + Retinol Eye Cream Duo | Standard | £23.75 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Hydrating Cleanser & Oil-Free Moisturiser Duo | Standard | £27.55 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Hyperpigmentation & Scar Routine | Standard | £48.45 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Insiders Black Friday Mystery Bundle | Standard | £50.00 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Sensitive Blemish-Prone Skin Routine | Standard | £45.90 | 2026-12-18T15:08:42+00:00 |
-| `uk.theinkeylist.com` | Tripeptide Plumping Pink Lip Balm | Standard | £11.00 | 2026-12-18T15:08:42+00:00 |
+| `cultbeauty.co.uk` | The INKEY List 360 Skin Clearing Serum 30ml | 30ml | £12.00 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Beta Hydroxy Acid Serum 30ml | 30ml | £10.00 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Bio-active Ceramide Neck Stick 20g | 20g | £28.00 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Retinol Eye Cream 15ml | 15ml | £9.75 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Supersize Hyaluronic Acid Serum 100ml | 100ml | £28.00 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Tranexamic Acid Serum 30ml | 30ml | £12.75 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Tripeptide Plumping Lip Balm - Clear | Standard | £11.00 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The INKEY List Vitamin B, C and E Moisturizer 50ml | 50ml | £12.00 | 2026-12-20T14:36:40+00:00 |
+| `cultbeauty.co.uk` | The Inkey List Glycerin Gentle Purifying Cleanser 180ml | 180ml | £14.00 | 2026-12-20T14:36:40+00:00 |
+| `lookfantastic.com` | Discover | Standard | - | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List 360 Skin Clearing Serum 30ml | 30ml | £16.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Beta Hydroxy Acid Serum 30ml | 30ml | £12.99 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Fulvic Acid Cleanser 150ml | 150ml | £12.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Glycolic Acid Toner 100ml | 100ml | £14.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Oat Makeup Removing Cleansing Balm 50ml | 50ml | £8.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List PHA Exfoliating and Hydrating Body Water Cream 150ml | 150ml | £13.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Polyglutamic Acid Serum 30ml | 30ml | £11.25 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Retinol Eye Cream 15ml | 15ml | £9.75 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Salicylic Acid Cleanser 60ml | 60ml | £8.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Supersize Hyaluronic Acid Serum 100ml (Worth £26.63) | 100ml | £28.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Tripeptide Plumping Lip Balm - Clear | Standard | £11.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The INKEY List Vitamin B, C and E Moisturizer 50ml | 50ml | £12.00 | 2026-12-20T14:37:01+00:00 |
+| `lookfantastic.com` | The Inkey List Glycerin Gentle Purifying Cleanser 180ml | 180ml | £14.00 | 2026-12-20T14:37:01+00:00 |
+| `spacenk.com` | Collagen Peptide Serum | Standard | £10.50 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | Glow Hard Or Go Home | Standard | £32.50 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | Hyaluronic Acid Cleanser | Standard | £8.40 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | Hyaluronic Acid Serum | Standard | £21.00 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | It's Giving Hydration | Standard | £10.00 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | Milk Cleanser | Standard | £15.00 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | Oat Balm Cleanser | Standard | £15.00 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | Renewed Skin Starts Here Set | Standard | £18.55 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | SuperSolutions 10% Urea Moisturiser | Standard | £13.30 | 2026-12-20T14:37:40+00:00 |
+| `spacenk.com` | SuperSolutions 2% Novoretin™ Blemish Clearing Moisturiser | Standard | £13.30 | 2026-12-20T14:37:40+00:00 |
+| `uk.theinkeylist.com` | Beginners Retinol Duo | Standard | £24.70 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Black Friday Bestsellers Skincare Set | Standard | £52.00 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Black Friday Breakout Skincare Set | Standard | £37.00 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Black Friday Glow Skincare Set | Standard | £37.00 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Black Friday Stronger Skin Set | Standard | £49.00 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Black Friday Winter Skin Barrier Repair Set | Standard | £41.00 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Caffeine + Retinol Eye Cream Duo | Standard | £23.75 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Hydrating Cleanser & Oil-Free Moisturiser Duo | Standard | £27.55 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Hyperpigmentation & Scar Routine | Standard | £48.45 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Insiders Black Friday Mystery Bundle | Standard | £50.00 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Sensitive Blemish-Prone Skin Routine | Standard | £45.90 | 2026-12-20T14:35:59+00:00 |
+| `uk.theinkeylist.com` | Tripeptide Plumping Pink Lip Balm | Standard | £11.00 | 2026-12-20T14:35:59+00:00 |
 
 ---
 

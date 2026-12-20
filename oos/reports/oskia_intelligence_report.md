@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Oskia
 
-- **Generated:** 2026-12-18 15:12 UTC
+- **Generated:** 2026-12-20 14:40 UTC
 - **Monitored Storefronts:** 11 (1 Official DTC Master Catalog + 10 Major UK Stockists)
-- **Total Tracked Variants:** 400 (350 In Stock | **50 OOS**)
-- **Retailer Out-of-Stock Alerts:** **23** (**15 Unforced Retail Outages** vs. **8 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **34**
+- **Total Tracked Variants:** 399 (348 In Stock | **51 OOS**)
+- **Retailer Out-of-Stock Alerts:** **24** (**16 Unforced Retail Outages** vs. **8 Brand Warehouse Shortages**)
+- **Removed / Delisted Variants:** **35**
 
 ---
 
@@ -12,29 +12,30 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `alyaka.com` | Oskia Skincare Adaptive Tan Mist 100ml | 100ml | £60.00 (Below DTC RRP -33% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `cultbeauty.co.uk` | OSKIA Restoration Oil 5.5ml | 5ml | £22.00 (Below DTC RRP -33% (DTC £33.00)) | £33.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **1d 23h (since 2026-12-16 15:30 UTC)** |
-| `cultbeauty.co.uk` | Oskia Lactoferrin+ Supplement - Immunity, Microbiome, Skin Health 60 capsules | 60 capsules | £70.00 (Below DTC RRP -33% (DTC £105.00)) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **18d 6h (since 2026-11-30 08:30 UTC)** |
-| `cultbeauty.co.uk` | Oskia Micro-Exfoliating Balm Nutri-Active Brightening & Refining Exfoliant 50ml | 50ml | £60.00 (Below DTC RRP -33% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **1d 23h (since 2026-12-16 15:30 UTC)** |
-| `cultbeauty.co.uk` | Oskia Midnight Elixir EGF Serum 15ml | 15ml | £42.00 (Discounted -30% (was £60.00)) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `lookfantastic.com`, `ohmycream.co.uk` | **7d 4h (since 2026-12-11 10:25 UTC)** |
-| `cultbeauty.co.uk` | Oskia Universal Hyaluronic Acid Serum 250ml | 250ml | £45.50 (Discounted -30% (was £65.00)) | £98.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `spacenk.com` | **7d 4h (since 2026-12-11 10:25 UTC)** |
-| `facethefuture.co.uk` | OSKIA Adaptive Tan Mist -Tri-Phase Self-Tanning Water | Standard | £79.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 4 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **27d 2h (since 2026-11-21 12:50 UTC)** |
-| `facethefuture.co.uk` | OSKIA Adaptive Tan Tri-Phase Self-Tanning Drops | Standard | £98.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 4 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | OSKIA Citylife Facial Mist Anti-Pollution Beautifying Mist | Standard | £62.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 3 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `facethefuture.co.uk` | OSKIA Micro-Exfoliating Balm Nutri-Active Brightening & Refining Exfoliant | Standard | £79.00 (Below DTC RRP -12% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **46d 18h (since 2026-11-01 20:36 UTC)** |
-| `facethefuture.co.uk` | OSKIA Moon Salts Calming & Hydrating Bath Soak | Standard | £89.00 (Below DTC RRP -15% (DTC £105.00)) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **13d 15h (since 2026-12-04 23:26 UTC)** |
-| `facethefuture.co.uk` | OSKIA Nutri-Bronze Adaptive Sheer Tinted Serum | Standard | £85.00 (Below DTC RRP -13% (DTC £98.00)) | £98.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **10d 17h (since 2026-12-07 22:03 UTC)** |
-| `facethefuture.co.uk` | OSKIA Renaissance 360 Anti-Ageing & Brightening Supreme Cream | Standard | £105.00 (Below DTC RRP -12% (DTC £120.00)) | £120.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com` | **44d 14h (since 2026-11-04 00:48 UTC)** |
-| `facethefuture.co.uk` | OSKIA Renaissance Body Scrub Vitamin & Enzyme Exfoliator | Standard | £63.00 (Below DTC RRP -12% (DTC £72.00)) | £72.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | **41d 23h (since 2026-11-06 16:01 UTC)** |
-| `facethefuture.co.uk` | OSKIA Rest Day Comfort Cream Microbiome & Barrier Support | Standard | £81.00 (Below DTC RRP -17% (DTC £98.00)) | £98.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com` | **18d 6h (since 2026-11-30 08:30 UTC)** |
-| `facethefuture.co.uk` | OSKIA Restoration Oil Travel | 5.5ml | £29.00 (Below DTC RRP -12% (DTC £33.00)) | £33.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **27d 2h (since 2026-11-21 12:50 UTC)** |
-| `facethefuture.co.uk` | OSKIA Violet Water Blemish Control Facial Cleansing Gel & BHA Clarifying Treatment Tonic Duo | Standard | £100.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `bathandunwind.com` | **18d 6h (since 2026-11-30 08:30 UTC)** |
-| `facethefuture.co.uk` | OSKIA Violet Water Clearing Cleanser Blemish Control Facial Cleansing Gel | Standard | £47.00 (Below DTC RRP -13% (DTC £54.00)) | £54.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `alyaka.com`, `cultbeauty.co.uk`, `spacenk.com` | **18d 6h (since 2026-11-30 08:30 UTC)** |
-| `ohmycream.co.uk` | Renaissance 360 Anti-ageing and Brightening Supreme Cream | 40 ml | £82.00 (Below DTC RRP -32% (DTC £120.00)) | £120.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com` | **32d 18h (since 2026-11-15 21:12 UTC)** |
-| `spacenk.com` | Adaptive Tan Tri-Phase Self-Tanning Drops | Standard | £75.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 3 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | MSM Bio-Plus Supplement | Standard | - (Full Price) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Micro Exfoliating Balm | Standard | £60.00 (Below DTC RRP -33% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **55d 0h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Moon Salts Calming & Hydrating Bath Soak | Standard | £70.00 (Below DTC RRP -33% (DTC £105.00)) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **18d 6h (since 2026-11-30 08:31 UTC)** |
+| `alyaka.com` | Oskia Skincare Adaptive Tan Mist 100ml | 100ml | £60.00 (Below DTC RRP -33% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `cultbeauty.co.uk` | OSKIA Restoration Oil 5.5ml | 5ml | £22.00 (Below DTC RRP -33% (DTC £33.00)) | £33.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **3d 23h (since 2026-12-16 15:30 UTC)** |
+| `cultbeauty.co.uk` | Oskia Lactoferrin+ Supplement - Immunity, Microbiome, Skin Health 60 capsules | 60 capsules | £70.00 (Below DTC RRP -33% (DTC £105.00)) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **20d 6h (since 2026-11-30 08:30 UTC)** |
+| `cultbeauty.co.uk` | Oskia Micro-Exfoliating Balm Nutri-Active Brightening & Refining Exfoliant 50ml | 50ml | £60.00 (Below DTC RRP -33% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **3d 23h (since 2026-12-16 15:30 UTC)** |
+| `cultbeauty.co.uk` | Oskia Midnight Elixir EGF Serum 15ml | 15ml | £42.00 (Discounted -30% (was £60.00)) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `lookfantastic.com`, `ohmycream.co.uk` | **9d 4h (since 2026-12-11 10:25 UTC)** |
+| `cultbeauty.co.uk` | Oskia Renaissance 360 Anti-Ageing & Brightening Supreme Cream 40ml | 40ml | £80.00 (Below DTC RRP -33% (DTC £120.00)) | £120.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **0h (first detected 2026-12-20 14:38 UTC)** |
+| `cultbeauty.co.uk` | Oskia Universal Hyaluronic Acid Serum 250ml | 250ml | £45.50 (Discounted -30% (was £65.00)) | £98.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `facethefuture.co.uk`, `spacenk.com` | **9d 4h (since 2026-12-11 10:25 UTC)** |
+| `facethefuture.co.uk` | OSKIA Adaptive Tan Mist -Tri-Phase Self-Tanning Water | Standard | £79.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 4 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **29d 1h (since 2026-11-21 12:50 UTC)** |
+| `facethefuture.co.uk` | OSKIA Adaptive Tan Tri-Phase Self-Tanning Drops | Standard | £98.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 4 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | OSKIA Citylife Facial Mist Anti-Pollution Beautifying Mist | Standard | £62.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 3 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `facethefuture.co.uk` | OSKIA Micro-Exfoliating Balm Nutri-Active Brightening & Refining Exfoliant | Standard | £79.00 (Below DTC RRP -12% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **48d 18h (since 2026-11-01 20:36 UTC)** |
+| `facethefuture.co.uk` | OSKIA Moon Salts Calming & Hydrating Bath Soak | Standard | £89.00 (Below DTC RRP -15% (DTC £105.00)) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **15d 15h (since 2026-12-04 23:26 UTC)** |
+| `facethefuture.co.uk` | OSKIA Nutri-Bronze Adaptive Sheer Tinted Serum | Standard | £85.00 (Below DTC RRP -13% (DTC £98.00)) | £98.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **12d 16h (since 2026-12-07 22:03 UTC)** |
+| `facethefuture.co.uk` | OSKIA Renaissance 360 Anti-Ageing & Brightening Supreme Cream | Standard | £105.00 (Below DTC RRP -12% (DTC £120.00)) | £120.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **46d 13h (since 2026-11-04 00:48 UTC)** |
+| `facethefuture.co.uk` | OSKIA Renaissance Body Scrub Vitamin & Enzyme Exfoliator | Standard | £63.00 (Below DTC RRP -12% (DTC £72.00)) | £72.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | **43d 22h (since 2026-11-06 16:01 UTC)** |
+| `facethefuture.co.uk` | OSKIA Rest Day Comfort Cream Microbiome & Barrier Support | Standard | £81.00 (Below DTC RRP -17% (DTC £98.00)) | £98.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com` | **20d 6h (since 2026-11-30 08:30 UTC)** |
+| `facethefuture.co.uk` | OSKIA Restoration Oil Travel | 5.5ml | £29.00 (Below DTC RRP -12% (DTC £33.00)) | £33.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **29d 1h (since 2026-11-21 12:50 UTC)** |
+| `facethefuture.co.uk` | OSKIA Violet Water Blemish Control Facial Cleansing Gel & BHA Clarifying Treatment Tonic Duo | Standard | £100.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `bathandunwind.com` | **20d 6h (since 2026-11-30 08:30 UTC)** |
+| `facethefuture.co.uk` | OSKIA Violet Water Clearing Cleanser Blemish Control Facial Cleansing Gel | Standard | £47.00 (Below DTC RRP -13% (DTC £54.00)) | £54.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `alyaka.com`, `cultbeauty.co.uk`, `spacenk.com` | **20d 6h (since 2026-11-30 08:30 UTC)** |
+| `ohmycream.co.uk` | Renaissance 360 Anti-ageing and Brightening Supreme Cream | 40 ml | £82.00 (Below DTC RRP -32% (DTC £120.00)) | £120.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **34d 17h (since 2026-11-15 21:12 UTC)** |
+| `spacenk.com` | Adaptive Tan Tri-Phase Self-Tanning Drops | Standard | £75.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 3 other retailers)** | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | MSM Bio-Plus Supplement | Standard | - (Full Price) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Micro Exfoliating Balm | Standard | £60.00 (Below DTC RRP -33% (DTC £90.00)) | £90.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **56d 23h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Moon Salts Calming & Hydrating Bath Soak | Standard | £70.00 (Below DTC RRP -33% (DTC £105.00)) | £105.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **20d 6h (since 2026-11-30 08:31 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -82,7 +83,6 @@
 | **Liquid Mask 10% Lactic Acid Overnight Peel** | ✅ £76.00 | **8/10** (80%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `ohmycream.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £49.00 (-36% vs RRP); `facethefuture.co.uk` £64.00 (-16% vs RRP) | `alyaka.com`, `bathandunwind.com` |
 | **MSM Bio-Plus Supplement** | ✅ £105.00 | **8/10** (80%) | `bathandunwind.com`, `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `ohmycream.co.uk` | **`spacenk.com`** | `bathandunwind.com` £70.00 (-33% vs RRP); `cultbeauty.co.uk` £49.00 (-53% vs RRP); `flannels.com` £68.00 (-35% vs RRP); `harveynichols.com` £68.00 (-35% vs RRP); `houseoffraser.co.uk` £68.00 (-35% vs RRP); `lookfantastic.com` £70.00 (-33% vs RRP); `ohmycream.co.uk` £71.00 (-32% vs RRP) | `alyaka.com`, `facethefuture.co.uk` |
 | **Nutri-Active Day Cream** | ✅ £105.00 | **8/10** (80%) | `alyaka.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `alyaka.com` £56.00 (-47% vs RRP); `cultbeauty.co.uk` £49.00 (-53% vs RRP); `facethefuture.co.uk` £92.00 (-12% vs RRP); `flannels.com` £72.00 (-31% vs RRP); `harveynichols.com` £72.00 (-31% vs RRP); `houseoffraser.co.uk` £72.00 (-31% vs RRP); `lookfantastic.com` £70.00 (-33% vs RRP); `spacenk.com` £70.00 (-33% vs RRP) | `bathandunwind.com`, `ohmycream.co.uk` |
-| **Renaissance 360** | ✅ £120.00 | **8/10** (80%) | `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | **`facethefuture.co.uk`**, **`ohmycream.co.uk`** | `cultbeauty.co.uk` £80.00 (-33% vs RRP); `facethefuture.co.uk` £105.00 (-12% vs RRP); `flannels.com` £80.00 (-33% vs RRP); `harveynichols.com` £80.00 (-33% vs RRP); `houseoffraser.co.uk` £80.00 (-33% vs RRP); `lookfantastic.com` £80.00 (-33% vs RRP); `ohmycream.co.uk` £82.00 (-32% vs RRP); `spacenk.com` £80.00 (-33% vs RRP) | `alyaka.com`, `bathandunwind.com` |
 | **Renaissance Cleansing Gel (100ml)** | ✅ £62.00 | **8/10** (80%) | `bathandunwind.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `lookfantastic.com`, `ohmycream.co.uk`, `spacenk.com` | - | `bathandunwind.com` £41.00 (-34% vs RRP); `cultbeauty.co.uk` £41.00 (-34% vs RRP); `facethefuture.co.uk` £38.00 (-39% vs RRP); `flannels.com` £41.00 (-34% vs RRP); `harveynichols.com` £41.00 (-34% vs RRP); `lookfantastic.com` £41.00 (-34% vs RRP); `ohmycream.co.uk` £42.00 (-32% vs RRP); `spacenk.com` £41.00 (-34% vs RRP) | `alyaka.com`, `houseoffraser.co.uk` |
 | **Restoration Oil** | ✅ £120.00 | **8/10** (80%) | `bathandunwind.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `bathandunwind.com` £80.00 (-33% vs RRP); `cultbeauty.co.uk` £80.00 (-33% vs RRP); `facethefuture.co.uk` £105.00 (-12% vs RRP); `flannels.com` £81.00 (-32% vs RRP); `harveynichols.com` £81.00 (-32% vs RRP); `houseoffraser.co.uk` £81.00 (-32% vs RRP); `lookfantastic.com` £80.00 (-33% vs RRP); `spacenk.com` £80.00 (-33% vs RRP) | `alyaka.com`, `ohmycream.co.uk` |
 | **Bedtime Beauty Boost** | ✅ £143.00 | **7/10** (70%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `cultbeauty.co.uk` £95.00 (-34% vs RRP); `facethefuture.co.uk` £87.00 (-39% vs RRP); `flannels.com` £96.00 (-33% vs RRP); `harveynichols.com` £96.00 (-33% vs RRP); `houseoffraser.co.uk` £96.00 (-33% vs RRP); `lookfantastic.com` £95.00 (-34% vs RRP); `spacenk.com` £95.00 (-34% vs RRP) | `alyaka.com`, `bathandunwind.com`, `ohmycream.co.uk` |
@@ -90,6 +90,7 @@
 | **Micro Exfoliating Balm** | ⚠️ OOS (£90.00) | **7/10** (70%) | `bathandunwind.com`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk` | **`cultbeauty.co.uk`**, **`facethefuture.co.uk`**, **`spacenk.com`** | `bathandunwind.com` £60.00 (-33% vs RRP); `cultbeauty.co.uk` £60.00 (-33% vs RRP); `facethefuture.co.uk` £79.00 (-12% vs RRP); `flannels.com` £58.00 (-36% vs RRP); `harveynichols.com` £58.00 (-36% vs RRP); `houseoffraser.co.uk` £58.00 (-36% vs RRP); `spacenk.com` £60.00 (-33% vs RRP) | `alyaka.com`, `lookfantastic.com`, `ohmycream.co.uk` |
 | **Midnight Elixir** | ✅ £248.00 | **7/10** (70%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `lookfantastic.com`, `ohmycream.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £165.00 (-33% vs RRP); `facethefuture.co.uk` £215.00 (-13% vs RRP); `flannels.com` £165.00 (-33% vs RRP); `harveynichols.com` £165.00 (-33% vs RRP); `lookfantastic.com` £165.00 (-33% vs RRP); `ohmycream.co.uk` £165.00 (-33% vs RRP); `spacenk.com` £165.00 (-33% vs RRP) | `alyaka.com`, `bathandunwind.com`, `houseoffraser.co.uk` |
 | **Midnight Eye-Q** | ✅ £135.00 | **7/10** (70%) | `bathandunwind.com`, `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `ohmycream.co.uk`, `spacenk.com` | - | `bathandunwind.com` £70.00 (-48% vs RRP); `cultbeauty.co.uk` £63.00 (-53% vs RRP); `facethefuture.co.uk` £83.00 (-39% vs RRP); `flannels.com` £95.00 (-30% vs RRP); `harveynichols.com` £95.00 (-30% vs RRP); `ohmycream.co.uk` £90.00 (-33% vs RRP); `spacenk.com` £90.00 (-33% vs RRP) | `alyaka.com`, `houseoffraser.co.uk`, `lookfantastic.com` |
+| **Renaissance 360** | ✅ £120.00 | **7/10** (70%) | `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `spacenk.com` | **`cultbeauty.co.uk`**, **`facethefuture.co.uk`**, **`ohmycream.co.uk`** | `cultbeauty.co.uk` £80.00 (-33% vs RRP); `facethefuture.co.uk` £105.00 (-12% vs RRP); `flannels.com` £80.00 (-33% vs RRP); `harveynichols.com` £80.00 (-33% vs RRP); `houseoffraser.co.uk` £80.00 (-33% vs RRP); `ohmycream.co.uk` £82.00 (-32% vs RRP); `spacenk.com` £80.00 (-33% vs RRP) | `alyaka.com`, `bathandunwind.com`, `lookfantastic.com` |
 | **Rest Day Comfort Cream** | ⚠️ OOS (£98.00) | **7/10** (70%) | `cultbeauty.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | **`facethefuture.co.uk`** | `cultbeauty.co.uk` £45.50 (-54% vs RRP); `facethefuture.co.uk` £81.00 (-17% vs RRP); `flannels.com` £62.00 (-37% vs RRP); `harveynichols.com` £62.00 (-37% vs RRP); `houseoffraser.co.uk` £62.00 (-37% vs RRP); `lookfantastic.com` £65.00 (-34% vs RRP); `spacenk.com` £65.00 (-34% vs RRP) | `alyaka.com`, `bathandunwind.com`, `ohmycream.co.uk` |
 | **Super-R Retinoid Capsules 0.5% HRP** | ✅ £120.00 | **7/10** (70%) | `cultbeauty.co.uk`, `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `lookfantastic.com`, `ohmycream.co.uk`, `spacenk.com` | - | `cultbeauty.co.uk` £80.00 (-33% vs RRP); `facethefuture.co.uk` £84.00 (-30% vs RRP); `flannels.com` £80.00 (-33% vs RRP); `harveynichols.com` £80.00 (-33% vs RRP); `lookfantastic.com` £80.00 (-33% vs RRP); `ohmycream.co.uk` £80.00 (-33% vs RRP); `spacenk.com` £80.00 (-33% vs RRP) | `alyaka.com`, `bathandunwind.com`, `houseoffraser.co.uk` |
 | **Floral Water - Organic Rose Water + MSM Toner** | ✅ £89.00 | **6/10** (60%) | `facethefuture.co.uk`, `flannels.com`, `harveynichols.com`, `houseoffraser.co.uk`, `lookfantastic.com`, `spacenk.com` | - | `facethefuture.co.uk` £54.00 (-39% vs RRP); `flannels.com` £59.00 (-34% vs RRP); `harveynichols.com` £59.00 (-34% vs RRP); `houseoffraser.co.uk` £59.00 (-34% vs RRP); `lookfantastic.com` £18.00 (-80% vs RRP); `spacenk.com` £59.00 (-34% vs RRP) | `alyaka.com`, `bathandunwind.com`, `cultbeauty.co.uk`, `ohmycream.co.uk` |
@@ -133,40 +134,41 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `alyaka.com` | Oskia Skincare Bedtime Beauty Boost 50ml | 50ml | £95.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Get Up And Glow Serum 30ml | 30ml | £75.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Micro Exfoliating Balm 50ml | 50ml | £60.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Nutri-Bronze Adaptive Sheer Tinted Serum 30ml | 30ml | £65.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Renaissance Brightlight Serum 30ml | 30ml | £95.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Renaissance Cleansing Gel 100ml | 100ml | £41.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Renaissance Cleansing Gel 35ml | 35ml | £19.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Renaissance Mask 50ml | 50ml | £75.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Restoration Oil 30ml | 30ml | £81.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Super 16 ProCollagen Serum 30ml | 30ml | £100.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Super R Retinoid Sleep Serum Capsules (60 capsules) | 60 capsules | £64.00 | 2026-12-18T15:10:54+00:00 |
-| `alyaka.com` | Oskia Skincare Super С Smart Nutrient Beauty Capsules | Standard | £75.00 | 2026-12-18T15:10:54+00:00 |
-| `bathandunwind.com` | OSKIA Renaissance Cleansing Gel | Standard | £61.20 | 2026-12-18T15:11:12+00:00 |
-| `bathandunwind.com` | OSKIA Super R Retinoid Sleep Serum Capsules | Standard | £80.00 | 2026-12-18T15:11:12+00:00 |
-| `bathandunwind.com` | OSKIA Universal Hyaluronic Acid Serum 250ml | 250ml | £52.00 | 2026-12-18T15:11:12+00:00 |
-| `cultbeauty.co.uk` | OSKIA Mini Bestsellers | Standard | £66.00 | 2026-12-18T15:11:31+00:00 |
-| `cultbeauty.co.uk` | Oskia Adaptive Tan Tri-Phase Self-Tanning Drops 15ml | 15ml | £75.00 | 2026-12-18T15:11:31+00:00 |
-| `cultbeauty.co.uk` | Oskia Moon Salts 500g | 500g | £47.60 | 2026-12-18T15:11:31+00:00 |
-| `cultbeauty.co.uk` | Oskia Renaissance Brightlight Intensive Pigmentation & Dark Spot Serum 30ml | 30ml | £95.00 | 2026-12-18T15:11:31+00:00 |
-| `cultbeauty.co.uk` | Oskia Renaissance Cleansing Gel Illuminating Vitamin Melting Cleanser 100ml | 100ml | £145.00 | 2026-12-18T15:11:31+00:00 |
-| `lookfantastic.com` | OSKIA Restoration Oil 5.5ml | 5ml | £15.40 | 2026-12-18T15:12:16+00:00 |
-| `lookfantastic.com` | OSKIA Universal Hyaluronic Acid Serum 250ml | 250ml | £65.00 | 2026-12-18T15:12:16+00:00 |
-| `lookfantastic.com` | Oskia Moon Salts 500g | 500g | £70.00 | 2026-12-18T15:12:16+00:00 |
-| `oskiaskincare.com` | Body Treatment Duo | Standard | £86.00 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Deeper Sleep CBD Massage Oil - Extreme relaxation | 5 litre | £312.50 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Gift wrapping | Standard | £6.00 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Muscle Recovery Massage Oil - Invigorating | 5 litre | £312.50 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Nurturing Massage Oil (Rose De Mai) - Relaxing | 5 litre | £312.50 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Renaissance Body Treatment Milk | 150ml | £72.00 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Renaissance Body Treatment Milk | Travel Size - 30ml | £24.00 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Skin Saviours Edit | Standard | £120.00 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Summer Skin Reset | Standard | £141.00 | 2026-12-18T15:10:40+00:00 |
-| `oskiaskincare.com` | Violet Water Set | Standard | £171.00 | 2026-12-18T15:10:40+00:00 |
-| `spacenk.com` | Renaissance Cleansing Gel | Standard | £69.00 | 2026-12-18T15:12:49+00:00 |
+| `alyaka.com` | Oskia Skincare Bedtime Beauty Boost 50ml | 50ml | £95.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Get Up And Glow Serum 30ml | 30ml | £75.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Micro Exfoliating Balm 50ml | 50ml | £60.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Nutri-Bronze Adaptive Sheer Tinted Serum 30ml | 30ml | £65.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Renaissance Brightlight Serum 30ml | 30ml | £95.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Renaissance Cleansing Gel 100ml | 100ml | £41.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Renaissance Cleansing Gel 35ml | 35ml | £19.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Renaissance Mask 50ml | 50ml | £75.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Restoration Oil 30ml | 30ml | £81.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Super 16 ProCollagen Serum 30ml | 30ml | £100.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Super R Retinoid Sleep Serum Capsules (60 capsules) | 60 capsules | £64.00 | 2026-12-20T14:38:10+00:00 |
+| `alyaka.com` | Oskia Skincare Super С Smart Nutrient Beauty Capsules | Standard | £75.00 | 2026-12-20T14:38:10+00:00 |
+| `bathandunwind.com` | OSKIA Renaissance Cleansing Gel | Standard | £61.20 | 2026-12-20T14:38:27+00:00 |
+| `bathandunwind.com` | OSKIA Super R Retinoid Sleep Serum Capsules | Standard | £80.00 | 2026-12-20T14:38:27+00:00 |
+| `bathandunwind.com` | OSKIA Universal Hyaluronic Acid Serum 250ml | 250ml | £52.00 | 2026-12-20T14:38:27+00:00 |
+| `cultbeauty.co.uk` | OSKIA Mini Bestsellers | Standard | £66.00 | 2026-12-20T14:38:46+00:00 |
+| `cultbeauty.co.uk` | Oskia Adaptive Tan Tri-Phase Self-Tanning Drops 15ml | 15ml | £75.00 | 2026-12-20T14:38:46+00:00 |
+| `cultbeauty.co.uk` | Oskia Moon Salts 500g | 500g | £47.60 | 2026-12-20T14:38:46+00:00 |
+| `cultbeauty.co.uk` | Oskia Renaissance Brightlight Intensive Pigmentation & Dark Spot Serum 30ml | 30ml | £95.00 | 2026-12-20T14:38:46+00:00 |
+| `cultbeauty.co.uk` | Oskia Renaissance Cleansing Gel Illuminating Vitamin Melting Cleanser 100ml | 100ml | £145.00 | 2026-12-20T14:38:46+00:00 |
+| `lookfantastic.com` | OSKIA Renaissance 360 Brightening Supreme Cream (40ml) | 40ml | £80.00 | 2026-12-20T14:39:34+00:00 |
+| `lookfantastic.com` | OSKIA Restoration Oil 5.5ml | 5ml | £15.40 | 2026-12-20T14:39:34+00:00 |
+| `lookfantastic.com` | OSKIA Universal Hyaluronic Acid Serum 250ml | 250ml | £65.00 | 2026-12-20T14:39:34+00:00 |
+| `lookfantastic.com` | Oskia Moon Salts 500g | 500g | £70.00 | 2026-12-20T14:39:34+00:00 |
+| `oskiaskincare.com` | Body Treatment Duo | Standard | £86.00 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Deeper Sleep CBD Massage Oil - Extreme relaxation | 5 litre | £312.50 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Gift wrapping | Standard | £6.00 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Muscle Recovery Massage Oil - Invigorating | 5 litre | £312.50 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Nurturing Massage Oil (Rose De Mai) - Relaxing | 5 litre | £312.50 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Renaissance Body Treatment Milk | 150ml | £72.00 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Renaissance Body Treatment Milk | Travel Size - 30ml | £24.00 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Skin Saviours Edit | Standard | £120.00 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Summer Skin Reset | Standard | £141.00 | 2026-12-20T14:37:57+00:00 |
+| `oskiaskincare.com` | Violet Water Set | Standard | £171.00 | 2026-12-20T14:37:57+00:00 |
+| `spacenk.com` | Renaissance Cleansing Gel | Standard | £69.00 | 2026-12-20T14:40:06+00:00 |
 
 ---
 
@@ -176,12 +178,12 @@
 |---|---|---|---|---|---|---|
 | `alyaka.com` | Tier 1 (Major UK Retailer) | Shopify | 10 | 9 | **1** | https://www.alyaka.com/collections/oskia-skincare |
 | `bathandunwind.com` | Tier 1 (Major UK Retailer) | BathAndUnwind | 19 | 19 | **0** | https://www.bathandunwind.com/brands/oskia/ |
-| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 32 | 27 | **5** | https://www.cultbeauty.co.uk/c/brands/oskia/ |
+| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 32 | 26 | **6** | https://www.cultbeauty.co.uk/c/brands/oskia/ |
 | `facethefuture.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 55 | 43 | **12** | https://www.facethefuture.co.uk/collections/oskia |
 | `flannels.com` | Tier 1 (Major UK Retailer) | Frasers | 38 | 38 | **0** | https://www.flannels.com/oskia |
 | `harveynichols.com` | Tier 1 (Major UK Retailer) | Frasers | 39 | 39 | **0** | https://www.harveynichols.com/oskia |
 | `houseoffraser.co.uk` | Tier 1 (Major UK Retailer) | Frasers | 35 | 35 | **0** | https://www.houseoffraser.co.uk/brand/oskia |
-| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 24 | 24 | **0** | https://www.lookfantastic.com/c/brands/oskia/ |
+| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 23 | 23 | **0** | https://www.lookfantastic.com/c/brands/oskia/ |
 | `ohmycream.co.uk` | Tier 1 (Major UK Retailer) | Shopify | 13 | 12 | **1** | https://www.ohmycream.co.uk/collections/oskia |
 | `oskiaskincare.com` | Official Brand DTC (Master Catalog) | Shopify | 99 | 72 | **27** | https://oskiaskincare.com |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 36 | 32 | **4** | https://www.spacenk.com/uk/brands/o/oskia |
