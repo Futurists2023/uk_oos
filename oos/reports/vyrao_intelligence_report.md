@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Vyrao
 
-- **Generated:** 2026-12-20 05:04 UTC
+- **Generated:** 2026-12-22 02:17 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
-- **Total Tracked Variants:** 130 (120 In Stock | **10 OOS**)
-- **Retailer Out-of-Stock Alerts:** **6** (**2 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 130 (119 In Stock | **11 OOS**)
+- **Retailer Out-of-Stock Alerts:** **7** (**2 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **12**
 
 ---
@@ -12,12 +12,13 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Vyrao Love Eight | Standard | £57.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **9d 9h (since 2026-12-10 19:48 UTC)** |
-| `cultbeauty.co.uk` | Vyrao Ludatrix Eau de Parfum & Cream Scent Bundle (Worth £156.40) | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **9d 9h (since 2026-12-10 19:48 UTC)** |
-| `cultbeauty.co.uk` | Vyrao Ludatrix Eau de Parfum 50ml | 50ml | £140.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `spacenk.com` | **9d 9h (since 2026-12-10 19:48 UTC)** |
-| `spacenk.com` | Vyrao The Sixth Eau De Parfum 10ml | 10ML | £38.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `cultbeauty.co.uk` | **52d 13h (since 2026-10-28 15:09 UTC)** |
-| `spacenk.com` | Vyrao Witchy Woo EDP 10ml | 10ML | £35.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **20d 6h (since 2026-11-29 22:43 UTC)** |
-| `spacenk.com` | Vyrao Witchy Woo EDP 50ml | 50ML | £140.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **15d 15h (since 2026-12-04 14:00 UTC)** |
+| `cultbeauty.co.uk` | Vyrao Ever 11 Eau de Parfum 30ml | 30ml | £94.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-22 02:16 UTC)** |
+| `cultbeauty.co.uk` | Vyrao Love Eight | Standard | £57.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **11d 6h (since 2026-12-10 19:48 UTC)** |
+| `cultbeauty.co.uk` | Vyrao Ludatrix Eau de Parfum & Cream Scent Bundle (Worth £156.40) | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **11d 6h (since 2026-12-10 19:48 UTC)** |
+| `cultbeauty.co.uk` | Vyrao Ludatrix Eau de Parfum 50ml | 50ml | £140.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `spacenk.com` | **11d 6h (since 2026-12-10 19:48 UTC)** |
+| `spacenk.com` | Vyrao The Sixth Eau De Parfum 10ml | 10ML | £38.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `cultbeauty.co.uk` | **54d 11h (since 2026-10-28 15:09 UTC)** |
+| `spacenk.com` | Vyrao Witchy Woo EDP 10ml | 10ML | £35.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **22d 3h (since 2026-11-29 22:43 UTC)** |
+| `spacenk.com` | Vyrao Witchy Woo EDP 50ml | 50ML | £140.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **17d 12h (since 2026-12-04 14:00 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -46,18 +47,18 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Vyrao High Five Eau de Parfum Set | Standard | £79.00 | 2026-12-20T05:03:01+00:00 |
-| `spacenk.com` | Discovery Set | Standard | - | 2026-12-20T05:04:06+00:00 |
-| `spacenk.com` | Sunny Travel Set | Standard | - | 2026-12-20T05:04:06+00:00 |
-| `spacenk.com` | Vyrao Georgette EDP 30ml | 30ML | £70.50 | 2026-12-20T05:04:06+00:00 |
-| `spacenk.com` | Vyrao Georgette EDP 50ml | 50ML | £105.00 | 2026-12-20T05:04:06+00:00 |
-| `vyrao.com` | Energy Bundle | Standard | £95.00 | 2026-12-20T05:02:40+00:00 |
-| `vyrao.com` | Incense Bundle | Standard | £85.00 | 2026-12-20T05:02:40+00:00 |
-| `vyrao.com` | Magnetic 70 | Standard | £140.00 | 2026-12-20T05:02:40+00:00 |
-| `vyrao.com` | Magnetic 70 10ml | 10ml | £35.00 | 2026-12-20T05:02:40+00:00 |
-| `vyrao.com` | Mini Woo: Magnetic 70 | Standard | £94.00 | 2026-12-20T05:02:40+00:00 |
-| `vyrao.com` | Witchy Woo Candle | Standard | £69.00 | 2026-12-20T05:02:40+00:00 |
-| `vyrao.com` | Wonder Large | Standard | £165.00 | 2026-12-20T05:02:40+00:00 |
+| `cultbeauty.co.uk` | Vyrao High Five Eau de Parfum Set | Standard | £79.00 | 2026-12-22T02:16:18+00:00 |
+| `spacenk.com` | Discovery Set | Standard | - | 2026-12-22T02:17:13+00:00 |
+| `spacenk.com` | Sunny Travel Set | Standard | - | 2026-12-22T02:17:13+00:00 |
+| `spacenk.com` | Vyrao Georgette EDP 30ml | 30ML | £70.50 | 2026-12-22T02:17:13+00:00 |
+| `spacenk.com` | Vyrao Georgette EDP 50ml | 50ML | £105.00 | 2026-12-22T02:17:13+00:00 |
+| `vyrao.com` | Energy Bundle | Standard | £95.00 | 2026-12-22T02:16:00+00:00 |
+| `vyrao.com` | Incense Bundle | Standard | £85.00 | 2026-12-22T02:16:00+00:00 |
+| `vyrao.com` | Magnetic 70 | Standard | £140.00 | 2026-12-22T02:16:00+00:00 |
+| `vyrao.com` | Magnetic 70 10ml | 10ml | £35.00 | 2026-12-22T02:16:00+00:00 |
+| `vyrao.com` | Mini Woo: Magnetic 70 | Standard | £94.00 | 2026-12-22T02:16:00+00:00 |
+| `vyrao.com` | Witchy Woo Candle | Standard | £69.00 | 2026-12-22T02:16:00+00:00 |
+| `vyrao.com` | Wonder Large | Standard | £165.00 | 2026-12-22T02:16:00+00:00 |
 
 ---
 
@@ -65,6 +66,6 @@
 
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 31 | 28 | **3** | https://www.cultbeauty.co.uk/c/brands/vyrao/ |
+| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 31 | 27 | **4** | https://www.cultbeauty.co.uk/c/brands/vyrao/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 34 | 31 | **3** | https://www.spacenk.com/uk/brands/v/vyrao |
 | `vyrao.com` | Official Brand DTC (Master Catalog) | Shopify | 65 | 61 | **4** | https://vyrao.com |

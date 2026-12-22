@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Spectrum Collections
 
-- **Generated:** 2026-12-19 23:10 UTC
+- **Generated:** 2026-12-22 02:13 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 96 (88 In Stock | **8 OOS**)
-- **Retailer Out-of-Stock Alerts:** **3** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 96 (90 In Stock | **6 OOS**)
+- **Retailer Out-of-Stock Alerts:** **1** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **5**
 
 ---
@@ -12,9 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £24.99 (Full Price) | £24.99 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **9d 3h (since 2026-12-10 19:45 UTC)** |
-| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **15d 9h (since 2026-12-04 13:56 UTC)** |
-| `cultbeauty.co.uk` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **15d 9h (since 2026-12-04 13:56 UTC)** |
+| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **17d 12h (since 2026-12-04 13:56 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -32,6 +30,7 @@
 
 | Core Product Family | DTC Status & RRP | UK Stockists Carrying | Stockists In Stock | Stockists OOS | Price Undercutting / RRP Alerts | Missing From Stockists (Assortment Gap) |
 |---|---|---|---|---|---|---|
+| **All About The Brush 6 Piece Flawless Face Set** | ✅ £24.99 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections Dual Ended D02 'The Cheek' Contour and Blush Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections Dual Ended D30 'The Air Brush' Powder and Complexion Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections KJH Number 2 Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
@@ -53,11 +52,11 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £19.99 | 2026-12-19T23:10:00+00:00 |
-| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-19T23:10:00+00:00 |
-| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-19T23:10:00+00:00 |
-| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-19T23:10:00+00:00 |
-| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-19T23:10:00+00:00 |
+| `lookfantastic.com` | Spectrum Collections Beauty kit large make up pouch | Standard | £19.99 | 2026-12-22T02:13:35+00:00 |
+| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-22T02:13:35+00:00 |
+| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-22T02:13:35+00:00 |
+| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-22T02:13:35+00:00 |
+| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-22T02:13:35+00:00 |
 
 ---
 
@@ -66,6 +65,6 @@
 | Store | Tier | Platform | Total Variants | In Stock | Out of Stock | Storefront URL |
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/spectrum-collections |
-| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 19 | 16 | **3** | https://www.cultbeauty.co.uk/c/brands/spectrum-collections/ |
+| `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 19 | 18 | **1** | https://www.cultbeauty.co.uk/c/brands/spectrum-collections/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 29 | 29 | **0** | https://www.lookfantastic.com/c/brands/spectrum-collections/ |
 | `spectrumcollections.com` | Official Brand DTC (Master Catalog) | Shopify | 48 | 43 | **5** | https://spectrumcollections.com |
