@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Spectrum Collections
 
-- **Generated:** 2026-12-22 02:13 UTC
+- **Generated:** 2026-12-24 00:30 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 96 (90 In Stock | **6 OOS**)
 - **Retailer Out-of-Stock Alerts:** **1** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,7 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **17d 12h (since 2026-12-04 13:56 UTC)** |
+| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **19d 10h (since 2026-12-04 13:56 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -30,7 +30,6 @@
 
 | Core Product Family | DTC Status & RRP | UK Stockists Carrying | Stockists In Stock | Stockists OOS | Price Undercutting / RRP Alerts | Missing From Stockists (Assortment Gap) |
 |---|---|---|---|---|---|---|
-| **All About The Brush 6 Piece Flawless Face Set** | ✅ £24.99 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections Dual Ended D02 'The Cheek' Contour and Blush Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections Dual Ended D30 'The Air Brush' Powder and Complexion Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections KJH Number 2 Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
@@ -52,11 +51,11 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Spectrum Collections Beauty kit large make up pouch | Standard | £19.99 | 2026-12-22T02:13:35+00:00 |
-| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-22T02:13:35+00:00 |
-| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-22T02:13:35+00:00 |
-| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-22T02:13:35+00:00 |
-| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-22T02:13:35+00:00 |
+| `lookfantastic.com` | Spectrum Collections All About The Brush 6 Piece Flawless Face Set | Standard | £24.99 | 2026-12-24T00:30:02+00:00 |
+| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-24T00:30:02+00:00 |
+| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-24T00:30:02+00:00 |
+| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-24T00:30:02+00:00 |
+| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-24T00:30:02+00:00 |
 
 ---
 
