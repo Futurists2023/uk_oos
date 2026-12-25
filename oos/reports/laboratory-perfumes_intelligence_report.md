@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Laboratory Perfumes
 
-- **Generated:** 2026-12-23 19:04 UTC
+- **Generated:** 2026-12-25 18:54 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 44 (43 In Stock | **1 OOS**)
 - **Retailer Out-of-Stock Alerts:** **1** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,7 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Laboratory Perfumes Tonka Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **0h (first detected 2026-12-23 19:04 UTC)** |
+| `cultbeauty.co.uk` | Laboratory Perfumes Tonka Eau de Toilette 100ml | 100ml | £90.00 (Full Price) | £90.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **1d 23h (since 2026-12-23 19:04 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -36,7 +36,7 @@ _100% of active products on the official Brand DTC storefront are currently In S
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Laboratory Perfumes Tonka Eau de Toilette 100ml | 100ml | £90.00 | 2026-12-23T19:04:36+00:00 |
+| `lookfantastic.com` | Laboratory Perfumes Tonka Eau de Toilette 100ml | 100ml | £90.00 | 2026-12-25T18:54:16+00:00 |
 
 ---
 
