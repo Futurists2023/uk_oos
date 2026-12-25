@@ -1,7 +1,7 @@
 {
   "brand": "Mirror Water",
   "brand_slug": "mirror-water",
-  "generated_at": "2026-12-23T00:32:34+00:00",
+  "generated_at": "2026-12-25T00:27:47+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
@@ -19,6 +19,45 @@
   "hero_benchmarks": [],
   "silent_removals": [],
   "recent_events": [
+    {
+      "id": 76972,
+      "occurred_at": "2026-12-25T00:27:46+00:00",
+      "domain": "ohmycream.co.uk",
+      "brand": "Mirror Water",
+      "sku_key": "ohmycream.co.uk::mirror-water::mirror-water-rub-solid-balm::43633880072364",
+      "product_title": "Rub Solid Balm",
+      "variant_title": "50 ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 32.0,
+      "new_price": 19.2,
+      "details": "Price changed 32.0 -> 19.2"
+    },
+    {
+      "id": 76971,
+      "occurred_at": "2026-12-25T00:27:46+00:00",
+      "domain": "ohmycream.co.uk",
+      "brand": "Mirror Water",
+      "sku_key": "ohmycream.co.uk::mirror-water::mirror-water-smooth-body-oil::43634139332780",
+      "product_title": "Smooth Body Oil",
+      "variant_title": "50 ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 27.0,
+      "new_price": 16.2,
+      "details": "Price changed 27.0 -> 16.2"
+    },
+    {
+      "id": 76970,
+      "occurred_at": "2026-12-25T00:27:46+00:00",
+      "domain": "ohmycream.co.uk",
+      "brand": "Mirror Water",
+      "sku_key": "ohmycream.co.uk::mirror-water::mirror-water-smooth-body-oil::43634139365548",
+      "product_title": "Smooth Body Oil",
+      "variant_title": "100 ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 44.0,
+      "new_price": 26.4,
+      "details": "Price changed 44.0 -> 26.4"
+    },
     {
       "id": 58817,
       "occurred_at": "2026-12-19T05:16:30+00:00",
