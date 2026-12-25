@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Bouclème
 
-- **Generated:** 2026-12-23 11:36 UTC
+- **Generated:** 2026-12-25 11:48 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 122 (109 In Stock | **13 OOS**)
-- **Retailer Out-of-Stock Alerts:** **6** (**6 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 122 (108 In Stock | **14 OOS**)
+- **Retailer Out-of-Stock Alerts:** **7** (**7 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **7**
 
 ---
@@ -12,12 +12,13 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Bouclème Curl Cleanser 100ml | 100ml | £11.00 (Full Price) | £11.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **33d 12h (since 2026-11-19 23:13 UTC)** |
-| `cultbeauty.co.uk` | Bouclème Curl Conditioner 100ml | 100ml | £12.00 (Full Price) | £12.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **48d 10h (since 2026-11-05 01:01 UTC)** |
-| `cultbeauty.co.uk` | Bouclème Super Hold Styler 300ml | 300ml | - (Full Price) | £22.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **0h (first detected 2026-12-23 11:36 UTC)** |
-| `lookfantastic.com` | Bouclème Curl Cleanser 100ml | 100ml | £11.00 (Full Price) | £11.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **33d 12h (since 2026-11-19 23:13 UTC)** |
-| `lookfantastic.com` | Bouclème Curl Conditioner 100ml | 100ml | £12.00 (Full Price) | £12.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **36d 8h (since 2026-11-17 03:03 UTC)** |
-| `lookfantastic.com` | Bouclème Hydrating Hair Cleanser 100ml | 100ml | £11.00 (Full Price) | £11.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **36d 8h (since 2026-11-17 03:03 UTC)** |
+| `cultbeauty.co.uk` | Bouclème Curl Cleanser 100ml | 100ml | £11.00 (Full Price) | £11.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **35d 12h (since 2026-11-19 23:13 UTC)** |
+| `cultbeauty.co.uk` | Bouclème Curl Conditioner 100ml | 100ml | £12.00 (Full Price) | £12.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **50d 10h (since 2026-11-05 01:01 UTC)** |
+| `cultbeauty.co.uk` | Bouclème Super Hold Styler 300ml | 300ml | - (Full Price) | £22.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **2d 0h (since 2026-12-23 11:36 UTC)** |
+| `lookfantastic.com` | Bouclème Curl Cleanser 100ml | 100ml | £11.00 (Full Price) | £11.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **35d 12h (since 2026-11-19 23:13 UTC)** |
+| `lookfantastic.com` | Bouclème Curl Conditioner 100ml | 100ml | £12.00 (Full Price) | £12.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **38d 8h (since 2026-11-17 03:03 UTC)** |
+| `lookfantastic.com` | Bouclème Hydrating Hair Cleanser 100ml | 100ml | £11.00 (Full Price) | £11.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `cultbeauty.co.uk` | **38d 8h (since 2026-11-17 03:03 UTC)** |
+| `lookfantastic.com` | Bouclème Super Hold Styler 300ml | 300ml | £18.64 (Discounted -15% (was £22.00)) | £22.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **0h (first detected 2026-12-25 11:48 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -53,7 +54,7 @@
 | **Scalp Massager** | ✅ £12.00 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Seal + Shield Curl Cream** | ✅ £26.00 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Bouclème Seal and Shield Styling Gel 300ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
-| **Super Hold Styler** | ✅ £22.00 | **2/3** (67%) | `lookfantastic.com` | **`cultbeauty.co.uk`** | `lookfantastic.com` £18.64 (-15% vs RRP) | `boots.com` |
+| **Super Hold Styler** | ✅ £22.00 | **2/3** (67%) | - | **`cultbeauty.co.uk`**, **`lookfantastic.com`** | `lookfantastic.com` £18.64 (-15% vs RRP) | `boots.com` |
 | **Super Volumising Foam** | ✅ £24.00 | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Bouclème Toning Drops 30ml** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 
@@ -63,13 +64,13 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `boucleme.co.uk` | Bodycare Duo | Standard | £24.50 | 2026-12-23T11:35:31+00:00 |
-| `boucleme.co.uk` | Invigorating Body Wash | 300ml | £14.00 | 2026-12-23T11:35:31+00:00 |
-| `boucleme.co.uk` | Nourishing Body Cream | 300ml | £15.40 | 2026-12-23T11:35:31+00:00 |
-| `boucleme.co.uk` | Silk Lined Cashmere Blend Beanie | Shortbread | £37.00 | 2026-12-23T11:35:31+00:00 |
-| `cultbeauty.co.uk` | Bouclème Seal and Shield Conditioner 300ml | 300ml | £24.00 | 2026-12-23T11:36:12+00:00 |
-| `lookfantastic.com` | Bouclème Seal and Shield Conditioner 300ml | 300ml | £20.43 | 2026-12-23T11:36:32+00:00 |
-| `lookfantastic.com` | Bouclème Weather Proof Curl Bundle | Standard | £76.00 | 2026-12-23T11:36:32+00:00 |
+| `boucleme.co.uk` | Bodycare Duo | Standard | £24.50 | 2026-12-25T11:47:45+00:00 |
+| `boucleme.co.uk` | Invigorating Body Wash | 300ml | £14.00 | 2026-12-25T11:47:45+00:00 |
+| `boucleme.co.uk` | Nourishing Body Cream | 300ml | £15.40 | 2026-12-25T11:47:45+00:00 |
+| `boucleme.co.uk` | Silk Lined Cashmere Blend Beanie | Shortbread | £37.00 | 2026-12-25T11:47:45+00:00 |
+| `cultbeauty.co.uk` | Bouclème Seal and Shield Conditioner 300ml | 300ml | £24.00 | 2026-12-25T11:48:27+00:00 |
+| `lookfantastic.com` | Bouclème Seal and Shield Conditioner 300ml | 300ml | £20.43 | 2026-12-25T11:48:45+00:00 |
+| `lookfantastic.com` | Bouclème Weather Proof Curl Bundle | Standard | £76.00 | 2026-12-25T11:48:45+00:00 |
 
 ---
 
@@ -80,4 +81,4 @@
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/boucleme |
 | `boucleme.co.uk` | Official Brand DTC (Master Catalog) | Shopify | 77 | 70 | **7** | https://boucleme.co.uk |
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 21 | 18 | **3** | https://www.cultbeauty.co.uk/c/brands/boucleme/ |
-| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 24 | 21 | **3** | https://www.lookfantastic.com/c/brands/boucleme/ |
+| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 24 | 20 | **4** | https://www.lookfantastic.com/c/brands/boucleme/ |
