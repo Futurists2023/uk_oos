@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Votary
 
-- **Generated:** 2026-12-24 00:32 UTC
+- **Generated:** 2026-12-26 06:00 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 126 (120 In Stock | **6 OOS**)
 - **Retailer Out-of-Stock Alerts:** **4** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,10 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | Blemish Rescue Oil – Tamanu and Salicylic | Standard | - (Full Price) | £36.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **56d 18h (since 2026-10-28 05:54 UTC)** |
-| `spacenk.com` | Intense Eye Oil - Tuberose and Retinoid | Standard | £86.25 (Discounted -25% (was £115.00)) | - | **Retail Exclusive OOS** | _None_ | **56d 18h (since 2026-10-28 05:54 UTC)** |
-| `spacenk.com` | Intense Night Oil - Rosehip and Retinoid | Standard | £103.60 (Discounted -30% (was £148.00)) | - | **Retail Exclusive OOS** | _None_ | **56d 18h (since 2026-10-28 05:54 UTC)** |
-| `spacenk.com` | Pillow Spray Lavender and Chamomile | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **56d 18h (since 2026-10-28 05:54 UTC)** |
+| `spacenk.com` | Blemish Rescue Oil – Tamanu and Salicylic | Standard | - (Full Price) | £36.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **59d 0h (since 2026-10-28 05:54 UTC)** |
+| `spacenk.com` | Intense Eye Oil - Tuberose and Retinoid | Standard | £86.25 (Discounted -25% (was £115.00)) | - | **Retail Exclusive OOS** | _None_ | **59d 0h (since 2026-10-28 05:54 UTC)** |
+| `spacenk.com` | Intense Night Oil - Rosehip and Retinoid | Standard | £103.60 (Discounted -30% (was £148.00)) | - | **Retail Exclusive OOS** | _None_ | **59d 0h (since 2026-10-28 05:54 UTC)** |
+| `spacenk.com` | Pillow Spray Lavender and Chamomile | Standard | - (Full Price) | - | **Retail Exclusive OOS** | _None_ | **59d 0h (since 2026-10-28 05:54 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -38,31 +38,31 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `votary.co.uk` | Advanced Night Repair Ritual | Standard | £3.35 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Antidote Bath and Body Oil | Standard | £82.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Barrier Repair Protocol | Standard | £196.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Barrier Reset Ritual | Standard | £168.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Body Scrub | Standard | £43.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Cleanse and Tone Duo | Standard | £105.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Clear and Radiant Duo | Standard | £97.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Complete Overnight Rejuvenation | Standard | £249.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Empty Wicker Hamper | Standard | £21.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Sensitive Skin Recovery System | Standard | £243.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Sensitive Skin Rehab Routine | Standard | £216.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Spa Hamper | Standard | £195.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Super Barrier Balm | Standard | £51.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Super Fresh Shower Set | Standard | £85.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Super Seed Cleansing Oil 30ml Travel Kit | 30ml | £30.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Super Seed Hamper | Standard | £3.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Super Seed Routine | Standard | £241.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Super Seed Trio | Standard | £95.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Ultimate Glow Set | Standard | £169.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Ultimate Radiance Duo | Standard | £160.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Ultimate Radiance Duo | Standard | £184.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Ultimate Results Duo | Standard | £196.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | Ultimate Results Duo | Standard | £152.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | VERDEN FESTIVUM Scented Candle | Standard | £87.00 | 2026-12-24T00:31:52+00:00 |
-| `votary.co.uk` | VERDEN X BEATA HEUMAN Scented Candle | Standard | £87.00 | 2026-12-24T00:31:52+00:00 |
+| `votary.co.uk` | Advanced Night Repair Ritual | Standard | £3.35 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Antidote Bath and Body Oil | Standard | £82.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Barrier Repair Protocol | Standard | £196.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Barrier Reset Ritual | Standard | £168.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Body Scrub | Standard | £43.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Cleanse and Tone Duo | Standard | £105.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Clear and Radiant Duo | Standard | £97.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Complete Overnight Rejuvenation | Standard | £249.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Empty Wicker Hamper | Standard | £21.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Sensitive Skin Recovery System | Standard | £243.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Sensitive Skin Rehab Routine | Standard | £216.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Spa Hamper | Standard | £195.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Super Barrier Balm | Standard | £51.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Super Fresh Shower Set | Standard | £85.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Super Seed Cleansing Oil 30ml Travel Kit | 30ml | £30.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Super Seed Hamper | Standard | £3.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Super Seed Routine | Standard | £241.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Super Seed Trio | Standard | £95.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Ultimate Glow Set | Standard | £169.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Ultimate Radiance Duo | Standard | £160.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Ultimate Radiance Duo | Standard | £184.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Ultimate Results Duo | Standard | £196.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | Ultimate Results Duo | Standard | £152.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | VERDEN FESTIVUM Scented Candle | Standard | £87.00 | 2026-12-26T05:59:33+00:00 |
+| `votary.co.uk` | VERDEN X BEATA HEUMAN Scented Candle | Standard | £87.00 | 2026-12-26T05:59:33+00:00 |
 
 ---
 

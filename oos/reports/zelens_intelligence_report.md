@@ -1,6 +1,6 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Zelens
 
-- **Generated:** 2026-12-24 11:32 UTC
+- **Generated:** 2026-12-26 06:02 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
 - **Total Tracked Variants:** 87 (59 In Stock | **28 OOS**)
 - **Retailer Out-of-Stock Alerts:** **1** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
@@ -12,7 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £39.95 (Discounted -15% (was £47.00)) | £91.25 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **38d 19h (since 2026-11-15 15:43 UTC)** |
+| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £39.95 (Discounted -15% (was £47.00)) | £91.25 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **40d 14h (since 2026-11-15 15:43 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -59,11 +59,11 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-12-24T11:32:33+00:00 |
-| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-12-24T11:32:33+00:00 |
-| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-12-24T11:31:55+00:00 |
-| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-12-24T11:31:55+00:00 |
-| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-12-24T11:31:55+00:00 |
+| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-12-26T06:02:43+00:00 |
+| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-12-26T06:02:43+00:00 |
+| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-12-26T06:02:11+00:00 |
+| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-12-26T06:02:11+00:00 |
+| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-12-26T06:02:11+00:00 |
 
 ---
 
