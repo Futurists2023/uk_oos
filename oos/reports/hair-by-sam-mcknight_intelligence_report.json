@@ -1,15 +1,15 @@
 {
   "brand": "Hair by Sam McKnight",
   "brand_slug": "hair-by-sam-mcknight",
-  "generated_at": "2026-12-24T18:59:04+00:00",
+  "generated_at": "2026-12-26T20:15:56+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
     "total_listed_skus_variants": 210,
-    "in_stock_skus_variants": 199,
-    "out_of_stock_skus_variants": 11,
-    "retail_out_of_stock_variants": 7,
-    "unforced_retail_outages": 4,
+    "in_stock_skus_variants": 201,
+    "out_of_stock_skus_variants": 9,
+    "retail_out_of_stock_variants": 6,
+    "unforced_retail_outages": 3,
     "factory_shortages_on_dtc": 0,
     "silent_removed_skus": 32
   },
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:35+00:00",
-      "last_seen_at": "2026-12-24T18:57:32+00:00",
+      "last_seen_at": "2026-12-26T20:14:21+00:00",
       "first_seen_oos_at": "2026-11-30T08:37:26+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:08:49+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 10h (since 2026-11-30 08:37 UTC)",
-      "days_oos": 24.4,
+      "duration_label": "26d 11h (since 2026-11-30 08:37 UTC)",
+      "days_oos": 26.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -58,43 +58,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
+      "last_seen_at": "2026-12-26T20:14:02+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 33.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "sammcknight.com::hair-by-sam-mcknight::cool-girl-volume-shampoo-mini::41040948822105",
-      "domain": "sammcknight.com",
-      "brand": "Hair by Sam McKnight",
-      "product_title": "Cool Girl Volume Cleanse Mini",
-      "variant_title": "Standard",
-      "normalized_product_key": "cool_girl_volume_cleanse_travel",
-      "product_url": "https://sammcknight.com/products/cool-girl-volume-shampoo-mini",
-      "sku_code": "SMCK_CGVC002",
-      "current_price": 23.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 23.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -114,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
+      "last_seen_at": "2026-12-26T20:14:02+00:00",
       "first_seen_oos_at": "2026-11-28T00:08:30+00:00",
       "last_seen_in_stock_at": "2026-11-24T15:05:50+00:00",
       "silent_removed_at": null,
-      "duration_label": "26d 18h (since 2026-11-28 00:08 UTC)",
-      "days_oos": 26.8,
+      "duration_label": "28d 20h (since 2026-11-28 00:08 UTC)",
+      "days_oos": 28.8,
       "price_note": "Discounted -31% (was £65.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 44.69,
@@ -142,48 +114,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
+      "last_seen_at": "2026-12-26T20:14:02+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 86.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-body-volumising-plumping-cream-MUK200068168",
-      "domain": "spacenk.com",
-      "brand": "Hair by Sam McKnight",
-      "product_title": "Cool Girl Body Volumising & Plumping Cream",
-      "variant_title": "Standard",
-      "normalized_product_key": "cool_girl_body_volumising_plumping_cream",
-      "product_url": "https://www.spacenk.com/uk/haircare/hair-styling-products/hair-cream/cool-girl-body-volumising-plumping-cream-MUK200068168.html",
-      "sku_code": "cool-girl-body-volumising-plumping-cream-MUK200068168",
-      "current_price": 29.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 29.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
-      "first_seen_oos_at": "2026-12-12T06:00:19+00:00",
-      "last_seen_in_stock_at": "2026-12-07T22:12:00+00:00",
-      "silent_removed_at": null,
-      "duration_label": "12d 12h (since 2026-12-12 06:00 UTC)",
-      "days_oos": 12.5,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
-      "in_stock_elsewhere": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com"
-      ]
     },
     {
       "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-volume-edit-MUK200039794",
@@ -201,12 +142,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 38.25,
@@ -232,12 +173,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-24T18:59:02+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-12-24T18:59:02+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-24 18:59 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 1h (since 2026-12-24 18:59 UTC)",
+      "days_oos": 2.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -260,15 +201,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Below DTC RRP -24% (DTC £38.00)",
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
+      "price_note": "Below DTC RRP -15% (DTC £34.20)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
@@ -291,15 +232,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-11-24T15:07:38+00:00",
       "last_seen_in_stock_at": "2026-11-21T21:46:54+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 3h (since 2026-11-24 15:07 UTC)",
-      "days_oos": 30.2,
-      "price_note": "Below DTC RRP -58% (DTC £33.00)",
+      "duration_label": "32d 5h (since 2026-11-24 15:07 UTC)",
+      "days_oos": 32.2,
+      "price_note": "Below DTC RRP -50% (DTC £28.05)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 33.0,
+      "dtc_rrp": 28.05,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
@@ -322,12 +263,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-12-05T07:54:17+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:39:00+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 11h (since 2026-12-05 07:54 UTC)",
-      "days_oos": 19.5,
+      "duration_label": "21d 12h (since 2026-12-05 07:54 UTC)",
+      "days_oos": 21.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -352,48 +293,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:35+00:00",
-      "last_seen_at": "2026-12-24T18:57:32+00:00",
+      "last_seen_at": "2026-12-26T20:14:21+00:00",
       "first_seen_oos_at": "2026-11-30T08:37:26+00:00",
       "last_seen_in_stock_at": "2026-11-28T00:08:49+00:00",
       "silent_removed_at": null,
-      "duration_label": "24d 10h (since 2026-11-30 08:37 UTC)",
-      "days_oos": 24.4,
+      "duration_label": "26d 11h (since 2026-11-30 08:37 UTC)",
+      "days_oos": 26.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-body-volumising-plumping-cream-MUK200068168",
-      "domain": "spacenk.com",
-      "brand": "Hair by Sam McKnight",
-      "product_title": "Cool Girl Body Volumising & Plumping Cream",
-      "variant_title": "Standard",
-      "normalized_product_key": "cool_girl_body_volumising_plumping_cream",
-      "product_url": "https://www.spacenk.com/uk/haircare/hair-styling-products/hair-cream/cool-girl-body-volumising-plumping-cream-MUK200068168.html",
-      "sku_code": "cool-girl-body-volumising-plumping-cream-MUK200068168",
-      "current_price": 29.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 29.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
-      "first_seen_oos_at": "2026-12-12T06:00:19+00:00",
-      "last_seen_in_stock_at": "2026-12-07T22:12:00+00:00",
-      "silent_removed_at": null,
-      "duration_label": "12d 12h (since 2026-12-12 06:00 UTC)",
-      "days_oos": 12.5,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "🚨 RETAIL OUTAGE (In Stock at 2 other retailers)",
-      "in_stock_elsewhere": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com"
-      ]
     },
     {
       "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-volume-edit-MUK200039794",
@@ -411,12 +321,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 38.25,
@@ -442,12 +352,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-24T18:59:02+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-12-24T18:59:02+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-24 18:59 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 1h (since 2026-12-24 18:59 UTC)",
+      "days_oos": 2.1,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -470,15 +380,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Below DTC RRP -24% (DTC £38.00)",
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
+      "price_note": "Below DTC RRP -15% (DTC £34.20)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
@@ -501,15 +411,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-11-24T15:07:38+00:00",
       "last_seen_in_stock_at": "2026-11-21T21:46:54+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 3h (since 2026-11-24 15:07 UTC)",
-      "days_oos": 30.2,
-      "price_note": "Below DTC RRP -58% (DTC £33.00)",
+      "duration_label": "32d 5h (since 2026-11-24 15:07 UTC)",
+      "days_oos": 32.2,
+      "price_note": "Below DTC RRP -50% (DTC £28.05)",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 33.0,
+      "dtc_rrp": 28.05,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
       "in_stock_elsewhere": [
         "cultbeauty.co.uk",
@@ -532,12 +442,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "last_seen_at": "2026-12-26T20:15:55+00:00",
       "first_seen_oos_at": "2026-12-05T07:54:17+00:00",
       "last_seen_in_stock_at": "2026-11-30T08:39:00+00:00",
       "silent_removed_at": null,
-      "duration_label": "19d 11h (since 2026-12-05 07:54 UTC)",
-      "days_oos": 19.5,
+      "duration_label": "21d 12h (since 2026-12-05 07:54 UTC)",
+      "days_oos": 21.5,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -562,43 +472,15 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
+      "last_seen_at": "2026-12-26T20:14:02+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 33.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "sammcknight.com::hair-by-sam-mcknight::cool-girl-volume-shampoo-mini::41040948822105",
-      "domain": "sammcknight.com",
-      "brand": "Hair by Sam McKnight",
-      "product_title": "Cool Girl Volume Cleanse Mini",
-      "variant_title": "Standard",
-      "normalized_product_key": "cool_girl_volume_cleanse_travel",
-      "product_url": "https://sammcknight.com/products/cool-girl-volume-shampoo-mini",
-      "sku_code": "SMCK_CGVC002",
-      "current_price": 23.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 23.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
     },
@@ -618,12 +500,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
+      "last_seen_at": "2026-12-26T20:14:02+00:00",
       "first_seen_oos_at": "2026-11-28T00:08:30+00:00",
       "last_seen_in_stock_at": "2026-11-24T15:05:50+00:00",
       "silent_removed_at": null,
-      "duration_label": "26d 18h (since 2026-11-28 00:08 UTC)",
-      "days_oos": 26.8,
+      "duration_label": "28d 20h (since 2026-11-28 00:08 UTC)",
+      "days_oos": 28.8,
       "price_note": "Discounted -31% (was £65.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 44.69,
@@ -646,12 +528,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:10:14+00:00",
-      "last_seen_at": "2026-12-24T18:57:14+00:00",
+      "last_seen_at": "2026-12-26T20:14:02+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.2,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 86.0,
@@ -664,7 +546,7 @@
       "normalized_key": "cool_curls_refresh_revive_mist",
       "product_family": "COOL CURLS REFRESH & REVIVE MIST",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 30.4,
       "stores_carrying": 3,
       "total_stores": 3,
       "penetration_pct": 100,
@@ -675,29 +557,6 @@
         "spacenk.com"
       ],
       "oos_in": [],
-      "missing_in": [],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £29.00 (-24% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)",
-        "`spacenk.com` £29.00 (-24% vs RRP)"
-      ]
-    },
-    {
-      "normalized_key": "cool_girl_body_volumising_plumping_cream",
-      "product_family": "Hair By Sam McKnight Cool Girl Body Volumising & Plumping Cream 150ml",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "stores_carrying": 3,
-      "total_stores": 3,
-      "penetration_pct": 100,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com"
-      ],
-      "oos_in": [
-        "spacenk.com"
-      ],
       "missing_in": [],
       "undercut_alerts": []
     },
@@ -742,7 +601,7 @@
       "normalized_key": "easy_up_do_texture_spray",
       "product_family": "Easy Up-Do Texture Spray",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "stores_carrying": 3,
       "total_stores": 3,
       "penetration_pct": 100,
@@ -756,9 +615,9 @@
       ],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £29.00 (-24% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)",
-        "`spacenk.com` £29.00 (-24% vs RRP)"
+        "`cultbeauty.co.uk` £29.00 (-15% vs RRP)",
+        "`lookfantastic.com` £29.00 (-15% vs RRP)",
+        "`spacenk.com` £29.00 (-15% vs RRP)"
       ]
     },
     {
@@ -783,7 +642,7 @@
       "normalized_key": "lazy_girl_dry_shampoo",
       "product_family": "Lazy Girl Dry Shampoo",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 33.0,
+      "dtc_rrp": 28.05,
       "stores_carrying": 3,
       "total_stores": 3,
       "penetration_pct": 100,
@@ -795,17 +654,13 @@
       ],
       "oos_in": [],
       "missing_in": [],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £26.00 (-21% vs RRP)",
-        "`lookfantastic.com` £26.00 (-21% vs RRP)",
-        "`spacenk.com` £26.00 (-21% vs RRP)"
-      ]
+      "undercut_alerts": []
     },
     {
       "normalized_key": "light_cleanse_hair_scalp_shampoo",
       "product_family": "Light Cleanse Hair and Scalp Shampoo",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "stores_carrying": 3,
       "total_stores": 3,
       "penetration_pct": 100,
@@ -818,38 +673,16 @@
       "oos_in": [],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £16.00 (-58% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)",
-        "`spacenk.com` £16.00 (-58% vs RRP)"
-      ]
-    },
-    {
-      "normalized_key": "light_nourish_conditioner",
-      "product_family": "Hair by Sam McKnight Light Nourish Conditioner 200ml",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
-      "stores_carrying": 3,
-      "total_stores": 3,
-      "penetration_pct": 100,
-      "is_hero": true,
-      "in_stock_in": [
-        "cultbeauty.co.uk",
-        "lookfantastic.com",
-        "spacenk.com"
-      ],
-      "oos_in": [],
-      "missing_in": [],
-      "undercut_alerts": [
-        "`cultbeauty.co.uk` £29.00 (-24% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)",
-        "`spacenk.com` £29.00 (-24% vs RRP)"
+        "`cultbeauty.co.uk` £16.00 (-53% vs RRP)",
+        "`lookfantastic.com` £29.00 (-15% vs RRP)",
+        "`spacenk.com` £12.80 (-63% vs RRP)"
       ]
     },
     {
       "normalized_key": "stronger_love_rejuvenate_repair_spray",
       "product_family": "Stronger Love Rejuvenate & Repair Spray",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 44.0,
+      "dtc_rrp": 39.6,
       "stores_carrying": 3,
       "total_stores": 3,
       "penetration_pct": 100,
@@ -862,16 +695,16 @@
       "oos_in": [],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £32.00 (-27% vs RRP)",
-        "`lookfantastic.com` £32.00 (-27% vs RRP)",
-        "`spacenk.com` £32.00 (-27% vs RRP)"
+        "`cultbeauty.co.uk` £32.00 (-19% vs RRP)",
+        "`lookfantastic.com` £32.00 (-19% vs RRP)",
+        "`spacenk.com` £32.00 (-19% vs RRP)"
       ]
     },
     {
       "normalized_key": "sundaze_sea_spray",
       "product_family": "Sundaze Sea Spray",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 36.0,
+      "dtc_rrp": 30.6,
       "stores_carrying": 3,
       "total_stores": 3,
       "penetration_pct": 100,
@@ -884,9 +717,9 @@
       "oos_in": [],
       "missing_in": [],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £28.00 (-22% vs RRP)",
-        "`lookfantastic.com` £28.00 (-22% vs RRP)",
-        "`spacenk.com` £28.00 (-22% vs RRP)"
+        "`cultbeauty.co.uk` £28.00 (-8% vs RRP)",
+        "`lookfantastic.com` £28.00 (-8% vs RRP)",
+        "`spacenk.com` £19.60 (-36% vs RRP)"
       ]
     },
     {
@@ -931,7 +764,7 @@
       "normalized_key": "cool_girl_barely_there_texture_mist",
       "product_family": "Cool Girl Barely There Texture Mist",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -945,9 +778,28 @@
         "spacenk.com"
       ],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £29.00 (-24% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)"
+        "`cultbeauty.co.uk` £29.00 (-15% vs RRP)",
+        "`lookfantastic.com` £29.00 (-15% vs RRP)"
       ]
+    },
+    {
+      "normalized_key": "cool_girl_body_volumising_plumping_cream",
+      "product_family": "Hair By Sam McKnight Cool Girl Body Volumising & Plumping Cream 150ml",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "stores_carrying": 2,
+      "total_stores": 3,
+      "penetration_pct": 67,
+      "is_hero": true,
+      "in_stock_in": [
+        "cultbeauty.co.uk",
+        "lookfantastic.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "spacenk.com"
+      ],
+      "undercut_alerts": []
     },
     {
       "normalized_key": "cool_girl_superlift_volumising_spray",
@@ -972,7 +824,7 @@
       "normalized_key": "cool_girl_volume_cleanse_shampoo",
       "product_family": "Cool Girl Volume Cleanse Shampoo",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -986,15 +838,15 @@
         "spacenk.com"
       ],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £29.00 (-24% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)"
+        "`cultbeauty.co.uk` £29.00 (-15% vs RRP)",
+        "`lookfantastic.com` £29.00 (-15% vs RRP)"
       ]
     },
     {
       "normalized_key": "cool_girl_volume_nourish_conditioner",
       "product_family": "Cool Girl Volume Nourish Conditioner",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 34.2,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -1008,8 +860,8 @@
         "spacenk.com"
       ],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £29.00 (-24% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)"
+        "`cultbeauty.co.uk` £29.00 (-15% vs RRP)",
+        "`lookfantastic.com` £29.00 (-15% vs RRP)"
       ]
     },
     {
@@ -1051,10 +903,10 @@
       "undercut_alerts": []
     },
     {
-      "normalized_key": "light_nourish_conditioner_75ml",
+      "normalized_key": "light_nourish_conditioner",
       "product_family": "Light Nourish Conditioner",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 23.0,
+      "dtc_rrp": 34.2,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -1068,8 +920,30 @@
         "cultbeauty.co.uk"
       ],
       "undercut_alerts": [
-        "`lookfantastic.com` £16.00 (-30% vs RRP)",
-        "`spacenk.com` £16.00 (-30% vs RRP)"
+        "`lookfantastic.com` £29.00 (-15% vs RRP)",
+        "`spacenk.com` £29.00 (-15% vs RRP)"
+      ]
+    },
+    {
+      "normalized_key": "light_nourish_conditioner_75ml",
+      "product_family": "Light Nourish Conditioner",
+      "dtc_status": "IN_STOCK_ON_DTC",
+      "dtc_rrp": 20.7,
+      "stores_carrying": 2,
+      "total_stores": 3,
+      "penetration_pct": 67,
+      "is_hero": true,
+      "in_stock_in": [
+        "lookfantastic.com",
+        "spacenk.com"
+      ],
+      "oos_in": [],
+      "missing_in": [
+        "cultbeauty.co.uk"
+      ],
+      "undercut_alerts": [
+        "`lookfantastic.com` £16.00 (-23% vs RRP)",
+        "`spacenk.com` £11.20 (-46% vs RRP)"
       ]
     },
     {
@@ -1152,7 +1026,7 @@
       "normalized_key": "rich_cleanse_nourishing_shampoo",
       "product_family": "Rich Cleanse Nourishing Shampoo",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 32.3,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -1166,15 +1040,15 @@
         "spacenk.com"
       ],
       "undercut_alerts": [
-        "`cultbeauty.co.uk` £16.00 (-58% vs RRP)",
-        "`lookfantastic.com` £29.00 (-24% vs RRP)"
+        "`cultbeauty.co.uk` £16.00 (-50% vs RRP)",
+        "`lookfantastic.com` £29.00 (-10% vs RRP)"
       ]
     },
     {
       "normalized_key": "rich_nourish_conditioner",
       "product_family": "Rich Nourish Conditioner",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 38.0,
+      "dtc_rrp": 32.3,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -1188,15 +1062,15 @@
         "cultbeauty.co.uk"
       ],
       "undercut_alerts": [
-        "`lookfantastic.com` £29.00 (-24% vs RRP)",
-        "`spacenk.com` £29.00 (-24% vs RRP)"
+        "`lookfantastic.com` £29.00 (-10% vs RRP)",
+        "`spacenk.com` £29.00 (-10% vs RRP)"
       ]
     },
     {
       "normalized_key": "rich_nourish_conditioner_75ml",
       "product_family": "Rich Nourish Conditioner",
       "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 23.0,
+      "dtc_rrp": 20.7,
       "stores_carrying": 2,
       "total_stores": 3,
       "penetration_pct": 67,
@@ -1210,8 +1084,8 @@
         "cultbeauty.co.uk"
       ],
       "undercut_alerts": [
-        "`lookfantastic.com` £16.00 (-30% vs RRP)",
-        "`spacenk.com` £16.00 (-30% vs RRP)"
+        "`lookfantastic.com` £16.00 (-23% vs RRP)",
+        "`spacenk.com` £11.20 (-46% vs RRP)"
       ]
     },
     {
@@ -1273,7 +1147,7 @@
       "last_seen_at": "2026-12-12T05:58:44+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-12T05:58:44+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-deeper-love-5-minute-intense-treatment-mask-50ml_13819273",
@@ -1294,7 +1168,7 @@
       "last_seen_at": "2026-12-20T14:46:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-20T14:46:08+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-deeper-love-strengthening-treatment-mask_17919946",
@@ -1315,28 +1189,7 @@
       "last_seen_at": "2026-12-20T14:46:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-20T14:46:08+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
-    },
-    {
-      "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-happy-endings-nourishing-balm-80ml_13923846",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Hair by Sam McKnight",
-      "product_title": "Hair by Sam McKnight Happy Endings Nourishing Balm 80ml",
-      "variant_title": "80ml",
-      "normalized_product_key": "happy_endings_nourishing_balm",
-      "product_url": "https://www.cultbeauty.co.uk/p/hair-by-sam-mcknight-happy-endings-nourishing-balm-80ml/13923846/",
-      "sku_code": "p_hair-by-sam-mcknight-happy-endings-nourishing-balm-80ml_13923846",
-      "current_price": 36.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 36.0,
-      "currency": "GBP",
-      "is_available": 1,
-      "is_listed": 0,
-      "first_seen_at": "2026-10-26T21:10:35+00:00",
-      "last_seen_at": "2026-12-22T19:25:55+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-22T19:25:55+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-lazy-girl-biodegradable-hair-cleanse-cloths-20-wipes_13923850",
@@ -1357,7 +1210,7 @@
       "last_seen_at": "2026-12-18T20:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T20:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-cleanse-hair-and-scalp-shampoo-250ml_13923839",
@@ -1378,7 +1231,28 @@
       "last_seen_at": "2026-12-12T05:58:44+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-12T05:58:44+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
+    },
+    {
+      "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-nourish-conditioner-200ml_13923840",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Hair by Sam McKnight",
+      "product_title": "Hair by Sam McKnight Light Nourish Conditioner 200ml",
+      "variant_title": "200ml",
+      "normalized_product_key": "light_nourish_conditioner",
+      "product_url": "https://www.cultbeauty.co.uk/p/hair-by-sam-mcknight-light-nourish-conditioner-200ml/13923840/",
+      "sku_code": "p_hair-by-sam-mcknight-light-nourish-conditioner-200ml_13923840",
+      "current_price": 29.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 29.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-11-04T12:14:55+00:00",
+      "last_seen_at": "2026-12-24T18:57:32+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-24T18:57:32+00:00",
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-nourish-conditioner-75ml_14870587",
@@ -1399,7 +1273,7 @@
       "last_seen_at": "2026-10-28T21:19:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T21:19:21+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-rich-cleanse-nourishing-shampoo-250ml_13923842",
@@ -1420,7 +1294,7 @@
       "last_seen_at": "2026-12-18T20:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T20:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-rich-nourish-conditioner-200ml_13923843",
@@ -1441,7 +1315,7 @@
       "last_seen_at": "2026-12-12T05:58:44+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-12T05:58:44+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-rich-nourish-conditioner-75ml_14871454",
@@ -1462,7 +1336,7 @@
       "last_seen_at": "2026-12-20T14:46:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-20T14:46:08+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-sundaze-sea-spray-mini-50ml_15372564",
@@ -1483,7 +1357,7 @@
       "last_seen_at": "2026-12-12T05:58:44+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-12T05:58:44+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-style-edit_16905256",
@@ -1504,7 +1378,7 @@
       "last_seen_at": "2026-12-05T07:52:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:52:45+00:00",
-      "silent_removed_at": "2026-12-24T18:57:32+00:00"
+      "silent_removed_at": "2026-12-26T20:14:21+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-superlift-root-boost-volumising-spray-mini-50ml_15372580",
@@ -1525,7 +1399,7 @@
       "last_seen_at": "2026-11-30T08:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-texturising-mist-christmas-cracker_15437554",
@@ -1546,7 +1420,7 @@
       "last_seen_at": "2026-12-05T07:53:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:53:04+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknnight-creme-cleanse-250ml_17597266",
@@ -1567,7 +1441,7 @@
       "last_seen_at": "2026-11-30T08:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-happy-endings-nourishing-balm-80ml_13923846",
@@ -1588,7 +1462,7 @@
       "last_seen_at": "2026-11-30T08:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-modern-hairspray-multi-tasking-styling-mist-christmas-cracker_15437547",
@@ -1609,7 +1483,7 @@
       "last_seen_at": "2026-11-30T08:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-pure-genius-98-natural-scalp-restoring-oil-30ml_16294786",
@@ -1630,7 +1504,7 @@
       "last_seen_at": "2026-11-24T15:06:29+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T15:06:29+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-big-set_17090617",
@@ -1651,7 +1525,7 @@
       "last_seen_at": "2026-11-28T00:09:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-28T00:09:08+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-discovery-kit_17991959",
@@ -1672,7 +1546,7 @@
       "last_seen_at": "2026-11-30T08:37:46+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:37:46+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-style-edit_16905256",
@@ -1693,7 +1567,7 @@
       "last_seen_at": "2026-12-05T07:53:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:53:04+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-barely-there-texture-mist-250ml-slip-skinny-scrunchies-pack-of-4_18168207",
@@ -1714,7 +1588,7 @@
       "last_seen_at": "2026-12-12T05:59:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-12T05:59:02+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-volume-cleanse-and-nourish-bundle_18050952",
@@ -1735,7 +1609,7 @@
       "last_seen_at": "2026-11-08T15:18:45+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T15:18:45+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-deeper-love-strengthening-treatment-mask_17919946",
@@ -1756,7 +1630,7 @@
       "last_seen_at": "2026-12-22T19:26:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T19:26:15+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-lazy-girl-biodegradable-hair-cleanse-cloths-20-wipes_13923850",
@@ -1777,7 +1651,7 @@
       "last_seen_at": "2026-12-07T22:10:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-07T22:10:41+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-cleanse-and-nourish-bundle_18050956",
@@ -1798,7 +1672,7 @@
       "last_seen_at": "2026-11-04T12:15:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-04T12:15:13+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-modern-hairspray-multi-tasking-styling-mist-mini-50ml_15372576",
@@ -1819,7 +1693,7 @@
       "last_seen_at": "2026-12-05T07:53:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:53:04+00:00",
-      "silent_removed_at": "2026-12-24T18:57:51+00:00"
+      "silent_removed_at": "2026-12-26T20:14:42+00:00"
     },
     {
       "sku_key": "sammcknight.com::hair-by-sam-mcknight::cool-girl-body-volumising-cream::58473610674550",
@@ -1840,7 +1714,7 @@
       "last_seen_at": "2026-11-30T08:37:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:37:07+00:00",
-      "silent_removed_at": "2026-12-24T18:57:14+00:00"
+      "silent_removed_at": "2026-12-26T20:14:02+00:00"
     },
     {
       "sku_key": "sammcknight.com::hair-by-sam-mcknight::skinrocks-cream-cleanser::55974365462902",
@@ -1861,7 +1735,7 @@
       "last_seen_at": "2026-12-20T14:45:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-20T14:45:49+00:00",
-      "silent_removed_at": "2026-12-24T18:57:14+00:00"
+      "silent_removed_at": "2026-12-26T20:14:02+00:00"
     },
     {
       "sku_key": "sammcknight.com::hair-by-sam-mcknight::the-big-set::56196030267766",
@@ -1882,28 +1756,28 @@
       "last_seen_at": "2026-11-30T08:37:07+00:00",
       "first_seen_oos_at": "2026-11-21T21:44:57+00:00",
       "last_seen_in_stock_at": "2026-11-19T01:58:39+00:00",
-      "silent_removed_at": "2026-12-24T18:57:14+00:00"
+      "silent_removed_at": "2026-12-26T20:14:02+00:00"
     },
     {
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::self-control-styling-gel-MUK200036410",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-body-volumising-plumping-cream-MUK200068168",
       "domain": "spacenk.com",
       "brand": "Hair by Sam McKnight",
-      "product_title": "Self Control Styling Gel",
+      "product_title": "Cool Girl Body Volumising & Plumping Cream",
       "variant_title": "Standard",
-      "normalized_product_key": "self_control_styling_gel",
-      "product_url": "https://www.spacenk.com/uk/haircare/hair-styling-products/hair-gel/self-control-styling-gel-MUK200036410.html",
-      "sku_code": "self-control-styling-gel-MUK200036410",
-      "current_price": 24.0,
+      "normalized_product_key": "cool_girl_body_volumising_plumping_cream",
+      "product_url": "https://www.spacenk.com/uk/haircare/hair-styling-products/hair-cream/cool-girl-body-volumising-plumping-cream-MUK200068168.html",
+      "sku_code": "cool-girl-body-volumising-plumping-cream-MUK200068168",
+      "current_price": 29.0,
       "compare_at_price": null,
-      "last_in_stock_price": 24.0,
+      "last_in_stock_price": 29.0,
       "currency": "GBP",
-      "is_available": 1,
+      "is_available": 0,
       "is_listed": 0,
       "first_seen_at": "2026-10-26T21:11:58+00:00",
-      "last_seen_at": "2026-12-22T19:27:21+00:00",
-      "first_seen_oos_at": null,
-      "last_seen_in_stock_at": "2026-12-22T19:27:21+00:00",
-      "silent_removed_at": "2026-12-24T18:59:02+00:00"
+      "last_seen_at": "2026-12-24T18:59:02+00:00",
+      "first_seen_oos_at": "2026-12-12T06:00:19+00:00",
+      "last_seen_in_stock_at": "2026-12-07T22:12:00+00:00",
+      "silent_removed_at": "2026-12-26T20:15:55+00:00"
     },
     {
       "sku_key": "spacenk.com::hair-by-sam-mcknight::the-fragrance-with-benefits-MUK200058869",
@@ -1924,13 +1798,13 @@
       "last_seen_at": "2026-12-22T19:27:21+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T19:27:21+00:00",
-      "silent_removed_at": "2026-12-24T18:59:02+00:00"
+      "silent_removed_at": "2026-12-26T20:15:55+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 76306,
-      "occurred_at": "2026-12-24T18:59:02+00:00",
+      "id": 84008,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
       "domain": "spacenk.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "spacenk.com::hair-by-sam-mcknight::the-fragrance-with-benefits-MUK200058869",
@@ -1942,34 +1816,190 @@
       "details": "Vanished from storefront (last seen 2026-12-22T19:27:21+00:00)"
     },
     {
-      "id": 76305,
-      "occurred_at": "2026-12-24T18:59:02+00:00",
+      "id": 84007,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
       "domain": "spacenk.com",
       "brand": "Hair by Sam McKnight",
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::self-control-styling-gel-MUK200036410",
-      "product_title": "Self Control Styling Gel",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-body-volumising-plumping-cream-MUK200068168",
+      "product_title": "Cool Girl Body Volumising & Plumping Cream",
       "variant_title": "Standard",
       "event_type": "SILENT_REMOVED",
-      "old_price": 24.0,
+      "old_price": 29.0,
       "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T19:27:21+00:00)"
+      "details": "Vanished from storefront (last seen 2026-12-24T18:59:02+00:00)"
     },
     {
-      "id": 76304,
-      "occurred_at": "2026-12-24T18:59:02+00:00",
+      "id": 84006,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
       "domain": "spacenk.com",
       "brand": "Hair by Sam McKnight",
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::curl-cleanse-cleansing-conditioner-MUK200035726",
-      "product_title": "Curl Cleanse Cleansing Conditioner",
-      "variant_title": "Standard",
-      "event_type": "NEW_OOS",
-      "old_price": null,
-      "new_price": null,
-      "details": "Initial discovery"
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200050322",
+      "product_title": "Hair by Sam McKnight Bigger Love Treatment Mask 50ml",
+      "variant_title": "50ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 22.0,
+      "new_price": 17.6,
+      "details": "Price changed 22.0 -> 17.6"
     },
     {
-      "id": 76303,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 84005,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200039982",
+      "product_title": "Hair by Sam McKnight Bigger Love Treatment Mask 200ml",
+      "variant_title": "200ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 48.0,
+      "new_price": 33.6,
+      "details": "Price changed 48.0 -> 33.6"
+    },
+    {
+      "id": 84004,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::deeper-love-5-minute-intense-treatment-mask-MUK200035727",
+      "product_title": "Deeper Love 5-minute Intense Treatment Mask",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 48.0,
+      "new_price": 38.4,
+      "details": "Price changed 48.0 -> 38.4"
+    },
+    {
+      "id": 84003,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200039266",
+      "product_title": "Hair by Sam McKnight Rich Cleanse Shampoo 100ml",
+      "variant_title": "100ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 11.2,
+      "details": "Price changed 16.0 -> 11.2"
+    },
+    {
+      "id": 84002,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200050317",
+      "product_title": "Hair by Sam McKnight Cool Girl Volume Cleanse 100ml",
+      "variant_title": "100ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 11.2,
+      "details": "Price changed 16.0 -> 11.2"
+    },
+    {
+      "id": 84001,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200039242",
+      "product_title": "Hair by Sam McKnight Light Cleanse Hair & Scalp Shampoo 100ml",
+      "variant_title": "100ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 12.8,
+      "details": "Price changed 16.0 -> 12.8"
+    },
+    {
+      "id": 84000,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::pure-genius-98-natural-scalp-restoring-oil-MUK200055355",
+      "product_title": "Pure Genius 98% Natural Scalp Restoring Oil",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 36.0,
+      "new_price": 28.8,
+      "details": "Price changed 36.0 -> 28.8"
+    },
+    {
+      "id": 83999,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200050321",
+      "product_title": "Hair by Sam McKnight Cool Girl Volume Nourish 75ml",
+      "variant_title": "75ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 11.2,
+      "details": "Price changed 16.0 -> 11.2"
+    },
+    {
+      "id": 83998,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200039267",
+      "product_title": "Hair by Sam McKnight Rich Nourish Conditioner 75ml",
+      "variant_title": "75ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 11.2,
+      "details": "Price changed 16.0 -> 11.2"
+    },
+    {
+      "id": 83997,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200039265",
+      "product_title": "Hair by Sam McKnight Light Nourish Conditioner 75ml",
+      "variant_title": "75ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 11.2,
+      "details": "Price changed 16.0 -> 11.2"
+    },
+    {
+      "id": 83996,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::creme-cleanse-MUK200063390",
+      "product_title": "Crème Cleanse",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 34.0,
+      "new_price": 23.8,
+      "details": "Price changed 34.0 -> 23.8"
+    },
+    {
+      "id": 83995,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::cool-girl-volume-nourish-UK200050321",
+      "product_title": "Cool Girl Volume Nourish",
+      "variant_title": "Standard",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 16.0,
+      "new_price": 11.2,
+      "details": "Price changed 16.0 -> 11.2"
+    },
+    {
+      "id": 83994,
+      "occurred_at": "2026-12-26T20:15:55+00:00",
+      "domain": "spacenk.com",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200036411",
+      "product_title": "Hair by Sam McKnight Sundaze Sea Spray 150ml",
+      "variant_title": "150ML",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 28.0,
+      "new_price": 19.6,
+      "details": "Price changed 28.0 -> 19.6"
+    },
+    {
+      "id": 83993,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-discovery-kit_17991959",
@@ -1981,8 +2011,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
     },
     {
-      "id": 76302,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83992,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknnight-creme-cleanse-250ml_17597266",
@@ -1994,8 +2024,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
     },
     {
-      "id": 76301,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83991,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-barely-there-texture-mist-250ml-slip-skinny-scrunchies-pack-of-4_18168207",
@@ -2007,8 +2037,8 @@
       "details": "Vanished from storefront (last seen 2026-12-12T05:59:02+00:00)"
     },
     {
-      "id": 76300,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83990,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-deeper-love-strengthening-treatment-mask_17919946",
@@ -2020,8 +2050,8 @@
       "details": "Vanished from storefront (last seen 2026-12-22T19:26:15+00:00)"
     },
     {
-      "id": 76299,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83989,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-pure-genius-98-natural-scalp-restoring-oil-30ml_16294786",
@@ -2033,8 +2063,8 @@
       "details": "Vanished from storefront (last seen 2026-11-24T15:06:29+00:00)"
     },
     {
-      "id": 76298,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83988,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-texturising-mist-christmas-cracker_15437554",
@@ -2046,8 +2076,8 @@
       "details": "Vanished from storefront (last seen 2026-12-05T07:53:04+00:00)"
     },
     {
-      "id": 76297,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83987,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-superlift-root-boost-volumising-spray-mini-50ml_15372580",
@@ -2059,8 +2089,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
     },
     {
-      "id": 76296,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83986,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-modern-hairspray-multi-tasking-styling-mist-mini-50ml_15372576",
@@ -2072,8 +2102,8 @@
       "details": "Vanished from storefront (last seen 2026-12-05T07:53:04+00:00)"
     },
     {
-      "id": 76295,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83985,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-cleanse-and-nourish-bundle_18050956",
@@ -2085,8 +2115,8 @@
       "details": "Vanished from storefront (last seen 2026-11-04T12:15:13+00:00)"
     },
     {
-      "id": 76294,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83984,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-volume-cleanse-and-nourish-bundle_18050952",
@@ -2098,8 +2128,8 @@
       "details": "Vanished from storefront (last seen 2026-11-08T15:18:45+00:00)"
     },
     {
-      "id": 76293,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83983,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-style-edit_16905256",
@@ -2111,8 +2141,8 @@
       "details": "Vanished from storefront (last seen 2026-12-05T07:53:04+00:00)"
     },
     {
-      "id": 76292,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83982,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-modern-hairspray-multi-tasking-styling-mist-christmas-cracker_15437547",
@@ -2124,8 +2154,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
     },
     {
-      "id": 76291,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83981,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-lazy-girl-biodegradable-hair-cleanse-cloths-20-wipes_13923850",
@@ -2137,8 +2167,8 @@
       "details": "Vanished from storefront (last seen 2026-12-07T22:10:41+00:00)"
     },
     {
-      "id": 76290,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83980,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-big-set_17090617",
@@ -2150,8 +2180,8 @@
       "details": "Vanished from storefront (last seen 2026-11-28T00:09:08+00:00)"
     },
     {
-      "id": 76289,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83979,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-happy-endings-nourishing-balm-80ml_13923846",
@@ -2163,60 +2193,47 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
     },
     {
-      "id": 76288,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-easy-up-do-texture-spray-250ml_13313193",
-      "product_title": "Hair by Sam McKnight Easy-Up Do Texture Spray 250ml",
-      "variant_title": "250ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 27.0,
-      "new_price": 29.0,
-      "details": "Price changed 27.0 -> 29"
-    },
-    {
-      "id": 76287,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83978,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-dressed-to-kill-define-and-defrizz-cream-50ml_14237466",
       "product_title": "Hair by Sam McKnight Dressed to Kill Define and Defrizz Cream 50ml",
       "variant_title": "50ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 25.5,
-      "new_price": 27.0,
-      "details": "Price changed 25.5 -> 27"
+      "old_price": 27.0,
+      "new_price": 25.5,
+      "details": "Price changed 27.0 -> 25.5"
     },
     {
-      "id": 76286,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83977,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-superlift-volumising-spray-150ml_13923847",
       "product_title": "Hair by Sam McKnight Cool Girl Superlift Volumising Spray 150ml",
       "variant_title": "150ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 24.75,
-      "new_price": 24.25,
-      "details": "Price changed 24.75 -> 24.25"
+      "old_price": 24.25,
+      "new_price": 22.25,
+      "details": "Price changed 24.25 -> 22.25"
     },
     {
-      "id": 76285,
-      "occurred_at": "2026-12-24T18:57:51+00:00",
+      "id": 83976,
+      "occurred_at": "2026-12-26T20:14:42+00:00",
       "domain": "lookfantastic.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-modern-hairspray-multi-task-styling-mist-250ml_13313192",
       "product_title": "Hair by Sam McKnight Modern Hairspray Multi-Task Styling Mist 250ml",
       "variant_title": "250ml",
       "event_type": "PRICE_CHANGED",
-      "old_price": 24.5,
-      "new_price": 23.5,
-      "details": "Price changed 24.5 -> 23.5"
+      "old_price": 23.5,
+      "new_price": 22.0,
+      "details": "Price changed 23.5 -> 22"
     },
     {
-      "id": 76284,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83975,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-rich-nourish-conditioner-75ml_14871454",
@@ -2228,8 +2245,8 @@
       "details": "Vanished from storefront (last seen 2026-12-20T14:46:08+00:00)"
     },
     {
-      "id": 76283,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83974,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-deeper-love-strengthening-treatment-mask_17919946",
@@ -2241,8 +2258,21 @@
       "details": "Vanished from storefront (last seen 2026-12-20T14:46:08+00:00)"
     },
     {
-      "id": 76282,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83973,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Hair by Sam McKnight",
+      "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-nourish-conditioner-200ml_13923840",
+      "product_title": "Hair by Sam McKnight Light Nourish Conditioner 200ml",
+      "variant_title": "200ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 29.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:57:32+00:00)"
+    },
+    {
+      "id": 83972,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-volume-cleanse-and-cool-girl-volume-nourish-bundle_15206627",
@@ -2254,8 +2284,8 @@
       "details": "Vanished from storefront (last seen 2026-12-12T05:58:44+00:00)"
     },
     {
-      "id": 76281,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83971,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-rich-nourish-conditioner-200ml_13923843",
@@ -2267,8 +2297,8 @@
       "details": "Vanished from storefront (last seen 2026-12-12T05:58:44+00:00)"
     },
     {
-      "id": 76280,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83970,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-rich-cleanse-nourishing-shampoo-250ml_13923842",
@@ -2280,8 +2310,8 @@
       "details": "Vanished from storefront (last seen 2026-12-18T20:37:46+00:00)"
     },
     {
-      "id": 76279,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83969,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-lazy-girl-biodegradable-hair-cleanse-cloths-20-wipes_13923850",
@@ -2293,8 +2323,8 @@
       "details": "Vanished from storefront (last seen 2026-12-18T20:37:46+00:00)"
     },
     {
-      "id": 76278,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83968,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-cleanse-hair-and-scalp-shampoo-250ml_13923839",
@@ -2306,8 +2336,8 @@
       "details": "Vanished from storefront (last seen 2026-12-12T05:58:44+00:00)"
     },
     {
-      "id": 76277,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83967,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-style-edit_16905256",
@@ -2319,8 +2349,8 @@
       "details": "Vanished from storefront (last seen 2026-12-05T07:52:45+00:00)"
     },
     {
-      "id": 76276,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83966,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-nourish-conditioner-75ml_14870587",
@@ -2332,8 +2362,8 @@
       "details": "Vanished from storefront (last seen 2026-10-28T21:19:21+00:00)"
     },
     {
-      "id": 76275,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83965,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-sundaze-sea-spray-mini-50ml_15372564",
@@ -2345,8 +2375,8 @@
       "details": "Vanished from storefront (last seen 2026-12-12T05:58:44+00:00)"
     },
     {
-      "id": 76274,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
+      "id": 83964,
+      "occurred_at": "2026-12-26T20:14:21+00:00",
       "domain": "cultbeauty.co.uk",
       "brand": "Hair by Sam McKnight",
       "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-deeper-love-5-minute-intense-treatment-mask-50ml_13819273",
@@ -2358,21 +2388,8 @@
       "details": "Vanished from storefront (last seen 2026-12-20T14:46:08+00:00)"
     },
     {
-      "id": 76273,
-      "occurred_at": "2026-12-24T18:57:32+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "cultbeauty.co.uk::hair-by-sam-mcknight::p_hair-by-sam-mcknight-happy-endings-nourishing-balm-80ml_13923846",
-      "product_title": "Hair by Sam McKnight Happy Endings Nourishing Balm 80ml",
-      "variant_title": "80ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 36.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T19:25:55+00:00)"
-    },
-    {
-      "id": 76272,
-      "occurred_at": "2026-12-24T18:57:14+00:00",
+      "id": 83963,
+      "occurred_at": "2026-12-26T20:14:02+00:00",
       "domain": "sammcknight.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "sammcknight.com::hair-by-sam-mcknight::cool-girl-body-volumising-cream::58473610674550",
@@ -2384,8 +2401,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:07+00:00)"
     },
     {
-      "id": 76271,
-      "occurred_at": "2026-12-24T18:57:14+00:00",
+      "id": 83962,
+      "occurred_at": "2026-12-26T20:14:02+00:00",
       "domain": "sammcknight.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "sammcknight.com::hair-by-sam-mcknight::the-big-set::56196030267766",
@@ -2397,8 +2414,8 @@
       "details": "Vanished from storefront (last seen 2026-11-30T08:37:07+00:00)"
     },
     {
-      "id": 76270,
-      "occurred_at": "2026-12-24T18:57:14+00:00",
+      "id": 83961,
+      "occurred_at": "2026-12-26T20:14:02+00:00",
       "domain": "sammcknight.com",
       "brand": "Hair by Sam McKnight",
       "sku_key": "sammcknight.com::hair-by-sam-mcknight::skinrocks-cream-cleanser::55974365462902",
@@ -2410,173 +2427,30 @@
       "details": "Vanished from storefront (last seen 2026-12-20T14:45:49+00:00)"
     },
     {
-      "id": 76269,
-      "occurred_at": "2026-12-24T18:57:14+00:00",
+      "id": 83960,
+      "occurred_at": "2026-12-26T20:14:02+00:00",
       "domain": "sammcknight.com",
       "brand": "Hair by Sam McKnight",
-      "sku_key": "sammcknight.com::hair-by-sam-mcknight::the-big-set::56196030234998",
-      "product_title": "The Big Set",
-      "variant_title": "The Big Set with Modern Hairspray",
-      "event_type": "RESTOCKED",
-      "old_price": 55.59,
-      "new_price": 55.59,
-      "details": "Restocked (was OOS since 2026-12-22T19:25:35+00:00)"
-    },
-    {
-      "id": 69119,
-      "occurred_at": "2026-12-22T19:27:21+00:00",
-      "domain": "spacenk.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200039267",
-      "product_title": "Hair by Sam McKnight Rich Nourish Conditioner 75ml",
-      "variant_title": "75ML",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 16.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-16T15:39:42+00:00)"
-    },
-    {
-      "id": 69118,
-      "occurred_at": "2026-12-22T19:27:21+00:00",
-      "domain": "spacenk.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "spacenk.com::hair-by-sam-mcknight::UK200035725",
-      "product_title": "Hair by Sam McKnight Rich Nourish Conditioner 200ml",
-      "variant_title": "200ML",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 29.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-16T15:39:42+00:00)"
-    },
-    {
-      "id": 69117,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-discovery-kit_17991959",
-      "product_title": "Hair By Sam McKnight The Discovery Kit",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 42.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
-    },
-    {
-      "id": 69116,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknnight-creme-cleanse-250ml_17597266",
-      "product_title": "Hair By Sam McKnight Crème Cleanse 250ml",
-      "variant_title": "250ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 23.8,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
-    },
-    {
-      "id": 69115,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-barely-there-texture-mist-250ml-slip-skinny-scrunchies-pack-of-4_18168207",
-      "product_title": "Hair by Sam McKnight Cool Girl Barely There Texture Mist 250ml, Slip Skinny Scrunchies (Pack of 4)",
-      "variant_title": "250ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 56.1,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-12T05:59:02+00:00)"
-    },
-    {
-      "id": 69114,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-pure-genius-98-natural-scalp-restoring-oil-30ml_16294786",
-      "product_title": "Hair By Sam McKnight Pure Genius 98% Natural Scalp Restoring Oil 30ml",
-      "variant_title": "30ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 14.4,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-24T15:06:29+00:00)"
-    },
-    {
-      "id": 69113,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-texturising-mist-christmas-cracker_15437554",
-      "product_title": "Hair By Sam McKnight Cool Girl Texturising Mist Christmas Cracker",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.8,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-05T07:53:04+00:00)"
-    },
-    {
-      "id": 69112,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-superlift-root-boost-volumising-spray-mini-50ml_15372580",
-      "product_title": "Hair By Sam McKnight Cool Girl Superlift Root Boost Volumising Spray Mini 50ml",
+      "sku_key": "sammcknight.com::hair-by-sam-mcknight::cool-girl::41571395174489",
+      "product_title": "Cool Girl Barely There Texture Mist",
       "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 9.8,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-30T08:37:46+00:00)"
+      "event_type": "PRICE_CHANGED",
+      "old_price": 18.0,
+      "new_price": 16.2,
+      "details": "Price changed 18.0 -> 16.2"
     },
     {
-      "id": 69111,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
+      "id": 83959,
+      "occurred_at": "2026-12-26T20:14:02+00:00",
+      "domain": "sammcknight.com",
       "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-modern-hairspray-multi-tasking-styling-mist-mini-50ml_15372576",
-      "product_title": "Hair by Sam McKnight Modern Hairspray Multi-Tasking Styling Mist Mini 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 14.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-05T07:53:04+00:00)"
-    },
-    {
-      "id": 69110,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-light-cleanse-and-nourish-bundle_18050956",
-      "product_title": "Hair by Sam McKnight Light Cleanse and Nourish Bundle (Worth £58)",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 52.2,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-04T12:15:13+00:00)"
-    },
-    {
-      "id": 69109,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-cool-girl-volume-cleanse-and-nourish-bundle_18050952",
-      "product_title": "Hair by Sam McKnight Cool Girl Volume Cleanse and Nourish Bundle (Worth £58)",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 52.2,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-08T15:18:45+00:00)"
-    },
-    {
-      "id": 69108,
-      "occurred_at": "2026-12-22T19:26:15+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Hair by Sam McKnight",
-      "sku_key": "lookfantastic.com::hair-by-sam-mcknight::p_hair-by-sam-mcknight-the-style-edit_16905256",
-      "product_title": "Hair By Sam McKnight The Style Edit",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 40.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-05T07:53:04+00:00)"
+      "sku_key": "sammcknight.com::hair-by-sam-mcknight::cool-girl::40453569544281",
+      "product_title": "Cool Girl Barely There Texture Mist",
+      "variant_title": "250ml",
+      "event_type": "PRICE_CHANGED",
+      "old_price": 38.0,
+      "new_price": 34.2,
+      "details": "Price changed 38.0 -> 34.2"
     }
   ]
 }

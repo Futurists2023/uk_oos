@@ -1,8 +1,8 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Isle of Paradise
 
-- **Generated:** 2026-12-25 00:22 UTC
+- **Generated:** 2026-12-26 20:19 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
-- **Total Tracked Variants:** 90 (77 In Stock | **13 OOS**)
+- **Total Tracked Variants:** 90 (76 In Stock | **14 OOS**)
 - **Retailer Out-of-Stock Alerts:** **4** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **1**
 
@@ -12,10 +12,10 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Moisturiser 280ml | 280ml | £17.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **38d 17h (since 2026-11-16 06:38 UTC)** |
-| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Polish 230ml | 230ml | £18.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **38d 17h (since 2026-11-16 06:38 UTC)** |
-| `lookfantastic.com` | Isle of Paradise Over it Magic Self-Tan Eraser 200ml | 200ml | £17.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **38d 17h (since 2026-11-16 06:38 UTC)** |
-| `lookfantastic.com` | Isle of Paradise Pro Glow Spray Tan Mister | Standard | £10.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **38d 17h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Moisturiser 280ml | 280ml | £17.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **40d 13h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Exclusive Brilliantly Bright Body Polish 230ml | 230ml | £18.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **40d 13h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Over it Magic Self-Tan Eraser 200ml | 200ml | £17.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **40d 13h (since 2026-11-16 06:38 UTC)** |
+| `lookfantastic.com` | Isle of Paradise Pro Glow Spray Tan Mister | Standard | £10.95 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **40d 13h (since 2026-11-16 06:38 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -26,6 +26,7 @@
 | `theisleofparadise.com` | Express Self-Tanning Mousse | Standard | £35.00 | 2026-12-25T00:21:26+00:00 |
 | `theisleofparadise.com` | Glow Clear Self-Tanning Mousse | Medium | £35.00 | 2026-10-24T15:04:38+00:00 |
 | `theisleofparadise.com` | Glow Clear Self-Tanning Mousse | Dark | £35.00 | 2026-10-24T15:04:38+00:00 |
+| `theisleofparadise.com` | Self-Tanning Drops | Dark | £30.00 | 2026-12-26T20:17:52+00:00 |
 | `theisleofparadise.com` | Self-Tanning Mousse | Dark | £35.00 | 2026-12-20T20:08:39+00:00 |
 | `theisleofparadise.com` | Self-Tanning Water | Medium | £35.00 | 2026-12-18T20:41:13+00:00 |
 | `theisleofparadise.com` | Sunny Serum | Golden Hour | £25.00 | 2026-12-16T23:06:05+00:00 |
@@ -68,7 +69,7 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Isle of Paradise Double Sided Self Tan Mitt | Standard | £5.95 | 2026-12-25T00:22:10+00:00 |
+| `cultbeauty.co.uk` | Isle of Paradise Double Sided Self Tan Mitt | Standard | £5.95 | 2026-12-26T20:18:33+00:00 |
 
 ---
 
@@ -80,4 +81,4 @@
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 30 | 30 | **0** | https://www.cultbeauty.co.uk/c/brands/isle-of-paradise/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 28 | 24 | **4** | https://www.lookfantastic.com/c/brands/isle-of-paradise/ |
 | `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 5 | 5 | **0** | https://www.spacenk.com/uk/brands/i/isle-of-paradise |
-| `theisleofparadise.com` | Official Brand DTC (Master Catalog) | Shopify | 27 | 18 | **9** | https://theisleofparadise.com |
+| `theisleofparadise.com` | Official Brand DTC (Master Catalog) | Shopify | 27 | 17 | **10** | https://theisleofparadise.com |
