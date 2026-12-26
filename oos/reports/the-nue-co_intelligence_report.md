@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: The Nue Co.
 
-- **Generated:** 2026-12-25 11:40 UTC
+- **Generated:** 2026-12-26 23:53 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 92 (74 In Stock | **18 OOS**)
-- **Retailer Out-of-Stock Alerts:** **8** (**2 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
+- **Retailer Out-of-Stock Alerts:** **8** (**2 Unforced Retail Outages** vs. **2 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **7**
 
 ---
@@ -12,14 +12,14 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Defence Drops & Sleep Drops Bundle (15% saving) | Standard | £38.25 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **61d 20h (since 2026-10-24 15:04 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Forest Lungs 10ml | 10ml | £38.00 (Full Price) | £38.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **6d 6h (since 2026-12-19 05:26 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Forest Lungs Mood-Balancing Fragrance 50ml | 50ml | £125.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **8d 5h (since 2026-12-17 06:01 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Fragrance Discovery Trial Set | Standard | £45.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **41d 0h (since 2026-11-14 11:39 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Moon Rice 10ml | 10ml | £38.00 (Full Price) | £38.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **6d 6h (since 2026-12-19 05:26 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Pre+Pro & Defence Drops | Standard | £62.05 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **61d 20h (since 2026-10-24 15:04 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Sleep Drops 30g | 30g | £35.00 (Full Price) | £35.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **61d 20h (since 2026-10-24 15:04 UTC)** |
-| `cultbeauty.co.uk` | The Nue Co. Water Therapy Relaxing Fragrance 50ml | 50ml | £125.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **0h (first detected 2026-12-25 11:40 UTC)** |
+| `cultbeauty.co.uk` | Defence Drops & Sleep Drops Bundle (15% saving) | Standard | £38.25 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **63d 8h (since 2026-10-24 15:04 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Forest Lungs 10ml | 10ml | £38.00 (Full Price) | £38.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **7d 18h (since 2026-12-19 05:26 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Forest Lungs Mood-Balancing Fragrance 50ml | 50ml | £125.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **9d 17h (since 2026-12-17 06:01 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Fragrance Discovery Trial Set | Standard | £45.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **42d 12h (since 2026-11-14 11:39 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Magnesium Ease 60ml | 60ml | £45.00 (Full Price) | £45.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **37d 0h (since 2026-11-19 23:05 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Moon Rice 10ml | 10ml | £38.00 (Full Price) | £38.00 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **7d 18h (since 2026-12-19 05:26 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Sleep Drops 30g | 30g | £35.00 (Full Price) | £35.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **63d 8h (since 2026-10-24 15:04 UTC)** |
+| `cultbeauty.co.uk` | The Nue Co. Water Therapy Relaxing Fragrance 50ml | 50ml | £125.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **1d 12h (since 2026-12-25 11:40 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -56,13 +56,13 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | The Nue Co. Barrier Clear Probiotic 15g | 15g | £65.00 | 2026-12-25T11:40:10+00:00 |
-| `cultbeauty.co.uk` | The Nue Co. Defense Drops 30g | 30g | £45.00 | 2026-12-25T11:40:10+00:00 |
-| `cultbeauty.co.uk` | The Nue Co. Magnesium Ease 60ml | 60ml | £45.00 | 2026-12-25T11:40:10+00:00 |
-| `lookfantastic.com` | The Nue Co. Forest Lungs Mood-Balancing Fragrance 50ml | 50ml | £98.00 | 2026-12-25T11:40:30+00:00 |
-| `lookfantastic.com` | The Nue Co. Magnesium Ease 60ml | 60ml | £36.00 | 2026-12-25T11:40:30+00:00 |
-| `lookfantastic.com` | The Nue Co. Mind Energy, Energizing Fragrance Travel Spray 10ml | 10ml | £34.00 | 2026-12-25T11:40:30+00:00 |
-| `lookfantastic.com` | The Nue Co. Water Therapy Relaxing Fragrance 50ml | 50ml | £98.00 | 2026-12-25T11:40:30+00:00 |
+| `cultbeauty.co.uk` | The Nue Co. Barrier Clear Probiotic 15g | 15g | £65.00 | 2026-12-26T23:52:54+00:00 |
+| `cultbeauty.co.uk` | The Nue Co. Defense Drops 30g | 30g | £45.00 | 2026-12-26T23:52:54+00:00 |
+| `cultbeauty.co.uk` | The Nue Co. Pre+Pro & Defence Drops | Standard | £62.05 | 2026-12-26T23:52:54+00:00 |
+| `lookfantastic.com` | The Nue Co. Forest Lungs Mood-Balancing Fragrance 50ml | 50ml | £98.00 | 2026-12-26T23:53:14+00:00 |
+| `lookfantastic.com` | The Nue Co. Magnesium Ease 60ml | 60ml | £36.00 | 2026-12-26T23:53:14+00:00 |
+| `lookfantastic.com` | The Nue Co. Mind Energy, Energizing Fragrance Travel Spray 10ml | 10ml | £34.00 | 2026-12-26T23:53:14+00:00 |
+| `lookfantastic.com` | The Nue Co. Water Therapy Relaxing Fragrance 50ml | 50ml | £98.00 | 2026-12-26T23:53:14+00:00 |
 
 ---
 
