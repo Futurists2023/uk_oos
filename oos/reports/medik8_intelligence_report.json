@@ -1,19 +1,47 @@
 {
   "brand": "Medik8",
   "brand_slug": "medik8",
-  "generated_at": "2026-12-24T18:47:12+00:00",
+  "generated_at": "2026-12-26T15:02:45+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
-    "total_listed_skus_variants": 250,
-    "in_stock_skus_variants": 236,
-    "out_of_stock_skus_variants": 14,
-    "retail_out_of_stock_variants": 12,
-    "unforced_retail_outages": 2,
+    "total_listed_skus_variants": 244,
+    "in_stock_skus_variants": 233,
+    "out_of_stock_skus_variants": 11,
+    "retail_out_of_stock_variants": 9,
+    "unforced_retail_outages": 1,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 85
+    "silent_removed_skus": 93
   },
   "out_of_stock_alerts": [
+    {
+      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-ultimate-recovery-bio-cellulose-mask-moisturising-sheet-masks-6-pack_11795638",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Medik8",
+      "product_title": "Medik8 Ultimate Recovery Bio-Cellulose Mask, Moisturising Sheet Masks (6 Pack)",
+      "variant_title": "Standard",
+      "normalized_product_key": "ultimate_recovery_bio_cellulose_mask_moisturising_sheet_masks",
+      "product_url": "https://www.cultbeauty.co.uk/p/medik8-ultimate-recovery-bio-cellulose-mask-moisturising-sheet-masks-6-pack/11795638/",
+      "sku_code": "p_medik8-ultimate-recovery-bio-cellulose-mask-moisturising-sheet-masks-6-pack_11795638",
+      "current_price": 70.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 70.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-04T23:22:24+00:00",
+      "last_seen_at": "2026-12-26T15:01:18+00:00",
+      "first_seen_oos_at": "2026-12-26T15:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-24T18:45:57+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-26 15:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "medik8.com::medik8::blemish-control-pads::36668821078168",
       "domain": "medik8.com",
@@ -30,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:36:19+00:00",
-      "last_seen_at": "2026-12-24T18:45:35+00:00",
+      "last_seen_at": "2026-12-26T15:00:58+00:00",
       "first_seen_oos_at": "2026-12-24T18:45:35+00:00",
       "last_seen_in_stock_at": "2026-12-22T11:43:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-24 18:45 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "1d 20h (since 2026-12-24 18:45 UTC)",
+      "days_oos": 1.8,
       "price_note": "Discounted -40% (was £30.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 18.0,
@@ -58,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:36:19+00:00",
-      "last_seen_at": "2026-12-24T18:45:35+00:00",
+      "last_seen_at": "2026-12-26T15:00:58+00:00",
       "first_seen_oos_at": "2026-12-24T18:45:35+00:00",
       "last_seen_in_stock_at": "2026-12-22T11:43:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-24 18:45 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "1d 20h (since 2026-12-24 18:45 UTC)",
+      "days_oos": 1.8,
       "price_note": "Discounted -30% (was £18.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 12.6,
@@ -86,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-12-20T14:35:41+00:00",
       "last_seen_in_stock_at": "2026-12-18T15:08:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 4h (since 2026-12-20 14:35 UTC)",
-      "days_oos": 4.2,
+      "duration_label": "6d 0h (since 2026-12-20 14:35 UTC)",
+      "days_oos": 6.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -114,100 +142,16 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "62d 23h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 55.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Balance Moisturiser with Glycolic Acid Activator",
-      "variant_title": "Standard",
-      "normalized_product_key": "balance_moisturiser_glycolic_acid_activator",
-      "product_url": "https://www.spacenk.com/uk/skincare/moisturisers/day-moisturiser/balance-moisturiser-with-glycolic-acid-activator-MUK200030063.html",
-      "sku_code": "balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
-      "current_price": 55.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::copper-pca-peptides-MUK200030059",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Copper PCA Peptides",
-      "variant_title": "Standard",
-      "normalized_product_key": "copper_pca_peptides",
-      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/copper-pca-peptides-MUK200030059.html",
-      "sku_code": "copper-pca-peptides-MUK200030059",
-      "current_price": 65.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::illuminating-eye-balm-MUK200032053",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Illuminating Eye Balm",
-      "variant_title": "Standard",
-      "normalized_product_key": "illuminating_eye_balm",
-      "product_url": "https://www.spacenk.com/uk/skincare/eyecare/eye-treatment/illuminating-eye-balm-MUK200032053.html",
-      "sku_code": "illuminating-eye-balm-MUK200032053",
-      "current_price": null,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
     },
     {
@@ -226,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "62d 23h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.0,
       "price_note": "Discounted -30% (was £36.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -254,12 +198,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T21:08:36+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-11-24T14:55:42+00:00",
       "last_seen_in_stock_at": "2026-11-21T12:46:48+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 3h (since 2026-11-24 14:55 UTC)",
-      "days_oos": 30.2,
+      "duration_label": "32d 0h (since 2026-11-24 14:55 UTC)",
+      "days_oos": 32.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -282,40 +226,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T21:08:36+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-10-28T21:08:36+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "56d 21h (since 2026-10-28 21:08 UTC)",
-      "days_oos": 56.9,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::micellar-mousse-MUK200030040",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Micellar Mousse",
-      "variant_title": "Standard",
-      "normalized_product_key": "micellar_mousse",
-      "product_url": "https://www.spacenk.com/uk/skincare/cleansers/cleanser/micellar-mousse-MUK200030040.html",
-      "sku_code": "micellar-mousse-MUK200030040",
-      "current_price": 25.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 25.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-12-18T15:08:26+00:00",
-      "last_seen_in_stock_at": "2026-12-16T15:27:39+00:00",
-      "silent_removed_at": null,
-      "duration_label": "6d 3h (since 2026-12-18 15:08 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "58d 17h (since 2026-10-28 21:08 UTC)",
+      "days_oos": 58.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -338,12 +254,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-12-16T15:27:39+00:00",
       "last_seen_in_stock_at": "2026-12-11T10:22:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "8d 3h (since 2026-12-16 15:27 UTC)",
-      "days_oos": 8.1,
+      "duration_label": "9d 23h (since 2026-12-16 15:27 UTC)",
+      "days_oos": 10.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -366,12 +282,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-12-16T15:27:39+00:00",
       "last_seen_in_stock_at": "2026-12-11T10:22:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "8d 3h (since 2026-12-16 15:27 UTC)",
-      "days_oos": 8.1,
+      "duration_label": "9d 23h (since 2026-12-16 15:27 UTC)",
+      "days_oos": 10.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -379,35 +295,63 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "spacenk.com::medik8::sleep-glycolic-MUK200032054",
+      "sku_key": "spacenk.com::medik8::retinal-recharge-kit-MUK200066181",
       "domain": "spacenk.com",
       "brand": "Medik8",
-      "product_title": "Sleep Glycolic",
+      "product_title": "Retinal Recharge Kit",
       "variant_title": "Standard",
-      "normalized_product_key": "sleep_glycolic",
-      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/sleep-glycolic-MUK200032054.html",
-      "sku_code": "sleep-glycolic-MUK200032054",
-      "current_price": null,
+      "normalized_product_key": "retinal_recharge_kit",
+      "product_url": "https://www.spacenk.com/uk/christmas/christmas-skincare/retinal-recharge-kit-MUK200066181.html",
+      "sku_code": "retinal-recharge-kit-MUK200066181",
+      "current_price": 64.0,
       "compare_at_price": null,
-      "last_in_stock_price": null,
+      "last_in_stock_price": 64.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
+      "first_seen_oos_at": "2026-12-26T15:02:43+00:00",
+      "last_seen_in_stock_at": "2026-12-24T18:47:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "0h (first detected 2026-12-26 15:02 UTC)",
+      "days_oos": 0.0,
       "price_note": "Full Price",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 29.25,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
     }
   ],
   "retail_out_of_stock_alerts": [
+    {
+      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-ultimate-recovery-bio-cellulose-mask-moisturising-sheet-masks-6-pack_11795638",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Medik8",
+      "product_title": "Medik8 Ultimate Recovery Bio-Cellulose Mask, Moisturising Sheet Masks (6 Pack)",
+      "variant_title": "Standard",
+      "normalized_product_key": "ultimate_recovery_bio_cellulose_mask_moisturising_sheet_masks",
+      "product_url": "https://www.cultbeauty.co.uk/p/medik8-ultimate-recovery-bio-cellulose-mask-moisturising-sheet-masks-6-pack/11795638/",
+      "sku_code": "p_medik8-ultimate-recovery-bio-cellulose-mask-moisturising-sheet-masks-6-pack_11795638",
+      "current_price": 70.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 70.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-12-04T23:22:24+00:00",
+      "last_seen_at": "2026-12-26T15:01:18+00:00",
+      "first_seen_oos_at": "2026-12-26T15:01:18+00:00",
+      "last_seen_in_stock_at": "2026-12-24T18:45:57+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2026-12-26 15:01 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Full Price",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
     {
       "sku_key": "spacenk.com::medik8::age-defying-essentials-kit-MUK200066182",
       "domain": "spacenk.com",
@@ -424,12 +368,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-12-20T14:35:41+00:00",
       "last_seen_in_stock_at": "2026-12-18T15:08:26+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 4h (since 2026-12-20 14:35 UTC)",
-      "days_oos": 4.2,
+      "duration_label": "6d 0h (since 2026-12-20 14:35 UTC)",
+      "days_oos": 6.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -452,100 +396,16 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "62d 23h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.0,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 55.0,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Balance Moisturiser with Glycolic Acid Activator",
-      "variant_title": "Standard",
-      "normalized_product_key": "balance_moisturiser_glycolic_acid_activator",
-      "product_url": "https://www.spacenk.com/uk/skincare/moisturisers/day-moisturiser/balance-moisturiser-with-glycolic-acid-activator-MUK200030063.html",
-      "sku_code": "balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
-      "current_price": 55.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::copper-pca-peptides-MUK200030059",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Copper PCA Peptides",
-      "variant_title": "Standard",
-      "normalized_product_key": "copper_pca_peptides",
-      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/copper-pca-peptides-MUK200030059.html",
-      "sku_code": "copper-pca-peptides-MUK200030059",
-      "current_price": 65.0,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::illuminating-eye-balm-MUK200032053",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Illuminating Eye Balm",
-      "variant_title": "Standard",
-      "normalized_product_key": "illuminating_eye_balm",
-      "product_url": "https://www.spacenk.com/uk/skincare/eyecare/eye-treatment/illuminating-eye-balm-MUK200032053.html",
-      "sku_code": "illuminating-eye-balm-MUK200032053",
-      "current_price": null,
-      "compare_at_price": null,
-      "last_in_stock_price": null,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
-      "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
     },
     {
@@ -564,12 +424,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "62d 23h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 63.0,
       "price_note": "Discounted -30% (was £36.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -592,12 +452,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T21:08:36+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-11-24T14:55:42+00:00",
       "last_seen_in_stock_at": "2026-11-21T12:46:48+00:00",
       "silent_removed_at": null,
-      "duration_label": "30d 3h (since 2026-11-24 14:55 UTC)",
-      "days_oos": 30.2,
+      "duration_label": "32d 0h (since 2026-11-24 14:55 UTC)",
+      "days_oos": 32.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -620,40 +480,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T21:08:36+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-10-28T21:08:36+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "56d 21h (since 2026-10-28 21:08 UTC)",
-      "days_oos": 56.9,
-      "price_note": "Full Price",
-      "dtc_status": "NOT_ON_DTC",
-      "dtc_rrp": null,
-      "diagnosis": "Retail Exclusive OOS",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "spacenk.com::medik8::micellar-mousse-MUK200030040",
-      "domain": "spacenk.com",
-      "brand": "Medik8",
-      "product_title": "Micellar Mousse",
-      "variant_title": "Standard",
-      "normalized_product_key": "micellar_mousse",
-      "product_url": "https://www.spacenk.com/uk/skincare/cleansers/cleanser/micellar-mousse-MUK200030040.html",
-      "sku_code": "micellar-mousse-MUK200030040",
-      "current_price": 25.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 25.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-12-18T15:08:26+00:00",
-      "last_seen_in_stock_at": "2026-12-16T15:27:39+00:00",
-      "silent_removed_at": null,
-      "duration_label": "6d 3h (since 2026-12-18 15:08 UTC)",
-      "days_oos": 6.2,
+      "duration_label": "58d 17h (since 2026-10-28 21:08 UTC)",
+      "days_oos": 58.7,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -676,12 +508,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-12-16T15:27:39+00:00",
       "last_seen_in_stock_at": "2026-12-11T10:22:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "8d 3h (since 2026-12-16 15:27 UTC)",
-      "days_oos": 8.1,
+      "duration_label": "9d 23h (since 2026-12-16 15:27 UTC)",
+      "days_oos": 10.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -704,12 +536,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
       "first_seen_oos_at": "2026-12-16T15:27:39+00:00",
       "last_seen_in_stock_at": "2026-12-11T10:22:56+00:00",
       "silent_removed_at": null,
-      "duration_label": "8d 3h (since 2026-12-16 15:27 UTC)",
-      "days_oos": 8.1,
+      "duration_label": "9d 23h (since 2026-12-16 15:27 UTC)",
+      "days_oos": 10.0,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -717,31 +549,31 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "spacenk.com::medik8::sleep-glycolic-MUK200032054",
+      "sku_key": "spacenk.com::medik8::retinal-recharge-kit-MUK200066181",
       "domain": "spacenk.com",
       "brand": "Medik8",
-      "product_title": "Sleep Glycolic",
+      "product_title": "Retinal Recharge Kit",
       "variant_title": "Standard",
-      "normalized_product_key": "sleep_glycolic",
-      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/sleep-glycolic-MUK200032054.html",
-      "sku_code": "sleep-glycolic-MUK200032054",
-      "current_price": null,
+      "normalized_product_key": "retinal_recharge_kit",
+      "product_url": "https://www.spacenk.com/uk/christmas/christmas-skincare/retinal-recharge-kit-MUK200066181.html",
+      "sku_code": "retinal-recharge-kit-MUK200066181",
+      "current_price": 64.0,
       "compare_at_price": null,
-      "last_in_stock_price": null,
+      "last_in_stock_price": 64.0,
       "currency": "GBP",
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:37:49+00:00",
-      "last_seen_at": "2026-12-24T18:47:10+00:00",
-      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
-      "last_seen_in_stock_at": null,
+      "last_seen_at": "2026-12-26T15:02:43+00:00",
+      "first_seen_oos_at": "2026-12-26T15:02:43+00:00",
+      "last_seen_in_stock_at": "2026-12-24T18:47:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "61d 3h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 61.2,
+      "duration_label": "0h (first detected 2026-12-26 15:02 UTC)",
+      "days_oos": 0.0,
       "price_note": "Full Price",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 29.25,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
     }
   ],
@@ -762,12 +594,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:36:19+00:00",
-      "last_seen_at": "2026-12-24T18:45:35+00:00",
+      "last_seen_at": "2026-12-26T15:00:58+00:00",
       "first_seen_oos_at": "2026-12-24T18:45:35+00:00",
       "last_seen_in_stock_at": "2026-12-22T11:43:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-24 18:45 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "1d 20h (since 2026-12-24 18:45 UTC)",
+      "days_oos": 1.8,
       "price_note": "Discounted -40% (was £30.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 18.0,
@@ -790,12 +622,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T15:36:19+00:00",
-      "last_seen_at": "2026-12-24T18:45:35+00:00",
+      "last_seen_at": "2026-12-26T15:00:58+00:00",
       "first_seen_oos_at": "2026-12-24T18:45:35+00:00",
       "last_seen_in_stock_at": "2026-12-22T11:43:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-24 18:45 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "1d 20h (since 2026-12-24 18:45 UTC)",
+      "days_oos": 1.8,
       "price_note": "Discounted -30% (was £18.00)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 12.6,
@@ -1243,7 +1075,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-advanced-night-restore_11899389",
@@ -1264,7 +1096,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-advanced-pro-collagen-peptide-cream-50ml_16818015",
@@ -1285,7 +1117,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-age-defying-essentials_17949190",
@@ -1306,7 +1138,7 @@
       "last_seen_at": "2026-11-24T14:54:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:54:30+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-c-tetra-advanced-30ml_16288094",
@@ -1327,7 +1159,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-c-tetra-luxe-30ml_11795622",
@@ -1348,7 +1180,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-c-tetra-serum-30ml_11795619",
@@ -1369,7 +1201,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-crystal-retinal-1-serum-30ml_12097971",
@@ -1390,7 +1222,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-crystal-retinal-10_11899387",
@@ -1411,7 +1243,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-crystal-retinal-20-serum-30ml_15292551",
@@ -1432,7 +1264,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-crystal-retinal-3-serum-30ml_12097972",
@@ -1453,7 +1285,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-crystal-retinal-6_11899386",
@@ -1474,7 +1306,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-daily-radiance-vitamin-c-50ml_12309453",
@@ -1495,7 +1327,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-exosome-pdrn-prismatic-serum-30ml_17777851",
@@ -1516,7 +1348,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-hydr8-b5-intense-30ml_12060781",
@@ -1537,7 +1369,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-lipid-balance-cleansing-oil-140ml_11899388",
@@ -1558,7 +1390,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-liquid-peptides-30ml_12309458",
@@ -1579,7 +1411,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-liquid-peptides-advanced-mp-30ml_15826874",
@@ -1600,7 +1432,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_beauty-box_the-cult-beauty-advent-calendar-special-edition-worth-over-1-100_17921439",
@@ -1621,7 +1453,7 @@
       "last_seen_at": "2026-10-26T15:36:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:36:40+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-micellar-mousse-150ml_11995329",
@@ -1642,7 +1474,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-moisture-minis_17949197",
@@ -1663,7 +1495,7 @@
       "last_seen_at": "2026-11-24T14:54:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-24T14:54:30+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-niacinamide-peptides-30ml_17597888",
@@ -1684,7 +1516,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-nighttime-nourish_17949191",
@@ -1705,7 +1537,7 @@
       "last_seen_at": "2026-12-18T15:07:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T15:07:20+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-press-and-glow-tonic-200ml_12708819",
@@ -1726,7 +1558,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-r-retinoate-intense_12053583",
@@ -1747,7 +1579,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-radiance-ritual_17949195",
@@ -1768,7 +1600,28 @@
       "last_seen_at": "2026-12-20T14:34:30+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-20T14:34:30+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
+    },
+    {
+      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-rejuvenation-routine_17949196",
+      "domain": "cultbeauty.co.uk",
+      "brand": "Medik8",
+      "product_title": "Medik8 Rejuvenation Routine (Worth £112.00)",
+      "variant_title": "Standard",
+      "normalized_product_key": "rejuvenation_routine",
+      "product_url": "https://www.cultbeauty.co.uk/p/medik8-rejuvenation-routine/17949196/",
+      "sku_code": "p_medik8-rejuvenation-routine_17949196",
+      "current_price": 85.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 85.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:36:40+00:00",
+      "last_seen_at": "2026-12-24T18:45:57+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-24T18:45:57+00:00",
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-retinal-recharge_17949193",
@@ -1789,7 +1642,7 @@
       "last_seen_at": "2026-12-18T15:07:20+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T15:07:20+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-surface-radiance-cleanse-150ml_12201934",
@@ -1810,7 +1663,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-total-moisture-daily-cleansing-gel-145ml_17899674",
@@ -1831,7 +1684,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-ultimate-routine-bundle_15784129",
@@ -1852,7 +1705,7 @@
       "last_seen_at": "2026-11-08T06:08:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-08T06:08:28+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "cultbeauty.co.uk::medik8::p_medik8-r-retinoate-day-and-night-serum-50ml_11363443",
@@ -1873,7 +1726,7 @@
       "last_seen_at": "2026-11-21T12:45:43+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:43+00:00",
-      "silent_removed_at": "2026-12-24T18:45:57+00:00"
+      "silent_removed_at": "2026-12-26T15:01:18+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_beauty-box_the-grooming-advent-calendar-worth-over-469_17691385",
@@ -1894,7 +1747,7 @@
       "last_seen_at": "2026-10-26T15:37:05+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:05+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-day-ultimate-protect-spf50-50ml_13180862",
@@ -1915,7 +1768,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-night-eye-rejuvenating-eye-cream-15ml_11899390",
@@ -1936,7 +1789,7 @@
       "last_seen_at": "2026-12-11T10:22:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-11T10:22:15+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-night-restore_11899389",
@@ -1957,7 +1810,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-pro-collagen-peptide-cream-50ml_16818015",
@@ -1978,7 +1831,28 @@
       "last_seen_at": "2026-11-04T00:44:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-04T00:44:06+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::medik8::p_medik8-age-defying-essentials_17949190",
+      "domain": "lookfantastic.com",
+      "brand": "Medik8",
+      "product_title": "Medik8 Age Defying Essential (Worth £151, Saving 25%)",
+      "variant_title": "Standard",
+      "normalized_product_key": "age_defying_essential_saving_25",
+      "product_url": "https://www.lookfantastic.com/p/medik8-age-defying-essentials/17949190/",
+      "sku_code": "p_medik8-age-defying-essentials_17949190",
+      "current_price": 90.4,
+      "compare_at_price": 113.0,
+      "last_in_stock_price": 90.4,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:05+00:00",
+      "last_seen_at": "2026-12-24T18:46:20+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-24T18:46:20+00:00",
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-c-tetra-advanced-30ml_16288094",
@@ -1999,7 +1873,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-c-tetra-luxe-30ml_11795622",
@@ -2020,7 +1894,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-clarifying-foam-150ml_11795632",
@@ -2041,7 +1915,7 @@
       "last_seen_at": "2026-11-15T21:07:06+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-15T21:07:06+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-1-serum-30ml_12097971",
@@ -2062,7 +1936,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-10_11899387",
@@ -2083,7 +1957,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-20-serum-30ml_15292551",
@@ -2104,7 +1978,7 @@
       "last_seen_at": "2026-10-28T21:07:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T21:07:36+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-6_11899386",
@@ -2125,7 +1999,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-ceramide-6-eye-cream-0.06-retinal-strength-15ml_14271144",
@@ -2146,7 +2020,7 @@
       "last_seen_at": "2026-12-18T15:07:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T15:07:40+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-ceramide-eye-3-15ml_14271143",
@@ -2167,7 +2041,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-daily-radiance-vitamin-c-50ml_12309453",
@@ -2188,7 +2062,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-exosome-pdrn-prismatic-serum-30ml_17777851",
@@ -2209,7 +2083,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-hydr8-b5-intense-30ml_12060781",
@@ -2230,7 +2104,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-hydr8-b5-intense-8ml_12873866",
@@ -2251,7 +2125,7 @@
       "last_seen_at": "2026-10-26T15:37:05+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:05+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-hydr8-b5-serum-30ml_11795629",
@@ -2272,7 +2146,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-lipid-balance-cleansing-oil-140ml_11899388",
@@ -2293,7 +2167,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-liquid-peptides-30ml_12309458",
@@ -2314,7 +2188,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-liquid-peptides-advanced-mp-30ml_15826874",
@@ -2335,7 +2209,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-moisture-minis_17949197",
@@ -2356,7 +2230,7 @@
       "last_seen_at": "2026-12-18T15:07:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T15:07:40+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-niacinamide-peptides-30ml_17597888",
@@ -2377,7 +2251,7 @@
       "last_seen_at": "2026-10-28T21:07:36+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T21:07:36+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-nighttime-nourish_17949191",
@@ -2398,7 +2272,7 @@
       "last_seen_at": "2026-12-18T15:07:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T15:07:40+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-press-and-glow-tonic-200ml_12708819",
@@ -2419,7 +2293,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-press-and-glow-tonic-refill-200ml_12708820",
@@ -2440,7 +2314,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-radiance-ritual_17949195",
@@ -2461,7 +2335,7 @@
       "last_seen_at": "2026-12-20T14:34:52+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-20T14:34:52+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-rejuvenation-routine_17949196",
@@ -2482,7 +2356,7 @@
       "last_seen_at": "2026-12-22T11:44:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T11:44:14+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-retinal-recharge_17949193",
@@ -2503,7 +2377,7 @@
       "last_seen_at": "2026-12-18T15:07:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-18T15:07:40+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-surface-radiance-cleanse-150ml_12201934",
@@ -2524,7 +2398,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-total-moisture-daily-cleansing-gel-145ml_17899674",
@@ -2545,7 +2419,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-total-moisture-daily-facial-cream-50ml_15082444",
@@ -2566,7 +2440,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-total-moisture-daily-facial-cream-refill-50ml_15082443",
@@ -2587,7 +2461,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-travel-size-press-glow-tonic-30ml_15392153",
@@ -2608,7 +2482,7 @@
       "last_seen_at": "2026-12-11T10:22:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-11T10:22:15+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "lookfantastic.com::medik8::p_medik8-c-tetra-serum-30ml_11795619",
@@ -2629,7 +2503,7 @@
       "last_seen_at": "2026-11-21T12:46:04+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:46:04+00:00",
-      "silent_removed_at": "2026-12-24T18:46:20+00:00"
+      "silent_removed_at": "2026-12-26T15:01:37+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::c-tetra-advanced®-advanced-day-ultimate-protect™-bundle::58336466469244",
@@ -2650,7 +2524,7 @@
       "last_seen_at": "2026-11-30T08:25:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:25:28+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::calmwise-serum::36676236935320",
@@ -2671,7 +2545,7 @@
       "last_seen_at": "2026-11-21T12:45:25+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-21T12:45:25+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::cryo-sculpt-facial-orb::57428812104060",
@@ -2692,7 +2566,7 @@
       "last_seen_at": "2026-12-11T10:21:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-11T10:21:35+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::cryo-sculpt-facial-orb-copy::57458394988924",
@@ -2713,7 +2587,7 @@
       "last_seen_at": "2026-11-18T17:24:40+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-18T17:24:40+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::daily-radiance-vitamin-c-advanced-night-restore-bundle::58336444678524",
@@ -2734,7 +2608,7 @@
       "last_seen_at": "2026-11-30T08:25:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:25:28+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::gentle-cleanse::36714125656216",
@@ -2755,7 +2629,7 @@
       "last_seen_at": "2026-11-04T00:43:27+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::gentle-cleanse::41846876405912",
@@ -2776,7 +2650,7 @@
       "last_seen_at": "2026-11-04T00:43:27+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-04T00:43:27+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::hydr8-b5-intense-and-advanced-night-restore-bundle::58336483279228",
@@ -2797,7 +2671,7 @@
       "last_seen_at": "2026-11-30T08:25:28+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-30T08:25:28+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::hydrate-glow-4-piece-gift-set::57475932062076",
@@ -2818,7 +2692,7 @@
       "last_seen_at": "2026-12-11T10:21:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-11T10:21:35+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "medik8.com::medik8::clarity-firm-4-piece-gift-set::57475928883580",
@@ -2839,7 +2713,7 @@
       "last_seen_at": "2026-12-11T10:21:35+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-11T10:21:35+00:00",
-      "silent_removed_at": "2026-12-24T18:45:35+00:00"
+      "silent_removed_at": "2026-12-26T15:00:58+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::advanced-night-restore-MUK200030053",
@@ -2860,7 +2734,7 @@
       "last_seen_at": "2026-10-26T15:37:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:49+00:00",
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::advanced-pro-collagen-peptide-cream-MUK200058804",
@@ -2881,7 +2755,70 @@
       "last_seen_at": "2026-10-26T15:37:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:49+00:00",
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::medik8::bakuchiol-peptides-MUK200054483",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "product_title": "Bakuchiol Peptides",
+      "variant_title": "Standard",
+      "normalized_product_key": "bakuchiol_peptides",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/bakuchiol-peptides-MUK200054483.html",
+      "sku_code": "bakuchiol-peptides-MUK200054483",
+      "current_price": 55.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 55.0,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:49+00:00",
+      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-24T18:47:10+00:00",
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::medik8::balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "product_title": "Balance Moisturiser with Glycolic Acid Activator",
+      "variant_title": "Standard",
+      "normalized_product_key": "balance_moisturiser_glycolic_acid_activator",
+      "product_url": "https://www.spacenk.com/uk/skincare/moisturisers/day-moisturiser/balance-moisturiser-with-glycolic-acid-activator-MUK200030063.html",
+      "sku_code": "balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
+      "current_price": 55.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:49+00:00",
+      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::medik8::copper-pca-peptides-MUK200030059",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "product_title": "Copper PCA Peptides",
+      "variant_title": "Standard",
+      "normalized_product_key": "copper_pca_peptides",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/copper-pca-peptides-MUK200030059.html",
+      "sku_code": "copper-pca-peptides-MUK200030059",
+      "current_price": 65.0,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:49+00:00",
+      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::daily-radiance-vitamin-c-spf30-MUK200030042",
@@ -2902,7 +2839,7 @@
       "last_seen_at": "2026-10-26T15:37:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:49+00:00",
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::hydr8-b5-intense-MUK200030055",
@@ -2923,7 +2860,49 @@
       "last_seen_at": "2026-10-26T15:37:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:49+00:00",
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::medik8::illuminating-eye-balm-MUK200032053",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "product_title": "Illuminating Eye Balm",
+      "variant_title": "Standard",
+      "normalized_product_key": "illuminating_eye_balm",
+      "product_url": "https://www.spacenk.com/uk/skincare/eyecare/eye-treatment/illuminating-eye-balm-MUK200032053.html",
+      "sku_code": "illuminating-eye-balm-MUK200032053",
+      "current_price": null,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:49+00:00",
+      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::medik8::micellar-mousse-MUK200030040",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "product_title": "Micellar Mousse",
+      "variant_title": "Standard",
+      "normalized_product_key": "micellar_mousse",
+      "product_url": "https://www.spacenk.com/uk/skincare/cleansers/cleanser/micellar-mousse-MUK200030040.html",
+      "sku_code": "micellar-mousse-MUK200030040",
+      "current_price": 25.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 25.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:49+00:00",
+      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "first_seen_oos_at": "2026-12-18T15:08:26+00:00",
+      "last_seen_in_stock_at": "2026-12-16T15:27:39+00:00",
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::peptide-boosters-kit-MUK200062919",
@@ -2944,7 +2923,7 @@
       "last_seen_at": "2026-11-15T21:08:00+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::press-glow-daily-exfoliating-pha-tonic-with-enzyme-activator-MUK200028324",
@@ -2965,7 +2944,28 @@
       "last_seen_at": "2026-10-26T15:37:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-26T15:37:49+00:00",
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
+    },
+    {
+      "sku_key": "spacenk.com::medik8::sleep-glycolic-MUK200032054",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "product_title": "Sleep Glycolic",
+      "variant_title": "Standard",
+      "normalized_product_key": "sleep_glycolic",
+      "product_url": "https://www.spacenk.com/uk/skincare/treatment/serums/sleep-glycolic-MUK200032054.html",
+      "sku_code": "sleep-glycolic-MUK200032054",
+      "current_price": null,
+      "compare_at_price": null,
+      "last_in_stock_price": null,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-26T15:37:49+00:00",
+      "last_seen_at": "2026-12-24T18:47:10+00:00",
+      "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
+      "last_seen_in_stock_at": null,
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::smooth-body-exfoliating-kit-MUK200030062",
@@ -2986,7 +2986,7 @@
       "last_seen_at": "2026-11-15T21:08:00+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     },
     {
       "sku_key": "spacenk.com::medik8::summer-skin-essentials-MUK200064352",
@@ -3007,13 +3007,13 @@
       "last_seen_at": "2026-11-15T21:08:00+00:00",
       "first_seen_oos_at": "2026-11-10T21:51:10+00:00",
       "last_seen_in_stock_at": "2026-11-08T06:09:48+00:00",
-      "silent_removed_at": "2026-12-24T18:47:10+00:00"
+      "silent_removed_at": "2026-12-26T15:02:43+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 75442,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83113,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::peptide-boosters-kit-MUK200062919",
@@ -3025,8 +3025,21 @@
       "details": "Vanished from storefront (last seen 2026-11-15T21:08:00+00:00)"
     },
     {
-      "id": 75441,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83112,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "sku_key": "spacenk.com::medik8::sleep-glycolic-MUK200032054",
+      "product_title": "Sleep Glycolic",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": null,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:47:10+00:00)"
+    },
+    {
+      "id": 83111,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::smooth-body-exfoliating-kit-MUK200030062",
@@ -3038,8 +3051,47 @@
       "details": "Vanished from storefront (last seen 2026-11-15T21:08:00+00:00)"
     },
     {
-      "id": 75440,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83110,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "sku_key": "spacenk.com::medik8::balance-moisturiser-with-glycolic-acid-activator-MUK200030063",
+      "product_title": "Balance Moisturiser with Glycolic Acid Activator",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 55.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:47:10+00:00)"
+    },
+    {
+      "id": 83109,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "sku_key": "spacenk.com::medik8::illuminating-eye-balm-MUK200032053",
+      "product_title": "Illuminating Eye Balm",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": null,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:47:10+00:00)"
+    },
+    {
+      "id": 83108,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "sku_key": "spacenk.com::medik8::copper-pca-peptides-MUK200030059",
+      "product_title": "Copper PCA Peptides",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 65.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:47:10+00:00)"
+    },
+    {
+      "id": 83107,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::press-glow-daily-exfoliating-pha-tonic-with-enzyme-activator-MUK200028324",
@@ -3051,8 +3103,21 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:37:49+00:00)"
     },
     {
-      "id": 75439,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83106,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "sku_key": "spacenk.com::medik8::bakuchiol-peptides-MUK200054483",
+      "product_title": "Bakuchiol Peptides",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 55.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:47:10+00:00)"
+    },
+    {
+      "id": 83105,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::summer-skin-essentials-MUK200064352",
@@ -3064,8 +3129,8 @@
       "details": "Vanished from storefront (last seen 2026-11-15T21:08:00+00:00)"
     },
     {
-      "id": 75438,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83104,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::hydr8-b5-intense-MUK200030055",
@@ -3077,8 +3142,21 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:37:49+00:00)"
     },
     {
-      "id": 75437,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83103,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
+      "domain": "spacenk.com",
+      "brand": "Medik8",
+      "sku_key": "spacenk.com::medik8::micellar-mousse-MUK200030040",
+      "product_title": "Micellar Mousse",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 25.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:47:10+00:00)"
+    },
+    {
+      "id": 83102,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::advanced-pro-collagen-peptide-cream-MUK200058804",
@@ -3090,8 +3168,8 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:37:49+00:00)"
     },
     {
-      "id": 75436,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83101,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::daily-radiance-vitamin-c-spf30-MUK200030042",
@@ -3103,8 +3181,8 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:37:49+00:00)"
     },
     {
-      "id": 75435,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83100,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::advanced-night-restore-MUK200030053",
@@ -3116,21 +3194,21 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:37:49+00:00)"
     },
     {
-      "id": 75434,
-      "occurred_at": "2026-12-24T18:47:10+00:00",
+      "id": 83099,
+      "occurred_at": "2026-12-26T15:02:43+00:00",
       "domain": "spacenk.com",
       "brand": "Medik8",
       "sku_key": "spacenk.com::medik8::retinal-recharge-kit-MUK200066181",
       "product_title": "Retinal Recharge Kit",
       "variant_title": "Standard",
-      "event_type": "RESTOCKED",
+      "event_type": "WENT_OOS",
       "old_price": 64.0,
       "new_price": 64.0,
-      "details": "Restocked (was OOS since 2026-12-16T15:27:39+00:00)"
+      "details": "Transitioned from In Stock to OOS"
     },
     {
-      "id": 75433,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83098,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-night-eye-rejuvenating-eye-cream-15ml_11899390",
@@ -3142,8 +3220,8 @@
       "details": "Vanished from storefront (last seen 2026-12-11T10:22:15+00:00)"
     },
     {
-      "id": 75432,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83097,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-ceramide-6-eye-cream-0.06-retinal-strength-15ml_14271144",
@@ -3155,8 +3233,8 @@
       "details": "Vanished from storefront (last seen 2026-12-18T15:07:40+00:00)"
     },
     {
-      "id": 75431,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83096,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-nighttime-nourish_17949191",
@@ -3168,8 +3246,8 @@
       "details": "Vanished from storefront (last seen 2026-12-18T15:07:40+00:00)"
     },
     {
-      "id": 75430,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83095,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-total-moisture-daily-cleansing-gel-145ml_17899674",
@@ -3181,8 +3259,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75429,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83094,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-pro-collagen-peptide-cream-50ml_16818015",
@@ -3194,8 +3272,8 @@
       "details": "Vanished from storefront (last seen 2026-11-04T00:44:06+00:00)"
     },
     {
-      "id": 75428,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83093,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-clarifying-foam-150ml_11795632",
@@ -3207,8 +3285,8 @@
       "details": "Vanished from storefront (last seen 2026-11-15T21:07:06+00:00)"
     },
     {
-      "id": 75427,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83092,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-press-and-glow-tonic-refill-200ml_12708820",
@@ -3220,8 +3298,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75426,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83091,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-press-and-glow-tonic-200ml_12708819",
@@ -3233,8 +3311,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75425,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83090,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-travel-size-press-glow-tonic-30ml_15392153",
@@ -3246,8 +3324,8 @@
       "details": "Vanished from storefront (last seen 2026-12-11T10:22:15+00:00)"
     },
     {
-      "id": 75424,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83089,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-day-ultimate-protect-spf50-50ml_13180862",
@@ -3259,8 +3337,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75423,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83088,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-daily-radiance-vitamin-c-50ml_12309453",
@@ -3272,8 +3350,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75422,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83087,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-niacinamide-peptides-30ml_17597888",
@@ -3285,8 +3363,8 @@
       "details": "Vanished from storefront (last seen 2026-10-28T21:07:36+00:00)"
     },
     {
-      "id": 75421,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83086,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-total-moisture-daily-facial-cream-50ml_15082444",
@@ -3298,8 +3376,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75420,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83085,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-liquid-peptides-30ml_12309458",
@@ -3311,8 +3389,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75419,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83084,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-lipid-balance-cleansing-oil-140ml_11899388",
@@ -3324,8 +3402,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75418,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83083,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-hydr8-b5-serum-30ml_11795629",
@@ -3337,8 +3415,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75417,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83082,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-20-serum-30ml_15292551",
@@ -3350,8 +3428,8 @@
       "details": "Vanished from storefront (last seen 2026-10-28T21:07:36+00:00)"
     },
     {
-      "id": 75416,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83081,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-ceramide-eye-3-15ml_14271143",
@@ -3363,8 +3441,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75415,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83080,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-total-moisture-daily-facial-cream-refill-50ml_15082443",
@@ -3376,8 +3454,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75414,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83079,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-surface-radiance-cleanse-150ml_12201934",
@@ -3389,8 +3467,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75413,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83078,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-c-tetra-luxe-30ml_11795622",
@@ -3402,8 +3480,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75412,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83077,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-1-serum-30ml_12097971",
@@ -3415,8 +3493,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75411,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83076,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-hydr8-b5-intense-8ml_12873866",
@@ -3428,8 +3506,8 @@
       "details": "Vanished from storefront (last seen 2026-10-26T15:37:05+00:00)"
     },
     {
-      "id": 75410,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83075,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-hydr8-b5-intense-30ml_12060781",
@@ -3441,8 +3519,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75409,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83074,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-advanced-night-restore_11899389",
@@ -3454,8 +3532,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75408,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83073,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-10_11899387",
@@ -3467,8 +3545,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75407,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83072,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-c-tetra-advanced-30ml_16288094",
@@ -3480,8 +3558,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75406,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83071,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-c-tetra-serum-30ml_11795619",
@@ -3493,8 +3571,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75405,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83070,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-crystal-retinal-6_11899386",
@@ -3506,8 +3584,8 @@
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
     },
     {
-      "id": 75404,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83069,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-rejuvenation-routine_17949196",
@@ -3519,8 +3597,21 @@
       "details": "Vanished from storefront (last seen 2026-12-22T11:44:14+00:00)"
     },
     {
-      "id": 75403,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83068,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Medik8",
+      "sku_key": "lookfantastic.com::medik8::p_medik8-age-defying-essentials_17949190",
+      "product_title": "Medik8 Age Defying Essential (Worth £151, Saving 25%)",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 90.4,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-24T18:46:20+00:00)"
+    },
+    {
+      "id": 83067,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-radiance-ritual_17949195",
@@ -3532,8 +3623,8 @@
       "details": "Vanished from storefront (last seen 2026-12-20T14:34:52+00:00)"
     },
     {
-      "id": 75402,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83066,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-moisture-minis_17949197",
@@ -3545,8 +3636,8 @@
       "details": "Vanished from storefront (last seen 2026-12-18T15:07:40+00:00)"
     },
     {
-      "id": 75401,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83065,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-retinal-recharge_17949193",
@@ -3558,8 +3649,8 @@
       "details": "Vanished from storefront (last seen 2026-12-18T15:07:40+00:00)"
     },
     {
-      "id": 75400,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
+      "id": 83064,
+      "occurred_at": "2026-12-26T15:01:37+00:00",
       "domain": "lookfantastic.com",
       "brand": "Medik8",
       "sku_key": "lookfantastic.com::medik8::p_medik8-exosome-pdrn-prismatic-serum-30ml_17777851",
@@ -3569,97 +3660,6 @@
       "old_price": 79.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
-    },
-    {
-      "id": 75399,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Medik8",
-      "sku_key": "lookfantastic.com::medik8::p_medik8-liquid-peptides-advanced-mp-30ml_15826874",
-      "product_title": "Medik8 Liquid Peptides Advanced MP 30ml",
-      "variant_title": "30ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 82.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:46:04+00:00)"
-    },
-    {
-      "id": 75398,
-      "occurred_at": "2026-12-24T18:46:20+00:00",
-      "domain": "lookfantastic.com",
-      "brand": "Medik8",
-      "sku_key": "lookfantastic.com::medik8::p_beauty-box_the-grooming-advent-calendar-worth-over-469_17691385",
-      "product_title": "Discover",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": null,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-10-26T15:37:05+00:00)"
-    },
-    {
-      "id": 75397,
-      "occurred_at": "2026-12-24T18:45:57+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Medik8",
-      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-press-and-glow-tonic-200ml_12708819",
-      "product_title": "Medik8 Press and Glow Tonic 200ml",
-      "variant_title": "200ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 34.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:45:43+00:00)"
-    },
-    {
-      "id": 75396,
-      "occurred_at": "2026-12-24T18:45:57+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Medik8",
-      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-daily-radiance-vitamin-c-50ml_12309453",
-      "product_title": "Medik8 Daily Radiance Vitamin C 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 62.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:45:43+00:00)"
-    },
-    {
-      "id": 75395,
-      "occurred_at": "2026-12-24T18:45:57+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Medik8",
-      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-advanced-day-ultimate-protect-spf50-50ml_13180862",
-      "product_title": "Medik8 Advanced Day Ultimate Protect SPF50+ 50ml",
-      "variant_title": "50ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 59.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:45:43+00:00)"
-    },
-    {
-      "id": 75394,
-      "occurred_at": "2026-12-24T18:45:57+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Medik8",
-      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-surface-radiance-cleanse-150ml_12201934",
-      "product_title": "Medik8 Surface Radiance Cleanse 150ml",
-      "variant_title": "150ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 25.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:45:43+00:00)"
-    },
-    {
-      "id": 75393,
-      "occurred_at": "2026-12-24T18:45:57+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Medik8",
-      "sku_key": "cultbeauty.co.uk::medik8::p_medik8-lipid-balance-cleansing-oil-140ml_11899388",
-      "product_title": "Medik8 Lipid - Balance Cleansing Oil 140ml",
-      "variant_title": "140ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 35.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T12:45:43+00:00)"
     }
   ]
 }
