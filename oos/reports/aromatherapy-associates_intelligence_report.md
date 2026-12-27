@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Aromatherapy Associates
 
-- **Generated:** 2026-12-25 11:44 UTC
+- **Generated:** 2026-12-27 05:49 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
-- **Total Tracked Variants:** 187 (166 In Stock | **21 OOS**)
-- **Retailer Out-of-Stock Alerts:** **4** (**2 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 187 (165 In Stock | **22 OOS**)
+- **Retailer Out-of-Stock Alerts:** **5** (**3 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **42**
 
 ---
@@ -12,10 +12,11 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | A Gift of Recovery | Standard | £31.50 (Discounted -30% (was £45.00)) | £54.40 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **29d 21h (since 2026-11-25 14:35 UTC)** |
-| `spacenk.com` | A Gift of Sleep | Standard | £45.50 (Discounted -30% (was £65.00)) | £73.60 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **26d 18h (since 2026-11-28 16:56 UTC)** |
-| `spacenk.com` | A Gift of Wellbeing | Standard | £70.00 (Discounted -30% (was £100.00)) | £120.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **26d 18h (since 2026-11-28 16:56 UTC)** |
-| `spacenk.com` | Energise & Renew Collection Gift Set | Standard | £58.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **61d 20h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | A Gift of Recovery | Standard | £31.50 (Discounted -30% (was £45.00)) | £54.40 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **31d 15h (since 2026-11-25 14:35 UTC)** |
+| `spacenk.com` | A Gift of Relaxation | Standard | £10.50 (Discounted -30% (was £15.00)) | £16.80 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **0h (first detected 2026-12-27 05:49 UTC)** |
+| `spacenk.com` | A Gift of Sleep | Standard | £45.50 (Discounted -30% (was £65.00)) | £73.60 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `lookfantastic.com` | **28d 12h (since 2026-11-28 16:56 UTC)** |
+| `spacenk.com` | A Gift of Wellbeing | Standard | £70.00 (Discounted -30% (was £100.00)) | £120.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **28d 12h (since 2026-11-28 16:56 UTC)** |
+| `spacenk.com` | Energise & Renew Collection Gift Set | Standard | £58.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **63d 14h (since 2026-10-24 15:04 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -69,48 +70,48 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `aromatherapyassociates.com` | A Gift of Energy | Standard | £21.00 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Deep Relax Pure Essential Oil Blend 10ml | 10ml | £45.00 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Desert Therapy Body Oil 100ml | 100ml | £91.00 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Home Fragrancer for Essential Oils U.K | ONE | £41.50 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Home Fragrancer for Essential Oils U.S | ONE | £58.10 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Hydra Plump Gel Cream | 50ml | £48.60 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Hydration Super Boost Facial Kit | Standard | £58.10 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Liberty Clear Mind Roller Ball | 10ml | £18.90 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Light Relax Bath & Shower Oil | 55ml | £64.40 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Mystery Roller Ball | 10ml | £27.00 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Pro Calm Face Oil | 15ml | £57.00 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Relax & Restore Selfcare Gift Set | Standard | £66.50 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Revive Candle | 200g | £53.20 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | The Ultimate Selfcare Heroes | Standard | £105.00 | 2026-12-25T11:43:03+00:00 |
-| `aromatherapyassociates.com` | Travel De-Stress Mind Mood Mist 10ml | 10ml | £21.00 | 2026-12-25T11:43:03+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates A Gift of Energy | Standard | £14.25 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates A Gift of Recovery (Worth £72) | Standard | £31.50 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates A Gift of Relaxation | Standard | £14.25 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates A Gift of Wellbeing (Worth £180) | Standard | £95.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates AM PM Shower Oil Duo | Standard | £47.47 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Calm Confidence Bath & Shower Oil 55ml | 55ml | £48.75 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates De-Stress Candle 200g | 200g | £41.60 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates De-Stress Mind Mood Mist 100ml | 100ml | £38.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Deep Relax Pure Essential Oil Blend 10ml | 10ml | £32.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Deep Relax Sleep Mist 50ml | 50ml | £38.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Desert Therapy Body Oil 100ml | 100ml | £62.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Essential Bath and Shower Oils | Standard | £40.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Perfect Partners | Standard | £18.20 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Polishing Body Brush | Standard | £19.60 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Recover and Energise Edit | Standard | £60.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Relax Deep Relax Bath & Shower Oil (55ml) | 55ml | £65.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Replenishing Hand and Body Lotion 300ml | 300ml | £17.50 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive AM Ritual | Standard | £38.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive Candle 200g | 200g | £52.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive Energising Exfoliator 200ml | 200ml | £38.50 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive Evening Bath & Shower Oil (55ml) | 55ml | £65.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive Evening Bath & Shower Oil 55ml | 55ml | £65.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive Morning Bath & Shower Oil (55ml) | 55ml | £65.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Revive Morning Body Wash 250ml | 250ml | £28.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Rose Body Cream 50ml | 50ml | £14.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Rose Shower Oil 50ml | 50ml | £12.00 | 2026-12-25T11:44:01+00:00 |
-| `lookfantastic.com` | Aromatherapy Associates Rose Triple Exfoliator 50ml | 50ml | £9.80 | 2026-12-25T11:44:01+00:00 |
+| `aromatherapyassociates.com` | A Gift of Energy | Standard | £21.00 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Deep Relax Pure Essential Oil Blend 10ml | 10ml | £45.00 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Desert Therapy Body Oil 100ml | 100ml | £91.00 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Home Fragrancer for Essential Oils U.K | ONE | £41.50 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Home Fragrancer for Essential Oils U.S | ONE | £58.10 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Hydra Plump Gel Cream | 50ml | £48.60 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Hydration Super Boost Facial Kit | Standard | £58.10 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Liberty Clear Mind Roller Ball | 10ml | £18.90 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Light Relax Bath & Shower Oil | 55ml | £64.40 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Mystery Roller Ball | 10ml | £27.00 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Pro Calm Face Oil | 15ml | £57.00 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Relax & Restore Selfcare Gift Set | Standard | £66.50 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Revive Candle | 200g | £53.20 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | The Ultimate Selfcare Heroes | Standard | £105.00 | 2026-12-27T05:47:18+00:00 |
+| `aromatherapyassociates.com` | Travel De-Stress Mind Mood Mist 10ml | 10ml | £21.00 | 2026-12-27T05:47:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates A Gift of Energy | Standard | £14.25 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates A Gift of Recovery (Worth £72) | Standard | £31.50 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates A Gift of Relaxation | Standard | £14.25 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates A Gift of Wellbeing (Worth £180) | Standard | £95.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates AM PM Shower Oil Duo | Standard | £47.47 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Calm Confidence Bath & Shower Oil 55ml | 55ml | £48.75 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates De-Stress Candle 200g | 200g | £41.60 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates De-Stress Mind Mood Mist 100ml | 100ml | £38.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Deep Relax Pure Essential Oil Blend 10ml | 10ml | £32.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Deep Relax Sleep Mist 50ml | 50ml | £38.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Desert Therapy Body Oil 100ml | 100ml | £62.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Essential Bath and Shower Oils | Standard | £40.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Perfect Partners | Standard | £18.20 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Polishing Body Brush | Standard | £19.60 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Recover and Energise Edit | Standard | £60.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Relax Deep Relax Bath & Shower Oil (55ml) | 55ml | £65.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Replenishing Hand and Body Lotion 300ml | 300ml | £17.50 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive AM Ritual | Standard | £38.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive Candle 200g | 200g | £52.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive Energising Exfoliator 200ml | 200ml | £38.50 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive Evening Bath & Shower Oil (55ml) | 55ml | £65.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive Evening Bath & Shower Oil 55ml | 55ml | £65.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive Morning Bath & Shower Oil (55ml) | 55ml | £65.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Revive Morning Body Wash 250ml | 250ml | £28.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Rose Body Cream 50ml | 50ml | £14.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Rose Shower Oil 50ml | 50ml | £12.00 | 2026-12-27T05:48:18+00:00 |
+| `lookfantastic.com` | Aromatherapy Associates Rose Triple Exfoliator 50ml | 50ml | £9.80 | 2026-12-27T05:48:18+00:00 |
 
 ---
 
@@ -122,4 +123,4 @@
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/aromatherapy-associates |
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 0 | 0 | **0** | https://www.cultbeauty.co.uk/c/brands/aromatherapy-associates/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 32 | 32 | **0** | https://www.lookfantastic.com/c/brands/aromatherapy-associates/ |
-| `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 52 | 48 | **4** | https://www.spacenk.com/uk/brands/a/aromatherapy-associates |
+| `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 52 | 47 | **5** | https://www.spacenk.com/uk/brands/a/aromatherapy-associates |
