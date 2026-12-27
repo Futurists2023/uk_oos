@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Spectrum Collections
 
-- **Generated:** 2026-12-26 05:57 UTC
+- **Generated:** 2026-12-27 20:47 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
-- **Total Tracked Variants:** 96 (90 In Stock | **6 OOS**)
+- **Total Tracked Variants:** 97 (91 In Stock | **6 OOS**)
 - **Retailer Out-of-Stock Alerts:** **1** (**0 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **5**
+- **Removed / Delisted Variants:** **4**
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **21d 16h (since 2026-12-04 13:56 UTC)** |
+| `cultbeauty.co.uk` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £5.99 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **23d 6h (since 2026-12-04 13:56 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -44,6 +44,7 @@
 | **Spectrum Collections Pantherine D04 Dewy Foundation Makeup Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections Pantherine D17 Large Duo Fibre Foundation Makeup Brush** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 | **Spectrum Collections 'The Flawless Minis' 4-piece Brush and Powder Puff Set** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
+| **Spectrum Collections Velvet Rose Vegan Brush and Sponge Cleaning Soap** | Retail Only | **2/3** (67%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com` |
 
 ---
 
@@ -51,11 +52,10 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-26T05:57:55+00:00 |
-| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-26T05:57:55+00:00 |
-| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-26T05:57:55+00:00 |
-| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-26T05:57:55+00:00 |
-| `lookfantastic.com` | Spectrum Collections Velvet Rose Vegan Brush and Sponge Cleaning Soap | Standard | £16.99 | 2026-12-26T05:57:55+00:00 |
+| `lookfantastic.com` | Spectrum Collections Dual Ended D28 'The Complexion' Bronzer and Base Brush | Standard | £16.99 | 2026-12-27T20:47:51+00:00 |
+| `lookfantastic.com` | Spectrum Collections Pantherine Sponge Duo | Standard | £6.99 | 2026-12-27T20:47:51+00:00 |
+| `lookfantastic.com` | Spectrum Collections SC020 Wonder Sponge - Pink | Standard | £4.90 | 2026-12-27T20:47:51+00:00 |
+| `lookfantastic.com` | Spectrum Collections Smooth & Set Dual-Texture Puff Duo | Standard | £8.39 | 2026-12-27T20:47:51+00:00 |
 
 ---
 
@@ -65,5 +65,5 @@
 |---|---|---|---|---|---|---|
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/spectrum-collections |
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 19 | 18 | **1** | https://www.cultbeauty.co.uk/c/brands/spectrum-collections/ |
-| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 29 | 29 | **0** | https://www.lookfantastic.com/c/brands/spectrum-collections/ |
+| `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 30 | 30 | **0** | https://www.lookfantastic.com/c/brands/spectrum-collections/ |
 | `spectrumcollections.com` | Official Brand DTC (Master Catalog) | Shopify | 48 | 43 | **5** | https://spectrumcollections.com |
