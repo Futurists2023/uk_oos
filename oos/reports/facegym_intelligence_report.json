@@ -1,7 +1,7 @@
 {
   "brand": "FACEGYM",
   "brand_slug": "facegym",
-  "generated_at": "2026-12-26T20:12:21+00:00",
+  "generated_at": "2026-12-28T19:17:31+00:00",
   "summary": {
     "monitored_uk_stores": 4,
     "monitored_retail_stockists": 3,
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:07:52+00:00",
-      "last_seen_at": "2026-12-26T20:11:41+00:00",
+      "last_seen_at": "2026-12-28T19:16:53+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 63.2,
+      "duration_label": "65d 4h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 65.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -58,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:08:07+00:00",
-      "last_seen_at": "2026-12-26T20:11:57+00:00",
+      "last_seen_at": "2026-12-28T19:17:10+00:00",
       "first_seen_oos_at": "2026-11-15T21:16:14+00:00",
       "last_seen_in_stock_at": "2026-11-13T20:00:15+00:00",
       "silent_removed_at": null,
-      "duration_label": "40d 22h (since 2026-11-15 21:16 UTC)",
-      "days_oos": 41.0,
+      "duration_label": "42d 22h (since 2026-11-15 21:16 UTC)",
+      "days_oos": 42.9,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -88,12 +88,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:07:52+00:00",
-      "last_seen_at": "2026-12-26T20:11:41+00:00",
+      "last_seen_at": "2026-12-28T19:16:53+00:00",
       "first_seen_oos_at": "2026-10-24T15:04:38+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "63d 5h (since 2026-10-24 15:04 UTC)",
-      "days_oos": 63.2,
+      "duration_label": "65d 4h (since 2026-10-24 15:04 UTC)",
+      "days_oos": 65.2,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -116,12 +116,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-26T21:08:07+00:00",
-      "last_seen_at": "2026-12-26T20:11:57+00:00",
+      "last_seen_at": "2026-12-28T19:17:10+00:00",
       "first_seen_oos_at": "2026-11-15T21:16:14+00:00",
       "last_seen_in_stock_at": "2026-11-13T20:00:15+00:00",
       "silent_removed_at": null,
-      "duration_label": "40d 22h (since 2026-11-15 21:16 UTC)",
-      "days_oos": 41.0,
+      "duration_label": "42d 22h (since 2026-11-15 21:16 UTC)",
+      "days_oos": 42.9,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -492,7 +492,7 @@
       "last_seen_at": "2026-12-05T07:50:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:50:02+00:00",
-      "silent_removed_at": "2026-12-26T20:11:41+00:00"
+      "silent_removed_at": "2026-12-28T19:16:53+00:00"
     },
     {
       "sku_key": "lookfantastic.com::facegym::p_facegym-medi-lift-rejuvenating-electrical-muscle-stimulation-mask_13467649",
@@ -513,10 +513,36 @@
       "last_seen_at": "2026-12-05T07:50:17+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-05T07:50:17+00:00",
-      "silent_removed_at": "2026-12-26T20:11:57+00:00"
+      "silent_removed_at": "2026-12-28T19:17:10+00:00"
     }
   ],
   "recent_events": [
+    {
+      "id": 90572,
+      "occurred_at": "2026-12-28T19:17:10+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "FACEGYM",
+      "sku_key": "lookfantastic.com::facegym::p_facegym-medi-lift-rejuvenating-electrical-muscle-stimulation-mask_13467649",
+      "product_title": "FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 345.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-05T07:50:17+00:00)"
+    },
+    {
+      "id": 90571,
+      "occurred_at": "2026-12-28T19:16:53+00:00",
+      "domain": "cultbeauty.co.uk",
+      "brand": "FACEGYM",
+      "sku_key": "cultbeauty.co.uk::facegym::p_facegym-medi-lift-rejuvenating-electrical-muscle-stimulation-mask_13467649",
+      "product_title": "FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 460.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-05T07:50:02+00:00)"
+    },
     {
       "id": 83558,
       "occurred_at": "2026-12-26T20:11:57+00:00",
@@ -1140,32 +1166,6 @@
       "old_price": 345.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-12-05T07:50:17+00:00)"
-    },
-    {
-      "id": 46575,
-      "occurred_at": "2026-12-07T22:07:41+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "FACEGYM",
-      "sku_key": "cultbeauty.co.uk::facegym::p_facegym-medi-lift-rejuvenating-electrical-muscle-stimulation-mask_13467649",
-      "product_title": "FaceGym Medi Lift Rejuvenating Electrical Muscle Stimulation Mask",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 460.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-05T07:50:02+00:00)"
-    },
-    {
-      "id": 41868,
-      "occurred_at": "2026-12-05T07:50:37+00:00",
-      "domain": "spacenk.com",
-      "brand": "FACEGYM",
-      "sku_key": "spacenk.com::facegym::liftwear-gel-moisturiser-MUK200039400",
-      "product_title": "Liftwear Gel Moisturiser",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 43.5,
-      "new_price": 58.0,
-      "details": "Price changed 43.5 -> 58"
     }
   ]
 }
