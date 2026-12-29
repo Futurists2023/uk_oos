@@ -1,7 +1,7 @@
 {
   "brand": "Laboratory Perfumes",
   "brand_slug": "laboratory-perfumes",
-  "generated_at": "2026-12-27T15:26:25+00:00",
+  "generated_at": "2026-12-29T22:24:32+00:00",
   "summary": {
     "monitored_uk_stores": 3,
     "monitored_retail_stockists": 2,
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:50:02+00:00",
-      "last_seen_at": "2026-12-27T15:26:03+00:00",
+      "last_seen_at": "2026-12-29T22:24:13+00:00",
       "first_seen_oos_at": "2026-12-23T19:04:15+00:00",
       "last_seen_in_stock_at": "2026-12-21T05:51:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 20h (since 2026-12-23 19:04 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "6d 3h (since 2026-12-23 19:04 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 90.0,
@@ -60,12 +60,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-27T20:50:02+00:00",
-      "last_seen_at": "2026-12-27T15:26:03+00:00",
+      "last_seen_at": "2026-12-29T22:24:13+00:00",
       "first_seen_oos_at": "2026-12-23T19:04:15+00:00",
       "last_seen_in_stock_at": "2026-12-21T05:51:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "3d 20h (since 2026-12-23 19:04 UTC)",
-      "days_oos": 3.8,
+      "duration_label": "6d 3h (since 2026-12-23 19:04 UTC)",
+      "days_oos": 6.1,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 90.0,
@@ -183,10 +183,23 @@
       "last_seen_at": "2026-12-21T05:52:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-21T05:52:08+00:00",
-      "silent_removed_at": "2026-12-27T15:26:24+00:00"
+      "silent_removed_at": "2026-12-29T22:24:31+00:00"
     }
   ],
   "recent_events": [
+    {
+      "id": 94015,
+      "occurred_at": "2026-12-29T22:24:31+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Laboratory Perfumes",
+      "sku_key": "lookfantastic.com::laboratory-perfumes::p_laboratory-perfumes-tonka-eau-de-toilette-100ml_12795617",
+      "product_title": "Laboratory Perfumes Tonka Eau de Toilette 100ml",
+      "variant_title": "100ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 90.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-21T05:52:08+00:00)"
+    },
     {
       "id": 87053,
       "occurred_at": "2026-12-27T15:26:24+00:00",
@@ -823,19 +836,6 @@
       "old_price": 30.0,
       "new_price": 40.0,
       "details": "Price changed 30.0 -> 40"
-    },
-    {
-      "id": 38153,
-      "occurred_at": "2026-12-02T21:48:14+00:00",
-      "domain": "cultbeauty.co.uk",
-      "brand": "Laboratory Perfumes",
-      "sku_key": "cultbeauty.co.uk::laboratory-perfumes::p_laboratory-perfumes-tonka-eau-de-toilette-100ml_12795617",
-      "product_title": "Laboratory Perfumes Tonka Eau de Toilette 100ml",
-      "variant_title": "100ml",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 67.5,
-      "new_price": 90.0,
-      "details": "Price changed 67.5 -> 90"
     }
   ]
 }
