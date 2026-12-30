@@ -1,17 +1,17 @@
 {
   "brand": "Votary",
   "brand_slug": "votary",
-  "generated_at": "2026-12-27T20:50:06+00:00",
+  "generated_at": "2026-12-30T16:12:25+00:00",
   "summary": {
     "monitored_uk_stores": 3,
     "monitored_retail_stockists": 2,
-    "total_listed_skus_variants": 126,
+    "total_listed_skus_variants": 125,
     "in_stock_skus_variants": 119,
-    "out_of_stock_skus_variants": 7,
+    "out_of_stock_skus_variants": 6,
     "retail_out_of_stock_variants": 4,
     "unforced_retail_outages": 1,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 25
+    "silent_removed_skus": 26
   },
   "out_of_stock_alerts": [
     {
@@ -30,12 +30,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 36.0,
@@ -58,12 +58,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Discounted -25% (was £115.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -86,12 +86,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Discounted -30% (was £148.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -114,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -142,47 +142,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-24T00:31:52+00:00",
-      "last_seen_at": "2026-12-27T20:49:35+00:00",
+      "last_seen_at": "2026-12-30T16:11:54+00:00",
       "first_seen_oos_at": "2026-12-27T20:49:35+00:00",
       "last_seen_in_stock_at": "2026-12-26T05:59:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-27 20:49 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 19h (since 2026-12-27 20:49 UTC)",
+      "days_oos": 2.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 129.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "votary.co.uk::votary::ultimate-rich-cream-5ml::56219419115903",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "product_title": "Ultimate Rich Cream 5ml",
-      "variant_title": "5ml",
-      "normalized_product_key": "ultimate_rich_cream",
-      "product_url": "https://votary.co.uk/products/ultimate-rich-cream-5ml",
-      "sku_code": "10723-UCR-5ML",
-      "current_price": 20.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 20.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:53:35+00:00",
-      "last_seen_at": "2026-12-27T20:49:35+00:00",
-      "first_seen_oos_at": "2026-12-19T23:11:41+00:00",
-      "last_seen_in_stock_at": "2026-12-18T05:30:00+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 21h (since 2026-12-19 23:11 UTC)",
-      "days_oos": 7.9,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 20.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "spacenk.com"
-      ]
     },
     {
       "sku_key": "votary.co.uk::votary::verden-arborealist-bath-oil::44894384357660",
@@ -200,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:53:35+00:00",
-      "last_seen_at": "2026-12-27T20:49:35+00:00",
+      "last_seen_at": "2026-12-30T16:11:54+00:00",
       "first_seen_oos_at": "2026-12-06T22:56:40+00:00",
       "last_seen_in_stock_at": "2026-12-04T13:58:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "20d 21h (since 2026-12-06 22:56 UTC)",
-      "days_oos": 20.9,
+      "duration_label": "23d 17h (since 2026-12-06 22:56 UTC)",
+      "days_oos": 23.7,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 124.0,
@@ -230,12 +200,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 36.0,
@@ -258,12 +228,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Discounted -25% (was £115.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -286,12 +256,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Discounted -30% (was £148.00)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -314,12 +284,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:54:12+00:00",
-      "last_seen_at": "2026-12-27T20:50:05+00:00",
+      "last_seen_at": "2026-12-30T16:12:24+00:00",
       "first_seen_oos_at": "2026-10-28T05:54:12+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "60d 14h (since 2026-10-28 05:54 UTC)",
-      "days_oos": 60.6,
+      "duration_label": "63d 10h (since 2026-10-28 05:54 UTC)",
+      "days_oos": 63.4,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -344,47 +314,17 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-12-24T00:31:52+00:00",
-      "last_seen_at": "2026-12-27T20:49:35+00:00",
+      "last_seen_at": "2026-12-30T16:11:54+00:00",
       "first_seen_oos_at": "2026-12-27T20:49:35+00:00",
       "last_seen_in_stock_at": "2026-12-26T05:59:33+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-27 20:49 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 19h (since 2026-12-27 20:49 UTC)",
+      "days_oos": 2.8,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 129.0,
       "diagnosis": "Brand DTC Warehouse OOS",
       "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "votary.co.uk::votary::ultimate-rich-cream-5ml::56219419115903",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "product_title": "Ultimate Rich Cream 5ml",
-      "variant_title": "5ml",
-      "normalized_product_key": "ultimate_rich_cream",
-      "product_url": "https://votary.co.uk/products/ultimate-rich-cream-5ml",
-      "sku_code": "10723-UCR-5ML",
-      "current_price": 20.0,
-      "compare_at_price": null,
-      "last_in_stock_price": 20.0,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:53:35+00:00",
-      "last_seen_at": "2026-12-27T20:49:35+00:00",
-      "first_seen_oos_at": "2026-12-19T23:11:41+00:00",
-      "last_seen_in_stock_at": "2026-12-18T05:30:00+00:00",
-      "silent_removed_at": null,
-      "duration_label": "7d 21h (since 2026-12-19 23:11 UTC)",
-      "days_oos": 7.9,
-      "price_note": "Full Price",
-      "dtc_status": "OOS_ON_DTC",
-      "dtc_rrp": 20.0,
-      "diagnosis": "Brand DTC Warehouse OOS",
-      "in_stock_elsewhere": [
-        "spacenk.com"
-      ]
     },
     {
       "sku_key": "votary.co.uk::votary::verden-arborealist-bath-oil::44894384357660",
@@ -402,12 +342,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:53:35+00:00",
-      "last_seen_at": "2026-12-27T20:49:35+00:00",
+      "last_seen_at": "2026-12-30T16:11:54+00:00",
       "first_seen_oos_at": "2026-12-06T22:56:40+00:00",
       "last_seen_in_stock_at": "2026-12-04T13:58:37+00:00",
       "silent_removed_at": null,
-      "duration_label": "20d 21h (since 2026-12-06 22:56 UTC)",
-      "days_oos": 20.9,
+      "duration_label": "23d 17h (since 2026-12-06 22:56 UTC)",
+      "days_oos": 23.7,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 124.0,
@@ -454,7 +394,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::antidote-bath-and-body-oil-lavender-and-chamomile::44893569909020",
@@ -475,7 +415,7 @@
       "last_seen_at": "2026-11-15T06:42:35+00:00",
       "first_seen_oos_at": "2026-10-28T05:53:35+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::barrier-repair-protocol::56336221995391",
@@ -496,7 +436,7 @@
       "last_seen_at": "2026-11-10T02:54:14+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-10T02:54:14+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::barrier-reset-ritual::54894687158655",
@@ -517,7 +457,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::body-scrub::56067756425599",
@@ -538,7 +478,7 @@
       "last_seen_at": "2026-11-15T06:42:35+00:00",
       "first_seen_oos_at": "2026-11-13T01:12:45+00:00",
       "last_seen_in_stock_at": "2026-11-10T02:54:14+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::cleanse-and-tone-duo::44893573185820",
@@ -559,7 +499,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::clear-and-radiant-duo::51634189730175",
@@ -580,7 +520,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::complete-overnight-rejuvenation::59150304641407",
@@ -601,7 +541,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::empty-wicker-hamper::51634637635967",
@@ -622,7 +562,7 @@
       "last_seen_at": "2026-11-29T13:33:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T13:33:51+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::sensitive-skin-recovery-system::46442848387356",
@@ -643,7 +583,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::sensitive-skin-rehab-routine::57858406744447",
@@ -664,7 +604,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::spa-hamper::51634190680447",
@@ -685,7 +625,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": "2026-12-04T13:58:37+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:33:51+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::super-barrier-balm::56044589613439",
@@ -706,7 +646,7 @@
       "last_seen_at": "2026-11-03T19:35:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T19:35:13+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::super-fresh-shower-set::55596466733439",
@@ -727,7 +667,7 @@
       "last_seen_at": "2026-11-29T13:33:51+00:00",
       "first_seen_oos_at": "2026-11-13T01:12:45+00:00",
       "last_seen_in_stock_at": "2026-11-10T02:54:14+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::super-seed-cleansing-oil-30ml-travel-kit::56986195427711",
@@ -748,7 +688,7 @@
       "last_seen_at": "2026-11-21T01:37:13+00:00",
       "first_seen_oos_at": "2026-11-15T06:42:35+00:00",
       "last_seen_in_stock_at": "2026-11-13T01:12:45+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::super-seed-hamper::51634191204735",
@@ -769,7 +709,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": "2026-12-04T13:58:37+00:00",
       "last_seen_in_stock_at": "2026-11-29T13:33:51+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::super-seed-routine::44893573087516",
@@ -790,7 +730,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::super-seed-trio::59254209020287",
@@ -811,7 +751,7 @@
       "last_seen_at": "2026-12-10T19:47:53+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-10T19:47:53+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::ultimate-glow-set::59150282293631",
@@ -832,7 +772,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::ultimate-radiance-duo::56336051208575",
@@ -853,7 +793,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::ultimate-radiance-duo::57692863594879",
@@ -874,7 +814,7 @@
       "last_seen_at": "2026-11-03T19:35:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T19:35:13+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::ultimate-results-duo::57692863594879",
@@ -895,7 +835,7 @@
       "last_seen_at": "2026-12-22T02:15:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-22T02:15:15+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::ultimate-results-duo::56336051208575",
@@ -916,7 +856,28 @@
       "last_seen_at": "2026-11-03T19:35:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T19:35:13+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
+    },
+    {
+      "sku_key": "votary.co.uk::votary::ultimate-rich-cream-5ml::56219419115903",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "product_title": "Ultimate Rich Cream 5ml",
+      "variant_title": "5ml",
+      "normalized_product_key": "ultimate_rich_cream",
+      "product_url": "https://votary.co.uk/products/ultimate-rich-cream-5ml",
+      "sku_code": "10723-UCR-5ML",
+      "current_price": 20.0,
+      "compare_at_price": null,
+      "last_in_stock_price": 20.0,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 0,
+      "first_seen_at": "2026-10-28T05:53:35+00:00",
+      "last_seen_at": "2026-12-27T20:49:35+00:00",
+      "first_seen_oos_at": "2026-12-19T23:11:41+00:00",
+      "last_seen_in_stock_at": "2026-12-18T05:30:00+00:00",
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::verden-festivum-scented-candle::44894384685340",
@@ -937,7 +898,7 @@
       "last_seen_at": "2026-12-19T23:11:41+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T23:11:41+00:00",
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     },
     {
       "sku_key": "votary.co.uk::votary::verden-x-beata-heuman-scented-candle::54942362567039",
@@ -958,10 +919,348 @@
       "last_seen_at": "2026-11-03T19:35:13+00:00",
       "first_seen_oos_at": "2026-10-28T05:53:35+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-27T20:49:35+00:00"
+      "silent_removed_at": "2026-12-30T16:11:54+00:00"
     }
   ],
   "recent_events": [
+    {
+      "id": 95615,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::super-seed-trio::59254209020287",
+      "product_title": "Super Seed Trio",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 95.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-10T19:47:53+00:00)"
+    },
+    {
+      "id": 95614,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::sensitive-skin-rehab-routine::57858406744447",
+      "product_title": "Sensitive Skin Rehab Routine",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 216.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95613,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::ultimate-glow-set::59150282293631",
+      "product_title": "Ultimate Glow Set",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 169.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95612,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::complete-overnight-rejuvenation::59150304641407",
+      "product_title": "Complete Overnight Rejuvenation",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 249.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95611,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::ultimate-results-duo::56336051208575",
+      "product_title": "Ultimate Results Duo",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 152.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
+    },
+    {
+      "id": 95610,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::ultimate-radiance-duo::57692863594879",
+      "product_title": "Ultimate Radiance Duo",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 184.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
+    },
+    {
+      "id": 95609,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::antidote-bath-and-body-oil-lavender-and-chamomile::44893569909020",
+      "product_title": "Antidote Bath and Body Oil",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 82.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-15T06:42:35+00:00)"
+    },
+    {
+      "id": 95608,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::verden-x-beata-heuman-scented-candle::54942362567039",
+      "product_title": "VERDEN X BEATA HEUMAN Scented Candle",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 87.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
+    },
+    {
+      "id": 95607,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::body-scrub::56067756425599",
+      "product_title": "Body Scrub",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 43.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-15T06:42:35+00:00)"
+    },
+    {
+      "id": 95606,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::super-barrier-balm::56044589613439",
+      "product_title": "Super Barrier Balm",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 51.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
+    },
+    {
+      "id": 95605,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::cleanse-and-tone-duo::44893573185820",
+      "product_title": "Cleanse and Tone Duo",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 105.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95604,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::super-seed-routine::44893573087516",
+      "product_title": "Super Seed Routine",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 241.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95603,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::sensitive-skin-recovery-system::46442848387356",
+      "product_title": "Sensitive Skin Recovery System",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 243.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95602,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::advanced-night-repair-ritual::51634187534719",
+      "product_title": "Advanced Night Repair Ritual",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 3.35,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95601,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::clear-and-radiant-duo::51634189730175",
+      "product_title": "Clear and Radiant Duo",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 97.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95600,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::barrier-reset-ritual::54894687158655",
+      "product_title": "Barrier Reset Ritual",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 168.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95599,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::ultimate-radiance-duo::56336051208575",
+      "product_title": "Ultimate Radiance Duo",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 160.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95598,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::barrier-repair-protocol::56336221995391",
+      "product_title": "Barrier Repair Protocol",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 196.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-10T02:54:14+00:00)"
+    },
+    {
+      "id": 95597,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::ultimate-results-duo::57692863594879",
+      "product_title": "Ultimate Results Duo",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 196.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95596,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::super-fresh-shower-set::55596466733439",
+      "product_title": "Super Fresh Shower Set",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 85.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-29T13:33:51+00:00)"
+    },
+    {
+      "id": 95595,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::empty-wicker-hamper::51634637635967",
+      "product_title": "Empty Wicker Hamper",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 21.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-29T13:33:51+00:00)"
+    },
+    {
+      "id": 95594,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::verden-festivum-scented-candle::44894384685340",
+      "product_title": "VERDEN FESTIVUM Scented Candle",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 87.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-19T23:11:41+00:00)"
+    },
+    {
+      "id": 95593,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::super-seed-hamper::51634191204735",
+      "product_title": "Super Seed Hamper",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 3.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95592,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::spa-hamper::51634190680447",
+      "product_title": "Spa Hamper",
+      "variant_title": "Standard",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 195.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
+    },
+    {
+      "id": 95591,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::ultimate-rich-cream-5ml::56219419115903",
+      "product_title": "Ultimate Rich Cream 5ml",
+      "variant_title": "5ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 20.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-27T20:49:35+00:00)"
+    },
+    {
+      "id": 95590,
+      "occurred_at": "2026-12-30T16:11:54+00:00",
+      "domain": "votary.co.uk",
+      "brand": "Votary",
+      "sku_key": "votary.co.uk::votary::super-seed-cleansing-oil-30ml-travel-kit::56986195427711",
+      "product_title": "Super Seed Cleansing Oil 30ml Travel Kit",
+      "variant_title": "30ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 30.0,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-11-21T01:37:13+00:00)"
+    },
     {
       "id": 88604,
       "occurred_at": "2026-12-27T20:49:35+00:00",
@@ -1273,344 +1572,6 @@
       "old_price": 195.0,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 88580,
-      "occurred_at": "2026-12-27T20:49:35+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::super-seed-cleansing-oil-30ml-travel-kit::56986195427711",
-      "product_title": "Super Seed Cleansing Oil 30ml Travel Kit",
-      "variant_title": "30ml",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 30.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-21T01:37:13+00:00)"
-    },
-    {
-      "id": 88579,
-      "occurred_at": "2026-12-27T20:49:35+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::brightening-duo::59387022082431",
-      "product_title": "Brightening Duo",
-      "variant_title": "Standard",
-      "event_type": "WENT_OOS",
-      "old_price": 129.0,
-      "new_price": 129.0,
-      "details": "Transitioned from In Stock to OOS"
-    },
-    {
-      "id": 81513,
-      "occurred_at": "2026-12-26T06:00:02+00:00",
-      "domain": "spacenk.com",
-      "brand": "Votary",
-      "sku_key": "spacenk.com::votary::sensitive-resurfacing-peel-MUK200052540",
-      "product_title": "Sensitive Resurfacing Peel",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 70.0,
-      "new_price": 49.0,
-      "details": "Price changed 70.0 -> 49"
-    },
-    {
-      "id": 81512,
-      "occurred_at": "2026-12-26T06:00:02+00:00",
-      "domain": "spacenk.com",
-      "brand": "Votary",
-      "sku_key": "spacenk.com::votary::nutrient-cream-light-super-seeds-and-phytoceramides-MUK200034291",
-      "product_title": "Nutrient Cream Light, Super Seeds and Phytoceramides",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 75.0,
-      "new_price": 52.5,
-      "details": "Price changed 75.0 -> 52.5"
-    },
-    {
-      "id": 81511,
-      "occurred_at": "2026-12-26T06:00:02+00:00",
-      "domain": "spacenk.com",
-      "brand": "Votary",
-      "sku_key": "spacenk.com::votary::super-seed-cleansing-oil---chia-and-parsley-seed-MUK200019769",
-      "product_title": "Super Seed Cleansing Oil - Chia and Parsley Seed",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 65.0,
-      "new_price": 45.5,
-      "details": "Price changed 65.0 -> 45.5"
-    },
-    {
-      "id": 81510,
-      "occurred_at": "2026-12-26T06:00:02+00:00",
-      "domain": "spacenk.com",
-      "brand": "Votary",
-      "sku_key": "spacenk.com::votary::ultimate-rich-cream-MUK200058864",
-      "product_title": "Ultimate Rich Cream",
-      "variant_title": "Standard",
-      "event_type": "PRICE_CHANGED",
-      "old_price": 85.0,
-      "new_price": 59.5,
-      "details": "Price changed 85.0 -> 59.5"
-    },
-    {
-      "id": 81509,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::super-seed-trio::59254209020287",
-      "product_title": "Super Seed Trio",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 95.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-10T19:47:53+00:00)"
-    },
-    {
-      "id": 81508,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::sensitive-skin-rehab-routine::57858406744447",
-      "product_title": "Sensitive Skin Rehab Routine",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 216.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81507,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::ultimate-glow-set::59150282293631",
-      "product_title": "Ultimate Glow Set",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 169.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81506,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::complete-overnight-rejuvenation::59150304641407",
-      "product_title": "Complete Overnight Rejuvenation",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 249.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81505,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::ultimate-results-duo::56336051208575",
-      "product_title": "Ultimate Results Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 152.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
-    },
-    {
-      "id": 81504,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::ultimate-radiance-duo::57692863594879",
-      "product_title": "Ultimate Radiance Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 184.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
-    },
-    {
-      "id": 81503,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::antidote-bath-and-body-oil-lavender-and-chamomile::44893569909020",
-      "product_title": "Antidote Bath and Body Oil",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 82.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-15T06:42:35+00:00)"
-    },
-    {
-      "id": 81502,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::verden-x-beata-heuman-scented-candle::54942362567039",
-      "product_title": "VERDEN X BEATA HEUMAN Scented Candle",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 87.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
-    },
-    {
-      "id": 81501,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::body-scrub::56067756425599",
-      "product_title": "Body Scrub",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 43.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-15T06:42:35+00:00)"
-    },
-    {
-      "id": 81500,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::super-barrier-balm::56044589613439",
-      "product_title": "Super Barrier Balm",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 51.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-03T19:35:13+00:00)"
-    },
-    {
-      "id": 81499,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::cleanse-and-tone-duo::44893573185820",
-      "product_title": "Cleanse and Tone Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 105.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81498,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::super-seed-routine::44893573087516",
-      "product_title": "Super Seed Routine",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 241.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81497,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::sensitive-skin-recovery-system::46442848387356",
-      "product_title": "Sensitive Skin Recovery System",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 243.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81496,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::advanced-night-repair-ritual::51634187534719",
-      "product_title": "Advanced Night Repair Ritual",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 3.35,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81495,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::clear-and-radiant-duo::51634189730175",
-      "product_title": "Clear and Radiant Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 97.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81494,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::barrier-reset-ritual::54894687158655",
-      "product_title": "Barrier Reset Ritual",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 168.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81493,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::ultimate-radiance-duo::56336051208575",
-      "product_title": "Ultimate Radiance Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 160.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81492,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::barrier-repair-protocol::56336221995391",
-      "product_title": "Barrier Repair Protocol",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 196.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-10T02:54:14+00:00)"
-    },
-    {
-      "id": 81491,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::ultimate-results-duo::57692863594879",
-      "product_title": "Ultimate Results Duo",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 196.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-22T02:15:15+00:00)"
-    },
-    {
-      "id": 81490,
-      "occurred_at": "2026-12-26T05:59:33+00:00",
-      "domain": "votary.co.uk",
-      "brand": "Votary",
-      "sku_key": "votary.co.uk::votary::super-fresh-shower-set::55596466733439",
-      "product_title": "Super Fresh Shower Set",
-      "variant_title": "Standard",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 85.0,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-11-29T13:33:51+00:00)"
     }
   ]
 }
