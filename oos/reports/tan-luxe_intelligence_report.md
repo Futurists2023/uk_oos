@@ -1,9 +1,9 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Tan-Luxe
 
-- **Generated:** 2026-12-29 12:40 UTC
+- **Generated:** 2026-12-31 16:37 UTC
 - **Monitored Storefronts:** 5 (1 Official DTC Master Catalog + 4 Major UK Stockists)
-- **Total Tracked Variants:** 92 (78 In Stock | **14 OOS**)
-- **Retailer Out-of-Stock Alerts:** **7** (**2 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
+- **Total Tracked Variants:** 92 (79 In Stock | **13 OOS**)
+- **Retailer Out-of-Stock Alerts:** **6** (**1 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **6**
 
 ---
@@ -12,13 +12,12 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `spacenk.com` | Glyco Water Exfoliating Tan Remover & Primer | Standard | £24.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **65d 21h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Super Glow Body Hyaluronic Self-Tan Serum | Standard | £36.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **65d 21h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Tan-Luxe Super Glow Hyaluronic Self-Tan Serum 50ml | 50ML | £45.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 2 other retailers)** | `cultbeauty.co.uk`, `lookfantastic.com` | **65d 21h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | Tanning Mitt | Standard | £10.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **65d 21h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | The Crème | Standard | £39.00 (Below DTC RRP -28% (DTC £54.00)) | £54.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **65d 21h (since 2026-10-24 15:04 UTC)** |
-| `spacenk.com` | The Kabuki Brush | Standard | £16.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 2 other retailers)** | `cultbeauty.co.uk`, `lookfantastic.com` | **27d 13h (since 2026-12-01 22:47 UTC)** |
-| `spacenk.com` | The Super Bundle | Standard | £60.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **65d 21h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Glyco Water Exfoliating Tan Remover & Primer | Standard | £24.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **68d 1h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Super Glow Body Hyaluronic Self-Tan Serum | Standard | £36.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **68d 1h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Tan-Luxe Super Glow Hyaluronic Self-Tan Serum 50ml | 50ML | £45.00 (Full Price) | - | **🚨 RETAIL OUTAGE (In Stock at 2 other retailers)** | `cultbeauty.co.uk`, `lookfantastic.com` | **68d 1h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | Tanning Mitt | Standard | £10.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **68d 1h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | The Crème | Standard | £39.00 (Below DTC RRP -28% (DTC £54.00)) | £54.00 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **68d 1h (since 2026-10-24 15:04 UTC)** |
+| `spacenk.com` | The Super Bundle | Standard | £60.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **68d 1h (since 2026-10-24 15:04 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -41,7 +40,7 @@
 | **Tan-Luxe Express Mousse 200ml** | Retail Only | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **Tan-Luxe Super Glow Hyaluronic Self-Tan Serum 30ml** | Retail Only | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **The Illuminator** | ✅ £38.00 | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
-| **Tan Luxe The Kabuki Brush** | Retail Only | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com` | **`spacenk.com`** | At RRP | `boots.com` |
+| **Tan Luxe The Kabuki Brush** | Retail Only | **3/4** (75%) | `cultbeauty.co.uk`, `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Face Gel SPF 30 50ml** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Tan-Luxe The Body Illuminating Self-Tan Drops 50ml - Light/Medium** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
 | **Tan-Luxe The Body Illuminating Self-Tan Drops 50ml - Medium/Dark** | Retail Only | **2/4** (50%) | `cultbeauty.co.uk`, `lookfantastic.com` | - | At RRP | `boots.com`, `spacenk.com` |
@@ -65,12 +64,12 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `cultbeauty.co.uk` | Tan-Luxe Hydra Mousse Hydrating Self-Tan Mousse 200ml - Light | 200ml | £28.80 | 2026-12-29T12:39:54+00:00 |
-| `cultbeauty.co.uk` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Body Mist SPF 30 200ml | 200ml | £30.00 | 2026-12-29T12:39:54+00:00 |
-| `cultbeauty.co.uk` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Face Gel SPF 50 50ml | 50ml | £30.00 | 2026-12-29T12:39:54+00:00 |
-| `lookfantastic.com` | Tan-Luxe Hydra Mousse Hydrating Self-Tan Mousse 200ml - Light | 200ml | £36.00 | 2026-12-29T12:40:16+00:00 |
-| `lookfantastic.com` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Body Mist SPF 30 200ml | 200ml | £32.00 | 2026-12-29T12:40:16+00:00 |
-| `lookfantastic.com` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Face Gel SPF 50 50ml | 50ml | £30.00 | 2026-12-29T12:40:16+00:00 |
+| `cultbeauty.co.uk` | Tan-Luxe Hydra Mousse Hydrating Self-Tan Mousse 200ml - Light | 200ml | £28.80 | 2026-12-31T16:36:23+00:00 |
+| `cultbeauty.co.uk` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Body Mist SPF 30 200ml | 200ml | £30.00 | 2026-12-31T16:36:23+00:00 |
+| `cultbeauty.co.uk` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Face Gel SPF 50 50ml | 50ml | £30.00 | 2026-12-31T16:36:23+00:00 |
+| `lookfantastic.com` | Tan-Luxe Hydra Mousse Hydrating Self-Tan Mousse 200ml - Light | 200ml | £36.00 | 2026-12-31T16:36:44+00:00 |
+| `lookfantastic.com` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Body Mist SPF 30 200ml | 200ml | £32.00 | 2026-12-31T16:36:44+00:00 |
+| `lookfantastic.com` | Tan-Luxe Sci Tech Sunscreen Photo-Adaptive Face Gel SPF 50 50ml | 50ml | £30.00 | 2026-12-31T16:36:44+00:00 |
 
 ---
 
@@ -81,5 +80,5 @@
 | `boots.com` | Tier 1 (Major UK Retailer) | Boots | 0 | 0 | **0** | https://www.boots.com/tan-luxe |
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 21 | 21 | **0** | https://www.cultbeauty.co.uk/c/brands/tan-luxe/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 21 | 21 | **0** | https://www.lookfantastic.com/c/brands/tan-luxe/ |
-| `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 26 | 19 | **7** | https://www.spacenk.com/uk/brands/t/tan-luxe |
+| `spacenk.com` | Tier 1 (Major UK Retailer) | SpaceNK | 26 | 20 | **6** | https://www.spacenk.com/uk/brands/t/tan-luxe |
 | `tan-luxe.com` | Official Brand DTC (Master Catalog) | Shopify | 24 | 17 | **7** | https://tan-luxe.com |
