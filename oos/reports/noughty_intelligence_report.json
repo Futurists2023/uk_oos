@@ -1,47 +1,19 @@
 {
   "brand": "Noughty",
   "brand_slug": "noughty",
-  "generated_at": "2026-12-30T06:38:33+00:00",
+  "generated_at": "2027-01-01T13:00:21+00:00",
   "summary": {
     "monitored_uk_stores": 5,
     "monitored_retail_stockists": 4,
-    "total_listed_skus_variants": 105,
-    "in_stock_skus_variants": 89,
-    "out_of_stock_skus_variants": 16,
-    "retail_out_of_stock_variants": 12,
-    "unforced_retail_outages": 7,
+    "total_listed_skus_variants": 104,
+    "in_stock_skus_variants": 90,
+    "out_of_stock_skus_variants": 14,
+    "retail_out_of_stock_variants": 10,
+    "unforced_retail_outages": 2,
     "factory_shortages_on_dtc": 0,
-    "silent_removed_skus": 274
+    "silent_removed_skus": 275
   },
   "out_of_stock_alerts": [
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-frizz-magic-serum-75ml-6100011492",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Frizz Magic Serum 75ml",
-      "variant_title": "75ml",
-      "normalized_product_key": "frizz_magic_serum_75ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-frizz-magic-serum-75ml-6100011492",
-      "sku_code": "noughty-frizz-magic-serum-75ml-6100011492",
-      "current_price": 4.99,
-      "compare_at_price": 9.99,
-      "last_in_stock_price": 4.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -50% (was £9.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 9.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
     {
       "sku_key": "hollandandbarrett.com::noughty::noughty-frizz-magic-shampoo-250ml-6100006596",
       "domain": "hollandandbarrett.com",
@@ -58,13 +30,69 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
       "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
       "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 6h (since 2026-12-30 06:38 UTC)",
+      "days_oos": 2.3,
       "price_note": "Discounted -50% (was £8.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::noughty::noughty-let-s-bond-shampoo-250ml-6100006150",
+      "domain": "hollandandbarrett.com",
+      "brand": "Noughty",
+      "product_title": "Noughty Let's Bond Shampoo 250ml",
+      "variant_title": "250ml",
+      "normalized_product_key": "let_s_bond_shampoo",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-let-s-bond-shampoo-250ml-6100006150",
+      "sku_code": "noughty-let-s-bond-shampoo-250ml-6100006150",
+      "current_price": 5.99,
+      "compare_at_price": 11.99,
+      "last_in_stock_price": 5.99,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:44:27+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
+      "first_seen_oos_at": "2027-01-01T12:59:48+00:00",
+      "last_seen_in_stock_at": "2026-12-30T06:38:00+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2027-01-01 12:59 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -50% (was £11.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::noughty::noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
+      "domain": "hollandandbarrett.com",
+      "brand": "Noughty",
+      "product_title": "Noughty Microfibre Hair Towel Wrap The Hot Pink One",
+      "variant_title": "Standard",
+      "normalized_product_key": "microfibre_hair_towel_wrap_the_hot_pink_one",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
+      "sku_code": "noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
+      "current_price": 6.99,
+      "compare_at_price": 13.99,
+      "last_in_stock_price": 6.99,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:44:27+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
+      "first_seen_oos_at": "2027-01-01T12:59:48+00:00",
+      "last_seen_in_stock_at": "2026-12-30T06:38:00+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2027-01-01 12:59 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -50% (was £13.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -86,12 +114,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
       "first_seen_oos_at": "2026-12-14T06:36:30+00:00",
       "last_seen_in_stock_at": "2026-12-10T03:07:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 0h (since 2026-12-14 06:36 UTC)",
-      "days_oos": 16.0,
+      "duration_label": "18d 6h (since 2026-12-14 06:36 UTC)",
+      "days_oos": 18.3,
       "price_note": "Discounted -50% (was £8.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -99,14 +127,14 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-to-the-rescue-shampoo-250ml-6100006600",
+      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
-      "product_title": "Noughty To The Rescue Shampoo 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "to_the_rescue_shampoo",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-to-the-rescue-shampoo-250ml-6100006600",
-      "sku_code": "noughty-to-the-rescue-shampoo-250ml-6100006600",
+      "product_title": "Noughty Wave Hello Curl Scrunching Jelly 200ml",
+      "variant_title": "200ml",
+      "normalized_product_key": "wave_hello_curl_scrunching_jelly",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
+      "sku_code": "noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
       "current_price": 4.49,
       "compare_at_price": 8.99,
       "last_in_stock_price": 4.49,
@@ -114,100 +142,16 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
+      "first_seen_oos_at": "2027-01-01T12:59:48+00:00",
+      "last_seen_in_stock_at": "2026-12-30T06:38:00+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
+      "duration_label": "0h (first detected 2027-01-01 12:59 UTC)",
       "days_oos": 0.0,
       "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-defining-conditioner-250ml-6100006154",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Wave Hello Curl Defining Conditioner 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "wave_hello_curl_defining_conditioner",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-defining-conditioner-250ml-6100006154",
-      "sku_code": "noughty-wave-hello-curl-defining-conditioner-250ml-6100006154",
-      "current_price": 4.49,
-      "compare_at_price": 8.99,
-      "last_in_stock_price": 4.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-defining-shampoo-250ml-6100006155",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Wave Hello Curl Defining Shampoo 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "wave_hello_curl_defining_shampoo",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-defining-shampoo-250ml-6100006155",
-      "sku_code": "noughty-wave-hello-curl-defining-shampoo-250ml-6100006155",
-      "current_price": 4.49,
-      "compare_at_price": 8.99,
-      "last_in_stock_price": 4.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-26T00:04:49+00:00",
-      "last_seen_in_stock_at": "2026-12-23T19:08:50+00:00",
-      "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
-      "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Wave Hello Curl Defining Taming Cream 150ml",
-      "variant_title": "150ml",
-      "normalized_product_key": "wave_hello_curl_defining_taming_cream",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
-      "sku_code": "noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
-      "current_price": 4.49,
-      "compare_at_price": 8.99,
-      "last_in_stock_price": 4.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
     },
     {
@@ -226,12 +170,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -256,12 +200,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -284,12 +228,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -312,17 +256,19 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 8.99,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
+      "in_stock_elsewhere": [
+        "hollandandbarrett.com"
+      ]
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-curl-taming-cream-150ml_11924129",
@@ -340,12 +286,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-05T12:33:07+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -368,12 +314,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:43:46+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-12-26T00:04:09+00:00",
       "last_seen_in_stock_at": "2026-12-23T19:08:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
+      "duration_label": "6d 12h (since 2026-12-26 00:04 UTC)",
+      "days_oos": 6.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.99,
@@ -398,12 +344,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:43:46+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-12-26T00:04:09+00:00",
       "last_seen_in_stock_at": "2026-12-23T19:08:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
+      "duration_label": "6d 12h (since 2026-12-26 00:04 UTC)",
+      "days_oos": 6.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 28.97,
@@ -426,12 +372,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:43:46+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-10-28T05:43:46+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "63d 0h (since 2026-10-28 05:43 UTC)",
-      "days_oos": 63.0,
+      "duration_label": "65d 7h (since 2026-10-28 05:43 UTC)",
+      "days_oos": 65.3,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 9.99,
@@ -454,12 +400,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-05T12:32:05+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-12-26T00:04:09+00:00",
       "last_seen_in_stock_at": "2026-12-23T19:08:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
+      "duration_label": "6d 12h (since 2026-12-26 00:04 UTC)",
+      "days_oos": 6.5,
       "price_note": "Discounted -19% (was £30.97)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.0,
@@ -468,34 +414,6 @@
     }
   ],
   "retail_out_of_stock_alerts": [
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-frizz-magic-serum-75ml-6100011492",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Frizz Magic Serum 75ml",
-      "variant_title": "75ml",
-      "normalized_product_key": "frizz_magic_serum_75ml",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-frizz-magic-serum-75ml-6100011492",
-      "sku_code": "noughty-frizz-magic-serum-75ml-6100011492",
-      "current_price": 4.99,
-      "compare_at_price": 9.99,
-      "last_in_stock_price": 4.99,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -50% (was £9.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 9.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
     {
       "sku_key": "hollandandbarrett.com::noughty::noughty-frizz-magic-shampoo-250ml-6100006596",
       "domain": "hollandandbarrett.com",
@@ -512,13 +430,69 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
       "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
       "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
+      "duration_label": "2d 6h (since 2026-12-30 06:38 UTC)",
+      "days_oos": 2.3,
       "price_note": "Discounted -50% (was £8.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::noughty::noughty-let-s-bond-shampoo-250ml-6100006150",
+      "domain": "hollandandbarrett.com",
+      "brand": "Noughty",
+      "product_title": "Noughty Let's Bond Shampoo 250ml",
+      "variant_title": "250ml",
+      "normalized_product_key": "let_s_bond_shampoo",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-let-s-bond-shampoo-250ml-6100006150",
+      "sku_code": "noughty-let-s-bond-shampoo-250ml-6100006150",
+      "current_price": 5.99,
+      "compare_at_price": 11.99,
+      "last_in_stock_price": 5.99,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:44:27+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
+      "first_seen_oos_at": "2027-01-01T12:59:48+00:00",
+      "last_seen_in_stock_at": "2026-12-30T06:38:00+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2027-01-01 12:59 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -50% (was £11.99)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
+      "in_stock_elsewhere": []
+    },
+    {
+      "sku_key": "hollandandbarrett.com::noughty::noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
+      "domain": "hollandandbarrett.com",
+      "brand": "Noughty",
+      "product_title": "Noughty Microfibre Hair Towel Wrap The Hot Pink One",
+      "variant_title": "Standard",
+      "normalized_product_key": "microfibre_hair_towel_wrap_the_hot_pink_one",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
+      "sku_code": "noughty-microfibre-hair-towel-wrap-the-hot-pink-one-6100011490",
+      "current_price": 6.99,
+      "compare_at_price": 13.99,
+      "last_in_stock_price": 6.99,
+      "currency": "GBP",
+      "is_available": 0,
+      "is_listed": 1,
+      "first_seen_at": "2026-10-28T05:44:27+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
+      "first_seen_oos_at": "2027-01-01T12:59:48+00:00",
+      "last_seen_in_stock_at": "2026-12-30T06:38:00+00:00",
+      "silent_removed_at": null,
+      "duration_label": "0h (first detected 2027-01-01 12:59 UTC)",
+      "days_oos": 0.0,
+      "price_note": "Discounted -50% (was £13.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
       "diagnosis": "Retail Exclusive OOS",
@@ -540,12 +514,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
       "first_seen_oos_at": "2026-12-14T06:36:30+00:00",
       "last_seen_in_stock_at": "2026-12-10T03:07:47+00:00",
       "silent_removed_at": null,
-      "duration_label": "16d 0h (since 2026-12-14 06:36 UTC)",
-      "days_oos": 16.0,
+      "duration_label": "18d 6h (since 2026-12-14 06:36 UTC)",
+      "days_oos": 18.3,
       "price_note": "Discounted -50% (was £8.99)",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -553,14 +527,14 @@
       "in_stock_elsewhere": []
     },
     {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-to-the-rescue-shampoo-250ml-6100006600",
+      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
-      "product_title": "Noughty To The Rescue Shampoo 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "to_the_rescue_shampoo",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-to-the-rescue-shampoo-250ml-6100006600",
-      "sku_code": "noughty-to-the-rescue-shampoo-250ml-6100006600",
+      "product_title": "Noughty Wave Hello Curl Scrunching Jelly 200ml",
+      "variant_title": "200ml",
+      "normalized_product_key": "wave_hello_curl_scrunching_jelly",
+      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
+      "sku_code": "noughty-wave-hello-curl-scrunching-jelly-200ml-6100006147",
       "current_price": 4.49,
       "compare_at_price": 8.99,
       "last_in_stock_price": 4.49,
@@ -568,100 +542,16 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
+      "last_seen_at": "2027-01-01T12:59:48+00:00",
+      "first_seen_oos_at": "2027-01-01T12:59:48+00:00",
+      "last_seen_in_stock_at": "2026-12-30T06:38:00+00:00",
       "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
+      "duration_label": "0h (first detected 2027-01-01 12:59 UTC)",
       "days_oos": 0.0,
       "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-defining-conditioner-250ml-6100006154",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Wave Hello Curl Defining Conditioner 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "wave_hello_curl_defining_conditioner",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-defining-conditioner-250ml-6100006154",
-      "sku_code": "noughty-wave-hello-curl-defining-conditioner-250ml-6100006154",
-      "current_price": 4.49,
-      "compare_at_price": 8.99,
-      "last_in_stock_price": 4.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-defining-shampoo-250ml-6100006155",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Wave Hello Curl Defining Shampoo 250ml",
-      "variant_title": "250ml",
-      "normalized_product_key": "wave_hello_curl_defining_shampoo",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-defining-shampoo-250ml-6100006155",
-      "sku_code": "noughty-wave-hello-curl-defining-shampoo-250ml-6100006155",
-      "current_price": 4.49,
-      "compare_at_price": 8.99,
-      "last_in_stock_price": 4.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-26T00:04:49+00:00",
-      "last_seen_in_stock_at": "2026-12-23T19:08:50+00:00",
-      "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
-      "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
-    },
-    {
-      "sku_key": "hollandandbarrett.com::noughty::noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "product_title": "Noughty Wave Hello Curl Defining Taming Cream 150ml",
-      "variant_title": "150ml",
-      "normalized_product_key": "wave_hello_curl_defining_taming_cream",
-      "product_url": "https://www.hollandandbarrett.com/shop/product/noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
-      "sku_code": "noughty-wave-hello-curl-defining-taming-cream-150ml-6100006144",
-      "current_price": 4.49,
-      "compare_at_price": 8.99,
-      "last_in_stock_price": 4.49,
-      "currency": "GBP",
-      "is_available": 0,
-      "is_listed": 1,
-      "first_seen_at": "2026-10-28T05:44:27+00:00",
-      "last_seen_at": "2026-12-30T06:38:00+00:00",
-      "first_seen_oos_at": "2026-12-30T06:38:00+00:00",
-      "last_seen_in_stock_at": "2026-12-27T15:30:31+00:00",
-      "silent_removed_at": null,
-      "duration_label": "0h (first detected 2026-12-30 06:38 UTC)",
-      "days_oos": 0.0,
-      "price_note": "Discounted -50% (was £8.99)",
-      "dtc_status": "IN_STOCK_ON_DTC",
-      "dtc_rrp": 8.99,
-      "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
+      "dtc_status": "NOT_ON_DTC",
+      "dtc_rrp": null,
+      "diagnosis": "Retail Exclusive OOS",
       "in_stock_elsewhere": []
     },
     {
@@ -680,12 +570,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -710,12 +600,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -738,12 +628,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -766,17 +656,19 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:44:51+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "IN_STOCK_ON_DTC",
       "dtc_rrp": 8.99,
       "diagnosis": "🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)",
-      "in_stock_elsewhere": []
+      "in_stock_elsewhere": [
+        "hollandandbarrett.com"
+      ]
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-curl-taming-cream-150ml_11924129",
@@ -794,12 +686,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-05T12:33:07+00:00",
-      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "last_seen_at": "2027-01-01T13:00:08+00:00",
       "first_seen_oos_at": "2026-11-17T23:33:15+00:00",
       "last_seen_in_stock_at": "2026-11-15T00:03:24+00:00",
       "silent_removed_at": null,
-      "duration_label": "42d 7h (since 2026-11-17 23:33 UTC)",
-      "days_oos": 42.3,
+      "duration_label": "44d 13h (since 2026-11-17 23:33 UTC)",
+      "days_oos": 44.6,
       "price_note": "Full Price",
       "dtc_status": "NOT_ON_DTC",
       "dtc_rrp": null,
@@ -824,12 +716,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:43:46+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-12-26T00:04:09+00:00",
       "last_seen_in_stock_at": "2026-12-23T19:08:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
+      "duration_label": "6d 12h (since 2026-12-26 00:04 UTC)",
+      "days_oos": 6.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 10.99,
@@ -854,12 +746,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:43:46+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-12-26T00:04:09+00:00",
       "last_seen_in_stock_at": "2026-12-23T19:08:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
+      "duration_label": "6d 12h (since 2026-12-26 00:04 UTC)",
+      "days_oos": 6.5,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 28.97,
@@ -882,12 +774,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-10-28T05:43:46+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-10-28T05:43:46+00:00",
       "last_seen_in_stock_at": null,
       "silent_removed_at": null,
-      "duration_label": "63d 0h (since 2026-10-28 05:43 UTC)",
-      "days_oos": 63.0,
+      "duration_label": "65d 7h (since 2026-10-28 05:43 UTC)",
+      "days_oos": 65.3,
       "price_note": "Full Price",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 9.99,
@@ -910,12 +802,12 @@
       "is_available": 0,
       "is_listed": 1,
       "first_seen_at": "2026-11-05T12:32:05+00:00",
-      "last_seen_at": "2026-12-30T06:37:22+00:00",
+      "last_seen_at": "2027-01-01T12:59:07+00:00",
       "first_seen_oos_at": "2026-12-26T00:04:09+00:00",
       "last_seen_in_stock_at": "2026-12-23T19:08:10+00:00",
       "silent_removed_at": null,
-      "duration_label": "4d 6h (since 2026-12-26 00:04 UTC)",
-      "days_oos": 4.3,
+      "duration_label": "6d 12h (since 2026-12-26 00:04 UTC)",
+      "days_oos": 6.5,
       "price_note": "Discounted -19% (was £30.97)",
       "dtc_status": "OOS_ON_DTC",
       "dtc_rrp": 25.0,
@@ -974,9 +866,10 @@
       "total_stores": 4,
       "penetration_pct": 50,
       "is_hero": true,
-      "in_stock_in": [],
+      "in_stock_in": [
+        "hollandandbarrett.com"
+      ],
       "oos_in": [
-        "hollandandbarrett.com",
         "lookfantastic.com"
       ],
       "missing_in": [
@@ -1008,7 +901,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-cryo-pure-spray-150-ml-6100024301",
@@ -1029,7 +922,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::trip-cbd-mixed-pack-elderflower-mint-peach-ginger-raspberry-orange-12x250ml-6100025515",
@@ -1050,7 +943,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::weleda-period-pain-relief-oral-drops-25-ml-6100029264",
@@ -1071,7 +964,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zohi-energy-chewing-gum-ice-mint-10-pieces-6100023519",
@@ -1092,7 +985,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -1113,7 +1006,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -1134,7 +1027,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -1155,7 +1048,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -1176,7 +1069,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-complete-shake-vanilla-1-28-kg-6100025655",
@@ -1197,7 +1090,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-fibre-complex-300-g-6100028186",
@@ -1218,7 +1111,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -1239,7 +1132,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -1260,7 +1153,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-porridge-original-7-x-57-g-6100025651",
@@ -1281,7 +1174,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-banana-7-x-57-g-6100020843",
@@ -1302,7 +1195,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -1323,7 +1216,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -1344,7 +1237,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -1365,7 +1258,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -1386,7 +1279,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -1407,7 +1300,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -1428,7 +1321,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -1449,7 +1342,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -1470,7 +1363,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::aduna-advanced-superfood-blend-super-greens-250g-6100001725",
@@ -1491,7 +1384,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::dr-organic-pro-collagen-plus-bakuchiol-moisturiser-60043578",
@@ -1512,7 +1405,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::london-nootropics-flow-adaptogenic-coffee-12x-sachets-6100004729",
@@ -1533,7 +1426,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::trip-elderflower-mint-cbd-drink-6100155493",
@@ -1554,7 +1447,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::trip-peach-ginger-cbd-drink-6100147352",
@@ -1575,7 +1468,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-collagencreatine-electrolytes-unflavoured-352g-6102180593",
@@ -1596,7 +1489,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::weleda-relaxing-stress-relief-spray-20-ml-6100029265",
@@ -1617,7 +1510,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::foot-peel-socks-1pair-6100016931",
@@ -1638,7 +1531,7 @@
       "last_seen_at": "2026-11-05T12:32:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T12:32:47+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-skin-hair-nails-formula-180-tablets-6100008961",
@@ -1659,7 +1552,7 @@
       "last_seen_at": "2026-11-05T12:32:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T12:32:47+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::hairburst-shampoo-x-350ml-conditioner-x-350ml-set-60049389",
@@ -1680,7 +1573,7 @@
       "last_seen_at": "2026-11-09T18:59:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:59:34+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::hairburst-long-and-healthy-hair-mask-30ml-6100009295",
@@ -1701,7 +1594,7 @@
       "last_seen_at": "2026-11-09T18:59:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:59:34+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::hairburst-chewable-heart-hair-vitamins-1-month-supply-60010813",
@@ -1722,7 +1615,7 @@
       "last_seen_at": "2026-11-05T12:32:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T12:32:47+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::the-humble-co-stainless-steel-tongue-scraper-6100004232",
@@ -1743,7 +1636,7 @@
       "last_seen_at": "2026-11-05T12:32:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T12:32:47+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-collagen-peptides-unflavoured-6100148487",
@@ -1764,7 +1657,7 @@
       "last_seen_at": "2026-11-09T18:59:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:59:34+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::beauty-advent-calendar-2026-6101407249",
@@ -1785,7 +1678,7 @@
       "last_seen_at": "2026-11-05T12:32:47+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-05T12:32:47+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::hairburst-original-shampoo-for-longer-stronger-hair-350ml-6100009158",
@@ -1806,7 +1699,7 @@
       "last_seen_at": "2026-10-31T23:35:19+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T23:35:19+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::crystal-nail-file-cover-1each-6100020739",
@@ -1827,7 +1720,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::foot-hygiene-cream-100g-6100020737",
@@ -1848,7 +1741,7 @@
       "last_seen_at": "2026-11-03T12:02:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-03T12:02:07+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::luxury-hemp-socks-1each-6100020736",
@@ -1869,7 +1762,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::nourishing-nail-cuticle-serum-pen-15ml-6100020347",
@@ -1890,7 +1783,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::iodine-tablets-180-tablets-6100009124",
@@ -1911,7 +1804,7 @@
       "last_seen_at": "2026-11-09T18:59:34+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:59:34+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::intensive-treatment-foot-oil-100ml-6100020733",
@@ -1932,7 +1825,7 @@
       "last_seen_at": "2026-12-06T13:40:00+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-06T13:40:00+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -1953,7 +1846,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::adday-complete-hydration-watermelon-14-x-3-g-6100028189",
@@ -1974,7 +1867,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::alara-gluten-free-oats-500g-6100014461",
@@ -1995,7 +1888,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::alara-organic-fruits-seeds-muesli-650g-6100023622",
@@ -2016,7 +1909,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::alara-organic-jumbo-oats-1kg-6100014460",
@@ -2037,7 +1930,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::alara-organic-oat-bran-650g-6100014462",
@@ -2058,7 +1951,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::barleycup-calcium-vitamins-60061508",
@@ -2079,7 +1972,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::barleycup-magnesium-60061495",
@@ -2100,7 +1993,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::barley-cup-organic-60033555",
@@ -2121,7 +2014,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::barleycup-granules-60082919",
@@ -2142,7 +2035,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::biomel-gut-health-bar-hazelnut-45-g-6100023925",
@@ -2163,7 +2056,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::biomel-gut-health-prebiotic-bar-belgian-chocolate-45-g-6100023920",
@@ -2184,7 +2077,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::brothway-the-active-way-beef-bone-broth-480ml-6100011565",
@@ -2205,7 +2098,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::brothway-the-spicy-way-thai-chicken-bone-broth-480ml-6100011567",
@@ -2226,7 +2119,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::chicorycup-instant-chicory-beverage-60033558",
@@ -2247,7 +2140,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::dose-c-bty-cllgn-sprklng-drn-250-ml-6100017211",
@@ -2268,7 +2161,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::d-c-collagen-drink-rasp-pom-250-ml-6100017209",
@@ -2289,7 +2182,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::dose-co-collagen-creamer-manuka-honey-340g-6100014348",
@@ -2310,7 +2203,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::dose-co-marine-collagen-221g-60061950",
@@ -2331,7 +2224,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::double-dragon-organic-green-tea-60084533",
@@ -2352,7 +2245,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::excilor-easy-pen-fungal-nail-treatment-4ml-6100011273",
@@ -2373,7 +2266,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::excilor-ultra-solution-30ml-6100011267",
@@ -2394,7 +2287,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::excilor-warts-duo-power-1-pack-6100011270",
@@ -2415,7 +2308,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::egmont-honey-manuka-honey-mgo-250-60039665",
@@ -2436,7 +2329,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::egmont-honey-manuka-honey-mgo-100-6100139844",
@@ -2457,7 +2350,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::egmont-honey-manuka-honey-mgo-250-6100283727",
@@ -2478,7 +2371,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::egmont-honey-monofloral-manuka-honey-mgo-400-500g-6100006426",
@@ -2499,7 +2392,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::fyx-collagen-water-berry-6x-400ml-6100002482",
@@ -2520,7 +2413,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::free-from-fellows-cola-bottles-70g-6100001635",
@@ -2541,7 +2434,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::free-from-fellows-gummy-bears-70g-6100001634",
@@ -2562,7 +2455,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::free-from-fellows-midget-gems-70g-6100001633",
@@ -2583,7 +2476,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::free-from-fellows-wine-gums-70g-6100001632",
@@ -2604,7 +2497,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::freja-collagen-protein-shake-vanilla-300g-6100021229",
@@ -2625,7 +2518,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-acacia-honey-340g-6100005686",
@@ -2646,7 +2539,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-apple-cinnamon-flapjack-12x-80g-6100006307",
@@ -2667,7 +2560,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-apple-chips-12x-18g-6100006310",
@@ -2688,7 +2581,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-barely-salted-popcorn-8x-20g-6100006303",
@@ -2709,7 +2602,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-berry-bites-12x-30g-6100006299",
@@ -2730,7 +2623,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-black-bean-noodles-200g-6100001477",
@@ -2751,7 +2644,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-bombay-protein-mix-210g-6100001433",
@@ -2772,7 +2665,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-bovine-collagen-30-tablets-6100005780",
@@ -2793,7 +2686,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-brown-flaxseed-500g-6100002085",
@@ -2814,7 +2707,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-brownie-bites-12x-30g-6100006298",
@@ -2835,7 +2728,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-butter-beans-340g-6100001346",
@@ -2856,7 +2749,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-carrot-beetroot-chips-16x-16g-6100006315",
@@ -2877,7 +2770,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-cherry-bakewell-flapjack-12x-80g-6100006308",
@@ -2898,7 +2791,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-clear-honey-720g-6100005676",
@@ -2919,7 +2812,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-cocoa-hazelnuts-12x-30g-6100006295",
@@ -2940,7 +2833,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-blueberries-12x-30g-6100006297",
@@ -2961,7 +2854,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-blueberries-25g-6100005710",
@@ -2982,7 +2875,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-brazil-nuts-150g-6100005721",
@@ -3003,7 +2896,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-cranberries-150g-6100005736",
@@ -3024,7 +2917,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-hazelnuts-30g-6100001575",
@@ -3045,7 +2938,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-matcha-almonds-12x-30g-6100006296",
@@ -3066,7 +2959,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-matcha-coated-almonds-30g-6100001563",
@@ -3087,7 +2980,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-raspberry-almonds-12x-30g-6100006294",
@@ -3108,7 +3001,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-almonds-30g-6100001576",
@@ -3129,7 +3022,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dark-chocolate-strawberries-90g-6100001577",
@@ -3150,7 +3043,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dried-cranberries-420g-6100001442",
@@ -3171,7 +3064,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-dried-dates-700g-6100001466",
@@ -3192,7 +3085,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-edamame-bean-noodles-200g-6100001591",
@@ -3213,7 +3106,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-fava-beans-500g-6100001586",
@@ -3234,7 +3127,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-oat-seeds-ginger-flapjack-12x-80g-6100006309",
@@ -3255,7 +3148,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-glow-kombucha-12x-250ml-6102218681",
@@ -3276,7 +3169,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-glow-kombucha-250ml-6100000508",
@@ -3297,7 +3190,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-ground-almond-flour-500g-6100004133",
@@ -3318,7 +3211,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-goji-berries-210g-6100001419",
@@ -3339,7 +3232,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-golden-flaxseed-500g-6100001469",
@@ -3360,7 +3253,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-ground-almonds-350g-6100001449",
@@ -3381,7 +3274,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-cranberry-seed-bar-6100014189",
@@ -3402,7 +3295,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::milled-seed-mix-425g-6100016878",
@@ -3423,7 +3316,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-spinach-seed-crispbreads-6100014194",
@@ -3444,7 +3337,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-3-plant-pasta-250g-6100005716",
@@ -3465,7 +3358,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-magnesium-high-absorption-mixed-berry-children-14-sachets-6100021712",
@@ -3486,7 +3379,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-manuka-honey-immunity-bundle-6100007299",
@@ -3507,7 +3400,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-manuka-honey-mgo-1000-gift-box-250g-6100003387",
@@ -3528,7 +3421,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-manuka-honey-mgo-1200-gift-box-250g-6100003388",
@@ -3549,7 +3442,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-manuka-honey-mgo-250-350g-6100003384",
@@ -3570,7 +3463,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-manuka-honey-mgo-800-350g-6100003386",
@@ -3591,7 +3484,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-milk-chocolate-hazelnuts-210g-6100005714",
@@ -3612,7 +3505,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-new-zealand-clover-honey-225g-6100005687",
@@ -3633,7 +3526,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-oaty-flapjack-60037331",
@@ -3654,7 +3547,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-oaty-flapjack-12x-100g-6100006306",
@@ -3675,7 +3568,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-omega-mix-500g-6100001435",
@@ -3696,7 +3589,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-regional-honey-mexican-orange-blossom-honey-225g-6100005831",
@@ -3717,7 +3610,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-pineapple-chips-12x-18g-6100006311",
@@ -3738,7 +3631,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-pumpkin-sunflower-seed-mix-500g-6100002087",
@@ -3759,7 +3652,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-cod-liver-oil-capsules-1000mg-6100005294",
@@ -3780,7 +3673,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-raspberry-liquorice-popcorn-8x-25g-6100006304",
@@ -3801,7 +3694,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-regional-honey-scottish-heather-225g-6100005821",
@@ -3822,7 +3715,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-salt-apple-cider-vinegar-protein-mix-210g-6100001432",
@@ -3843,7 +3736,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-seaweed-pepper-kale-popcorn-8x-20g-6100006301",
@@ -3864,7 +3757,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-soft-lerida-figs-210g-6100001361",
@@ -3885,7 +3778,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-soft-prunes-420g-6100001458",
@@ -3906,7 +3799,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-sour-cream-chive-protein-mix-210g-6100001431",
@@ -3927,7 +3820,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-sunflower-seeds-1kg-6100001368",
@@ -3948,7 +3841,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-super-berry-mix-210g-6100001479",
@@ -3969,7 +3862,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-super-strength-co-q10-200mg-30-capsules-6100011445",
@@ -3990,7 +3883,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-tropical-bites-12x-30g-6100006300",
@@ -4011,7 +3904,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-honey-turmeric-salt-popcorn-8x-25g-6100006302",
@@ -4032,7 +3925,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-vegan-omega-250mg-lemon-flavour-32-chewables-6101727527",
@@ -4053,7 +3946,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-watermelon-chips-12x-16g-6100006312",
@@ -4074,7 +3967,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-whole-brazil-nuts-420g-6101945893",
@@ -4095,7 +3988,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-wildflower-honey-340g-6100005693",
@@ -4116,7 +4009,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-yoghurt-flapjack-12x-100g-6100006305",
@@ -4137,7 +4030,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-yoghurt-flavour-top-flapjack-60037332",
@@ -4158,7 +4051,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::hottea-mama-go-with-the-flow-hot-chocolate-blend-200g-6100021276",
@@ -4179,7 +4072,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::hottea-mama-radiant-roast-collagen-decaf-coffee-blend-280g-6100021277",
@@ -4200,7 +4093,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwood-organic-activated-walnuts-70g-6101937876",
@@ -4221,7 +4114,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-fibre-boost-200-g-6100025794",
@@ -4242,7 +4135,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-menoligna-60061712",
@@ -4263,7 +4156,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-organic-activated-almonds-70g-6101937888",
@@ -4284,7 +4177,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-organic-sprouted-sunflower-seeds-seedy-nutty-125-g-6100025782",
@@ -4305,7 +4198,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-overnight-oats-chocolate-protein-300g-6100013568",
@@ -4326,7 +4219,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-protein-boost-200-g-6100025791",
@@ -4347,7 +4240,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::linwoods-psyllium-husk-powder-100-g-6100025783",
@@ -4368,7 +4261,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::london-nootropics-adaptogenic-mush-love-coffee-12-sachets-6100025905",
@@ -4389,7 +4282,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::london-nootropics-adaptogenic-mushroom-coffee-box-flow-mojo-12x-sachets-6100004776",
@@ -4410,7 +4303,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::london-nootropics-mojo-adaptogenic-coffee-12x-sachets-6100004740",
@@ -4431,7 +4324,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::london-nootropics-zen-adaptogenic-coffee-12x-sachets-6100004747",
@@ -4452,7 +4345,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manilife-deep-roast-crunchy-peanut-butter-900g-6100024898",
@@ -4473,7 +4366,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manilife-deep-roast-smooth-peanut-butter-900g-6100024897",
@@ -4494,7 +4387,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-doctor-640-mgo-500g-6100006423",
@@ -4515,7 +4408,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-doctor-manuka-honey-mgo-40-60048760",
@@ -4536,7 +4429,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-doctor-manuka-honey-mgo-40-6100146694",
@@ -4557,7 +4450,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-doctor-manuka-honey-mgo-70-60048764",
@@ -4578,7 +4471,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-doctor-monofloral-manuka-honey-mgo-840-60039603",
@@ -4599,7 +4492,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-doctor-premium-monofloral-manuka-honey-mgo-240-60048769",
@@ -4620,7 +4513,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manuka-lab-manuka-honey-mgo-300-6100144965",
@@ -4641,7 +4534,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::manukora-manuka-honey-mgo-50-225g-6100011216",
@@ -4662,7 +4555,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::breathe-pulse-point-oil-frankincense-lavender-6100021000",
@@ -4683,7 +4576,7 @@
       "last_seen_at": "2026-11-26T13:59:15+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-26T13:59:15+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pure-cracked-heel-treatment-balm-45ml-6100020438",
@@ -4704,7 +4597,7 @@
       "last_seen_at": "2026-12-26T00:04:49+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-26T00:04:49+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pure-exfoliating-hand-wash-300ml-6100020349",
@@ -4725,7 +4618,7 @@
       "last_seen_at": "2026-11-23T01:03:33+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-23T01:03:33+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::professional-foot-file-2-replacement-pads-6100020712",
@@ -4746,7 +4639,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::myprotein-crispy-square-vanilla-marshmallow-30g-6100028250",
@@ -4767,7 +4660,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::myprotein-popped-protein-crisps-bbq-25g-6102036826",
@@ -4788,7 +4681,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::myprotein-popped-protein-crisps-sour-cream-onion-25g-6100028253",
@@ -4809,7 +4702,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::myprotein-toffee-crunch-bar-30g-6100028251",
@@ -4830,7 +4723,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::nature-s-garden-stevia-60017682",
@@ -4851,7 +4744,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::naturya-superlatte-matcha-60060930",
@@ -4872,7 +4765,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::naturya-latte-mushroom-200g-6100011648",
@@ -4893,7 +4786,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::naturya-latte-turmeric-200g-6100011536",
@@ -4914,7 +4807,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::new-nordic-skin-care-collagen-filler-tablets-60049064",
@@ -4935,7 +4828,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::new-nordic-collagen-shot-sachets-60051907",
@@ -4956,7 +4849,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::new-nordic-collagen-shot-plus-pigment-clear-blackcurrant-15-sachets-6100019361",
@@ -4977,7 +4870,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::oat-avenue-original-granola-butter-180g-6100005789",
@@ -4998,7 +4891,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::prewetts-roasted-chicory-drink-60009371",
@@ -5019,7 +4912,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::organic-tulsi-lemon-matcha-ceremonial-grade-green-tea-powder-30g-6101979116",
@@ -5040,7 +4933,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::organic-vanilla-chai-matcha-ceremonial-grade-green-tea-powder-30g-6101979140",
@@ -5061,7 +4954,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-chamomile-vanilla-manuka-honey-60015342",
@@ -5082,7 +4975,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-digest-organic-three-mint-tea-40-sachets-6100028276",
@@ -5103,7 +4996,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-lemongrass-ginger-tea-60076689",
@@ -5124,7 +5017,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-night-time-chamomile-apple-chai-tea-20-sachets-6100028270",
@@ -5145,7 +5038,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-night-time-tea-60097652",
@@ -5166,7 +5059,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-orchard-warmer-wild-apple-cinnamon-tea-20-sachets-6100028269",
@@ -5187,7 +5080,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-organic-night-time-berry-60045958",
@@ -5208,7 +5101,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-organic-peace-tea-60038850",
@@ -5229,7 +5122,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-organic-three-chamomile-60061436",
@@ -5250,7 +5143,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-organic-three-ginger-tea-60083774",
@@ -5271,7 +5164,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-peppermint-licorice-tea-60007078",
@@ -5292,7 +5185,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-revitalise-supreme-matcha-green-tea-40-sachets-6100028277",
@@ -5313,7 +5206,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-three-mint-60097648",
@@ -5334,7 +5227,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-uplift-citrus-yerba-green-tea-20-sachets-6100028266",
@@ -5355,7 +5248,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::pukka-organic-lemon-ginger-manuka-honey-60011323",
@@ -5376,7 +5269,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-circulation-express-tonic-spray-100-ml-6100022258",
@@ -5397,7 +5290,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-head-lice-treatment-lotion-comb-1-each-6100019286",
@@ -5418,7 +5311,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-lice-repellent-spray-75-ml-6100029258",
@@ -5439,7 +5332,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-migra-pure-intense-cold-balm-20-ml-6100024302",
@@ -5460,7 +5353,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::qa-collagen-body-butter-200ml-6100005117",
@@ -5481,7 +5374,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::qa-collagen-body-oil-150ml-6100017125",
@@ -5502,7 +5395,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::qa-collagen-cleansing-balm-125ml-6100009002",
@@ -5523,7 +5416,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::qa-collagen-face-cream-60040664",
@@ -5544,7 +5437,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::qa-collagen-facial-serum-30-ml-6100024195",
@@ -5565,7 +5458,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::qa-collagen-lip-balm-10-ml-6100021689",
@@ -5586,7 +5479,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::revibed-superfood-infusions-raspberry-acai-calming-sparkling-water-250ml-6100004103",
@@ -5607,7 +5500,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::revibed-superfood-apple-moringa-sparkling-water-250ml-6100020814",
@@ -5628,7 +5521,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::revibed-superfoods-ube-purple-yam-powder-120g-6100028211",
@@ -5649,7 +5542,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::rheal-superfoods-ube-powder-60-g-6100025394",
@@ -5670,7 +5563,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::sixways-wild-marine-collagen-196g-6100003663",
@@ -5691,7 +5584,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::spacegoods-astro-dust-chai-240g-6100013497",
@@ -5712,7 +5605,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::sun-seed-organic-gluten-free-focaccia-mix-tomato-oregano-300g-6100022153",
@@ -5733,7 +5626,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::sun-seed-organic-nomelette-mix-250g-6100022151",
@@ -5754,7 +5647,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::surreal-high-protein-granola-banana-chocolate-300g-6100028274",
@@ -5775,7 +5668,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::surreal-granola-chocolate-hazelnut-300g-6100011504",
@@ -5796,7 +5689,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::surreal-high-protein-granola-mixed-berry-300g-6100021227",
@@ -5817,7 +5710,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::surreal-high-protein-granola-peanut-butter-300g-6100021228",
@@ -5838,7 +5731,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::swedish-collagen-deluxe-day-cream-50ml-6100008133",
@@ -5859,7 +5752,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::the-herbtender-perform-recover-with-cordyceps-ginseng-60-vegan-capsules-6100007314",
@@ -5880,7 +5773,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::the-herbtender-rise-shine-with-ginseng-reishi-60-vegan-capsules-6100007319",
@@ -5901,7 +5794,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::the-herbtender-uplift-revitalise-with-nettle-seed-liquorice-60-vegan-capsules-6100007320",
@@ -5922,7 +5815,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::ulu-foods-breadfruit-bites-chia-sea-salt-crackers-100g-6100028233",
@@ -5943,7 +5836,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::ulu-foods-breadfruit-bites-rosemary-thyme-crackers-100g-6100028234",
@@ -5964,7 +5857,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::upcircle-peptide-serum-with-upcycled-custard-apple-blood-orange-30ml-6100009043",
@@ -5985,7 +5878,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vicks-saline-gentle-nasal-spray-120ml-6100014251",
@@ -6006,7 +5899,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vicks-vapobath-425-g-6100019358",
@@ -6027,7 +5920,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vilgain-blanched-extra-fine-almond-flour-500g-6100028230",
@@ -6048,7 +5941,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vitabiotics-perfectil-tablets-60013790",
@@ -6069,7 +5962,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-beauty-collagen-strawberry-lemon-flavour-271g-6100003660",
@@ -6090,7 +5983,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-collagen-peptides-cocoa-flavour-297g-6100003552",
@@ -6111,7 +6004,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-collagen-peptides-unflavoured-60051532",
@@ -6132,7 +6025,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-collagen-peptides-10-sachets-60062565",
@@ -6153,7 +6046,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vital-proteins-marine-collagen-unflavoured-60051534",
@@ -6174,7 +6067,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::collagen-vitamin-c-gummies-50s-6100009848",
@@ -6195,7 +6088,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vow-nutrition-collagen-chews-6100014386",
@@ -6216,7 +6109,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::vow-nutrition-collagen-chews-6100014387",
@@ -6237,7 +6130,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::whites-oat-bran-medium-60074886",
@@ -6258,7 +6151,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::wibble-vegan-jelly-crystals-strawberry-57-g-6100025946",
@@ -6279,7 +6172,7 @@
       "last_seen_at": "2026-12-19T20:00:08+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-19T20:00:08+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-marine-collagen-5000mg-berry-flavour-14-sachets-6100014350",
@@ -6300,7 +6193,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-marine-collagen-5000mg-berry-flavour-30-sachets-6100014349",
@@ -6321,7 +6214,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-marine-collagen-5000mg-mango-peach-flavour-30-sachets-6100014353",
@@ -6342,7 +6235,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-marine-collagen-5000mg-variety-pack-14-sachets-6100014359",
@@ -6363,7 +6256,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-marine-collagen-5000mg-variety-pack-30-sachets-6100014360",
@@ -6384,7 +6277,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::yourzooki-marine-collagen-mango-peach-food-supplement-15ml-sachet-60062793",
@@ -6405,7 +6298,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-super-strength-marine-collagen-11000mg-14-sachets-6100014357",
@@ -6426,7 +6319,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-super-strength-marine-collagen-11000mg-blackcurrant-flavour-14-sachet-6100014249",
@@ -6447,7 +6340,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-super-strength-marine-collagen-11000mg-variety-pack-30-sachets-6100014356",
@@ -6468,7 +6361,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zooki-super-collagen-x14-sachets-6100004523",
@@ -6489,7 +6382,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zohi-collagen-bar-milk-chocolate-caramel-50g-6100022154",
@@ -6510,7 +6403,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zohi-collagen-bar-milk-chocolate-raspberry-50g-6100022155",
@@ -6531,7 +6424,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "hollandandbarrett.com::noughty::zohi-collagen-bar-milk-chocolate-vanilla-50g-6100021252",
@@ -6552,7 +6445,7 @@
       "last_seen_at": "2026-11-29T01:26:02+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-29T01:26:02+00:00",
-      "silent_removed_at": "2026-12-30T06:38:00+00:00"
+      "silent_removed_at": "2027-01-01T12:59:48+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-frizz-magic-conditioner-250ml_13222544",
@@ -6573,7 +6466,7 @@
       "last_seen_at": "2026-10-28T05:44:51+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-28T05:44:51+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-frizz-magic-serum-75ml_13222545",
@@ -6594,7 +6487,7 @@
       "last_seen_at": "2026-12-10T03:08:07+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-10T03:08:07+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-hair-towel-one-size_13222538",
@@ -6615,7 +6508,7 @@
       "last_seen_at": "2026-11-23T01:03:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-23T01:03:54+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-hair-towel-green_13911561",
@@ -6636,7 +6529,7 @@
       "last_seen_at": "2026-11-09T18:59:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:59:54+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-howdy-curls-spring-back-gel-creme-200ml_14904940",
@@ -6657,7 +6550,7 @@
       "last_seen_at": "2026-12-14T06:36:48+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-12-14T06:36:48+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-to-the-rescue-moisture-boost-shampoo-250ml_11924130",
@@ -6678,7 +6571,7 @@
       "last_seen_at": "2026-10-30T05:56:13+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-30T05:56:13+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-curl-jelly-200ml_13222528",
@@ -6699,7 +6592,7 @@
       "last_seen_at": "2026-11-09T18:59:54+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-11-09T18:59:54+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-shampoo-1000ml_13875267",
@@ -6720,7 +6613,28 @@
       "last_seen_at": "2026-10-31T23:35:39+00:00",
       "first_seen_oos_at": null,
       "last_seen_in_stock_at": "2026-10-31T23:35:39+00:00",
-      "silent_removed_at": "2026-12-30T06:38:21+00:00"
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
+    },
+    {
+      "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-shampoo-250ml_11924127",
+      "domain": "lookfantastic.com",
+      "brand": "Noughty",
+      "product_title": "Noughty Wave Hello Shampoo 250ml",
+      "variant_title": "250ml",
+      "normalized_product_key": "wave_hello_shampoo",
+      "product_url": "https://www.lookfantastic.com/p/noughty-wave-hello-shampoo-250ml/11924127/",
+      "sku_code": "p_noughty-wave-hello-shampoo-250ml_11924127",
+      "current_price": 8.99,
+      "compare_at_price": null,
+      "last_in_stock_price": 8.99,
+      "currency": "GBP",
+      "is_available": 1,
+      "is_listed": 0,
+      "first_seen_at": "2026-12-23T19:09:09+00:00",
+      "last_seen_at": "2026-12-30T06:38:21+00:00",
+      "first_seen_oos_at": null,
+      "last_seen_in_stock_at": "2026-12-30T06:38:21+00:00",
+      "silent_removed_at": "2027-01-01T13:00:08+00:00"
     },
     {
       "sku_key": "lovenoughty.co.uk::noughty::sensitive-scalp-starter-bundle::40726198648914",
@@ -6741,13 +6655,26 @@
       "last_seen_at": "2026-10-31T23:34:39+00:00",
       "first_seen_oos_at": "2026-10-28T05:43:46+00:00",
       "last_seen_in_stock_at": null,
-      "silent_removed_at": "2026-12-30T06:37:22+00:00"
+      "silent_removed_at": "2027-01-01T12:59:07+00:00"
     }
   ],
   "recent_events": [
     {
-      "id": 94587,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101611,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
+      "domain": "lookfantastic.com",
+      "brand": "Noughty",
+      "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-shampoo-250ml_11924127",
+      "product_title": "Noughty Wave Hello Shampoo 250ml",
+      "variant_title": "250ml",
+      "event_type": "SILENT_REMOVED",
+      "old_price": 8.99,
+      "new_price": null,
+      "details": "Vanished from storefront (last seen 2026-12-30T06:38:21+00:00)"
+    },
+    {
+      "id": 101610,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-shampoo-1000ml_13875267",
@@ -6759,8 +6686,8 @@
       "details": "Vanished from storefront (last seen 2026-10-31T23:35:39+00:00)"
     },
     {
-      "id": 94586,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101609,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-to-the-rescue-moisture-boost-shampoo-250ml_11924130",
@@ -6772,8 +6699,8 @@
       "details": "Vanished from storefront (last seen 2026-10-30T05:56:13+00:00)"
     },
     {
-      "id": 94585,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101608,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-frizz-magic-serum-75ml_13222545",
@@ -6785,8 +6712,8 @@
       "details": "Vanished from storefront (last seen 2026-12-10T03:08:07+00:00)"
     },
     {
-      "id": 94584,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101607,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-frizz-magic-conditioner-250ml_13222544",
@@ -6798,8 +6725,8 @@
       "details": "Vanished from storefront (last seen 2026-10-28T05:44:51+00:00)"
     },
     {
-      "id": 94583,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101606,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-wave-hello-curl-jelly-200ml_13222528",
@@ -6811,8 +6738,8 @@
       "details": "Vanished from storefront (last seen 2026-11-09T18:59:54+00:00)"
     },
     {
-      "id": 94582,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101605,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-howdy-curls-spring-back-gel-creme-200ml_14904940",
@@ -6824,8 +6751,8 @@
       "details": "Vanished from storefront (last seen 2026-12-14T06:36:48+00:00)"
     },
     {
-      "id": 94581,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101604,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-hair-towel-one-size_13222538",
@@ -6837,8 +6764,8 @@
       "details": "Vanished from storefront (last seen 2026-11-23T01:03:54+00:00)"
     },
     {
-      "id": 94580,
-      "occurred_at": "2026-12-30T06:38:21+00:00",
+      "id": 101603,
+      "occurred_at": "2027-01-01T13:00:08+00:00",
       "domain": "lookfantastic.com",
       "brand": "Noughty",
       "sku_key": "lookfantastic.com::noughty::p_noughty-hair-towel-green_13911561",
@@ -6850,8 +6777,8 @@
       "details": "Vanished from storefront (last seen 2026-11-09T18:59:54+00:00)"
     },
     {
-      "id": 94579,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101602,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-glow-kombucha-12x-250ml-6102218681",
@@ -6863,8 +6790,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94578,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101601,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-manuka-honey-immunity-bundle-6100007299",
@@ -6876,8 +6803,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94577,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101600,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-lice-repellent-spray-75-ml-6100029258",
@@ -6889,8 +6816,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94576,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101599,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::dose-c-bty-cllgn-sprklng-drn-250-ml-6100017211",
@@ -6902,8 +6829,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94575,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101598,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::the-herbtender-uplift-revitalise-with-nettle-seed-liquorice-60-vegan-capsules-6100007320",
@@ -6915,8 +6842,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94574,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101597,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-porridge-golden-syrup-7-x-57-g-6100025653",
@@ -6928,8 +6855,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94573,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101596,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-porridge-original-7-x-57-g-6100025651",
@@ -6941,8 +6868,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94572,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101595,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-complete-hydration-orange-14-x-3-g-6100028187",
@@ -6954,8 +6881,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94571,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101594,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-migra-pure-intense-cold-balm-20-ml-6100024302",
@@ -6967,8 +6894,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94570,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101593,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::zohi-multi-vitamin-chewing-gum-ice-mint-10-pieces-6100024127",
@@ -6980,8 +6907,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94569,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101592,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-cryo-pure-spray-150-ml-6100024301",
@@ -6993,8 +6920,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94568,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101591,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-soup-green-vegetables-7-x-57-g-6100025555",
@@ -7006,8 +6933,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94567,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101590,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::the-herbtender-perform-recover-with-cordyceps-ginseng-60-vegan-capsules-6100007314",
@@ -7019,8 +6946,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94566,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101589,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::excilor-easy-pen-fungal-nail-treatment-4ml-6100011273",
@@ -7032,8 +6959,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94565,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101588,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::excilor-warts-duo-power-1-pack-6100011270",
@@ -7045,8 +6972,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94564,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101587,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::rheal-superfoods-ube-powder-60-g-6100025394",
@@ -7058,8 +6985,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94563,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101586,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-soup-tomato-red-pepper-7-x-57-g-6100025643",
@@ -7071,8 +6998,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94562,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101585,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-chocolate-orange-7-x-57-g-6100028185",
@@ -7084,8 +7011,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94561,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101584,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-chocolate-caramel-bar-7-x-55-g-6100028181",
@@ -7097,8 +7024,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94560,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101583,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-vanilla-7-x-57-g-6100025647",
@@ -7110,8 +7037,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94559,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101582,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-fibre-complex-300-g-6100028186",
@@ -7123,8 +7050,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94558,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101581,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-chocolate-caramel-7-x-57-g-6100028184",
@@ -7136,8 +7063,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94557,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101580,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::organic-tulsi-lemon-matcha-ceremonial-grade-green-tea-powder-30g-6101979116",
@@ -7149,8 +7076,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94556,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101579,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::the-herbtender-rise-shine-with-ginseng-reishi-60-vegan-capsules-6100007319",
@@ -7162,8 +7089,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94555,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101578,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::excilor-ultra-solution-30ml-6100011267",
@@ -7175,8 +7102,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94554,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101577,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::zohi-immunity-chewing-gum-fresh-lemon-10-pieces-6100024126",
@@ -7188,8 +7115,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94553,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101576,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-banana-7-x-57-g-6100020843",
@@ -7201,8 +7128,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94552,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101575,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-head-lice-treatment-lotion-comb-1-each-6100019286",
@@ -7214,8 +7141,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94551,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101574,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::spacegoods-astro-dust-chai-240g-6100013497",
@@ -7227,8 +7154,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94550,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101573,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-regional-honey-mexican-orange-blossom-honey-225g-6100005831",
@@ -7240,8 +7167,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94549,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101572,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-complete-shake-chocolate-1-28-kg-6100025652",
@@ -7253,8 +7180,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94548,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101571,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-strawberry-7-x-57-g-6100025649",
@@ -7266,8 +7193,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94547,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101570,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::weleda-relaxing-stress-relief-spray-20-ml-6100029265",
@@ -7279,8 +7206,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94546,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101569,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-soup-spicy-carrot-7-x-55-g-6100025630",
@@ -7292,8 +7219,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94545,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101568,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::holland-barrett-tropical-bites-12x-30g-6100006300",
@@ -7305,8 +7232,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94544,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101567,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::ulu-foods-breadfruit-bites-rosemary-thyme-crackers-100g-6100028234",
@@ -7318,8 +7245,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94543,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101566,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-porridge-apple-cinnamon-5-x-57-g-6100025654",
@@ -7331,8 +7258,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94542,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101565,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::adday-shake-chocolate-7-x-57-g-6100025650",
@@ -7344,8 +7271,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94541,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101564,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::hottea-mama-radiant-roast-collagen-decaf-coffee-blend-280g-6100021277",
@@ -7357,8 +7284,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94540,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101563,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-circulation-express-tonic-spray-100-ml-6100022258",
@@ -7370,8 +7297,8 @@
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     },
     {
-      "id": 94539,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
+      "id": 101562,
+      "occurred_at": "2027-01-01T12:59:48+00:00",
       "domain": "hollandandbarrett.com",
       "brand": "Noughty",
       "sku_key": "hollandandbarrett.com::noughty::puressentiel-cryo-pure-gel-80-ml-6100028117",
@@ -7379,19 +7306,6 @@
       "variant_title": "80 ml",
       "event_type": "SILENT_REMOVED",
       "old_price": 6.99,
-      "new_price": null,
-      "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
-    },
-    {
-      "id": 94538,
-      "occurred_at": "2026-12-30T06:38:00+00:00",
-      "domain": "hollandandbarrett.com",
-      "brand": "Noughty",
-      "sku_key": "hollandandbarrett.com::noughty::myprotein-popped-protein-crisps-bbq-25g-6102036826",
-      "product_title": "Myprotein Myprotein Popped Protein Crisps BBQ 25g",
-      "variant_title": "25g",
-      "event_type": "SILENT_REMOVED",
-      "old_price": 1.31,
       "new_price": null,
       "details": "Vanished from storefront (last seen 2026-12-19T20:00:08+00:00)"
     }
