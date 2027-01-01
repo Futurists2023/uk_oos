@@ -1,10 +1,10 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: This Works
 
-- **Generated:** 2026-12-30 16:11 UTC
+- **Generated:** 2027-01-01 22:25 UTC
 - **Monitored Storefronts:** 4 (1 Official DTC Master Catalog + 3 Major UK Stockists)
 - **Total Tracked Variants:** 170 (154 In Stock | **16 OOS**)
-- **Retailer Out-of-Stock Alerts:** **10** (**2 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
-- **Removed / Delisted Variants:** **22**
+- **Retailer Out-of-Stock Alerts:** **10** (**1 Unforced Retail Outages** vs. **1 Brand Warehouse Shortages**)
+- **Removed / Delisted Variants:** **23**
 
 ---
 
@@ -12,16 +12,16 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | This Works Deep Sleep Beauty Soak 200ml | 200ml | £28.00 (Full Price) | £22.40 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `spacenk.com` | **42d 8h (since 2026-11-18 07:32 UTC)** |
-| `lookfantastic.com` | this works Deep Sleep Goodnight Bundle | Standard | £50.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **42d 8h (since 2026-11-18 07:32 UTC)** |
-| `spacenk.com` | Choose Sleep Kit | Standard | £12.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **10d 17h (since 2026-12-19 23:11 UTC)** |
-| `spacenk.com` | Dream Team | Standard | £5.00 (Discounted -50% (was £10.00)) | - | **🚨 RETAIL OUTAGE (In Stock at 1 other retailers)** | `lookfantastic.com` | **4d 10h (since 2026-12-26 05:59 UTC)** |
-| `spacenk.com` | Dream Team Set | Standard | £7.00 (Discounted -30% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **6d 15h (since 2026-12-24 00:31 UTC)** |
-| `spacenk.com` | Energy Bank Shower Gel | Standard | £22.00 (Full Price) | £13.20 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **31d 2h (since 2026-11-29 13:33 UTC)** |
-| `spacenk.com` | Perfect All Over Kit | Standard | £7.50 (Discounted -50% (was £15.00)) | - | **Retail Exclusive OOS** | _None_ | **63d 10h (since 2026-10-28 05:53 UTC)** |
-| `spacenk.com` | Sleep Ritual | Standard | £18.00 (Discounted -40% (was £30.00)) | - | **Retail Exclusive OOS** | _None_ | **63d 10h (since 2026-10-28 05:53 UTC)** |
-| `spacenk.com` | Slumber Party Set | Standard | £20.00 (Discounted -20% (was £25.00)) | - | **Retail Exclusive OOS** | _None_ | **26d 2h (since 2026-12-04 13:58 UTC)** |
-| `spacenk.com` | With Sleep Comes Beauty | Standard | £24.00 (Discounted -60% (was £60.00)) | - | **Retail Exclusive OOS** | _None_ | **4d 10h (since 2026-12-26 05:59 UTC)** |
+| `lookfantastic.com` | This Works Deep Sleep Beauty Soak 200ml | 200ml | £28.00 (Full Price) | £22.40 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | `spacenk.com` | **44d 14h (since 2026-11-18 07:32 UTC)** |
+| `lookfantastic.com` | this works Deep Sleep Goodnight Bundle | Standard | £50.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **44d 14h (since 2026-11-18 07:32 UTC)** |
+| `spacenk.com` | Choose Sleep Kit | Standard | £12.00 (Full Price) | - | **Retail Exclusive OOS** | _None_ | **12d 23h (since 2026-12-19 23:11 UTC)** |
+| `spacenk.com` | Dream Team | Standard | £5.00 (Discounted -50% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **6d 16h (since 2026-12-26 05:59 UTC)** |
+| `spacenk.com` | Dream Team Set | Standard | £7.00 (Discounted -30% (was £10.00)) | - | **Retail Exclusive OOS** | _None_ | **8d 21h (since 2026-12-24 00:31 UTC)** |
+| `spacenk.com` | Energy Bank Shower Gel | Standard | £22.00 (Full Price) | £13.20 | **⚠️ FACTORY SHORTAGE (Also OOS on DTC)** | _None_ | **33d 8h (since 2026-11-29 13:33 UTC)** |
+| `spacenk.com` | Perfect All Over Kit | Standard | £7.50 (Discounted -50% (was £15.00)) | - | **Retail Exclusive OOS** | _None_ | **65d 16h (since 2026-10-28 05:53 UTC)** |
+| `spacenk.com` | Sleep Ritual | Standard | £18.00 (Discounted -40% (was £30.00)) | - | **Retail Exclusive OOS** | _None_ | **65d 16h (since 2026-10-28 05:53 UTC)** |
+| `spacenk.com` | Slumber Party Set | Standard | £20.00 (Discounted -20% (was £25.00)) | - | **Retail Exclusive OOS** | _None_ | **28d 8h (since 2026-12-04 13:58 UTC)** |
+| `spacenk.com` | With Sleep Comes Beauty | Standard | £24.00 (Discounted -60% (was £60.00)) | - | **Retail Exclusive OOS** | _None_ | **6d 16h (since 2026-12-26 05:59 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -44,7 +44,7 @@
 | **deep sleep body cocoon** | ✅ £16.80 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **deep sleep body whip** | ✅ £24.00 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **deep sleep pillow spray 150ml** | ✅ £31.50 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | `spacenk.com` £25.00 (-21% vs RRP) | `boots.com` |
-| **This Works Dream Team (Worth £20)** | Retail Only | **2/3** (67%) | `lookfantastic.com` | **`spacenk.com`** | At RRP | `boots.com` |
+| **this works Dream To Sleep Set (Worth £54.00)** | Retail Only | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **glow on-the-go** | ✅ £18.70 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | `spacenk.com` £15.40 (-18% vs RRP) | `boots.com` |
 | **perfect body smoothing wash** | ✅ £16.00 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
 | **perfect cleavage & neck serum** | ✅ £33.75 | **2/3** (67%) | `lookfantastic.com`, `spacenk.com` | - | At RRP | `boots.com` |
@@ -61,28 +61,29 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | This Works Choose Sleep 2 x 5ml | 5ml | £12.00 | 2026-12-30T16:11:15+00:00 |
-| `lookfantastic.com` | This Works Deep Sleep Beauty Oil 150ml | 150ml | £36.00 | 2026-12-30T16:11:15+00:00 |
-| `lookfantastic.com` | This Works Deep Sleep Shower Gel 250ml | 250ml | £22.00 | 2026-12-30T16:11:15+00:00 |
-| `lookfantastic.com` | This Works Energy Bank™ Shower Gel | Standard | £22.00 | 2026-12-30T16:11:15+00:00 |
-| `lookfantastic.com` | This Works Sleep on It (Worth £26) | Standard | £10.50 | 2026-12-30T16:11:15+00:00 |
-| `lookfantastic.com` | this works Sleep Plus Pillow Spray 50ml | 50ml | £26.00 | 2026-12-30T16:11:15+00:00 |
-| `spacenk.com` | In Transit Camera Close-up | Standard | £30.40 | 2026-12-30T16:11:38+00:00 |
-| `spacenk.com` | This Works Sleep Plus Pillow Spray 100ml | 100ML | £26.60 | 2026-12-30T16:11:38+00:00 |
-| `spacenk.com` | This Works Sleep Plus Pillow Spray 50ml | 50ML | £18.20 | 2026-12-30T16:11:38+00:00 |
-| `thisworks.com` | black spice & cedar candle free gift | Standard | £28.00 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | blissful bodycare free gift | 3 x 30ml | £15.00 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | dream to sleep | Deep Sleep bestsellers | £22.50 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | evening ritual | Deep Sleep system | £22.50 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | morning expert hyaluronic serum | 30ml | £38.00 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | neroli & sweet orange candle | Standard | £32.00 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | perfect all over kit | 2 x 20ml | £15.00 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | perfect hands | 1 x 30ml | £7.50 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | sleep on it free gift | 3 x 5ml | £14.00 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | slumber party | Deep Sleep system | £18.75 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | slumber party | Deep Sleep system | £18.75 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | stress less kit | Standard | £10.80 | 2026-12-30T16:10:31+00:00 |
-| `thisworks.com` | with sleep comes beauty | Deep Sleep bestsellers | £45.00 | 2026-12-30T16:10:31+00:00 |
+| `lookfantastic.com` | This Works Choose Sleep 2 x 5ml | 5ml | £12.00 | 2027-01-01T22:25:34+00:00 |
+| `lookfantastic.com` | This Works Deep Sleep Beauty Oil 150ml | 150ml | £36.00 | 2027-01-01T22:25:34+00:00 |
+| `lookfantastic.com` | This Works Deep Sleep Shower Gel 250ml | 250ml | £22.00 | 2027-01-01T22:25:34+00:00 |
+| `lookfantastic.com` | This Works Dream Team (Worth £20) | Standard | £10.00 | 2027-01-01T22:25:34+00:00 |
+| `lookfantastic.com` | This Works Energy Bank™ Shower Gel | Standard | £22.00 | 2027-01-01T22:25:34+00:00 |
+| `lookfantastic.com` | This Works Sleep on It (Worth £26) | Standard | £10.50 | 2027-01-01T22:25:34+00:00 |
+| `lookfantastic.com` | this works Sleep Plus Pillow Spray 50ml | 50ml | £26.00 | 2027-01-01T22:25:34+00:00 |
+| `spacenk.com` | In Transit Camera Close-up | Standard | £30.40 | 2027-01-01T22:25:57+00:00 |
+| `spacenk.com` | This Works Sleep Plus Pillow Spray 100ml | 100ML | £26.60 | 2027-01-01T22:25:57+00:00 |
+| `spacenk.com` | This Works Sleep Plus Pillow Spray 50ml | 50ML | £18.20 | 2027-01-01T22:25:57+00:00 |
+| `thisworks.com` | black spice & cedar candle free gift | Standard | £28.00 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | blissful bodycare free gift | 3 x 30ml | £15.00 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | dream to sleep | Deep Sleep bestsellers | £22.50 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | evening ritual | Deep Sleep system | £22.50 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | morning expert hyaluronic serum | 30ml | £38.00 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | neroli & sweet orange candle | Standard | £32.00 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | perfect all over kit | 2 x 20ml | £15.00 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | perfect hands | 1 x 30ml | £7.50 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | sleep on it free gift | 3 x 5ml | £14.00 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | slumber party | Deep Sleep system | £18.75 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | slumber party | Deep Sleep system | £18.75 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | stress less kit | Standard | £10.80 | 2027-01-01T22:24:49+00:00 |
+| `thisworks.com` | with sleep comes beauty | Deep Sleep bestsellers | £45.00 | 2027-01-01T22:24:49+00:00 |
 
 ---
 
