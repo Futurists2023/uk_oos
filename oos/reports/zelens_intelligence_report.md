@@ -1,8 +1,8 @@
 # UK Stockist Out-of-Stock (OOS) Intelligence Report: Zelens
 
-- **Generated:** 2026-12-30 16:14 UTC
+- **Generated:** 2027-01-02 06:20 UTC
 - **Monitored Storefronts:** 3 (1 Official DTC Master Catalog + 2 Major UK Stockists)
-- **Total Tracked Variants:** 86 (57 In Stock | **29 OOS**)
+- **Total Tracked Variants:** 86 (58 In Stock | **28 OOS**)
 - **Retailer Out-of-Stock Alerts:** **1** (**1 Unforced Retail Outages** vs. **0 Brand Warehouse Shortages**)
 - **Removed / Delisted Variants:** **6**
 
@@ -12,7 +12,7 @@
 
 | Retailer | Product | Size / Variant | Shelf Price | DTC RRP | Diagnosis (Step 1A DTC Cross-Check) | Competing Retailers Currently In Stock | Time OOS |
 |---|---|---|---|---|---|---|---|
-| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £39.95 (Discounted -15% (was £47.00)) | £91.25 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **45d 0h (since 2026-11-15 15:43 UTC)** |
+| `lookfantastic.com` | Zelens Power D Fortifying & Restoring 10ml | 10ml | £39.95 (Discounted -15% (was £47.00)) | £91.25 | **🚨 UNFORCED RETAIL OUTAGE (In Stock on DTC)** | _None_ | **47d 14h (since 2026-11-15 15:43 UTC)** |
 
 ### 1B. Official Brand DTC Master Catalog Out-of-Stock Items (Reference Baseline)
 
@@ -32,7 +32,6 @@
 | `zelens.com` | Microbiota P3 - Balancing Mist | 50ml | £56.00 | 2026-11-21T01:39:31+00:00 |
 | `zelens.com` | Omega Shiso - Replenishing Serum | Standard | £80.00 | 2026-11-24T02:56:59+00:00 |
 | `zelens.com` | PHA+ - Resurfacing Essence | Standard | £52.00 | 2026-10-28T15:09:35+00:00 |
-| `zelens.com` | PHA+ Resurfacing Facial Pads | Standard | £32.85 | 2026-12-30T16:14:17+00:00 |
 | `zelens.com` | PHA+ Travel - Resurfacing Essence | 30ml | £17.00 | 2026-10-28T15:09:35+00:00 |
 | `zelens.com` | Power A Travel - Retexturising & Renewing | 10ml | £47.00 | 2026-10-28T15:09:35+00:00 |
 | `zelens.com` | Power B Travel - Revitalising & Clarifying | 10ml | £41.00 | 2026-10-28T15:09:35+00:00 |
@@ -60,12 +59,12 @@
 
 | Store | Product | Variant | Last Seen Price | Removed At |
 |---|---|---|---|---|
-| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2026-12-30T16:14:53+00:00 |
-| `lookfantastic.com` | Zelens Power B Revitalising and Clarifying 10ml | 10ml | £34.85 | 2026-12-30T16:14:53+00:00 |
-| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2026-12-30T16:14:53+00:00 |
-| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2026-12-30T16:14:17+00:00 |
-| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2026-12-30T16:14:17+00:00 |
-| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2026-12-30T16:14:17+00:00 |
+| `lookfantastic.com` | Zelens PHA+ Bio-Peel Resurfacing Facial Pads (50 Pads) | Standard | £65.00 | 2027-01-02T06:20:56+00:00 |
+| `lookfantastic.com` | Zelens Power B Revitalising and Clarifying 10ml | 10ml | £34.85 | 2027-01-02T06:20:56+00:00 |
+| `lookfantastic.com` | Zelens Z Luminous Brightening Serum 30ml | 30ml | £98.00 | 2027-01-02T06:20:56+00:00 |
+| `zelens.com` | THE PLUMPING SKIN SET | Standard | £60.00 | 2027-01-02T06:20:18+00:00 |
+| `zelens.com` | THE RECOVERY SET | Standard | £60.00 | 2027-01-02T06:20:18+00:00 |
+| `zelens.com` | The Powers Discovery Set | Standard | £160.00 | 2027-01-02T06:20:18+00:00 |
 
 ---
 
@@ -75,4 +74,4 @@
 |---|---|---|---|---|---|---|
 | `cultbeauty.co.uk` | Tier 1 (Major UK Retailer) | THG | 0 | 0 | **0** | https://www.cultbeauty.co.uk/c/brands/zelens/ |
 | `lookfantastic.com` | Tier 1 (Major UK Retailer) | THG | 19 | 18 | **1** | https://www.lookfantastic.com/c/brands/zelens/ |
-| `zelens.com` | Official Brand DTC (Master Catalog) | Shopify | 67 | 39 | **28** | https://zelens.com |
+| `zelens.com` | Official Brand DTC (Master Catalog) | Shopify | 67 | 40 | **27** | https://zelens.com |
